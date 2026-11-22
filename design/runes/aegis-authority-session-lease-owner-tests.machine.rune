@@ -1,0 +1,169 @@
+(machine aegis-authority-session-lease-owner-tests
+  (rosetta
+    (intent "independently qualify the Aegis authority session lease owner contract across compatibility identity budgets close refusal uncertainty recovery instrumentation and adversarial mutation before runtime projection")
+    (values independence semantic-preservation adversarial-testing epistemic-honesty observer-invariance)
+    (outcomes "all mandatory traces algebraic laws crash cuts mutants codecs and observer modes classify the owner machine safe unsafe or inconclusive" "unsafe and incomplete evidence cannot become projection readiness")
+    (who "independent identity security distributed-systems test-harness and operations reviewers")
+    (what "one closed qualification suite for the Aegis lease owner machine")
+    (when "after Scry and Smith compatibility and before Rust or owner integration")
+    (where "deterministic tests and bounded real-process qualification only where separately claimed")
+    (why "plausible lease prose does not prove nonportable authority typed uncertainty or atomic closure")
+    (how "run independently authored traces; kill semantic mutants; inject owner and transport crash cuts; compare exact lineage; and prove telemetry cannot alter decisions")
+    (extent "design qualification only; no implementation runtime performance availability production acceptance or rollout claim")
+    (examples "handle reuse across incarnation refuses" "lost grant reply fences without retry" "close destroys every owned grant"))
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind exact machine lineage and a closed independent challenge manifest")
+      (values reproducibility scope-honesty)
+      (outcomes "every mandatory trace mutant crash cut codec observer mode and nonclaim is named")
+      (who "independent qualification harness")
+      (what "closed suite")
+      (when "before execution")
+      (where "test boundary")
+      (why "selective evidence can hide lease defects")
+      (how "fix source and IR hashes and enumerate all challenges")
+      (extent "suite preparation")
+      (examples "canonical machine hash is fixed")))
+
+  (state qualification-safe
+    (rosetta
+      (intent "retain complete evidence that every mandatory lease law holds")
+      (values evidence-completeness)
+      (outcomes "the design is eligible for Smith projection planning only")
+      (who "independent verifier")
+      (what "safe qualification")
+      (when "all checks pass")
+      (where "qualification record")
+      (why "admit the next bounded step")
+      (how "conjoin every mandatory result")
+      (extent "not runtime readiness")
+      (examples "all mutants killed")))
+
+  (state qualification-unsafe
+    (rosetta
+      (intent "retain definitive evidence of a lease invariant failure")
+      (values fail-closed attribution)
+      (outcomes "projection refuses and exact failures remain actionable")
+      (who "independent verifier and repair owner")
+      (what "unsafe qualification")
+      (when "any mandatory check fails")
+      (where "qualification record")
+      (why "semantic drift cannot be waived")
+      (how "retain complete failing traces")
+      (extent "no projection")
+      (examples "old grant survives close")))
+
+  (state qualification-inconclusive
+    (rosetta
+      (intent "retain missing ambiguous disputed or unavailable evidence")
+      (values epistemic-honesty bounded-rerun)
+      (outcomes "qualification remains nonadvancing with a named resolution owner")
+      (who "independent verifier and evidence owner")
+      (what "inconclusive qualification")
+      (when "a mandatory result is unavailable")
+      (where "qualification record")
+      (why "absence of failure is not safety")
+      (how "name the exact gap and bounded rerun")
+      (extent "no readiness claim")
+      (examples "real close receipt unavailable")))
+
+  (edge
+    (from suite-bound)
+    (to qualification-safe)
+    (emit qualification-safe)
+
+    (rosetta
+      (intent "qualify the lease design")
+      (values completeness)
+      (outcomes "all mandatory evidence holds")
+      (who "independent verifier")
+      (what "safe fold")
+      (when "every check passes")
+      (where suite)
+      (why "admit projection planning")
+      (how "logical conjunction")
+      (extent "design only")
+      (examples safe))
+    (precondition "exact Rune and Scry IR lineage reproduce and Smith reports complete Rust compatibility; an independently authored expected-trace manifest covers compatible open incompatible contract principal mismatch stale epoch idle deadline explicit close request exhaustion grant issue accepted decision policy denial invalid request invalid scope expired revoked unknown grant wrong owner capacity identity exhaustion session close owner shutdown resource mismatch common-epoch compound authorization and telemetry debt; incarnation plus session generation plus contract version make session grant and decision identities nonrepeating across restart and simulated handle reuse; every accepted decision binds exact resource action scope principal epoch owning session grant minimum expiry and owner revision; issue and authorize each consume exactly one request and never underflow; close atomically destroys every session-owned grant before reply and later use refuses as stale; not-sent exists only when transmission absence is proven; every post-send loss malformed reply impossible reply wrong-resource success wrong-incarnation success and owner disagreement becomes outcome-unknown and fences without retry; matching idempotent replay observes exact prior truth while different semantic input conflicts; owner state and source outbox settle in one atomic disposition; Hermes failure cannot change owner truth; append-only protocol and wire fixtures preserve all prior tags and identities; required mutants for fixed-prefix raw-handle identity missing resource binding missing common epoch request-budget off-by-one close-with-surviving-grant unavailable-as-denied outcome-unknown retry one-sided owner-outbox commit observer-authority and telemetry-sensitive transition are all killed; crash injection before atomic publication exposes exact old state and after publication before reply exposes complete new state followed by exact observation without duplicate mutation; disabled enabled backpressured and failed RED rate error duration USE live-session live-grant remaining-budget connection and saturation plus golden availability latency error saturation observers yield identical owner verdicts and states with bounded content-free evidence; STRIDE checks cover spoofed incarnation grant substitution replay scope widening rebind storm resource confusion disclosure and denial of service; LINDDUN checks prove no principal resource scope bearer prompt credential or path content is emitted; and every nonclaim remains explicit"))
+
+  (edge
+    (from suite-bound)
+    (to qualification-unsafe)
+    (emit qualification-unsafe)
+
+    (rosetta
+      (intent "refuse a broken lease design")
+      (values fail-closed)
+      (outcomes "failing invariant retained")
+      (who "independent verifier")
+      (what "unsafe fold")
+      (when "a check contradicts the contract")
+      (where suite)
+      (why "prevent false proof")
+      (how "closed failure")
+      (extent "no waiver")
+      (examples "outcome unknown retried"))
+    (precondition "any mandatory lineage trace identity resource binding epoch budget closure refusal uncertainty replay atomicity codec instrumentation privacy or threat check definitively contradicts the canonical owner-machine outcome"))
+
+  (edge
+    (from suite-bound)
+    (to qualification-inconclusive)
+    (emit qualification-inconclusive)
+
+    (rosetta
+      (intent "hold incomplete lease evidence")
+      (values epistemic-honesty)
+      (outcomes "no safety claim is made")
+      (who "independent verifier")
+      (what "inconclusive fold")
+      (when "a required check cannot settle")
+      (where suite)
+      (why "unknown is not safe")
+      (how "named bounded rerun")
+      (extent "no projection readiness")
+      (examples "tool unavailable"))
+    (precondition "no mandatory check is definitively unsafe but at least one required lineage trace identity resource binding epoch budget closure refusal uncertainty replay atomicity codec instrumentation privacy threat or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence resolution owner and bounded rerun are retained"))
+
+  (signal qualification-safe
+    (rosetta
+      (intent "announce safe design qualification")
+      (values evidence)
+      (outcomes "safe status observable")
+      (who "authorized reviewers")
+      (what "safe signal")
+      (when "all checks pass")
+      (where "qualification evidence")
+      (why "orient projection planning")
+      (how "emit status and lineage")
+      (extent "no runtime readiness")
+      (examples safe)))
+
+  (signal qualification-unsafe
+    (rosetta
+      (intent "announce definitive design failure")
+      (values fail-closed)
+      (outcomes "unsafe status observable")
+      (who "authorized reviewers")
+      (what "unsafe signal")
+      (when "a check fails")
+      (where "qualification evidence")
+      (why "orient repair")
+      (how "emit failed classes")
+      (extent "no waiver")
+      (examples unsafe)))
+
+  (signal qualification-inconclusive
+    (rosetta
+      (intent "announce incomplete design evidence")
+      (values epistemic-honesty)
+      (outcomes "inconclusive status observable")
+      (who "authorized reviewers")
+      (what "inconclusive signal")
+      (when "evidence missing")
+      (where "qualification evidence")
+      (why "orient bounded rerun")
+      (how "emit missing classes")
+      (extent "no safety claim")
+      (examples inconclusive))))

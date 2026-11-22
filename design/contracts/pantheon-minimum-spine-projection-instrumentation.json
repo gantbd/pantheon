@@ -1,0 +1,102 @@
+{
+  "schema": "pantheon.minimum-spine.projection.observation.v1",
+  "authority": "none",
+  "semantic_inputs": false,
+  "delivery_required_for_semantics": false,
+  "protected_content_allowed": false,
+  "events": [
+    {
+      "name": "minimum_spine_lineage_qualified",
+      "fields": {
+        "stage": ["lineage"],
+        "result": ["qualified", "refused"],
+        "reason": ["none", "digest_mismatch", "owner_receipt_mismatch", "identity_unavailable", "unsupported", "scope_mismatch"]
+      }
+    },
+    {
+      "name": "minimum_spine_manifest_admitted",
+      "fields": {
+        "stage": ["manifest"],
+        "result": ["admitted", "refused"],
+        "reason": ["none", "not_closed", "not_total", "duplicate", "unsupported", "scope_widened"]
+      }
+    },
+    {
+      "name": "minimum_spine_buffers_prepared",
+      "fields": {
+        "stage": ["preparation"],
+        "result": ["complete", "refused", "abandoned"],
+        "reason": ["none", "limit", "unsupported", "partial", "digest_changed", "qualification_failed"]
+      }
+    },
+    {
+      "name": "minimum_spine_qualification_settled",
+      "fields": {
+        "stage": ["qualification"],
+        "result": ["passed", "failed", "inconclusive"],
+        "reason": ["none", "fixture_failed", "mutant_survived", "oracle_changed", "deadline_invariant_failed", "mapping_collapse", "correlation_mismatch", "telemetry_interference", "evidence_unavailable"]
+      }
+    },
+    {
+      "name": "minimum_spine_owner_review_packet",
+      "fields": {
+        "stage": ["owner_review"],
+        "result": ["ready_for_review", "withheld"],
+        "reason": ["none", "qualification_missing", "dissent_unresolved", "lineage_changed", "owner_unavailable"]
+      }
+    }
+  ],
+  "bounded_numeric_fields": {
+    "input_count": {"minimum": 0, "maximum": 64},
+    "obligation_count": {"minimum": 0, "maximum": 256},
+    "buffer_count": {"minimum": 0, "maximum": 32},
+    "fixture_count": {"minimum": 0, "maximum": 128},
+    "mutant_count": {"minimum": 0, "maximum": 128},
+    "surviving_mutant_count": {"minimum": 0, "maximum": 128},
+    "elapsed_bucket": {"enum": ["lt_10ms", "lt_100ms", "lt_1s", "lt_10s", "ge_10s", "unavailable"]}
+  },
+  "digest_fields": [
+    "manifest_sha256",
+    "input_set_sha256",
+    "result_set_sha256",
+    "qualification_sha256"
+  ],
+  "forbidden_fields": [
+    "source",
+    "buffer",
+    "prompt",
+    "model_output",
+    "task_text",
+    "lease_token",
+    "authority_token",
+    "raw_client",
+    "filesystem_path",
+    "unbounded_error",
+    "operation_id"
+  ],
+  "noninterference": {
+    "loss": "no semantic change",
+    "duplication": "no semantic change",
+    "delay": "no semantic change",
+    "reorder": "no semantic change",
+    "forgery": "no semantic change and evidence marked untrusted"
+  },
+  "signals": {
+    "red": {
+      "rate": ["attempted", "refused", "abandoned", "qualified"],
+      "errors": ["digest_mismatch", "owner_receipt_mismatch", "unsupported", "fixture_failed", "mutant_survived", "deadline_invariant_failed", "mapping_collapse", "correlation_mismatch", "telemetry_interference"],
+      "duration": "elapsed_bucket"
+    },
+    "use": {
+      "utilization": ["buffer_count", "fixture_count", "mutant_count"],
+      "saturation": ["limit"],
+      "errors": ["partial", "evidence_unavailable"]
+    },
+    "golden": {
+      "latency": "elapsed_bucket",
+      "traffic": ["attempted"],
+      "errors": ["refused", "abandoned", "failed"],
+      "saturation": ["limit"]
+    }
+  }
+}

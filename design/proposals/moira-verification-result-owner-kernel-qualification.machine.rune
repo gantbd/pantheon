@@ -1,0 +1,499 @@
+(machine moira-verification-result-owner-kernel-qualification
+  (rosetta
+    (intent "qualify the proposed Moira verification-result owner kernel through a compelled sequence of code-level semantic, recovery, resource, threat, and observation proofs bound to the exact production-machine lineage")
+    (values test-as-law falsifiability hermeticity exact-lineage adversarial-coverage honest-nonclaims)
+    (outcomes "new apply, replay, conflict, lookup, validation, capacity, checkpoint recovery, invalid recovery, and observation laws are proved in order" "a failed or skipped proof cannot reach qualification-complete" "green structural tests do not claim persistence-adapter, wire, process, or live-owner qualification")
+    (who "the Moira test harness, Rune, Scry, Smith, Dendrite-selected verification cohort, and accountable reviewer")
+    (what "the proposed canonical qualification FSM paired with moira-verification-result-owner-kernel")
+    (when "after exact production projection and before owner implementation completion or integration claims")
+    (where "a hermetic no-I/O test boundary followed later by separate live qualification")
+    (why "tests must be governed by their own executable law rather than a handwritten list that can drift from the code FSM")
+    (how "bind both lineages; run deterministic proofs through the public typed API; require unchanged snapshots on every refusal; capture bounded content-free observations; close only after every stage")
+    (extent "pure-kernel structural and semantic qualification only; no storage durability, authentication, network, task mutation, acceptance, or rollout claim")
+    (examples "capacity-full still permits matching replay" "a duplicate checkpoint key refuses without constructing a partial engine" "observation loss cannot change the apply result"))
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind exact production and qualification lineages and a fresh hermetic kernel")
+      (values provenance isolation)
+      (outcomes "the machine sources, typed IR, projections, limits, and empty revision-zero state are exact")
+      (who "the harness")
+      (what "suite admission")
+      (when "before proofs")
+      (where "private test memory")
+      (why "stale tests cannot qualify another artifact")
+      (how "compare lineages and construct bounded state")
+      (extent "one suite")
+      (examples "capacity two starts empty")))
+
+  (state new-apply-proven
+    (rosetta
+      (intent "prove one valid new apply mutates exactly once")
+      (values atomicity)
+      (outcomes "revision increments once, replayed is false, and exact lookup returns the same record")
+      (who "the harness")
+      (what "new apply proof")
+      (when "suite is bound")
+      (where "public kernel API")
+      (why "new evidence needs atomic settlement")
+      (how "apply and inspect snapshot")
+      (extent "one record")
+      (examples "failed result becomes revision one")))
+
+  (state replay-proven
+    (rosetta
+      (intent "prove exact replay is read-only")
+      (values idempotency)
+      (outcomes "original revision and record remain stable and replayed is true even when capacity is full")
+      (who "the harness")
+      (what "matching replay proof")
+      (when "one record exists")
+      (where "public kernel API")
+      (why "recovery must not duplicate effects")
+      (how "apply the identical full record")
+      (extent "one replay")
+      (examples "revision remains one")))
+
+  (state conflict-proven
+    (rosetta
+      (intent "prove conflicting reuse refuses without mutation")
+      (values tamper-evidence)
+      (outcomes "a one-field-different record returns operation conflict and the prior snapshot is unchanged")
+      (who "the harness")
+      (what "conflict proof")
+      (when "one record exists")
+      (where "public kernel API")
+      (why "operation identity is immutable")
+      (how "alter every consequential field in table-driven cases")
+      (extent "conflict matrix")
+      (examples "changed candidate digest refuses")))
+
+  (state lookup-proven
+    (rosetta
+      (intent "prove exact presence and absence are read-only and distinct")
+      (values owner-truth epistemic-honesty)
+      (outcomes "present returns the full retained record; absent returns none; neither changes revision or usage")
+      (who "the harness")
+      (what "lookup proof")
+      (when "after conflict proof")
+      (where "public kernel API")
+      (why "publication uncertainty needs exact lookup")
+      (how "query known and unknown nonzero keys")
+      (extent "two lookups")
+      (examples "unknown key returns absence")))
+
+  (state validation-proven
+    (rosetta
+      (intent "prove invalid identities, digests, dispositions, and limits refuse before mutation")
+      (values fail-closed)
+      (outcomes "each invalid class has a typed refusal and the before/after checkpoint is identical")
+      (who "the harness and security reviewer")
+      (what "validation proof")
+      (when "lookup behavior is proven")
+      (where "public constructors and apply API")
+      (why "typed Rust does not by itself establish semantic validity")
+      (how "exercise zero and malformed boundary cases")
+      (extent "closed invalid-input matrix")
+      (examples "zero operation refuses")))
+
+  (state capacity-proven
+    (rosetta
+      (intent "prove capacity bounds new identities without degrading existing evidence")
+      (values bounded-resources availability)
+      (outcomes "the first excess distinct record refuses; existing lookup and replay still succeed; revision is unchanged")
+      (who "the harness")
+      (what "capacity proof")
+      (when "validation is proven")
+      (where "public kernel API")
+      (why "resource exhaustion must fail safely")
+      (how "fill exactly to limit then exercise new and existing keys")
+      (extent "one capacity boundary")
+      (examples "third record refuses at capacity two")))
+
+  (state recovery-proven
+    (rosetta
+      (intent "prove canonical checkpoint round-trip preserves exact state")
+      (values deterministic-recovery)
+      (outcomes "records are sorted, unique, within capacity, revisioned, and byte-for-byte equal after recover")
+      (who "the harness")
+      (what "valid recovery proof")
+      (when "capacity behavior is proven")
+      (where "checkpoint API")
+      (why "restart must not reinterpret evidence")
+      (how "checkpoint, recover, and compare")
+      (extent "one canonical checkpoint")
+      (examples "two records recover at revision two")))
+
+  (state invalid-recovery-proven
+    (rosetta
+      (intent "prove malformed checkpoints construct no partial engine")
+      (values fail-closed contract-evolution)
+      (outcomes "bad version, zero limit, excess count, duplicate or unsorted key, invalid record, impossible record revision, and inconsistent empty revision all refuse")
+      (who "the harness and security reviewer")
+      (what "invalid recovery proof")
+      (when "valid recovery is proven")
+      (where "recovery constructor")
+      (why "persistence corruption must not become owner truth")
+      (how "exercise a closed corruption matrix")
+      (extent "checkpoint invariant matrix")
+      (examples "duplicate operation keys refuse")))
+
+  (state observation-proven
+    (rosetta
+      (intent "prove optional instrumentation is bounded, content-free, and causally secondary")
+      (values safe-observability)
+      (outcomes "apply, replay, conflict, refusal, lookup, recovery, capacity, usage, drops, and saturation are classified without record content; recorder failure or loss never changes the domain result")
+      (who "the harness and Oculus consumer")
+      (what "observation proof")
+      (when "domain and recovery laws are proven")
+      (where "non-reentrant observer boundary")
+      (why "telemetry is an attack surface and not owner evidence")
+      (how "compare observed and unobserved transitions under bounded capture")
+      (extent "local observations only; oculus_published is false")
+      (examples "zero-capacity capture drops an event but apply still succeeds")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "retain the bounded conclusion that the proposed pure kernel satisfies both canonical FSMs")
+      (values honest-evidence)
+      (outcomes "every compelled proof passed against exact lineage and live integration remains explicitly unqualified")
+      (who "the harness and accountable reviewer")
+      (what "terminal qualification")
+      (when "observation proof passes")
+      (where "the evidence boundary")
+      (why "implementation admission needs a precise conclusion")
+      (how "advance through all proof states")
+      (extent "pure kernel only")
+      (examples "persistence adapter is next, not implied")))
+
+  (edge
+    (from suite-bound)
+    (to new-apply-proven)
+    (emit new-apply-proof-recorded)
+
+    (rosetta
+      (intent "record atomic apply proof")
+      (values atomicity)
+      (outcomes "stage one closes")
+      (who harness)
+      (what "proof settlement")
+      (when "assertions pass")
+      (where "test FSM")
+      (why "sequence is explicit")
+      (how "advance once")
+      (extent "one stage")
+      (examples "revision one"))
+    (precondition "suite-bound's outcomes hold and new apply plus immediate exact lookup assertions succeed against the exact production lineage"))
+
+  (edge
+    (from new-apply-proven)
+    (to replay-proven)
+    (emit replay-proof-recorded)
+
+    (rosetta
+      (intent "record replay proof")
+      (values idempotency)
+      (outcomes "stage two closes")
+      (who harness)
+      (what "proof settlement")
+      (when "assertions pass")
+      (where "test FSM")
+      (why "replay is distinct")
+      (how "advance once")
+      (extent "one stage")
+      (examples "stable revision"))
+    (precondition "new-apply-proven's outcomes hold and exact matching replay succeeds without changing record, revision, count, or capacity usage"))
+
+  (edge
+    (from replay-proven)
+    (to conflict-proven)
+    (emit conflict-proof-recorded)
+
+    (rosetta
+      (intent "record conflict proof")
+      (values tamper-evidence)
+      (outcomes "stage three closes")
+      (who harness)
+      (what "proof settlement")
+      (when "matrix passes")
+      (where "test FSM")
+      (why "immutability needs adversarial proof")
+      (how "advance once")
+      (extent "one stage")
+      (examples "field change refused"))
+    (precondition "replay-proven's outcomes hold and every consequential one-field operation-reuse conflict refuses with an unchanged checkpoint"))
+
+  (edge
+    (from conflict-proven)
+    (to lookup-proven)
+    (emit lookup-proof-recorded)
+
+    (rosetta
+      (intent "record lookup proof")
+      (values owner-truth)
+      (outcomes "stage four closes")
+      (who harness)
+      (what "proof settlement")
+      (when "presence and absence pass")
+      (where "test FSM")
+      (why "unknown publication needs lookup")
+      (how "advance once")
+      (extent "one stage")
+      (examples "found and absent"))
+    (precondition "conflict-proven's outcomes hold and exact present and absent lookups are distinct, read-only, and bound to the observed storage revision"))
+
+  (edge
+    (from lookup-proven)
+    (to validation-proven)
+    (emit validation-proof-recorded)
+
+    (rosetta
+      (intent "record validation proof")
+      (values fail-closed)
+      (outcomes "stage five closes")
+      (who harness)
+      (what "proof settlement")
+      (when "invalid matrix passes")
+      (where "test FSM")
+      (why "bad input grants nothing")
+      (how "advance once")
+      (extent "one stage")
+      (examples "zero digest refused"))
+    (precondition "lookup-proven's outcomes hold and the closed invalid-limit, identity, digest, disposition, and revision matrix refuses without mutation"))
+
+  (edge
+    (from validation-proven)
+    (to capacity-proven)
+    (emit capacity-proof-recorded)
+
+    (rosetta
+      (intent "record capacity proof")
+      (values availability)
+      (outcomes "stage six closes")
+      (who harness)
+      (what "proof settlement")
+      (when "boundary passes")
+      (where "test FSM")
+      (why "DoS controls need evidence")
+      (how "advance once")
+      (extent "one stage")
+      (examples "excess record refused"))
+    (precondition "validation-proven's outcomes hold and the exact capacity boundary refuses only new identities while existing lookup and matching replay remain available"))
+
+  (edge
+    (from capacity-proven)
+    (to recovery-proven)
+    (emit recovery-proof-recorded)
+
+    (rosetta
+      (intent "record valid recovery proof")
+      (values deterministic-recovery)
+      (outcomes "stage seven closes")
+      (who harness)
+      (what "proof settlement")
+      (when "round-trip passes")
+      (where "test FSM")
+      (why "restart preserves semantics")
+      (how "advance once")
+      (extent "one stage")
+      (examples "checkpoint equals recovered"))
+    (precondition "capacity-proven's outcomes hold and canonical checkpoint round-trip preserves limits, revision, ordering, records, lookup, replay, and conflict behavior"))
+
+  (edge
+    (from recovery-proven)
+    (to invalid-recovery-proven)
+    (emit invalid-recovery-proof-recorded)
+
+    (rosetta
+      (intent "record corrupt recovery proof")
+      (values fail-closed)
+      (outcomes "stage eight closes")
+      (who harness)
+      (what "proof settlement")
+      (when "corruption matrix passes")
+      (where "test FSM")
+      (why "bad persistence grants no truth")
+      (how "advance once")
+      (extent "one stage")
+      (examples "duplicate key refused"))
+    (precondition "recovery-proven's outcomes hold and every closed malformed-checkpoint class refuses without returning a partial engine"))
+
+  (edge
+    (from invalid-recovery-proven)
+    (to observation-proven)
+    (emit observation-proof-recorded)
+
+    (rosetta
+      (intent "record safe observation proof")
+      (values safe-observability)
+      (outcomes "stage nine closes")
+      (who harness)
+      (what "proof settlement")
+      (when "observer assertions pass")
+      (where "test FSM")
+      (why "telemetry cannot alter truth")
+      (how "advance once")
+      (extent "one stage")
+      (examples "dropped capture preserves apply"))
+    (precondition "invalid-recovery-proven's outcomes hold and bounded content-free observations classify every outcome while capture disablement, drop, saturation, or observer failure leaves domain results unchanged"))
+
+  (edge
+    (from observation-proven)
+    (to qualification-complete)
+    (emit qualification-completed)
+
+    (rosetta
+      (intent "close bounded qualification")
+      (values honest-evidence)
+      (outcomes "all stages are bound")
+      (who "harness and reviewer")
+      (what completion)
+      (when "all proofs pass")
+      (where "evidence boundary")
+      (why "next work needs a scoped verdict")
+      (how "advance once")
+      (extent "pure kernel only")
+      (examples "live owner remains ahead"))
+    (precondition "observation-proven's outcomes hold and all prior proof receipts bind the exact production source, typed IR, generated projection, qualification source, and qualification projection"))
+
+  (signal new-apply-proof-recorded
+    (rosetta
+      (intent "announce apply proof")
+      (values atomicity)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "apply proved")))
+
+  (signal replay-proof-recorded
+    (rosetta
+      (intent "announce replay proof")
+      (values idempotency)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "replay proved")))
+
+  (signal conflict-proof-recorded
+    (rosetta
+      (intent "announce conflict proof")
+      (values tamper-evidence)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "conflict proved")))
+
+  (signal lookup-proof-recorded
+    (rosetta
+      (intent "announce lookup proof")
+      (values owner-truth)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "lookup proved")))
+
+  (signal validation-proof-recorded
+    (rosetta
+      (intent "announce validation proof")
+      (values fail-closed)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "validation proved")))
+
+  (signal capacity-proof-recorded
+    (rosetta
+      (intent "announce capacity proof")
+      (values availability)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "capacity proved")))
+
+  (signal recovery-proof-recorded
+    (rosetta
+      (intent "announce recovery proof")
+      (values deterministic-recovery)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "recovery proved")))
+
+  (signal invalid-recovery-proof-recorded
+    (rosetta
+      (intent "announce invalid recovery proof")
+      (values fail-closed)
+      (outcomes "next proof may run")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "corruption refused")))
+
+  (signal observation-proof-recorded
+    (rosetta
+      (intent "announce observation proof")
+      (values safe-observability)
+      (outcomes "qualification may close")
+      (who harness)
+      (what "proof signal")
+      (when "stage passes")
+      (where "test boundary")
+      (why "causal sequence")
+      (how "emit lineage")
+      (extent "one signal")
+      (examples "observation proved")))
+
+  (signal qualification-completed
+    (rosetta
+      (intent "announce bounded qualification")
+      (values honest-evidence)
+      (outcomes "pure kernel may be proposed for owner implementation")
+      (who reviewers)
+      (what "qualification signal")
+      (when "all stages pass")
+      (where "evidence boundary")
+      (why "scope completion")
+      (how "emit both lineages")
+      (extent "no integration claim")
+      (examples "kernel qualified")))
+  (epistemic-tier bool))

@@ -1,0 +1,400 @@
+(machine pantheon-minimum-spine-projection-contract
+  (rosetta
+    (intent "prepare and independently qualify one exact private minimum-spine adapter and runner from immutable owner-admitted Moira Aegis and Daimon designs without extending Rune Scry Smith or Forge")
+    (values semantic-preservation closed-lineage least-authority separation-of-duties fail-closed no-blind-retry)
+    (outcomes "one closed manifest binds every admitted owner artifact accountable Aegis and Daimon owner receipt compiler identity transformation destination oracle mutant and observation" "only operation-specific typed transformations may prepare private adapter runner test and instrumentation buffers" "same-owner EngineTime with checked_add attempt deadline plus safety margin strictly before retained owner expiry is proven before Claim; equality overflow mixed clock missing converted or reconstructed expiry refuses" "the full admitted Moira settlement mapping is literal and total; mapping collapse unclassified-to-Fail inferred zero effect owner receipt substitution and correlation substitution refuse" "digest mismatch unsupported semantics partial coverage ambiguous correlation raw-client reachability telemetry authority or qualification failure produces zero eligible output" "Started never becomes NotSent and a lost settlement reply remains OutcomeUnknown without resend" "only an independently qualified sealed breadth packet may be presented for accountable owner review and it can propose ReadyForReview but never Done rollout or runtime readiness")
+    (who "Moira Aegis Daimon Rune Scry Smith independent IVV and accountable owners")
+    (what "one design contract for an exact-target minimum delegation-spine projection and qualification boundary")
+    (when "after the three component designs are owner-admitted and before any code projection provider call integration or runtime")
+    (where "private bounded buffers and independent qualification custody")
+    (why "generic controller projection does not itself bind component owner truth to typed adapter runner and evidence obligations")
+    (how "verify immutable lineage admit one closed manifest prepare all buffers in memory run independent literal fixtures and mutants seal the complete set and return an owner-review packet")
+    (extent "design and future private preparation only; no compiler extension handwritten glue ambient path source mutation publication provider invocation task mutation acceptance deployment or rollout")
+    (examples "a changed Daimon evidence digest refuses before preparation" "a Started receipt mutated to NotSent kills qualification"))
+  (ref depends-on rune:moira-minimum-breadth-safe-settlement)
+  (ref depends-on rune:moira-minimum-breadth-safe-settlement-tests)
+  (ref depends-on rune:daimon-minimum-seam-dispatch-evidence)
+  (ref depends-on rune:daimon-minimum-seam-dispatch-evidence-tests)
+  (ref depends-on contract:aegis-v2-minimum-seam-design-admission)
+  (initial request-bound)
+
+  (state request-bound
+    (rosetta
+      (intent "bind one inert closed projection request")
+      (values closed-input)
+      (outcomes "version limits manifest identity and private result identity are retained exactly" "unknown duplicate executable ambient-path or over-limit input refuses")
+      (who "projection boundary")
+      (what "one request")
+      (when "at admission")
+      (where "private memory")
+      (why "request extensibility would create ambient authority")
+      (how "closed parse without defaults callbacks or coercion")
+      (extent "no owner or tool access")
+      (examples "an extra command field refuses")))
+
+  (state lineage-qualified
+    (rosetta
+      (intent "prove every owner and compiler identity before semantic preparation")
+      (values provenance owner-sovereignty)
+      (outcomes "Moira Aegis Daimon Rune Scry Smith prior-art and accountable Aegis and Daimon owner-receipt identities recompute exactly" "the full Heartbeat path remains separately Blocked and cannot enter this breadth set")
+      (who "lineage verifier")
+      (what "one immutable input set")
+      (when "after request admission")
+      (where "read-only evidence custody")
+      (why "composition cannot repair owner or compiler refusal")
+      (how "recompute every digest and compare the closed manifest")
+      (extent "no transformation")
+      (examples "an alternate TEST Rune refuses")))
+
+  (state manifest-admitted
+    (rosetta
+      (intent "prove one total exact-target mapping")
+      (values totality anti-substitution)
+      (outcomes "every owner obligation maps exactly once to an operation-specific transformation destination independent oracle fixture mutant and observation" "all inverse references are exact and no inline source template command callback dynamic import or ambient path exists")
+      (who "manifest validator and independent reviewer")
+      (what "one closed manifest")
+      (when "after lineage qualification")
+      (where "private validation boundary")
+      (why "partial mapping weakens semantics")
+      (how "validate closed registries coverage and inverse relations")
+      (extent "mapping proof only")
+      (examples "an unbound OutcomeUnknown obligation refuses")))
+
+  (state private-buffers-prepared
+    (rosetta
+      (intent "prepare the complete adapter runner test and observation set without owner mutation")
+      (values deterministic-derivation private-custody)
+      (outcomes "all buffers are complete or all eligibility is revoked" "operation-specific typed calls retain authority dispatch effect settlement and correlation identities" "no raw client shell network filesystem clock randomness locale environment or direct write is reachable")
+      (who "qualified exact-target transformer")
+      (what "one complete private buffer set")
+      (when "after manifest admission")
+      (where "bounded private memory")
+      (why "unsealed partial code must not escape")
+      (how "apply only declared finite transformations to typed admitted inputs")
+      (extent "declared buffers and limits only")
+      (examples "Started and NotSent remain different enum arms")))
+
+  (state qualification-passed
+    (rosetta
+      (intent "independently prove the complete breadth packet")
+      (values independent-verification mutation-resistance)
+      (outcomes "literal fixtures prove same-owner EngineTime checked deadline arithmetic owner-call ledgers Started versus NotSent and the complete admitted settlement table" "mutants for mapping collapse unclassified-to-Fail inferred zero effect owner-receipt substitution correlation substitution ambiguity replay duplicate late mixed-version wrong-stage wrong-count raw-client telemetry influence and digest substitution are killed" "telemetry loss duplication delay reorder and forgery cannot change a verdict")
+      (who "independent IVV owner")
+      (what "one qualification result")
+      (when "after complete buffers exist")
+      (where "separate bounded verifier")
+      (why "generator agreement is not semantic proof")
+      (how "run frozen external fixtures and hostile mutants then seal results")
+      (extent "minimum one-attempt breadth seam only")
+      (examples "a provider-call count change is rejected")))
+
+  (state owner-review-ready
+    (rosetta
+      (intent "offer one sealed qualified private packet for accountable review")
+      (values human-agency honest-completion)
+      (outcomes "the packet binds inputs manifest buffers qualification evidence residual risk dissent and nonclaims" "the maximum proposed Chronos outcome is ReadyForReview")
+      (who "accountable component owners and human reviewer")
+      (what "one terminal design packet")
+      (when "after independent qualification")
+      (where "private review custody")
+      (why "qualification does not self-authorize integration")
+      (how "seal exact digests and owner receipts")
+      (extent "no source mutation integration runtime Done or rollout")
+      (examples "owners receive a sealed packet with Hestia still unavailable")))
+
+  (state refused
+    (rosetta
+      (intent "retain a definite refusal with zero eligible output")
+      (values fail-closed orientation)
+      (outcomes "stage class evidence and resolution owner are exact" "no private output remains eligible")
+      (who "refusing owner")
+      (what "one terminal refusal")
+      (when "a definite mismatch or unsupported semantic is proven")
+      (where "private result boundary")
+      (why "partial output is unsafe")
+      (how "revoke the complete set and report a typed reason")
+      (extent "one attempt")
+      (examples "unsupported transformation refuses")))
+
+  (state buffers-abandoned
+    (rosetta
+      (intent "revoke the complete private set after any post-preparation failure")
+      (values no-partial-output)
+      (outcomes "one logical revocation makes every adapter runner test observation and result buffer ineligible" "cleanup evidence is separate and no atomic zeroization claim is made")
+      (who "private buffer owner")
+      (what "one abandonment receipt")
+      (when "a failure occurs after any derived byte exists")
+      (where "private buffer lifecycle")
+      (why "stale fragments must not escape")
+      (how "atomically revoke eligibility for the result-set identity")
+      (extent "one projection attempt")
+      (examples "a failed mutant abandons all buffers")))
+
+  (edge
+    (from request-bound)
+    (to lineage-qualified)
+    (emit lineage-qualified)
+    (precondition "the request is closed bounded inert and binds the exact manifest identity; every immutable Moira Aegis Daimon Rune Scry Smith prior-art and accountable Aegis and Daimon owner-receipt digest recomputes; no ambient path executable field or authority is present")
+
+    (rosetta
+      (intent "admit immutable lineage")
+      (values provenance)
+      (outcomes "manifest evaluation may begin")
+      (who "lineage verifier")
+      (what "lineage gate")
+      (when "all identities agree")
+      (where "private evidence")
+      (why "owner truth precedes composition")
+      (how "digest comparison")
+      (extent "no transformation")
+      (examples "all bound hashes match")))
+
+  (edge
+    (from lineage-qualified)
+    (to manifest-admitted)
+    (emit manifest-admitted)
+    (precondition "one closed manifest has exact unique registries and total inverse mappings across every admitted obligation transformation destination oracle fixture mutant and observation; the breadth scope excludes Heartbeat renewal long-running leases publication and rollout; unknown extra duplicate reordered or unsupported entries refuse")
+
+    (rosetta
+      (intent "admit total mapping")
+      (values totality)
+      (outcomes "private preparation becomes eligible")
+      (who "manifest validator")
+      (what "manifest gate")
+      (when "coverage is exact")
+      (where "private boundary")
+      (why "omissions are semantic loss")
+      (how "closed-registry proof")
+      (extent "no generated output")
+      (examples "all obligations resolve once")))
+
+  (edge
+    (from manifest-admitted)
+    (to private-buffers-prepared)
+    (emit buffers-prepared)
+    (precondition "the exact-target transformer identity and finite limits agree; it consumes only typed admitted inputs and operation-specific mappings; all adapter runner test and instrumentation buffers prepare in private memory; no compiler tool owner source or ambient resource is modified")
+
+    (rosetta
+      (intent "prepare complete private buffers")
+      (values deterministic-derivation)
+      (outcomes "one complete result set exists")
+      (who "qualified transformer")
+      (what "preparation gate")
+      (when "all transformations succeed")
+      (where "private memory")
+      (why "the set is all or nothing")
+      (how "finite typed transformations")
+      (extent "no publication")
+      (examples "runner and adapter are prepared together")))
+
+  (edge
+    (from private-buffers-prepared)
+    (to qualification-passed)
+    (emit qualification-passed)
+    (precondition "a separately owned frozen oracle executes every breadth fixture and mutant against the complete buffer set; same-owner EngineTime and checked_add attempt deadline plus safety margin strictly less than retained owner expires_at passes while equality overflow mixed clock missing converted or reconstructed expiry refuses before Claim; Completed maps to Complete; Failed maps to Execution Retry; Cancelled maps to Policy Terminal; TimedOut maps to ResourceUnavailable Retry; exact policy denial with zero effect maps to Policy Terminal; owner-proven unavailable or not-ready and proven NotSent zero calls map to ResourceUnavailable Retry; typed invalid work maps to InvalidWork Terminal; unclassified zero-effect refusal remains Active with Andon and reconciliation; unknown authority or effect maps to FenceUncertain; lost settlement reply remains OutcomeUnknown without resend; owner-call ledgers correlations Started versus NotSent raw-client exclusion and telemetry nonauthority all pass; every input and buffer digest remains unchanged")
+
+    (rosetta
+      (intent "settle independent qualification")
+      (values independent-verification)
+      (outcomes "one sealed result set is proven")
+      (who "independent IVV")
+      (what "qualification gate")
+      (when "all fixtures pass and mutants die")
+      (where "separate verifier")
+      (why "self-test is insufficient")
+      (how "literal external oracle")
+      (extent "breadth contract only")
+      (examples "telemetry forgery changes no verdict")))
+
+  (edge
+    (from qualification-passed)
+    (to owner-review-ready)
+    (emit owner-review-ready)
+    (precondition "the complete packet is sealed under exact input manifest buffer oracle and qualification digests; owner dissent residual risk Hestia owner_unavailable Chronos not_ready full Heartbeat Blocked and all nonclaims remain visible; no actor treats qualification as integration or runtime authority")
+
+    (rosetta
+      (intent "prepare accountable review")
+      (values human-agency)
+      (outcomes "one exact packet is reviewable")
+      (who "accountable owners")
+      (what "review gate")
+      (when "evidence is sealed")
+      (where "review custody")
+      (why "owners retain admission authority")
+      (how "bind receipts and dissent")
+      (extent "ReadyForReview maximum")
+      (examples "no Done transition exists")))
+
+  (edge
+    (from request-bound)
+    (to refused)
+    (emit projection-refused)
+    (precondition "the request is malformed over-limit executable ambient-authority-bearing or does not bind the exact manifest identity")
+
+    (rosetta
+      (intent "refuse invalid request")
+      (values fail-closed)
+      (outcomes "zero eligible output")
+      (who "request owner")
+      (what "request refusal")
+      (when "input is invalid")
+      (where "admission boundary")
+      (why "invalid input has no authority")
+      (how "typed refusal")
+      (extent terminal)
+      (examples "extra field refuses")))
+
+  (edge
+    (from lineage-qualified)
+    (to refused)
+    (emit projection-refused)
+    (precondition "any bound digest owner receipt compiler identity or blocked-scope assertion mismatches is unavailable or is unsupported")
+
+    (rosetta
+      (intent "refuse lineage mismatch")
+      (values provenance)
+      (outcomes "zero eligible output")
+      (who "lineage verifier")
+      (what "lineage refusal")
+      (when "identity is not exact")
+      (where "private evidence")
+      (why "substitution is unsafe")
+      (how "typed mismatch")
+      (extent terminal)
+      (examples "changed Aegis packet refuses")))
+
+  (edge
+    (from manifest-admitted)
+    (to refused)
+    (emit projection-refused)
+    (precondition "manifest closure totality inverse mapping scope or transformation support is definitely false before any private byte is prepared")
+
+    (rosetta
+      (intent "refuse invalid manifest")
+      (values totality)
+      (outcomes "zero eligible output")
+      (who "manifest validator")
+      (what "manifest refusal")
+      (when "mapping is invalid")
+      (where "private boundary")
+      (why "partial coverage weakens law")
+      (how "typed refusal")
+      (extent terminal)
+      (examples "missing mutant refuses")))
+
+  (edge
+    (from private-buffers-prepared)
+    (to buffers-abandoned)
+    (emit buffers-abandoned)
+    (precondition "any independent fixture mutant digest recheck raw-client exclusion or telemetry noninterference obligation fails or becomes unknown after a derived byte exists")
+
+    (rosetta
+      (intent "abandon failed private set")
+      (values no-partial-output)
+      (outcomes "all output eligibility is revoked")
+      (who "buffer owner")
+      (what "post-preparation failure")
+      (when "qualification cannot pass")
+      (where "private lifecycle")
+      (why "fragments cannot escape")
+      (how "result-set revocation")
+      (extent terminal)
+      (examples "one live raw-client mutant abandons all")))
+
+  (signal lineage-qualified
+    (rosetta
+      (intent "record exact immutable input lineage")
+      (values provenance)
+      (outcomes "input identities and scope exclusions are observable")
+      (who "lineage verifier")
+      (what "lineage event")
+      (when qualified)
+      (where "Hermes Oculus")
+      (why "audit composition")
+      (how "bounded digests")
+      (extent "no content or authority")
+      (examples "three owner packets")))
+
+  (signal manifest-admitted
+    (rosetta
+      (intent "record total manifest admission")
+      (values totality)
+      (outcomes "coverage counts and manifest digest are observable")
+      (who "manifest validator")
+      (what "manifest event")
+      (when admitted)
+      (where "Hermes Oculus")
+      (why "measure closure")
+      (how "bounded counts")
+      (extent "no source content")
+      (examples "zero unsupported")))
+
+  (signal buffers-prepared
+    (rosetta
+      (intent "record complete private preparation without exposing bytes")
+      (values privacy)
+      (outcomes "set identity counts and limits are observable")
+      (who "buffer owner")
+      (what "preparation event")
+      (when complete)
+      (where "Hermes Oculus")
+      (why "observe yield")
+      (how "digests and counts only")
+      (extent "no protected content")
+      (examples "four buffers")))
+
+  (signal qualification-passed
+    (rosetta
+      (intent "record independent breadth qualification")
+      (values evidence)
+      (outcomes "fixture and mutant totals plus result digest are observable")
+      (who "independent IVV")
+      (what "qualification event")
+      (when passed)
+      (where "Hermes Oculus")
+      (why "separate generation from proof")
+      (how "bounded results")
+      (extent "not runtime readiness")
+      (examples "all declared mutants killed")))
+
+  (signal owner-review-ready
+    (rosetta
+      (intent "record sealed packet readiness")
+      (values accountability)
+      (outcomes "packet identity dissent and nonclaims are visible")
+      (who "component owners")
+      (what "review event")
+      (when "packet sealed")
+      (where "Hermes Chronos")
+      (why "orient accountable review")
+      (how "packet digest")
+      (extent "ReadyForReview only")
+      (examples "no integration claim")))
+
+  (signal projection-refused
+    (rosetta
+      (intent "record definite fail-closed refusal")
+      (values orientation)
+      (outcomes "stage class and resolution owner are visible")
+      (who "refusing owner")
+      (what "refusal event")
+      (when refused)
+      (where "Hermes Oculus")
+      (why "make blockage actionable")
+      (how "closed reason vocabulary")
+      (extent "no output content")
+      (examples "digest mismatch")))
+
+  (signal buffers-abandoned
+    (rosetta
+      (intent "record logical revocation of the whole private set")
+      (values no-partial-output)
+      (outcomes "result identity and first failing stage are visible")
+      (who "buffer owner")
+      (what "abandonment event")
+      (when "eligibility revoked")
+      (where "Hermes Oculus")
+      (why "prove no partial output")
+      (how "bounded receipt")
+      (extent "no atomic zeroization claim")
+      (examples "mutant survived"))))

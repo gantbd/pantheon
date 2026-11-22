@@ -1,0 +1,537 @@
+(machine aegis-authority-session-lease-owner
+  (rosetta
+    (intent "own one bounded Aegis authority session lease from compatibility negotiation through session grant decision close and durable evidence without exporting bearer authority or converting uncertainty into refusal")
+    (values owner-sovereignty nonbearer-identity least-authority typed-outcomes explicit-leases no-silent-retry durable-evidence observer-invariance)
+    (outcomes "Aegis publishes one versioned compatibility contract before use" "each session grant and decision is bound to an authority incarnation principal policy epoch exact resource scope deadline and remaining request budget" "session close destroys every session-owned grant and makes later use stale" "not-sent remains safely retryable only before transmission while outcome-unknown fences the session and forbids redispatch" "owner facts and a content-minimal outbox record settle atomically while Hermes and Oculus remain nonauthoritative projections")
+    (who "the accountable Aegis owner with Daimon as contract consumer and independent security and operations reviewers")
+    (what "one Aegis-owned authority session lease and its nonportable grants and decisions")
+    (when "before and during every authority session used for Daimon admission")
+    (where "the Aegis protocol service persistence and client boundaries")
+    (why "socket connectivity and numeric handles do not prove current authority ownership compatibility or effect outcome")
+    (how "negotiate exact contract identity; open an incarnation-bound session; issue session-owned scope; decide exact resources; atomically retain owner facts; close and destroy authority; preserve every refusal and uncertainty class")
+    (extent "design contract only; no Rust projection runtime integration production acceptance rollout or portable grant")
+    (examples "an idle deadline closes session S and destroys G" "a lost post-send reply fences S as outcome-unknown" "a decision for resource R cannot authorize resource Q"))
+  (initial contract-bound)
+
+  (state contract-bound
+    (rosetta
+      (intent "bind the exact Aegis compatibility and lease contract")
+      (values semantic-compatibility)
+      (outcomes "protocol refusal taxonomy identity scheme close law budget law and instrumentation contract are immutable for this attempt")
+      (who Aegis)
+      (what "versioned compatibility contract")
+      (when "before opening a session")
+      (where "Aegis protocol boundary")
+      (why "connectivity is not semantic compatibility")
+      (how "bind version and digest to the complete contract")
+      (extent "no session or authority")
+      (examples "contract v1 fixes idle and request-budget semantics")))
+
+  (state session-live
+    (rosetta
+      (intent "own one presently live authenticated session")
+      (values authenticated-ownership bounded-liveness)
+      (outcomes "authority incarnation session identity principal epoch idle deadline and remaining request budget are mutually bound")
+      (who Aegis)
+      (what "live nonbearer session")
+      (when "after compatible authentication")
+      (where "Aegis service")
+      (why "grants must have an exact owner and finite life")
+      (how "create an opaque identity from incarnation session generation and contract version without exporting a credential")
+      (extent "no grant")
+      (examples "incarnation I session S has thirty-one requests remaining")))
+
+  (state grant-live
+    (rosetta
+      (intent "own one nonportable grant under the exact live session")
+      (values least-authority nonportable-authority)
+      (outcomes "grant identity principal epoch action scope expiry and owning session are exact and request budget is decremented once")
+      (who Aegis)
+      (what "session-owned grant")
+      (when "while the owning session remains live")
+      (where "Aegis grant registry")
+      (why "a numeric handle alone can collide across incarnations")
+      (how "bind an opaque incarnation-aware grant identity and exact no-widening scope")
+      (extent "no decision or provider effect")
+      (examples "G belongs only to I and S")))
+
+  (state decision-accepted
+    (rosetta
+      (intent "retain one exact accepted authorization decision")
+      (values resource-binding single-use-evidence)
+      (outcomes "decision identity binds authority incarnation session grant principal epoch action exact resource scope and minimum expiry")
+      (who Aegis)
+      (what "accepted decision evidence")
+      (when "a current grant authorizes the exact request")
+      (where "Aegis decision owner")
+      (why "an unbound success can be replayed against another resource")
+      (how "echo and digest-bind the complete request and owner vector")
+      (extent "not execution authority outside the named request")
+      (examples "D authorizes only profile P and resource R")))
+
+  (state definitive-refusal
+    (rosetta
+      (intent "retain an exact closed refusal without mutation")
+      (values typed-outcomes fail-closed)
+      (outcomes "principal-mismatch context-mismatch policy-denied invalid-request expired revoked stale-epoch unknown-grant wrong-owner capacity and request-exhaustion remain distinct")
+      (who Aegis)
+      (what "definitive refusal")
+      (when "owner truth proves a closed invariant failure")
+      (where "Aegis result algebra")
+      (why "actionable refusal must not be confused with transport failure")
+      (how "return one stable append-only refusal class with correlation")
+      (extent "no automatic retry or reclassification")
+      (examples "wrong owner session" "request budget exhausted")))
+
+  (state request-not-sent
+    (rosetta
+      (intent "retain proof that no authority command crossed the owner boundary")
+      (values safe-retry-boundary epistemic-honesty)
+      (outcomes "the exact request is eligible for explicit retry only because transmission absence is proven")
+      (who "Aegis client transport")
+      (what "not-sent evidence")
+      (when "connection or handshake fails before command transmission")
+      (where "Aegis client boundary")
+      (why "only proven absence permits retry")
+      (how "return a distinct pre-send transport class")
+      (extent "does not prove session liveness")
+      (examples "connect refused before open-session bytes were sent")))
+
+  (state outcome-unknown
+    (rosetta
+      (intent "fence authority after a transmitted request lacks exact owner outcome")
+      (values no-duplicate-effect uncertainty-honesty)
+      (outcomes "the session and derived authority are unusable until exact owner reconciliation")
+      (who "Aegis owner and client")
+      (what "post-send uncertainty fence")
+      (when "transmission began but a valid response is unavailable")
+      (where "Aegis session boundary")
+      (why "timeout is not absence and retry may duplicate a mutation")
+      (how "fence without redispatch and name the exact reconciliation lookup")
+      (extent "no inferred refusal success close or absence")
+      (examples "grant issue reply was lost")))
+
+  (state session-closed
+    (rosetta
+      (intent "close the session and destroy all authority it owned")
+      (values explicit-lifecycle revocation)
+      (outcomes "the close disposition names session incarnation reason final budget and every destroyed grant while later use is stale")
+      (who Aegis)
+      (what "closed session disposition")
+      (when "explicit close idle expiry request exhaustion revocation or owner shutdown")
+      (where "Aegis service and grant registry")
+      (why "session-local grants cannot survive their owner")
+      (how "atomically close and destroy owned grants")
+      (extent "does not assert consumer shutdown")
+      (examples "idle close destroys G before reporting closure")))
+
+  (state owner-fact-retained
+    (rosetta
+      (intent "atomically retain exact owner truth and its delivery obligation")
+      (values durable-evidence observer-invariance)
+      (outcomes "owner state and one content-minimal outbox fact share an atomic disposition while telemetry debt is explicit")
+      (who Aegis)
+      (what "durable owner fact and source outbox record")
+      (when "after an accepted decision definitive refusal or session close")
+      (where "Aegis durable store")
+      (why "event delivery must not define semantic truth")
+      (how "commit owner result and idempotent outbox fact together then project through Hermes and later Oculus")
+      (extent "Hermes delivery and Oculus publication are nonauthoritative")
+      (examples "decision accepted is durable while Hermes is unavailable")))
+
+  (edge
+    (from contract-bound)
+    (to session-live)
+    (emit session-opened)
+
+    (rosetta
+      (intent "open a compatible authenticated session")
+      (values exact-contract)
+      (outcomes "one bounded session is live")
+      (who Aegis)
+      (what "session open")
+      (when "compatibility and authentication hold")
+      (where "Aegis service")
+      (why "establish exact authority owner")
+      (how "validate and bind all session facts")
+      (extent "no grant")
+      (examples "open S under I"))
+    (precondition "the contract version and digest exactly match; the authenticated principal and policy epoch are current; a fresh authority incarnation and session generation produce a nonbearer identity; idle deadline and positive bounded request budget are explicit; the session-open fact and content-minimal outbox obligation are retained atomically; and telemetry availability cannot affect the result"))
+
+  (edge
+    (from contract-bound)
+    (to definitive-refusal)
+    (emit authority-refused)
+
+    (rosetta
+      (intent "refuse incompatible or invalid session opening")
+      (values fail-closed)
+      (outcomes "exact refusal is retained")
+      (who Aegis)
+      (what "open refusal")
+      (when "a closed invariant fails")
+      (where "Aegis boundary")
+      (why "invalid sessions cannot exist")
+      (how "typed closed refusal")
+      (extent "no session")
+      (examples "unsupported contract"))
+    (precondition "Aegis definitively proves incompatible contract invalid request principal mismatch stale epoch policy denial capacity exhaustion identity exhaustion or request-budget invalidity before a session exists; the exact class is retained; and no transport uncertainty is eligible"))
+
+  (edge
+    (from contract-bound)
+    (to request-not-sent)
+    (emit request-not-sent)
+
+    (rosetta
+      (intent "report proven pre-send absence")
+      (values safe-retry-boundary)
+      (outcomes "no owner mutation occurred")
+      (who "Aegis client")
+      (what "pre-send failure")
+      (when "transmission did not begin")
+      (where transport)
+      (why "permit bounded explicit retry")
+      (how "retain transmission evidence")
+      (extent "no session")
+      (examples "socket connect failed"))
+    (precondition "the client proves the open-session command was not transmitted and no Aegis owner mutation occurred"))
+
+  (edge
+    (from contract-bound)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+
+    (rosetta
+      (intent "fence uncertain session opening")
+      (values no-silent-retry)
+      (outcomes "possible session truth requires inspection")
+      (who "Aegis client")
+      (what "unknown open outcome")
+      (when "transmission began")
+      (where transport)
+      (why "a session may exist")
+      (how "fence and reconcile")
+      (extent "no redispatch")
+      (examples "reply lost after open"))
+    (precondition "open-session transmission began but no valid exact owner response is available; not-sent cannot be proven; and no retry occurs"))
+
+  (edge
+    (from session-live)
+    (to grant-live)
+    (emit grant-issued)
+
+    (rosetta
+      (intent "issue exact session-owned authority")
+      (values least-authority)
+      (outcomes "one current grant is live")
+      (who Aegis)
+      (what "grant issue")
+      (when "session is current")
+      (where "grant registry")
+      (why "authorize bounded work")
+      (how "bind complete owner vector")
+      (extent "no decision")
+      (examples "issue G to S"))
+    (precondition "the exact session incarnation principal epoch deadline and request budget remain current; the requested action and scope are valid and no wider than policy; the grant identity incorporates incarnation and session generation without bearer material; issue consumes exactly one request; owner state and outbox fact settle atomically; and the grant cannot survive close"))
+
+  (edge
+    (from session-live)
+    (to definitive-refusal)
+    (emit authority-refused)
+
+    (rosetta
+      (intent "refuse grant issue exactly")
+      (values typed-outcomes)
+      (outcomes "closed issue failure retained")
+      (who Aegis)
+      (what "grant refusal")
+      (when "owner proves failure")
+      (where "grant registry")
+      (why "no silent grant widening")
+      (how "typed refusal")
+      (extent "no grant")
+      (examples "scope invalid"))
+    (precondition "the live session is exactly known and Aegis definitively proves invalid scope action policy denial expired deadline stale epoch capacity identity exhaustion or request exhaustion; the class remains distinct; and no unknown transport outcome applies"))
+
+  (edge
+    (from session-live)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+
+    (rosetta
+      (intent "fence uncertain grant issue")
+      (values no-duplicate-effect)
+      (outcomes "possible grant requires reconciliation")
+      (who "Aegis owner and client")
+      (what "unknown grant outcome")
+      (when "issue transmission began")
+      (where "authority seam")
+      (why "retry may create another grant")
+      (how "fence session")
+      (extent "no retry")
+      (examples "issue reply lost"))
+    (precondition "grant-issue transmission began but a valid exact response is unavailable or impossible; the session and all derived contexts are fenced; and the command is not redispatched"))
+
+  (edge
+    (from session-live)
+    (to session-closed)
+    (emit session-closed)
+
+    (rosetta
+      (intent "close a grant-free session")
+      (values explicit-lifecycle)
+      (outcomes "session is terminal")
+      (who Aegis)
+      (what "session close")
+      (when "close condition holds")
+      (where "Aegis service")
+      (why "release bounded capacity")
+      (how "record exact disposition")
+      (extent "no grant")
+      (examples "idle close"))
+    (precondition "explicit close idle deadline request exhaustion revocation or owner shutdown is exact; the session becomes terminal before response; owner state and close outbox fact settle atomically"))
+
+  (edge
+    (from grant-live)
+    (to decision-accepted)
+    (emit decision-accepted)
+
+    (rosetta
+      (intent "accept one exact authorization")
+      (values resource-binding)
+      (outcomes "complete decision evidence retained")
+      (who Aegis)
+      (what "authorization decision")
+      (when "grant and session are current")
+      (where "decision owner")
+      (why "admit only named resource")
+      (how "bind full vector")
+      (extent "no provider execution")
+      (examples "authorize R"))
+    (precondition "session grant principal epoch deadline request budget action exact resource and scope are current and mutually bound; all decisions for a compound request share one epoch and minimum expiry; authorize consumes exactly one request; decision identity incorporates authority incarnation and session generation; the response echoes the exact resource and owner vector; and owner state plus outbox fact settle atomically"))
+
+  (edge
+    (from grant-live)
+    (to definitive-refusal)
+    (emit authority-refused)
+
+    (rosetta
+      (intent "refuse authorization exactly")
+      (values actionable-truth)
+      (outcomes "exact decision refusal retained")
+      (who Aegis)
+      (what "decision refusal")
+      (when "closed failure proven")
+      (where "decision owner")
+      (why "preserve recovery meaning")
+      (how "stable refusal algebra")
+      (extent "no execution")
+      (examples "resource mismatch"))
+    (precondition "the exact session and grant are known and Aegis definitively proves principal mismatch context mismatch policy denial invalid request or scope expired revoked stale epoch unknown grant wrong owner capacity identity exhaustion or request exhaustion; the response preserves one distinct class and exact correlation; and transport uncertainty is ineligible"))
+
+  (edge
+    (from grant-live)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+
+    (rosetta
+      (intent "fence uncertain authorization")
+      (values uncertainty-honesty)
+      (outcomes "possible decision is not replayed")
+      (who "Aegis owner and client")
+      (what "unknown decision outcome")
+      (when "authorize transmission began")
+      (where "authority seam")
+      (why "decision consumption may have occurred")
+      (how "fence and inspect")
+      (extent "no redispatch")
+      (examples "authorize reply lost"))
+    (precondition "authorization transmission began but the exact owner result is unavailable malformed resource-mismatched incarnation-mismatched or otherwise impossible; the session and grant are fenced; and no retry or relabeling as denied occurs"))
+
+  (edge
+    (from grant-live)
+    (to session-closed)
+    (emit session-closed)
+
+    (rosetta
+      (intent "close and destroy session-owned grants")
+      (values revocation)
+      (outcomes "no owned grant survives")
+      (who Aegis)
+      (what "grant-destroying close")
+      (when "close condition holds")
+      (where "service and grant registry")
+      (why "authority is session-local")
+      (how "atomic close and destruction")
+      (extent "consumer state remains separate")
+      (examples "request cap closes S and destroys G"))
+    (precondition "explicit close idle deadline request exhaustion revocation or owner shutdown is exact; session closure and destruction of every session-owned grant occur atomically before reporting success; later use of session grant or decision is stale; and owner state plus close outbox fact settle atomically"))
+
+  (edge
+    (from decision-accepted)
+    (to owner-fact-retained)
+    (emit owner-fact-retained)
+
+    (rosetta
+      (intent "settle accepted owner truth")
+      (values durable-evidence)
+      (outcomes "decision and delivery debt are queryable")
+      (who Aegis)
+      (what "accepted fact settlement")
+      (when "decision is exact")
+      (where "Aegis store")
+      (why "support recovery without event authority")
+      (how "retain atomic fact and outbox")
+      (extent "no external acceptance")
+      (examples "Hermes pending does not revoke D"))
+    (precondition "the accepted decision and content-minimal outbox record are durably attributable to one owner revision and correlation; RED rate error duration USE session grant budget and saturation golden availability latency errors saturation and cost counters contain no bearer principal resource or scope content; telemetry enabled disabled backpressured or failed cannot alter owner state; delivery failure is typed debt"))
+
+  (edge
+    (from definitive-refusal)
+    (to owner-fact-retained)
+    (emit owner-fact-retained)
+
+    (rosetta
+      (intent "settle refused owner truth")
+      (values refusal-fidelity)
+      (outcomes "refusal remains durable and observable")
+      (who Aegis)
+      (what "refusal settlement")
+      (when "refusal is exact")
+      (where "Aegis store")
+      (why "recovery needs exact class")
+      (how "retain atomic fact and outbox")
+      (extent "no retry permission")
+      (examples "stale epoch stays stale epoch"))
+    (precondition "the definitive refusal class owner revision correlation and content-minimal outbox record are durably retained without semantic collapse; instrumentation records the class and duration without sensitive content; and observer failure becomes delivery debt only"))
+
+  (edge
+    (from session-closed)
+    (to owner-fact-retained)
+    (emit owner-fact-retained)
+
+    (rosetta
+      (intent "settle terminal session truth")
+      (values lifecycle-evidence)
+      (outcomes "close and grant destruction are durable")
+      (who Aegis)
+      (what "close settlement")
+      (when "closure is exact")
+      (where "Aegis store")
+      (why "consumers must distinguish close from outage")
+      (how "retain close disposition and outbox")
+      (extent "no Daimon recovery claim")
+      (examples "idle close revision retained"))
+    (precondition "the authority incarnation session identity close reason final request budget destroyed-grant identities owner revision correlation and outbox record are durable; no bearer material is emitted; and telemetry delivery does not alter closure"))
+
+  (signal session-opened
+    (rosetta
+      (intent "announce exact session open")
+      (values liveness)
+      (outcomes "session evidence observable")
+      (who "authorized consumers")
+      (what "session-opened signal")
+      (when "session live")
+      (where "owner evidence")
+      (why "orient grant issue")
+      (how "emit nonbearer identity and limits")
+      (extent "no grant")
+      (examples "S live")))
+
+  (signal grant-issued
+    (rosetta
+      (intent "announce exact grant issue")
+      (values least-authority)
+      (outcomes "grant evidence observable")
+      (who "authorized consumers")
+      (what "grant-issued signal")
+      (when "grant live")
+      (where "owner evidence")
+      (why "orient authorization")
+      (how "emit opaque identity and safe limits")
+      (extent "no bearer")
+      (examples "G live")))
+
+  (signal decision-accepted
+    (rosetta
+      (intent "announce exact accepted decision")
+      (values resource-binding)
+      (outcomes "decision evidence observable")
+      (who "authorized consumers")
+      (what "accepted signal")
+      (when "decision exact")
+      (where "owner evidence")
+      (why "orient admission")
+      (how "emit safe complete binding")
+      (extent "no provider effect")
+      (examples "D accepted")))
+
+  (signal authority-refused
+    (rosetta
+      (intent "announce exact definitive refusal")
+      (values typed-outcomes)
+      (outcomes "refusal class observable")
+      (who "authorized consumers")
+      (what "refusal signal")
+      (when "closed failure")
+      (where "owner evidence")
+      (why "orient remediation")
+      (how "emit stable class")
+      (extent "no retry inference")
+      (examples "stale epoch")))
+
+  (signal request-not-sent
+    (rosetta
+      (intent "announce proven transmission absence")
+      (values safe-retry-boundary)
+      (outcomes "not-sent remains distinct")
+      (who "authorized consumers")
+      (what "not-sent signal")
+      (when "pre-send failure")
+      (where "client evidence")
+      (why "orient explicit retry")
+      (how "emit transport class")
+      (extent "no owner result")
+      (examples "connect failed")))
+
+  (signal outcome-unknown
+    (rosetta
+      (intent "announce fenced uncertainty")
+      (values epistemic-honesty)
+      (outcomes "inspection required")
+      (who "authorized consumers")
+      (what "outcome-unknown signal")
+      (when "post-send result absent")
+      (where "owner and client evidence")
+      (why "prevent duplication")
+      (how "emit correlation and lookup")
+      (extent "no inferred absence")
+      (examples "reply lost")))
+
+  (signal session-closed
+    (rosetta
+      (intent "announce exact session close")
+      (values explicit-lifecycle)
+      (outcomes "closure evidence observable")
+      (who "authorized consumers")
+      (what "close signal")
+      (when "session terminal")
+      (where "owner evidence")
+      (why "fence old authority")
+      (how "emit safe disposition")
+      (extent "no consumer recovery")
+      (examples "idle close")))
+
+  (signal owner-fact-retained
+    (rosetta
+      (intent "announce durable owner settlement")
+      (values durable-evidence)
+      (outcomes "owner fact and delivery debt observable")
+      (who "authorized consumers")
+      (what "settlement signal")
+      (when "durable commit exact")
+      (where "Aegis store")
+      (why "support reconciliation")
+      (how "emit owner revision and safe correlation")
+      (extent "no Hermes authority")
+      (examples "outbox pending"))))

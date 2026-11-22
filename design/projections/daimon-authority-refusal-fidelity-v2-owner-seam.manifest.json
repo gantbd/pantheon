@@ -1,0 +1,261 @@
+{
+  "schema": "daimon-owner-seam-projection-manifest-v1",
+  "version": 1,
+  "status": "candidate_with_blockers",
+  "boundary": "source projection only; exact child receipts may be consumed by a separate generic composition interaction, but this manifest grants no parent-saga transition, priority, settlement, orchestration, publication, merge, status, acceptance, or rollout authority",
+  "target": {
+    "repository": "../daimon",
+    "git_commit": "d2ae32fa940d3d26d4b541c1b96cb0969f29fa49",
+    "required_clean_status": true
+  },
+  "source_roots": {
+    "daimon": "../daimon",
+    "aegis": "../aegis",
+    "pantheon": "."
+  },
+  "default_source_root": "daimon",
+  "lineage": {
+    "code_source_sha256": "c7a6fb381e16ef287d1e78750a6fc946c78dd9a71e441850de5341c290fc4330",
+    "code_ir_sha256": "0779841f2891c9cdd9a3024e5b919196f5f9b3bb524de25daa57b8a7781fc924",
+    "code_controller_sha256": "ab113db1656d6e4a996abe1235242e6a8b29de04e47508674c25f0dc7f0153b9",
+    "test_source_sha256": "87c4053c2ed8301e1f3465f9cc1367ee4948413e6b0a67d0e1f298f6a0ffa1c9",
+    "test_ir_sha256": "890f513ef3699220987286caf3c1c771b2bba5c5692dc24e173bd74a737947eb",
+    "test_controller_sha256": "5436550efc18e3da46fe76b92e17549a3e6c098a884e5fceea90dde775a6e320",
+    "scry_sha256": "23a89c6d1695dec0ad4d0ea46f5c7f99362978c808b99a45a3b22bbb0a0b54df",
+    "smith_sha256": "e7c493cf532bb6f5531fb952fba3d5c4cf857686c661555fadb6eefbc366928a"
+  },
+  "allowed_transformations": [
+    "freeze_literal_fixture",
+    "append_enum_variant",
+    "append_wire_discriminant",
+    "add_exhaustive_mapping",
+    "add_connection_local_state",
+    "add_versioned_receipt",
+    "add_qualified_trait_bound",
+    "add_direct_effect_oracle",
+    "add_bounded_observation",
+    "add_module_registration",
+    "bind_exact_lineage",
+    "emit_private_buffered_projection"
+  ],
+  "global_refusals": [
+    "source_digest_mismatch",
+    "target_commit_mismatch",
+    "dirty_target",
+    "unknown_symbol",
+    "unbound_obligation",
+    "duplicate_obligation_binding",
+    "unknown_transformation",
+    "non_exhaustive_mapping",
+    "v1_byte_drift",
+    "tag_or_discriminant_collision",
+    "generic_refusal_substitution",
+    "missing_independent_oracle",
+    "unqualified_observation_sink",
+    "protected_content_in_observation",
+    "parent_authority_in_child_receipt",
+    "generated_hand_edit_required",
+    "publication_or_mutation_requested"
+  ],
+  "rows": [
+    {
+      "id": "legacy-v1-byte-ledger",
+      "semantic_owner": "daimon-wire and daimon-local-daemon compatibility owners",
+      "current_sources": [
+        {"path": "crates/daimon-wire/src/lib.rs", "sha256": "b19695ef8a7093c1911d445ab566ab2f3ec795806f44e11eb5120c72104bbdc5", "symbols": ["MAGIC", "SESSION_OPENED", "encode_session_opened", "decode_session_opened", "refusal_tag", "decode_refusal"]},
+        {"path": "crates/daimon-wire/src/agent.rs", "sha256": "3a9786ed9f00fd8fb29d4df60ace8819878c0e065c8732da05d510d53ee10fa8", "symbols": ["MAGIC", "refusal_tag", "decode_refusal"]},
+        {"path": "crates/daimon-local-daemon/src/unix.rs", "sha256": "4d8c9741a65952e66468f90610d3a70ad4a0caab97fa664bd12de95d6ef64147", "symbols": ["write_handshake"]}
+      ],
+      "code_obligations": [],
+      "test_obligations": ["7cb4cb9e4aabaf9c31d266dcbf85ae6963f71e7c82ee02ae612a2df11f2a0639", "d9aca706bebeec27b17381766976881ffa920f1333dd98fa01d2a28dd496d618", "7611daa489c113567c9d3055aed95b14bf66cba9b551581eedf42c18b1fc8097", "daaf8c24b7321df30d5962dac390cb5191da5d8310244d348da38224d7036678"],
+      "allowed_transformations": ["freeze_literal_fixture"],
+      "destinations": ["crates/daimon-wire/tests/wire_behavior.rs", "crates/daimon-wire/tests/agent_wire_behavior.rs", "crates/daimon-local-daemon/tests/unix_listener.rs"],
+      "independent_test_oracle": "literal checked-in bytes and tag tables derived from the pinned current sources, never from generated encoder tables",
+      "instrumentation_observation": "fixture_count, fixture_digest, byte_comparison_outcome; no frame content",
+      "compatibility_and_refusal": "every V1 fixture must remain byte-identical; V1 decoders must reject tags 21 through 35; any drift refuses the entire projection",
+      "v1_byte_golden_guard": "required_exact_all_existing_frames_tags_0_through_20_and_server_first_session"
+    },
+    {
+      "id": "required-capability-negotiation",
+      "semantic_owner": "daimon-wire transport control, daimon-local-daemon connection owner, and daimon-client connection owner",
+      "current_sources": [
+        {"path": "crates/daimon-wire/src/lib.rs", "sha256": "b19695ef8a7093c1911d445ab566ab2f3ec795806f44e11eb5120c72104bbdc5", "symbols": ["MAGIC", "MODEL_REPLY_V4", "encode_session_opened", "decode_session_opened"]},
+        {"path": "crates/daimon-local-daemon/src/lib.rs", "sha256": "d7230e37bb6d5bf8c6d8e542f9e141429727e3691efbed23c757170f85025370", "symbols": ["serve_model_up_to", "serve_agent_up_to", "serve_model_frame", "serve_agent_frame"]},
+        {"path": "crates/daimon-local-daemon/src/unix.rs", "sha256": "4d8c9741a65952e66468f90610d3a70ad4a0caab97fa664bd12de95d6ef64147", "symbols": ["write_handshake"]},
+        {"path": "crates/daimon-client/src/unix.rs", "sha256": "f172031b6cb9d0fb1f2cf771330b772f17ef14d4eba4092fcefb15ce6dc5eb12", "symbols": ["connect_model", "connect_agent", "ModelUnixPort", "AgentUnixPort"]}
+      ],
+      "code_obligations": ["a13cf076f6fd02543a800199e8bd9d995a05ed005ccb2e89b81632191834029b", "4b0b851f032d778afa9badc7813fcc95098e605858b07538c72a3a5086b56dd2", "92189dc0321eaae39722d8bfa42455a9f2839c26d6718afb62c197ff97949cea", "5d6ab4b363861024f7fefa45e0a35e18ff6ca1378e6b1f3325f74dca942ca5d9", "24391eeb2c0e4acb22f90201045c6d5a2d311108603b0c0decba3f1ff30006bb", "3ad940016bb236033bc21d64143e8840e1f01574d94f85259d6f12eeb124e17c", "b33f7eeb32a3893a639a52cdcc1722998d7982cd0c3c278b9217d6a383936ef8", "e04eae92381f45c4674d90b61f03a729d224aa39e0c2fac48e2c0fc5dbf7c303", "18fd19805a769b0970411eea1b11cd64e71ba042cc9dec0e0d1b59d465e1fb04"],
+      "test_obligations": ["d92600fd0a5e92d07011f1fe8ec9a3696d759aabdb66afe965ae0d2622b281ed", "578bd8b857ae1d7fba4c7a20f4a088662e6d55638adf5dbf29a606552da1f351", "871fa6d3e2c87d5a780a2969b432641832e56dfe46f23f92f4710b2a1019ab69", "5d7d5292e8e12845d583d5e05356ce159c2c1091b2dae62a03e12b7f39e4bcbc"],
+      "allowed_transformations": ["append_wire_discriminant", "add_connection_local_state", "add_versioned_receipt", "add_exhaustive_mapping", "add_module_registration"],
+      "destinations": ["crates/daimon-wire/src/lib.rs::CapabilityOfferV2/CapabilityDispositionV2", "crates/daimon-local-daemon/src/lib.rs::connection negotiation gate", "crates/daimon-client/src/unix.rs::required V2 connect path"],
+      "independent_test_oracle": "socket transcript with literal DAIMONW1 kinds 9 and 10 plus direct authority_request and provider_call counters",
+      "instrumentation_observation": "negotiation family, version, outcome, duration, refusal class, zero-effect counters; no session or digest bytes",
+      "compatibility_and_refusal": "legacy immediate request retains V1; required V2 refuses missing, legacy-close, malformed, mismatched, duplicate, late, replayed, or uncertain negotiation with no fallback",
+      "v1_byte_golden_guard": "the existing server-first session frame and every immediate legacy request/reply remain exact; only previously unassigned transport-control kinds 9 and 10 may be appended"
+    },
+    {
+      "id": "aegis-source-classification",
+      "semantic_owner": "daimon-aegis adapter with upstream Aegis protocol and transport evidence owners",
+      "current_sources": [
+        {"path": "adapters/daimon-aegis/src/lib.rs", "sha256": "60888205506095f07dc5617f348fe3ea506ea69636983e8a9556c44d1dda1128", "symbols": ["AegisAuthorizer::authorize_resource", "ExecutionAuthorizer for AegisAuthorizer"]},
+        {"root": "aegis", "path": "crates/aegis-protocol/src/lib.rs", "sha256": "c7b7a126907ab925003bea07c4b25469faf7ff35517bc2c535146e8c23bf9b55", "symbols": ["RefusalV1"]},
+        {"root": "aegis", "path": "crates/aegis-client/src/lib.rs", "sha256": "b00f6bf56410d7bb867fe64cc99a225a3ebb5eeec5b51acdf692b7a18e9541ea", "symbols": ["ClientError"]},
+        {"root": "aegis", "path": "crates/aegis-local-client/src/lib.rs", "sha256": "c2c5146c377efca72cdfbfad1c4ba25b08bad2a8022383ec8adf17ab6d4791da", "symbols": ["ClientErrorV1"]}
+      ],
+      "code_obligations": ["f5e04702dfa359a8a3f618dc305760bc2978d5ab457f63ebe84d7086c7a1a4e7", "1c3d96a63641455b32aeba048fcfb36b1ead9a7475dfd52228b90cc7777c9a27", "f4a4580c6eb7c8371200caf9f6556a9356eff66196ed80013288a2bc2e629308", "c5ba8b87790622569eb45a6c5da6ed0aec2c30fa8fb1c34bd5f5248b61e6b827"],
+      "test_obligations": [],
+      "allowed_transformations": ["append_enum_variant", "add_exhaustive_mapping", "add_qualified_trait_bound", "add_versioned_receipt"],
+      "destinations": ["adapters/daimon-aegis/src/lib.rs::AegisAuthoritySourceV2", "adapters/daimon-aegis/src/lib.rs::qualified transport classifier"],
+      "independent_test_oracle": "literal table over every Aegis refusal plus NotSent, OutcomeUnknown, codec/impossible reply, principal/context mismatch and durable Fenced",
+      "instrumentation_observation": "safe source class, stage, duration, result; no grant, policy, scope, credential, or reply content",
+      "compatibility_and_refusal": "unclassified generic transport errors, missing Fenced provenance, or impossible accepted decisions fence; no nearest-class substitution",
+      "v1_byte_golden_guard": "no Daimon V1 or Aegis V1 wire bytes change",
+      "blocker": "current generic aegis_client::ClientError<P::Error> does not itself prove NotSent versus OutcomeUnknown or durable Fenced; the qualified trait bound and implementations must be separately admitted before this row can project"
+    },
+    {
+      "id": "host-refusal-algebra",
+      "semantic_owner": "daimon-host authority contract and daimon-service authority admission",
+      "current_sources": [
+        {"path": "crates/daimon-host/src/lib.rs", "sha256": "94037809565ac6e16d82e83bbcaa669c5021fdbb69274718184d68345dbed5b2", "symbols": ["AuthorityRefusalV1", "ExecutionAuthorizer"]},
+        {"path": "crates/daimon-service/src/lib.rs", "sha256": "777984f8cbff3656bb1dda0b8daf2983208944f5e7fa08e64d7515f5243725cb", "symbols": ["Service::run", "authority_refusal"]},
+        {"path": "crates/daimon-service/src/model.rs", "sha256": "e8295f1cddcd823d2fbfd3c4d1290f443f18284ea251496bd6af9a30d7fb78a8", "symbols": ["ModelService::run"]}
+      ],
+      "code_obligations": ["0a9510eb19a2f2bc6bbb00bbd0dc2b5aef6c894bcc8f509fd23e47d68006937d", "933858cb7e4c8ea545ce9ef135d7ba614443bbcced09b66ea105b6cbe18f692b", "1ac31b924acc2d9bac5bb5f946139dd668bed92e0849077ab1d8837c33cb97ef", "b7d36bf68890b4b3266ed5f408a39a13e69cecc582f9eb0b43ff466d974c7721", "1ba98675cdebdfb6b23bab147b39436e9777a281238de7ecdcd8024ed66de87e", "845bd71a3fe9593becc92bc3e231ef531e78c014a9d7884103100b603e34414f"],
+      "test_obligations": [],
+      "allowed_transformations": ["append_enum_variant", "add_exhaustive_mapping", "add_versioned_receipt"],
+      "destinations": ["crates/daimon-host/src/lib.rs::AuthorityRefusalV2", "crates/daimon-host/src/lib.rs::AuthorityRefusalReceiptV2", "crates/daimon-service/src/lib.rs::authority_refusal_v2"],
+      "independent_test_oracle": "construct each canonical ordinal independently and inspect the service result and provider ledger",
+      "instrumentation_observation": "ordinal, stage, mapping outcome, provider_call_zero; opaque correlation only",
+      "compatibility_and_refusal": "AuthorityRefusalV1 remains unchanged and is categorically ineligible for a negotiated V2-required request; unknown or incomplete source receipts fence",
+      "v1_byte_golden_guard": "host V1 enum behavior and all V1 protocol/wire projections remain unchanged"
+    },
+    {
+      "id": "model-protocol-wire-projection",
+      "semantic_owner": "daimon-protocol model refusal owner, daimon-service mapping owner, and daimon-wire model codec owner",
+      "current_sources": [
+        {"path": "crates/daimon-protocol/src/lib.rs", "sha256": "22ddbcdbcb84b9a8f06bbefefd694e58174ec18f1b818680a69390c6c9e94d64", "symbols": ["ModelReplyV1", "RefusalV1"]},
+        {"path": "crates/daimon-service/src/lib.rs", "sha256": "777984f8cbff3656bb1dda0b8daf2983208944f5e7fa08e64d7515f5243725cb", "symbols": ["authority_refusal"]},
+        {"path": "crates/daimon-service/src/model.rs", "sha256": "e8295f1cddcd823d2fbfd3c4d1290f443f18284ea251496bd6af9a30d7fb78a8", "symbols": ["ModelService::execute", "ModelService::run"]},
+        {"path": "crates/daimon-wire/src/lib.rs", "sha256": "b19695ef8a7093c1911d445ab566ab2f3ec795806f44e11eb5120c72104bbdc5", "symbols": ["encode_model_reply", "decode_model_reply", "refusal_tag", "decode_refusal"]}
+      ],
+      "code_obligations": ["b19dcc1d61f0e91838a95199687720a893c1c211997f29f970dee39671e84187", "74259fc3faab6be86060d6d834a66f285a185a0d5df2fe791d0b2a4d3f924c88", "c6328fb39f99e7fef653aa31ee9e884d2b7aef917fde8e1723d3a1211ddaee2e", "cba067572679232503d584ae10807d5b7a4c381f9b211528b031439cf912036b", "c6344d268acf341bbb43b9888ba2127593078d28d30c26f45460eb6b2d359772", "384fe928dbc8b5929fc482526ff66ac9b9ef5fe3e24a1c6d57839a4203c93cd0", "95fb3e35e3d55fe6ecb8773e02b562a0f684df4635ceff258e5c6acb4427cb52"],
+      "test_obligations": [],
+      "allowed_transformations": ["append_enum_variant", "append_wire_discriminant", "add_exhaustive_mapping", "add_versioned_receipt"],
+      "destinations": ["crates/daimon-protocol/src/lib.rs::AuthorityRefusalV2/ModelReplyV2", "crates/daimon-service/src/lib.rs::authority_refusal_v2", "crates/daimon-wire/src/lib.rs::V2 refusal codec"],
+      "independent_test_oracle": "literal 15-row model tag table, encode/decode comparison, unassigned-tag and mixed-mode mutants, direct provider ledger",
+      "instrumentation_observation": "model ordinal, literal tag, roundtrip outcome, latency, provider_call_zero; no frame bytes",
+      "compatibility_and_refusal": "tags 21 through 35 are legal only on an exactly negotiated V2 connection; V1 and unnegotiated decoders reject them; mapping mismatch fences",
+      "v1_byte_golden_guard": "model RefusalV1 variants and tags 0 through 20 plus reply kinds 5 through 8 remain exact"
+    },
+    {
+      "id": "agent-protocol-wire-projection",
+      "semantic_owner": "daimon-service agent mapping owner, daimon-protocol agent refusal owner, and daimon-wire agent codec owner",
+      "current_sources": [
+        {"path": "crates/daimon-service/src/agent.rs", "sha256": "513bb3f21d8ca2725cf166b489f07bf1ce6f6586985bf3bb05e434aa80a951ca", "symbols": ["map_refusal"]},
+        {"path": "crates/daimon-protocol/src/agent.rs", "sha256": "b7fa1cf575d22579701f02950f6b5d8b2634111272b9a8f33ad10399ac40ecec", "symbols": ["AgentRefusalV1", "AgentReplyV1"]},
+        {"path": "crates/daimon-wire/src/agent.rs", "sha256": "3a9786ed9f00fd8fb29d4df60ace8819878c0e065c8732da05d510d53ee10fa8", "symbols": ["encode_agent_reply", "decode_agent_reply", "refusal_tag", "decode_refusal"]}
+      ],
+      "code_obligations": ["7f14cba87a60c6663154b354de6348548eb44b8c7d5805f3b5559cfb93b8e9e8", "a3b84a1108e8098bcd8c48997b220543e043bd5e49f6c0932508cb3fb41af750", "4c335210237c44e8cb3936d8c8d17865293ee9a03724c9bbcef79c8004f74b5e", "e6bc880c7ccfa2e96e11df82a22cf2b4519145b96b2d56828f196262943f392b", "8ec31e5095aa93b4a4de73d0bf9ce3240235d7ef541f84a4c407853a681f0e6c", "5bffa7ca10f8a5392fb184eaf6514d60d69373bae55cdced1691a44b57a5e20d", "6aca3fa2a26876927aea8dc6b5124e967a59d7c98aef3b848312a3ccb9b2ec29"],
+      "test_obligations": [],
+      "allowed_transformations": ["append_enum_variant", "append_wire_discriminant", "add_exhaustive_mapping", "add_versioned_receipt"],
+      "destinations": ["crates/daimon-service/src/agent.rs::map_refusal_v2", "crates/daimon-protocol/src/agent.rs::AgentAuthorityRefusalV2/AgentReplyV2", "crates/daimon-wire/src/agent.rs::V2 refusal codec"],
+      "independent_test_oracle": "literal same-ordinal/same-tag model-to-agent table plus valid-model-to-mutant-agent first-fence cases",
+      "instrumentation_observation": "agent ordinal, literal tag, first failing stage, latency, provider_call_zero; no frame bytes",
+      "compatibility_and_refusal": "no nearest legacy mapping, default InvalidInput, or mixed V1/V2 reply is admissible; first agent mismatch fences with model evidence retained",
+      "v1_byte_golden_guard": "DAIMONA2 request/reply bytes and AgentRefusalV1 tags 0 through 20 remain exact"
+    },
+    {
+      "id": "client-child-refusal-receipt",
+      "semantic_owner": "daimon-client transport owner and daimon-agent-command user-facing error owner",
+      "current_sources": [
+        {"path": "crates/daimon-client/src/unix.rs", "sha256": "f172031b6cb9d0fb1f2cf771330b772f17ef14d4eba4092fcefb15ce6dc5eb12", "symbols": ["ClientErrorV1", "AgentClientErrorV1", "ModelUnixPort::execute_model", "AgentUnixPort::execute_agent"]},
+        {"path": "crates/daimon-agent-command/src/lib.rs", "sha256": "c6162e24ae30228d557f4449b7becf5e9f6a761eebfe5ffe0666247df049267d", "symbols": ["MutationRefused", "ObservationRefused"]}
+      ],
+      "code_obligations": ["139661667b2bc372162b3597db7458e91e69a3058dc50c73792c95342aebe983", "447bce493254d6a592fce95a7dd6750a4f35e0d66abe7b06d8b131d42b5288d8", "74d90f54bc099dea6597107961b5758eca65ef476af7df7d796f3a6904456f81", "4b525bf61f724c0b4b909703bbd7ad9c2f6436c5ae6e3252057680e3354eeeca", "867f1ad0f7271dedf5cab73039ef2e2162a90b8801a01465827a56d8629f89e7", "8a78d2336866f570f540b7127bf96dbeb8b09bad797b6097c612d35f21232e92", "70379c00cc3b507bbc8b830ddf9a031f05d933c48443360ddeb24e68f3ba6bc8", "efc9b7410ce9cd9357333822e6f6000f165a57637cca8c9b2f91164297e20c64"],
+      "test_obligations": ["5297f8aad72a6b2be538ae2f860b2e71b724f6824b0762deff9f0ec2771e25bb", "cc93002cbe920898d14eac969c4759cbec59818681d76ca104ab8b2f716a2614"],
+      "allowed_transformations": ["append_enum_variant", "add_exhaustive_mapping", "add_versioned_receipt", "add_module_registration"],
+      "destinations": ["crates/daimon-client/src/unix.rs::AuthorityRefusalReceiptV2", "crates/daimon-agent-command/src/lib.rs::V2 refusal-preserving errors"],
+      "independent_test_oracle": "valid agent reply followed by literal client decode/correlation/duplicate/mixed-mode/next-action mutants with exact first fence",
+      "instrumentation_observation": "safe class, stage, next-action code, duration, provider_call_zero, opaque correlation; no protected content",
+      "compatibility_and_refusal": "the child receipt contains refusal evidence only; adding parent transition, priority, settlement, orchestration, retry, or acceptance authority refuses",
+      "v1_byte_golden_guard": "existing ClientErrorV1, AgentClientErrorV1 and V1 command error behavior remain unchanged"
+    },
+    {
+      "id": "provider-zero-independent-oracle",
+      "semantic_owner": "daimon-service provider dispatch owner and independent test harness",
+      "current_sources": [
+        {"path": "crates/daimon-service/src/lib.rs", "sha256": "777984f8cbff3656bb1dda0b8daf2983208944f5e7fa08e64d7515f5243725cb", "symbols": ["Service::run", "Provider::execute call site"]},
+        {"path": "crates/daimon-service/src/model.rs", "sha256": "e8295f1cddcd823d2fbfd3c4d1290f443f18284ea251496bd6af9a30d7fb78a8", "symbols": ["ModelService::run", "ModelProvider::execute_model call site"]},
+        {"path": "crates/daimon-service/tests/service_behavior.rs", "sha256": "0982b71df9a79e44c75441825748706dce88703f94da1f17b7d17d7ab98f599b", "symbols": ["provider_calls test ledger"]},
+        {"path": "crates/daimon-service/tests/model_behavior.rs", "sha256": "74b8ecb10caf0c7fdb558bf569dd7d1c2dc3aae0ebd081632328348b4a0d3eb8", "symbols": ["model provider calls test ledger"]},
+        {"path": "crates/daimon-service/tests/agent_behavior.rs", "sha256": "900026e25c2c58fd89761afcb659999a24a8972745d5704291108080cbe36b89", "symbols": ["agent provider fixtures"]},
+        {"path": "crates/daimon-local-daemon/tests/model_delivery.rs", "sha256": "1f865034cc466f278e25ba55176ce43e75e8eba7fceb9c8ed6c95dbe6ef63c5d", "symbols": ["model delivery provider fixture"]}
+      ],
+      "code_obligations": [],
+      "test_obligations": ["e3f0ce3bd24dd0159d6ae11ba1435e497ab40a585f0ecbd04b2b3a0b43cba1f7", "997395108cc4bc4a457a69802f397cb98a03d36ce79698202d006fc3cd145417", "d51f88ee54365bef959a011fb1a5e50b87236d603676541150128f5c9caf3d9f", "a870eda16275eedf9247bbf1ae7943384c54b7fce61fb7bce5c2cb5242895f93"],
+      "allowed_transformations": ["add_direct_effect_oracle"],
+      "destinations": ["crates/daimon-service/tests/refusal_fidelity_v2.rs", "crates/daimon-local-daemon/tests/refusal_fidelity_v2.rs"],
+      "independent_test_oracle": "direct provider implementation counter not derived from controller, service reply, Hermes event, or Oculus metric",
+      "instrumentation_observation": "oracle fixture identity, case count, zero/nonzero result; never provider input or output",
+      "compatibility_and_refusal": "all 15 initial refusals and all compatibility failures require literal zero; OutcomeUnknownAfterSend retains one authority operation and zero provider calls; reconnect and observation cannot change it",
+      "v1_byte_golden_guard": "tests may observe existing V1 behavior but may not change production V1 bytes"
+    },
+    {
+      "id": "adversarial-mutant-suite",
+      "semantic_owner": "independent protocol, provenance, and recovery verification",
+      "current_sources": [
+        {"path": "crates/daimon-wire/tests/wire_behavior.rs", "sha256": "77ebb557108f13df9cdafca4dc3e6fceb97dd4858dcd12ad29ac9b09d2b97094", "symbols": ["every_outcome_disposition_and_refusal_roundtrips"]},
+        {"path": "crates/daimon-wire/tests/agent_wire_behavior.rs", "sha256": "7d75d852dd65bb517c2a7d19aa94161b856544dd450911fe9fc4bd5b16b63787", "symbols": ["session_unknown_and_every_refusal_roundtrip"]},
+        {"path": "crates/daimon-local-daemon/tests/connection_behavior.rs", "sha256": "69f7734c5501ee90b1dd7e9fdc33fcdaa3e39df53bac61b149e306f62b157c1a", "symbols": ["connection dispatch counters"]}
+      ],
+      "code_obligations": [],
+      "test_obligations": ["e3e54c1880a8c68a62815ac59fd58fe5afff9666991a4ddcb37bd5a2df03e0ac", "a92e612c5aab93a64ab2db0a9d5eb51ad924664bd17a554f61560344fab3c5ef", "128eb14f7fdbbc8021ef36d5e865c603024e9f4ddfa2c919912910df9f32e018", "4d4df4987938ff7243b8efcfbeee3368fbb4cf2a6acc251ee547b4fc1d31477c", "ae9c703957fe83aa08128289500136d2f6b18179d9ef357d39277f7261d4edcf", "3337976c6b547956e8019a55c6a2e0036b009447411cf9f08a4c57f55d2dd9bd"],
+      "allowed_transformations": ["freeze_literal_fixture", "add_direct_effect_oracle"],
+      "destinations": ["crates/daimon-wire/tests/refusal_fidelity_v2_mutants.rs", "crates/daimon-local-daemon/tests/refusal_fidelity_v2_mutants.rs"],
+      "independent_test_oracle": "one bounded mutation per dimension with literal expected first boundary, prior evidence retention and direct provider counter",
+      "instrumentation_observation": "mutant family, first failing layer, refusal/fence result, provider_call_zero; no raw frame",
+      "compatibility_and_refusal": "unknown/truncated/oversized/trailing/duplicate/reordered/wrong-kind/tag-collision/ordinal-swap/wrong-family/correlation/mixed-mode/impossible-reply mutants refuse or fence without nearby substitution",
+      "v1_byte_golden_guard": "mutants run against copies; no golden fixture may be regenerated from the candidate implementation"
+    },
+    {
+      "id": "bounded-operational-observation",
+      "semantic_owner": "daimon-local-daemon owner outbox with separately qualified Hermes and Oculus sinks",
+      "current_sources": [
+        {"path": "crates/daimon-local-daemon/src/unix.rs", "sha256": "4d8c9741a65952e66468f90610d3a70ad4a0caab97fa664bd12de95d6ef64147", "symbols": ["HealthV1"]},
+        {"path": "crates/daimon-local-daemon/src/lib.rs", "sha256": "d7230e37bb6d5bf8c6d8e542f9e141429727e3691efbed23c757170f85025370", "symbols": ["ConnectionErrorV1", "AgentConnectionErrorV1"]}
+      ],
+      "code_obligations": [],
+      "test_obligations": ["33026caf54e1745d1ac5bf3e56a3246c5588835eee6468959f6ee3b7185fa3e4", "1a9d50cc5708b90efa57993fb1a464dcf2395819f274ea6840837ca80ca71889", "55011cdb6af35c86b360bce0373ab4abad79b96c6b665b4d7453b201aa5f7d57", "c69b23c407644e1a19926f9a6104ab0a390003f91cdda0b893549bb38c22a34d"],
+      "allowed_transformations": ["add_bounded_observation", "add_module_registration"],
+      "destinations": ["crates/daimon-local-daemon/src/lib.rs::RefusalObservationV2", "separately qualified Hermes outbox adapter", "separately qualified Oculus projection"],
+      "independent_test_oracle": "compare direct owner/provider state before and after dropped, duplicated, delayed, reordered and forged observations",
+      "instrumentation_observation": "RED request/error/duration; USE utilization/saturation; golden latency/traffic/errors/saturation; capability/recovery/cost-zero; all closed and low-cardinality",
+      "compatibility_and_refusal": "unqualified sinks, protected content, unbounded labels, or any observation influencing semantic state refuse publication but do not change owner outcome",
+      "v1_byte_golden_guard": "observations are out-of-band and cannot alter any V1 frame",
+      "blocker": "no qualified Hermes/Oculus owner-sink contract is bound in the current target inventory"
+    },
+    {
+      "id": "cross-seam-qualification-and-private-buffer",
+      "semantic_owner": "Pantheon projection adapter, independent verifier, and Vellum proposal owner",
+      "current_sources": [
+        {"root": "pantheon", "path": "design/runes/daimon-authority-refusal-fidelity-v2-target.machine.rune", "sha256": "c7a6fb381e16ef287d1e78750a6fc946c78dd9a71e441850de5341c290fc4330", "symbols": ["canonical CODE Rune"]},
+        {"root": "pantheon", "path": "design/runes/daimon-authority-refusal-fidelity-v2-target-tests.machine.rune", "sha256": "87c4053c2ed8301e1f3465f9cc1367ee4948413e6b0a67d0e1f298f6a0ffa1c9", "symbols": ["canonical TEST Rune"]}
+      ],
+      "code_obligations": [],
+      "test_obligations": ["a668bd9354a388d434df367573231bd8c019a9f3f1b1127174a118b2b7b85d12", "afd3335970c2854c75b7b74af935275b674623245c841ac686e0df447451b2df", "1b4c6a6b9333685bf8c1d3bd418930fa5eaf611aa683e50e999534ab1d089f53", "14e05d3d780d2290871049273a25e3e6ba38b35eb98cef0cec1a7e6d6155b6f6", "8a416f0f8fdee564c1710c0f2ef61539c10a12659e94e957a218af458abbff24", "678153f8af2aa667adfe552da7e1ee1a0c4e20112de25c98d567bc17b802caca", "ffc085b163fc57e58d0b63296cc662a86f7f0236f8e213dae4179af08e9b2830"],
+      "allowed_transformations": ["bind_exact_lineage", "emit_private_buffered_projection"],
+      "destinations": ["private Vellum multi-file CODE change-set", "private independent TEST change-set", "private instrumentation packet", "semantic-diff ledger"],
+      "independent_test_oracle": "bijection check over all 41 CODE and 31 TEST obligation digests plus exact target hashes, literal 15-row table and independent review disposition",
+      "instrumentation_observation": "binding count, missing/duplicate count, target drift, private packet digest, explicit nonclaims",
+      "compatibility_and_refusal": "any unbound or duplicate obligation, target drift, blocker, generated hand edit, or requested publication refuses with zero target mutation",
+      "v1_byte_golden_guard": "the private packet must include a conclusive exact V1 byte-diff report before it can be presented for human review",
+      "blocker": "the qualified Pantheon/Vellum adapter and manifest consumer do not yet exist; this candidate cannot generate or apply a change-set"
+    }
+  ],
+  "coverage": {
+    "expected_code_obligations": 41,
+    "expected_test_obligations": 31,
+    "rule": "each digest appears in exactly one row; missing or duplicate coverage refuses",
+    "current_claim": "candidate requires deterministic validation before admission"
+  }
+}

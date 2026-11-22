@@ -1,0 +1,866 @@
+(machine pantheon-stage-zero-kernel-admission
+  (rosetta
+    (intent "qualify the first bounded Rust executable kernel pair and one stable content-minimal candidate-evaluation result without weakening the canonical recursive-frame or sovereign-effect machines or claiming their owner effects")
+    (values semantic-preservation executable-first boundedness owner-preservation differential-proof observability-without-authority)
+    (outcomes "the exact recursive-frame and sovereign-effect Rune source typed IR Smith Rust toolchain and Rust projection identities are bound as one Stage 0 pair" "one backend-invariant evaluation input binds machine lineage current source state destination-only selection and a finite exact obligation-to-verdict map without accepting an emitted signal owner action durable receipt or parent transition as caller input" "one typed result returns the unchanged lineage source state and one generated destination-and-signal candidate or typed refusal plus content-free observation; every candidate is explicitly non-authoritative and is neither a next state journal commit emitted signal nor owner receipt" "missing false unknown duplicate conflicting extra or misbound evidence and future unsupported obligation classes return closed typed refusals before candidate evaluation succeeds" "re-evaluation of the same exact input is deterministic and not an effect replay; owner-authenticated freshness effect deduplication durable turn ordering settlement and continuation remain sovereign host responsibilities outside the pure adapter" "every admitted edge missing precondition missing postcondition compelled-cardinality refusal stale lineage and deterministic re-evaluation case is differentially checked against the exact generated controller and an independently derived canonical oracle" "observer failure cannot change the computed candidate result; the adapter exposes only bounded outcome and capacity facts while the host measures diagnostic RED USE and golden signals under closed labels without feeding them back" "every edge in this admission machine and every adapter evaluation is non-authoritative and evaluation-only; code publication test execution transition-journal commit owner effects signal emission durable receipts and workflow advancement remain outside this machine and must independently follow pantheon-sovereign-effect-settlement" "generated controllers use a monotonic clock for diagnostic duration that is discarded by the adapter; this Stage 0 candidate therefore claims deterministic semantic output but does not claim a clock-free projection" "generated controllers and this adapter enforce only the exact obligations represented by their current caller-supplied typed evidence interface; evidence authenticity freshness guard authority world-condition enforcement and machine-visible effect classification are explicit unsupported nonclaims until sovereign-host and parent parity qualify them" "any later obligation class requires a new contract version and the old version must refuse it rather than encode it into an existing field" "each mandatory gate applies one exhaustive precedence rule to its complete current fact set: a definitive sufficient disqualifier prepares refusal while retaining every unresolved fact; otherwise any unavailable ambiguous stale disputed or inconclusive required fact enters pending; otherwise all required clauses pass and exactly one success edge is eligible" "definitive local failure prepares a typed refused child return; unavailable ambiguous or inconclusive evidence enters a retained pending cycle; neither can become success" "the prepared return satisfies only the first finite child of rune-compiler-supervisor-semantic-parity; parent condition criteria gate authority semantics recursive invoked-child execution cross-target parity supervised work-unit orchestration adoption and rollout remain explicit later obligations")
+    (who "the Rune Scry and Smith semantic owner, Pantheon kernel adapter owner, Aegis and Oculus reviewers, Chronos planning authority, independent verifier, and accountable human sponsor for adoption or rollout")
+    (what "one Stage 0 Rust kernel-pair admission and non-authoritative candidate-evaluation qualification")
+    (when "after the governing center-out frontier selects compiler semantic parity and before parent-machine parity or supervised orchestration")
+    (where "canonical Rune sources private typed-IR and projection buffers the bounded adapter and independently retained evidence")
+    (why "a generated controller without a stable bounded host contract cannot yet become Pantheon's deterministic engine while an adapter that performs owner effects would leak the machine boundary")
+    (how "bind exact lineage qualify both generated controllers specify one narrow non-authoritative candidate-evaluation contract forge only that adapter and independent tests compare every permitted candidate and refusal before preparing one typed child return")
+    (extent "two exact Rust controllers one version-one adapter and focused qualification; no owner mutation recursive dispatch parent parity other backend public API adoption production admission or rollout")
+    (examples "a recursive-frame edge is proposed only when its exact caller-supplied precondition and postcondition evidence are true" "a missing sovereign-effect precondition returns a typed refusal and leaves every owner untouched"))
+  (ref depends-on rune:pantheon-recursive-frame-settlement)
+  (ref depends-on rune:pantheon-sovereign-effect-settlement)
+  (initial frontier-bound)
+
+  (state frontier-bound
+    (rosetta
+      (intent "bind the exact critical-path child before forging")
+      (values center-out-planning)
+      (outcomes "the existing compiler-parity task parent obligation two canonical machine identities ensemble dissent and later compelled children are exact")
+      (who "Chronos planning authority and accountable sponsor")
+      (what "one inert Stage 0 child frame")
+      (when "before projection or adapter work")
+      (where "the recursive frame record")
+      (why "a convenient demonstration cannot replace the selected parent obligation")
+      (how "retain exact lineage return condition gates nonclaims and rank")
+      (extent "planning evidence only")
+      (examples "the Stage 0 pair is child one while parent parity remains child two")))
+
+  (state ensemble-qualified
+    (rosetta
+      (intent "confirm the stakeholder ensemble and preserve its dissent")
+      (values stakeholder-equity independent-challenge)
+      (outcomes "semantic security operations planning verification and sponsor standing are explicit and the parent-parity and recursive-invocation concerns remain compelled later children")
+      (who "the admitted stakeholders and grounded advisers")
+      (what "one bounded ensemble-fit result")
+      (when "after frontier binding")
+      (where "the attributed review record")
+      (why "agreement cannot be manufactured by deleting a stakeholder concern")
+      (how "retain recommendations evidence dissent authority and nonclaims separately")
+      (extent "advisory qualification; no sponsor disposition")
+      (examples "security's recursive test concern remains after the Stage 0 leaf is selected")))
+
+  (state kernel-pair-qualified
+    (rosetta
+      (intent "qualify the exact generated recursive and effect controllers")
+      (values exact-lineage fail-closed-projection)
+      (outcomes "Scry accepts both exact sources Smith reports Rust compatibility complete with no unsupported semantics generated Rust target-verifies and each artifact identity is reproducible")
+      (who "Rune Scry Smith and independent verifier")
+      (what "two immutable controller candidates")
+      (when "before adapter specification")
+      (where "private projection buffers and evidence")
+      (why "an adapter cannot repair a weakened projection")
+      (how "validate compile target-verify and compare source IR compiler and output digests")
+      (extent "controller candidates only; no publication or runtime owner truth")
+      (examples "both new invariant machines compile without unsupported semantics")))
+
+  (state adapter-contract-qualified
+    (rosetta
+      (intent "admit one narrow backend-invariant candidate-evaluation contract")
+      (values typed-boundary emitted-signal-directionality no-ambient-authority)
+      (outcomes "input contains only exact lineage current source state destination-only selection and a finite exact obligation-to-verdict map while output is one explicitly non-authoritative evaluated candidate with generated signal or typed refusal plus content-free observation" "the result cannot be supplied as a prior receipt and cannot authorize evaluation from its proposed destination" "satisfied and denied map to the controller evaluator while unknown duplicate conflicting extra or misbound evidence refuses without evaluation" "the caller cannot supply a signal choose an ineligible edge dispatch a child settle an owner effect commit a journal or parent transition or reinterpret refusal" "version one refuses evidence authenticity freshness guard authority world-condition effect classification and every future obligation class; extending the contract requires a new version")
+      (who "kernel adapter owner semantic owner and security reviewer")
+      (what "one versioned pure candidate-evaluation contract")
+      (when "after both controllers qualify")
+      (where "the Stage 0 host boundary")
+      (why "host convenience must not become hidden machine authority")
+      (how "use closed typed fields exact bounds explicit non-authority and unsupported refusals")
+      (extent "single-turn candidate evaluation only; authentic current position settlement and durable ordering remain with a sovereign host owner")
+      (examples "stale lineage refuses before evaluation and an evaluated transition-committed candidate does not claim a commit")))
+
+  (state adapter-forged
+    (rosetta
+      (intent "forge the adapter and independent qualification projections")
+      (values same-semantics-independent-oracles bounded-code)
+      (outcomes "one bounded Rust adapter wraps only the generated advance APIs and independent tests derive expected results from canonical obligations rather than adapter implementation")
+      (who "Smith bounded implementation worker and independent test author")
+      (what "one candidate adapter and focused test set")
+      (when "after contract admission")
+      (where "private buffers awaiting owner-governed Vellum proposal")
+      (why "hand-coded convenience paths can weaken typed refusal signal directionality and owner authority")
+      (how "forge or minimally compose exact generated types with no filesystem network shell or owner client capability; disclose the generated controllers' monotonic diagnostic clock")
+      (extent "candidate bytes only; publication and every durable transition follow the sovereign-effect law outside this machine")
+      (examples "observer failure is injected without changing the returned evaluated candidate")))
+
+  (state differential-evidence-qualified
+    (rosetta
+      (intent "prove the adapter preserves both controller semantics across candidate evaluation refusal deterministic re-evaluation and mutation")
+      (values falsifiability mutation-sensitivity replay-stability)
+      (outcomes "one exact finite case inventory covers every edge terminal state all-satisfied case and each single missing denied unknown duplicate conflicting extra or misbound obligation case within the contract's admitted maximum" "every missing or false precondition and postcondition refuses; compelled cardinality stale lineage mismatched machine and deterministic re-evaluation are distinguished" "each expected result is derived independently from canonical obligations and then compared with the direct controller and adapter so shared defects cannot pass by agreement alone" "mutations to identity obligation association branch direction generated-signal direction or refusal kind fail" "the adapter exposes only closed outcome evaluated-obligation candidate-capacity resource-error and saturation facts; the host separately measures request rate duration errors utilization saturation and traffic without controlling the result")
+      (who "independent verifier with semantic security and operations review")
+      (what "one finite differential evidence set")
+      (when "after candidate forging")
+      (where "focused deterministic property mutation and observation gates")
+      (why "successful compilation or controller agreement is not behavioral equivalence")
+      (how "compare canonical obligation oracles generated controller direct calls and adapter candidate results over the enumerated bounded case inventory")
+      (extent "the exact pair and adapter only; any case space exceeding the admitted maximum refuses rather than sampling into a qualification claim")
+      (examples "the same evidence produces the same typed result before and after an observer failure")))
+
+  (state return-prepared
+    (rosetta
+      (intent "prepare one typed satisfied child return for parent evaluation")
+      (values parent-ownership compositional-proof)
+      (outcomes "one satisfied return binds exact lineage complete evidence nonclaims and remaining children without committing the compiler-parity parent")
+      (who "the Stage 0 frame evaluator and independent reviewer")
+      (what "one prepared satisfied child return")
+      (when "differential evidence is complete")
+      (where "the recursive child-to-parent boundary")
+      (why "a qualified leaf cannot advance its parent by itself")
+      (how "apply pantheon-recursive-frame-settlement and retain all dissent and nonclaims")
+      (extent "prepared return only")
+      (examples "satisfied evidence names parent parity as still open")))
+
+  (state refused-return-prepared
+    (rosetta
+      (intent "prepare one typed refused child return from a definitive local failure")
+      (values typed-refusal no-laundering)
+      (outcomes "one refused return binds the exact failed gate evidence identity source state lineage nonclaims and remaining parent authority without claiming parent refusal")
+      (who "the Stage 0 frame evaluator and independent verifier")
+      (what "one prepared refused child return")
+      (when "a required qualification definitively fails")
+      (where "the recursive child-to-parent boundary")
+      (why "definitive adverse evidence must return rather than stall or become unknown")
+      (how "retain the exact failed obligation and apply pantheon-recursive-frame-settlement")
+      (extent "prepared refusal only; no parent disposition")
+      (examples "a lineage mutation survives and the child returns refused")))
+
+  (state qualification-pending
+    (rosetta
+      (intent "retain unavailable ambiguous or inconclusive qualification evidence without inventing a return")
+      (values uncertainty-honesty resumability)
+      (outcomes "the exact source qualification stage candidate identities evidence obtained missing fact resolution owner and retry prohibition remain bound; no satisfied or refused return is fabricated")
+      (who "the child frame owner and resolution authority")
+      (what "one nonterminal qualification hold")
+      (when "a required pre-return fact is unknown unavailable ambiguous stale or inconclusive")
+      (where "the child cycle record")
+      (why "unknown is neither failure nor permission")
+      (how "retain exact facts and require fresh owner evidence before a new evaluation cycle")
+      (extent "nonterminal hold; no adapter rerun publication parent submission or advancement")
+      (examples "one verification result is inconclusive")))
+
+  (state satisfied-return-pending
+    (rosetta
+      (intent "retain one prepared satisfied return while its exact parent decision is unavailable")
+      (values exact-once-return parent-ownership)
+      (outcomes "the original satisfied return parent frame and expected decision remain bound and cannot be requalified resubmitted or replaced")
+      (who "the child frame owner parent evaluator and resolution authority")
+      (what "one nonterminal satisfied-return hold")
+      (when "the parent decision for the exact satisfied return is unknown stale mismatched or disputed")
+      (where "the child cycle and parent journal boundary")
+      (why "lost parent replies must not create a second child return")
+      (how "re-observe the original return identity and parent decision")
+      (extent "nonterminal hold; no new return or owner action")
+      (examples "the parent consumed the return but the reply was lost")))
+
+  (state refused-return-pending
+    (rosetta
+      (intent "retain one prepared refused return while its exact parent decision is unavailable")
+      (values exact-once-return parent-ownership)
+      (outcomes "the original refused return parent frame and expected decision remain bound and cannot be requalified resubmitted or replaced")
+      (who "the child frame owner parent evaluator and resolution authority")
+      (what "one nonterminal refused-return hold")
+      (when "the parent decision for the exact refused return is unknown stale mismatched or disputed")
+      (where "the child cycle and parent journal boundary")
+      (why "lost parent replies must not create a second child return")
+      (how "re-observe the original return identity and parent decision")
+      (extent "nonterminal hold; no new return or owner action")
+      (examples "the parent consumed refused evidence but the reply was lost")))
+
+  (state tranche-returned
+    (rosetta
+      (intent "close the local Stage 0 frame only after the satisfied return's parent decision is re-observed")
+      (values exact-closure)
+      (outcomes "the local child records its satisfied return and exact confirmed parent decision with no remaining local effect")
+      (who "the child frame owner and parent evaluator")
+      (what "one terminal local satisfied return")
+      (when "the parent independently consumes the prepared satisfied return")
+      (where "the child cycle record")
+      (why "local qualification is not root completion")
+      (how "re-observe the exact parent decision bound to this return and close this frame")
+      (extent "this child only; no adoption or rollout")
+      (examples "the compiler-parity parent accepts this evidence while retaining later children")))
+
+  (state tranche-refused-returned
+    (rosetta
+      (intent "close the local Stage 0 frame only after the refused return's parent decision is re-observed")
+      (values exact-closure parent-ownership)
+      (outcomes "the local child records its refused return and exact parent decision without claiming that the parent is terminally refused")
+      (who "the child frame owner and parent evaluator")
+      (what "one terminal local refused return")
+      (when "the parent independently consumes the refused evidence")
+      (where "the child cycle record")
+      (why "child refusal is parent evidence rather than parent disposition")
+      (how "re-observe the exact parent decision bound to this refusal and close the local frame")
+      (extent "this child only; no retry adoption or rollout")
+      (examples "the parent re-refines after consuming the refused child evidence")))
+
+  (edge
+    (from frontier-bound)
+    (to ensemble-qualified)
+    (emit ensemble-qualified)
+
+    (rosetta
+      (intent "settle advisory fitness for this exact leaf")
+      (values equitable-review)
+      (outcomes "the review may proceed without simulated sponsor authority")
+      (who "stakeholders and advisers")
+      (what "ensemble-fit edge")
+      (when "the frontier is exact")
+      (where "review evidence")
+      (why "wrong membership can invalidate the leaf")
+      (how "attribute standing expertise dissent and limits")
+      (extent evaluation-only)
+      (examples "semantic security operations planning and verification are present"))
+    (precondition "the exact existing parent task governing goal selected frontier return condition inherited gates nonclaims later children and any retained prior-cycle refused or pending evidence are bound and explicitly addressed; the required semantic compiler security operations Chronos planning and independent verification participants are attributed with their standing and limits; the ensemble explicitly answers whether it is fit; missing standing or expertise blocks advancement; and sponsor authority is neither simulated nor consumed"))
+
+  (edge
+    (from ensemble-qualified)
+    (to kernel-pair-qualified)
+    (emit kernel-pair-qualified)
+
+    (rosetta
+      (intent "qualify both exact controller projections")
+      (values non-weakening)
+      (outcomes "the pair is ready for adapter specification")
+      (who "semantic owner and verifier")
+      (what "controller qualification edge")
+      (when "ensemble fitness holds")
+      (where "projection evidence")
+      (why "the adapter depends on exact generated behavior")
+      (how "validate exact lineage and compatibility")
+      (extent evaluation-only)
+      (examples "unsupported is empty for both"))
+    (precondition "both exact canonical sources pass Scry; Smith Rust compatibility is complete with unsupported empty; generated Rust target-verifies under one exact Rust toolchain identity; one reproducible source typed-IR Smith toolchain projection and target-verification evidence chain exists per controller; and no stronger runtime owner or design-correctness claim is inferred"))
+
+  (edge
+    (from kernel-pair-qualified)
+    (to adapter-contract-qualified)
+    (emit adapter-contract-qualified)
+
+    (rosetta
+      (intent "admit the pure candidate-evaluation boundary")
+      (values narrow-waist)
+      (outcomes "forging has one exact contract")
+      (who "adapter semantic and security owners")
+      (what "contract edge")
+      (when "controllers qualify")
+      (where "host boundary")
+      (why "implicit host behavior leaks authority")
+      (how "bind closed fields bounds refusals and nonclaims")
+      (extent evaluation-only)
+      (examples "no caller-supplied signal or synthetic prior receipt"))
+    (precondition "one versioned typed contract binds machine source IR Smith toolchain and projection identities current source state destination-only selection a finite exact obligation-to-verdict map generated candidate signal explicit non-authority closed typed refusal and content-free observation; each evidence item binds one exact applicable obligation; missing denied unknown duplicate conflicting extra misbound or unsupported evidence has one closed refusal; the controller derives candidates and compelled cardinality; no result is a prior or durable receipt; deterministic re-evaluation of identical input is allowed while evidence authenticity freshness settlement continuation and effect deduplication stay with the sovereign host owner; the attributed Aegis and security scope and capability review of this exact version-one contract is present definitive and favorable; it accepts no event or signal input and grants no child dispatch owner effect journal commit parent commit publication acceptance or rollout authority"))
+
+  (edge
+    (from adapter-contract-qualified)
+    (to adapter-forged)
+    (emit adapter-forged)
+
+    (rosetta
+      (intent "accept exact candidate forging evidence")
+      (values bounded-implementation)
+      (outcomes "one candidate and independent test projection exist")
+      (who "implementation and test workers")
+      (what "forge edge")
+      (when "the contract is exact")
+      (where "private buffers")
+      (why "bytes must preserve the admitted contract")
+      (how "compare exact generated types and capability imports")
+      (extent "evaluation-only observation of separately governed publication")
+      (examples "no filesystem or owner client dependency"))
+    (precondition "the exact candidate and test bytes bind contract version one and both exact qualified controller artifacts under bounded capabilities; the applicable Aegis scope and capability review is attributed definitive and favorable; any Vellum publication and test execution are separately settled by pantheon-sovereign-effect-settlement; the adapter imports no filesystem network shell owner client or ambient mutation authority; generated controller monotonic diagnostic timing is disclosed and excluded from semantic output; and independent tests do not call adapter internals or controller obligation discovery as their canonical oracle"))
+
+  (edge
+    (from adapter-forged)
+    (to differential-evidence-qualified)
+    (emit differential-evidence-qualified)
+
+    (rosetta
+      (intent "qualify semantic and observational equivalence")
+      (values independent-proof)
+      (outcomes "the exact candidate is falsifiably qualified")
+      (who "independent verifier")
+      (what "differential gate edge")
+      (when "candidate identity is frozen")
+      (where "focused gates")
+      (why "shared implementation success is weak evidence")
+      (how "exercise and mutate every obligation class")
+      (extent evaluation-only)
+      (examples "missing postcondition refuses"))
+    (precondition "the candidate identity is frozen for verification; the finite case inventory and admitted maximum are recorded; every edge terminal candidate refusal deterministic re-evaluation and bounded observation case has an attributed canonical-oracle direct-controller and adapter verdict; missing or inconclusive evidence cannot qualify; each required mutation is killed by its intended semantic or boundary check; observer failure cannot change the candidate result; unsupported or mismatched input refuses before candidate evaluation succeeds; the adapter emits only bounded content-free outcome and capacity facts; and host-measured rate duration errors utilization saturation and traffic remain diagnostic rather than authority"))
+
+  (edge
+    (from differential-evidence-qualified)
+    (to return-prepared)
+    (emit return-prepared)
+
+    (rosetta
+      (intent "prepare the exact local result")
+      (values typed-return)
+      (outcomes "the parent receives one unambiguous child result")
+      (who "frame evaluator and verifier")
+      (what "return preparation edge")
+      (when "qualification is complete")
+      (where "child-to-parent boundary")
+      (why "evidence and parent advancement differ")
+      (how "bind evidence nonclaims and remaining children")
+      (extent evaluation-only)
+      (examples "parent parity remains open"))
+    (precondition "one typed satisfied return binds the exact child frame lineage complete qualification evidence ensemble dissent inherited gates nonclaims the unassigned sovereign-host responsibilities for state freshness effect deduplication and durable turn ordering and the remaining parent-parity recursive-invocation cross-target and orchestration obligations; every bound lineage inherited-gate nonclaim remaining-obligation and parent-return-condition fact is current and definitive; no parent edge is committed"))
+
+  (edge
+    (from return-prepared)
+    (to tranche-returned)
+    (emit tranche-returned)
+
+    (rosetta
+      (intent "close only after the parent decision")
+      (values parent-ownership)
+      (outcomes "local closure is attributable")
+      (who "parent evaluator and child owner")
+      (what "local return edge")
+      (when "the parent independently evaluates the return")
+      (where "parent and child journals")
+      (why "children cannot commit parents")
+      (how "re-observe exact parent commit or refusal")
+      (extent "evaluation-only observation; this child only")
+      (examples "the parent accepts the leaf evidence but stays open"))
+    (precondition "the parent evaluator alone re-evaluates the current compiler-parity frame against the exact prepared satisfied return; a matching definitive consumed decision meaning any definitive parent disposition of that exact return is owner-natively re-observed; and the child closes without claiming parent completion adoption production admission or rollout"))
+
+  (edge
+    (from frontier-bound)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive ensemble refusal")
+      (values stakeholder-equity)
+      (outcomes "the parent receives exact ensemble counterevidence")
+      (who "ensemble-fit authority and frame evaluator")
+      (what "ensemble refusal edge")
+      (when "the admitted stakeholders definitively find the leaf semantically invalid")
+      (where "the child return boundary")
+      (why "adverse stakeholder evidence must survive the fold")
+      (how "bind attributed dissent standing and invalidation radius")
+      (extent "evaluation-only; no parent disposition")
+      (examples "the waist necessarily weakens a stakeholder invariant"))
+    (precondition "one attributed standing stakeholder finding definitively disproves the leaf's ability to preserve the bound parent obligation and no admitted refinement within this child can cure it; the exact counterevidence and invalidation radius are retained; and the finding is not missing ambiguous or unresolved"))
+
+  (edge
+    (from ensemble-qualified)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive controller qualification refusal")
+      (values fail-closed-projection)
+      (outcomes "the parent receives exact non-qualification evidence")
+      (who "semantic owner and independent verifier")
+      (what "controller refusal edge")
+      (when "one exact projection definitively fails")
+      (where "the child return boundary")
+      (why "a weak controller cannot be repaired by an adapter")
+      (how "bind the failed source IR compiler toolchain target or lineage check")
+      (extent "evaluation-only; zero candidate bytes claimed")
+      (examples "unsupported semantics is nonempty"))
+    (precondition "one required Scry compatibility target-verification reproducibility or lineage check definitively fails for either exact controller; the failure is current attributable and reproducible; and no adapter candidate or success claim is admitted"))
+
+  (edge
+    (from kernel-pair-qualified)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive contract refusal")
+      (values narrow-waist non-weakening)
+      (outcomes "the parent receives exact boundary counterevidence")
+      (who "adapter semantic and security owners")
+      (what "contract refusal edge")
+      (when "the version-one waist cannot preserve the selected obligations")
+      (where "the child return boundary")
+      (why "ABI convenience cannot force semantic loss")
+      (how "bind the unsupported or leaking field and invariant")
+      (extent "evaluation-only; no forging")
+      (examples "the contract would accept a caller-supplied signal"))
+    (precondition "the proposed version-one contract definitively omits misbinds conflates or grants authority over one required Stage 0 obligation and cannot be cured without changing this child's admitted scope or the attributed Aegis or security scope and capability disposition on this exact version is definitive and adverse; the exact clause and owner finding are retained; and no candidate is forged"))
+
+  (edge
+    (from adapter-forged)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive implementation or verification refusal")
+      (values falsifiability)
+      (outcomes "the parent receives exact candidate failure evidence")
+      (who "independent verifier and semantic owner")
+      (what "candidate refusal edge")
+      (when "the frozen candidate definitively fails one required gate")
+      (where "the child return boundary")
+      (why "a failed mutation or oracle cannot be averaged into success")
+      (how "bind the candidate case failed obligation and verdict")
+      (extent "evaluation-only observation; no retry or replacement")
+      (examples "a signal-direction mutation survives"))
+    (precondition "the frozen candidate definitively fails one required canonical-oracle direct-controller mutation boundary case-inventory bound or observer-isolation check; the exact case and evidence identity are retained; every unresolved fact and possible effect fence is retained; missing or inconclusive evidence is excluded as the disqualifier; and no satisfied qualification is claimed"))
+
+  (edge
+    (from adapter-contract-qualified)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive forge refusal")
+      (values bounded-implementation no-ambient-authority)
+      (outcomes "the parent receives exact candidate-production counterevidence")
+      (who "adapter owner security reviewer and frame evaluator")
+      (what "forge refusal edge")
+      (when "the candidate or capability gate definitively fails")
+      (where "the child return boundary")
+      (why "failed forging cannot be treated as verification failure or success")
+      (how "bind the exact contract capability candidate or publication failure")
+      (extent "evaluation-only observation; no retry or replacement")
+      (examples "the adapter imports a forbidden owner client"))
+    (precondition "the exact candidate production capability import contract binding or separately governed publication evidence definitively fails; the failed clause and any no-effect or owner result are exact; no candidate is eligible for verification; and missing or inconclusive evidence is excluded"))
+
+  (edge
+    (from differential-evidence-qualified)
+    (to refused-return-prepared)
+    (emit return-refused-prepared)
+
+    (rosetta
+      (intent "return a definitive return-binding refusal")
+      (values typed-refusal no-laundering)
+      (outcomes "the parent receives exact evidence that a lawful satisfied return cannot be prepared")
+      (who "frame evaluator and independent verifier")
+      (what "return-binding refusal edge")
+      (when "the qualified evidence cannot compose under the admitted return condition")
+      (where "the child return boundary")
+      (why "a result pile is not automatically a parent return")
+      (how "bind the failed composition clause complete evidence set and nonclaims")
+      (extent "evaluation-only; no parent disposition")
+      (examples "the evidence set conflicts with an inherited gate"))
+    (precondition "the complete qualified evidence definitively has no admissible satisfied composition under the bound child return condition because an inherited gate lineage nonclaim or required remaining obligation conflicts; the exact complete set and failed clause are retained; and the result is not unavailable ambiguous or inconclusive"))
+
+  (edge
+    (from frontier-bound)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved ensemble fitness")
+      (values stakeholder-equity uncertainty-honesty)
+      (outcomes "missing standing or material dissent remains visible")
+      (who "ensemble-fit authority and frame owner")
+      (what "ensemble hold edge")
+      (when "a required participant standing or disposition is unresolved")
+      (where "the child cycle record")
+      (why "advisory routing cannot simulate standing")
+      (how "retain exact absence dissent and resolution authority")
+      (extent "evaluation-only hold")
+      (examples "an actual owner has not dispositioned a material dissent"))
+    (precondition "one required participant standing attribution material dissent or scope disposition is unavailable ambiguous or unresolved; no definitive invalidation or fitness is claimed; and exact advisory evidence remains retained"))
+
+  (edge
+    (from ensemble-qualified)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved controller evidence")
+      (values provenance uncertainty-honesty)
+      (outcomes "artifact substitution and false refusal are prevented")
+      (who "semantic owner and verifier")
+      (what "controller hold edge")
+      (when "one required tool or evidence result is unavailable or inconclusive")
+      (where "the child cycle record")
+      (why "missing verification is not incompatibility")
+      (how "retain exact artifact and unavailable check")
+      (extent "evaluation-only hold")
+      (examples "target verification result is unavailable"))
+    (precondition "one required source IR compiler toolchain projection reproducibility or target-verification fact is unavailable ambiguous stale or inconclusive; no incompatible or qualified verdict is inferred; and every known identity remains exact"))
+
+  (edge
+    (from kernel-pair-qualified)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved contract evidence")
+      (values uncertainty-honesty)
+      (outcomes "the waist remains unadmitted")
+      (who "adapter semantic and security owners")
+      (what "contract hold edge")
+      (when "one required contract fact or owner review is unavailable")
+      (where "the child cycle record")
+      (why "unknown boundary safety cannot become admission")
+      (how "retain exact draft clause missing fact and owner")
+      (extent "evaluation-only hold")
+      (examples "Aegis scope review is unavailable"))
+    (precondition "one required contract field bound refusal capability or attributed scope review is unavailable ambiguous or inconclusive; no definitive defect or admission is claimed; and no adapter is forged"))
+
+  (edge
+    (from adapter-forged)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved candidate verification")
+      (values uncertainty-honesty immutable-candidate)
+      (outcomes "the frozen candidate remains unqualified and unmodified")
+      (who "independent verifier and frame owner")
+      (what "verification hold edge")
+      (when "one mandatory verdict is missing ambiguous or inconclusive")
+      (where "the child cycle record")
+      (why "inconclusive verification cannot become pass or fail")
+      (how "retain the frozen identity obtained evidence missing case and resolution owner")
+      (extent "evaluation-only hold; no rerun or mutation")
+      (examples "one mutation outcome is inconclusive"))
+    (precondition "one mandatory canonical-oracle controller adapter mutation observer-isolation or host-observation verdict is missing ambiguous stale or inconclusive; no satisfied or definitive refused return is prepared; and the frozen candidate evidence and missing case remain exact"))
+
+  (edge
+    (from adapter-contract-qualified)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved forge evidence")
+      (values uncertainty-honesty no-blind-retry)
+      (outcomes "candidate production remains unsettled without duplicate effect")
+      (who "adapter owner relevant sovereign owner and frame owner")
+      (what "forge hold edge")
+      (when "candidate production capability or publication truth is unavailable or inconclusive")
+      (where "the child cycle record")
+      (why "unknown candidate or publication truth cannot become absence or retry")
+      (how "retain exact contract candidate operation possible effect and resolution owner")
+      (extent "evaluation-only hold; no new forging or publication")
+      (examples "Vellum publication truth is unknown"))
+    (precondition "one required candidate-production capability contract-binding or separately governed publication fact is unavailable ambiguous stale or inconclusive; every possible owner effect is bound to its exact operation and fenced from retry; no definitive failure or eligible frozen candidate is claimed"))
+
+  (edge
+    (from differential-evidence-qualified)
+    (to qualification-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold unresolved return-binding evidence")
+      (values uncertainty-honesty)
+      (outcomes "qualified evidence remains retained without inventing a return")
+      (who "frame evaluator and resolution authority")
+      (what "return-binding hold edge")
+      (when "one required return-composition fact is unavailable ambiguous or stale")
+      (where "the child cycle record")
+      (why "qualified leaf evidence still needs an exact parent return")
+      (how "retain the complete evidence set missing fact and resolution owner")
+      (extent "evaluation-only hold")
+      (examples "an inherited gate observation becomes stale before return preparation"))
+    (precondition "one required lineage inherited-gate nonclaim remaining-obligation or parent-return-condition fact is unavailable ambiguous stale or inconclusive; the complete qualification evidence remains immutable; and no satisfied or refused return is prepared"))
+
+  (edge
+    (from return-prepared)
+    (to satisfied-return-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold an unobserved satisfied-return parent decision")
+      (values parent-ownership uncertainty-honesty)
+      (outcomes "the prepared return remains nonterminal")
+      (who "parent evaluator and child frame owner")
+      (what "satisfied-return hold edge")
+      (when "parent decision truth is unavailable or mismatched")
+      (where "the child cycle record")
+      (why "prepared evidence is not parent commitment")
+      (how "retain exact return and expected parent frame")
+      (extent "evaluation-only hold")
+      (examples "the parent decision reply is lost"))
+    (precondition "the exact parent evaluation is unavailable unknown stale mismatched disputed or definitively not admitted and therefore requires owner proof of permanent ineligibility before rebound; the prepared satisfied return parent source and expected decision remain bound; and no child closure or parent success is claimed"))
+
+  (edge
+    (from refused-return-prepared)
+    (to tranche-refused-returned)
+    (emit tranche-refused-returned)
+
+    (rosetta
+      (intent "close after the parent consumes definitive refused evidence")
+      (values parent-ownership exact-closure)
+      (outcomes "local refusal closure is attributable")
+      (who "parent evaluator and child frame owner")
+      (what "refused return edge")
+      (when "the matching parent decision is re-observed")
+      (where "the parent and child records")
+      (why "child refusal cannot decide parent disposition")
+      (how "bind exact refused return to the parent decision")
+      (extent "evaluation-only observation; this child only")
+      (examples "the parent re-refines"))
+    (precondition "the parent evaluator alone consumes the exact prepared refused return under its current frame; a matching definitive parent decision is owner-natively re-observed; and no terminal parent refusal adoption or rollout claim is inferred"))
+
+  (edge
+    (from refused-return-prepared)
+    (to refused-return-pending)
+    (emit return-held)
+
+    (rosetta
+      (intent "hold an unobserved refused-return parent decision")
+      (values parent-ownership uncertainty-honesty)
+      (outcomes "the refused return remains nonterminal")
+      (who "parent evaluator and child frame owner")
+      (what "refused-return hold edge")
+      (when "parent decision truth is unavailable or mismatched")
+      (where "the child cycle record")
+      (why "refused evidence still requires parent ownership")
+      (how "retain exact return and expected parent frame")
+      (extent "evaluation-only hold")
+      (examples "the parent reply is unavailable"))
+    (precondition "the exact parent evaluation is unavailable unknown stale mismatched disputed or definitively not admitted and therefore requires owner proof of permanent ineligibility before rebound; the prepared refused return parent source and expected decision remain bound; and no child closure or parent disposition is claimed"))
+
+  (edge
+    (from satisfied-return-pending)
+    (to tranche-returned)
+    (emit tranche-returned)
+
+    (rosetta
+      (intent "close the original satisfied return after recovering its parent decision")
+      (values exact-once-return parent-ownership)
+      (outcomes "the held satisfied return closes without requalification resubmission or new owner action")
+      (who "parent evaluator and child frame owner")
+      (what "satisfied return recovery edge")
+      (when "the matching definitive parent decision becomes observable")
+      (where "the retained child cycle and parent journal")
+      (why "lost replies must not create a second child return")
+      (how "re-observe the exact original return and parent decision identities")
+      (extent "evaluation-only observation; this child only")
+      (examples "a consumed satisfied return is recovered"))
+    (precondition "the pending record retains one exact original satisfied return; owner-native lookup yields the matching definitive consumed parent decision for that return and parent frame; no requalification resubmission new return or owner action occurs; and no parent completion adoption or rollout is inferred"))
+
+  (edge
+    (from refused-return-pending)
+    (to tranche-refused-returned)
+    (emit tranche-refused-returned)
+
+    (rosetta
+      (intent "close the original refused return after recovering its parent decision")
+      (values exact-once-return parent-ownership)
+      (outcomes "the held refused return closes without requalification resubmission or new owner action")
+      (who "parent evaluator and child frame owner")
+      (what "refused return recovery edge")
+      (when "the matching definitive parent decision becomes observable")
+      (where "the retained child cycle and parent journal")
+      (why "lost replies must not create a second child return")
+      (how "re-observe the exact original return and parent decision identities")
+      (extent "evaluation-only observation; this child only")
+      (examples "a consumed refused return is recovered"))
+    (precondition "the pending record retains one exact original refused return; owner-native lookup yields the matching definitive parent decision for that return and parent frame; no requalification resubmission new return or owner action occurs; and no terminal parent refusal adoption or rollout is inferred"))
+
+  (edge
+    (from qualification-pending)
+    (to frontier-bound)
+    (emit return-rebound)
+
+    (rosetta
+      (intent "rebind a pending child under fresh owner evidence")
+      (values resumability no-blind-retry)
+      (outcomes "one fresh evaluation cycle starts without losing or duplicating prior effects")
+      (who "frame owner and resolution authority")
+      (what "pending rebound edge")
+      (when "the exact missing fact is freshly resolved")
+      (where "the child cycle record")
+      (why "resumption must not rely on elapsed time or momentum")
+      (how "retain the prior cycle and bind fresh evidence before reevaluating from the frontier")
+      (extent "evaluation-only; no publication test execution or owner action")
+      (examples "the parent observation becomes available"))
+    (precondition "the named resolution authority supplies fresh owner-native evidence for every retained missing ambiguous or inconclusive qualification fact; all prior candidate publication test execution and possible effects are definitively observed or remain fenced; no parent return has been prepared or submitted; no blind replay occurs; and the new cycle retains the prior cycle identity and evidence"))
+
+  (edge
+    (from satisfied-return-pending)
+    (to frontier-bound)
+    (emit return-rebound)
+
+    (rosetta
+      (intent "rebind only after the original satisfied return is definitively unconsumable")
+      (values exact-once-return no-blind-retry)
+      (outcomes "a new evaluation cycle cannot race the original return")
+      (who "parent owner child frame owner and resolution authority")
+      (what "satisfied-return rebound edge")
+      (when "the original return is definitively absent withdrawn or superseded under owner truth")
+      (where "the child cycle and parent journal boundary")
+      (why "a possibly consumable return cannot be replaced")
+      (how "prove non-consumption and permanent ineligibility before rebound")
+      (extent "evaluation-only; no new submission")
+      (examples "the parent proves the return was never admitted and is now expired"))
+    (precondition "the parent owner definitively proves the original satisfied return was not consumed and is permanently withdrawn expired or otherwise ineligible for later consumption; every possible submission effect is settled; fresh resolution evidence is bound; and the new cycle retains the prior return and pending identities without resubmission"))
+
+  (edge
+    (from refused-return-pending)
+    (to frontier-bound)
+    (emit return-rebound)
+
+    (rosetta
+      (intent "rebind only after the original refused return is definitively unconsumable")
+      (values exact-once-return no-blind-retry)
+      (outcomes "a new evaluation cycle cannot race the original refused return")
+      (who "parent owner child frame owner and resolution authority")
+      (what "refused-return rebound edge")
+      (when "the original return is definitively absent withdrawn or superseded under owner truth")
+      (where "the child cycle and parent journal boundary")
+      (why "a possibly consumable refused return cannot be replaced")
+      (how "prove non-consumption and permanent ineligibility before rebound")
+      (extent "evaluation-only; no new submission")
+      (examples "the parent proves the refused return was never admitted and is now expired"))
+    (precondition "the parent owner definitively proves the original refused return was not consumed and is permanently withdrawn expired or otherwise ineligible for later consumption; every possible submission effect is settled; fresh resolution evidence is bound; and the new cycle retains the prior return and pending identities without resubmission"))
+
+  (signal ensemble-qualified
+    (rosetta
+      (intent "announce bounded ensemble fitness")
+      (values orientation)
+      (outcomes "membership and dissent are observable")
+      (who "review observers")
+      (what "ensemble signal")
+      (when "fit is exact")
+      (where "review evidence")
+      (why "standing matters")
+      (how "emit identities limits and dissent")
+      (extent "no authority")
+      (examples "ensemble qualified")))
+
+  (signal kernel-pair-qualified
+    (rosetta
+      (intent "announce exact controller compatibility")
+      (values provenance)
+      (outcomes "adapter work may be considered")
+      (who "semantic observers")
+      (what "pair signal")
+      (when "both qualify")
+      (where "projection evidence")
+      (why "lineage matters")
+      (how "emit identities and compatibility verdicts")
+      (extent "no runtime truth")
+      (examples "pair qualified")))
+
+  (signal adapter-contract-qualified
+    (rosetta
+      (intent "announce the admitted narrow waist")
+      (values orientation)
+      (outcomes "forging scope is explicit")
+      (who "implementation and verification workers")
+      (what "contract signal")
+      (when "contract admits")
+      (where "host boundary")
+      (why "implicit scope causes leakage")
+      (how "emit contract identity and nonclaims")
+      (extent "no forging authority")
+      (examples "contract qualified")))
+
+  (signal adapter-forged
+    (rosetta
+      (intent "announce exact candidate availability")
+      (values provenance)
+      (outcomes "verification may begin")
+      (who verifier)
+      (what "candidate signal")
+      (when "candidate identity is fixed")
+      (where "private evidence")
+      (why "candidate and verified artifact must match")
+      (how "emit content-free identities")
+      (extent "no acceptance")
+      (examples "adapter forged")))
+
+  (signal differential-evidence-qualified
+    (rosetta
+      (intent "announce focused qualification")
+      (values falsifiability)
+      (outcomes "return preparation may begin")
+      (who "frame evaluator")
+      (what "evidence signal")
+      (when "every enumerated case matches its independently derived expected verdict including expected refusals")
+      (where "verification evidence")
+      (why "qualification needs exact scope")
+      (how "emit case coverage digests and gaps")
+      (extent "no parent advancement")
+      (examples "evidence qualified")))
+
+  (signal return-prepared
+    (rosetta
+      (intent "announce a prepared child result")
+      (values parent-ownership)
+      (outcomes "the parent may evaluate")
+      (who "parent evaluator")
+      (what "return signal")
+      (when "typed return is exact")
+      (where "return boundary")
+      (why "prepared is not committed")
+      (how "emit return type and lineage")
+      (extent "no parent mutation")
+      (examples "return prepared")))
+
+  (signal return-refused-prepared
+    (rosetta
+      (intent "announce a prepared refused child result")
+      (values typed-refusal parent-ownership)
+      (outcomes "the parent may evaluate exact adverse evidence")
+      (who "parent evaluator")
+      (what "refused-return signal")
+      (when "definitive local failure is exact")
+      (where "return boundary")
+      (why "refusal is evidence not parent disposition")
+      (how "emit failed obligation evidence identity and lineage")
+      (extent "no parent mutation")
+      (examples "refused return prepared")))
+
+  (signal return-held
+    (rosetta
+      (intent "announce nonterminal child uncertainty")
+      (values uncertainty-honesty)
+      (outcomes "the resolution path is observable")
+      (who "resolution owners")
+      (what "pending signal")
+      (when "required truth is unavailable ambiguous or inconclusive")
+      (where "child cycle record")
+      (why "unknown must not disappear")
+      (how "emit source stage missing-fact identity and resolution owner")
+      (extent "no retry advancement or authority")
+      (examples "return held")))
+
+  (signal return-rebound
+    (rosetta
+      (intent "announce fresh pending-cycle rebind")
+      (values resumability)
+      (outcomes "reevaluation is attributable")
+      (who "frame observers")
+      (what "rebound signal")
+      (when "fresh resolution evidence binds")
+      (where "child cycle record")
+      (why "resumption provenance matters")
+      (how "emit prior and new cycle identities")
+      (extent "no effect")
+      (examples "return rebound")))
+
+  (signal tranche-returned
+    (rosetta
+      (intent "announce terminal local satisfied closure")
+      (values exact-closure)
+      (outcomes "the first child satisfied return is settled")
+      (who "journey observers")
+      (what "satisfied closure signal")
+      (when "matching parent decision is re-observed")
+      (where "child cycle record")
+      (why "local closure needs provenance")
+      (how "emit child return and parent decision identities")
+      (extent "no root completion adoption or rollout")
+      (examples "Stage 0 satisfied child returned")))
+
+  (signal tranche-refused-returned
+    (rosetta
+      (intent "announce terminal local refused closure")
+      (values exact-closure parent-ownership)
+      (outcomes "the first child refused return is settled without deciding the parent")
+      (who "journey observers")
+      (what "refused closure signal")
+      (when "matching parent decision is re-observed")
+      (where "child cycle record")
+      (why "refusal closure needs provenance")
+      (how "emit child refusal and parent decision identities")
+      (extent "no root completion adoption or rollout")
+      (examples "Stage 0 refused child returned")))
+  (epistemic-tier bool))

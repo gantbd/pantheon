@@ -1,0 +1,301 @@
+(machine moira-trusted-worker-heartbeat-fail-owner-tests
+  (rosetta
+    (intent "independently qualify the Moira TrustedWorker heartbeat and typed-fail owner extension as exact two-call sagas before CODE projection")
+    (values test-first private-authority immutable-admission-identity typed-uncertainty no-replay observer-invariance)
+    (outcomes "AdvanceTime precedes exactly one Heartbeat or Fail effect call" "preflight refusals retain Active while every owner-call non-success fences" "heartbeat retains exact initial owner expiry and replaces it only after definitive effect success" "fail derives a closed result mapping and ends custody only after definitive effect success" "active or fenced authority cannot escape through client extraction" "RED USE and golden-signal observations are total bounded content-free and nonauthoritative")
+    (who "independent owner-seam test security and operations reviewers")
+    (what "one closed qualification machine over the frozen V2 interface corpus instrumentation and threat register")
+    (when "before CODE Rune Smith projection or runtime integration")
+    (where "private deterministic WorkerClient owner seam")
+    (why "lease custody effect certainty and admission identity must survive both calls without inference or replay")
+    (how "bind exact source digests; execute literal call-order state and result oracles; kill one-dimension mutants; retain nonclaims")
+    (extent "TEST-design admission only; no runtime semantic execution persistence or rollout claim")
+    (examples "a lost Heartbeat reply fences without retry" "Cancelled maps only to Policy Terminal"))
+  (initial qualification-bound)
+
+  (state qualification-bound
+    (rosetta
+      (intent "bind exact independent sources and closed fixtures")
+      (values provenance oracle-independence)
+      (outcomes "source interface corpus schema threat and tool identities are exact" "fixtures expose neither lease nor raw active client")
+      (who "independent harness")
+      (what "qualification envelope")
+      (when "before cases")
+      (where "private test boundary")
+      (why "ambient authority invalidates qualification")
+      (how "digest comparison and forbidden-input checks")
+      (extent "no semantic verdict")
+      (examples "owner fake compares its own opaque lease internally")))
+
+  (state preflight-qualified
+    (rosetta
+      (intent "prove every local refusal occurs before an owner call and retains Active")
+      (values zero-effect exact-state)
+      (outcomes "invalid intent no active attempt unbound execution evidence mismatch unsupported disposition expiry overflow and preexisting fence are disjoint" "eligible Active state is unchanged after each preflight refusal")
+      (who "preflight oracle")
+      (what "closed preflight family")
+      (when "after binding")
+      (where "TrustedWorker private state")
+      (why "local validation must not consume or widen authority")
+      (how "literal state and zero-call ledger")
+      (extent "before AdvanceTime")
+      (examples "Completed fail intent is UnsupportedDisposition with zero owner calls")))
+
+  (state heartbeat-qualified
+    (rosetta
+      (intent "prove exact AdvanceTime then Heartbeat semantics")
+      (values two-call-order exact-expiry immutable-admission-identity)
+      (outcomes "only AdvanceTime Ok permits one Heartbeat" "only Heartbeat Ok replaces retained expiry and returns Definitive" "admission revision and lease remain unchanged")
+      (who "heartbeat oracle")
+      (what "heartbeat saga family")
+      (when "preflight qualifies")
+      (where "WorkerClient owner seam")
+      (why "SystemTime is not EngineTime and global revision cannot be inferred")
+      (how "literal ordered calls owner responses private-state comparison and no-replay counters")
+      (extent "one heartbeat attempt")
+      (examples "AdvanceTime domain refusal fences before Heartbeat")))
+
+  (state fail-qualified
+    (rosetta
+      (intent "prove exact AdvanceTime then typed Fail semantics")
+      (values closed-mapping result-binding custody-end)
+      (outcomes "Failed maps to Execution Retry" "Cancelled maps to Policy Terminal" "TimedOut maps to ResourceUnavailable Retry" "only Fail Ok returns a receipt and becomes Idle")
+      (who "fail oracle")
+      (what "fail saga family")
+      (when "heartbeat qualifies")
+      (where "WorkerClient owner seam")
+      (why "caller policy and free text would weaken settlement")
+      (how "literal mapping ordered calls exact evidence and state checks")
+      (extent "one fail attempt")
+      (examples "TimedOut uses resource-unavailable and no caller-selected class")))
+
+  (state custody-qualified
+    (rosetta
+      (intent "prove privileged client custody is state-sensitive")
+      (values least-authority no-escape)
+      (outcomes "Idle alone may return the already-held client" "Active and Fenced return self plus exact refusal without exposing the client")
+      (who "security oracle")
+      (what "client extraction family")
+      (when "semantic sagas qualify")
+      (where "TrustedWorker ownership boundary")
+      (why "raw client extraction bypasses the owner facade")
+      (how "compile-time surface inspection and state oracle")
+      (extent "no new authority")
+      (examples "Fenced returns FencedAuthorityUnreconciled")))
+
+  (state observation-qualified
+    (rosetta
+      (intent "prove total bounded RED USE and golden-signal observation without control authority")
+      (values privacy bounded-cardinality noninterference)
+      (outcomes "every preflight AdvanceTime Heartbeat and Fail result has one closed observation outcome" "observer failures preserve owner traces" "event correlation is never a metric label")
+      (who "operations privacy and security oracle")
+      (what "instrumentation family")
+      (when "custody qualifies")
+      (where "private event sink and bounded aggregate")
+      (why "telemetry is evidence not authority")
+      (how "schema validation cardinality inspection and semantic trace comparison")
+      (extent "no Oculus delivery claim")
+      (examples "ExecutionNotBound is observable but retains Active")))
+
+  (state qualification-safe
+    (rosetta
+      (intent "admit a complete TEST design for separate CODE authoring")
+      (values semantic-preservation honest-completion)
+      (outcomes "all closed cases mutants schemas threats and nonclaims are exact")
+      (who "independent reviewers")
+      (what "TEST-design disposition")
+      (when "all families pass")
+      (where "frozen evidence")
+      (why "CODE needs a stronger oracle than its own implementation")
+      (how "conjoin receipts and hashes")
+      (extent "CODE projection eligibility only")
+      (examples "runtime cases remain unexecuted")))
+
+  (state qualification-withheld
+    (rosetta
+      (intent "withhold CODE on contradiction or unavailable evidence")
+      (values fail-closed epistemic-honesty)
+      (outcomes "exact failed or missing obligation and resolution owner remain visible")
+      (who "independent reviewers")
+      (what "withheld disposition")
+      (when "any mandatory obligation is false incomplete or disputed")
+      (where "qualification evidence")
+      (why "unknown is not safe")
+      (how "retain counterexample or bounded rerun")
+      (extent "no waiver")
+      (examples "missing corpus")))
+
+  (edge
+    (from qualification-bound)
+    (to preflight-qualified)
+    (emit suite-passed)
+    (precondition "the frozen V2 interface digest d145d2fd43a1f55a8f9e5184e803eae01d11ace0b706dff2d560e8392072e2bf and instrumentation digest 771b2c345d47a1dc56cf8ed1d45f6f0a38922bc3ec0356d99d523fef127afbb4 reproduce with all six owner sources corpus schema threat and tools; every preflight case has zero owner calls; InvalidIntent NoActiveAttempt ExecutionNotBound EvidenceMismatch UnsupportedDisposition and ExpiryOverflow retain eligible Active unchanged; Fenced remains fenced")
+
+    (rosetta
+      (intent "admit preflight qualification")
+      (values zero-effect)
+      (outcomes "preflight family passes")
+      (who "preflight oracle")
+      (what "preflight gate")
+      (when "bindings reproduce")
+      (where "private harness")
+      (why "validation precedes authority use")
+      (how "closed corpus")
+      (extent "preflight only")
+      (examples "PF-01 through PF-08")))
+
+  (edge
+    (from preflight-qualified)
+    (to heartbeat-qualified)
+    (emit suite-passed)
+    (precondition "all heartbeat corpus rows pass; initial Active retains exact owner-returned Claim expires_at; candidate expiry is checked intent now plus configured nonzero duration; first call is AdvanceTime with exact now; only its Ok permits one Heartbeat with retained task same private lease returned engine time and configured duration; only Heartbeat Ok changes expiry and returns Definitive; admission revision is immutable; every owner refusal domain refusal wrong outcome withheld result or transport uncertainty after either call fences and no call is replayed")
+
+    (rosetta
+      (intent "admit heartbeat saga")
+      (values exact-order no-replay)
+      (outcomes "heartbeat family passes")
+      (who "heartbeat oracle")
+      (what "heartbeat gate")
+      (when "preflight passes")
+      (where "owner seam")
+      (why "two effects require exact certainty")
+      (how "ordered ledger and state oracle")
+      (extent "heartbeat only")
+      (examples "HB-01 through HB-12")))
+
+  (edge
+    (from heartbeat-qualified)
+    (to fail-qualified)
+    (emit suite-passed)
+    (precondition "all fail corpus rows pass; exact bound ResultReceiptV1 is required; Completed and Uncertain refuse before owner calls; Failed derives Execution Retry execution; Cancelled derives Policy Terminal policy; TimedOut derives ResourceUnavailable Retry resource-unavailable; AdvanceTime is first and only its Ok permits one Fail using returned engine time and same lease; only Fail Ok returns exact mapping receipt and becomes Idle; admission revision remains immutable; every post-call non-success fences without replay")
+
+    (rosetta
+      (intent "admit fail saga")
+      (values closed-mapping exact-order)
+      (outcomes "fail family passes")
+      (who "fail oracle")
+      (what "fail gate")
+      (when "heartbeat passes")
+      (where "owner seam")
+      (why "settlement must be owner-definitive")
+      (how "mapping and ordered ledger")
+      (extent "fail only")
+      (examples "F-01 through F-14")))
+
+  (edge
+    (from fail-qualified)
+    (to custody-qualified)
+    (emit suite-passed)
+    (precondition "unconditional into_client is absent or private; try_into_client returns C only from Idle; Active returns self plus ActiveAuthorityRetained; Fenced returns self plus FencedAuthorityUnreconciled; no public accessor serializer debug output or error exposes TaskId LeaseToken CapabilityGrant EngineTime or active client")
+
+    (rosetta
+      (intent "admit client custody")
+      (values least-authority)
+      (outcomes "custody family passes")
+      (who "security oracle")
+      (what "custody gate")
+      (when "sagas pass")
+      (where "wrapper API")
+      (why "facade bypass is privilege escape")
+      (how "surface and state inspection")
+      (extent "client extraction only")
+      (examples "CE-01 through CE-03")))
+
+  (edge
+    (from custody-qualified)
+    (to observation-qualified)
+    (emit suite-passed)
+    (precondition "every closed semantic result maps to exactly one schema outcome including InvalidIntent and ExecutionNotBound; RED requests errors duration USE inflight fenced saturation and golden traffic latency errors saturation are present; only operation stage metric and unit label metrics; event correlation is event-only; task lease grant revision effect execution prompt model output path principal and error text are absent; observer loss duplication delay reorder backpressure and failure preserve return private state owner calls and retry count")
+
+    (rosetta
+      (intent "admit observation invariance")
+      (values nonauthority privacy)
+      (outcomes "instrumentation family passes")
+      (who "operations oracle")
+      (what "observation gate")
+      (when "custody passes")
+      (where "observation boundary")
+      (why "telemetry cannot decide")
+      (how "schema and trace comparison")
+      (extent "instrumentation only")
+      (examples "OBS-01 through OBS-08")))
+
+  (edge
+    (from observation-qualified)
+    (to qualification-safe)
+    (emit qualification-safe)
+    (precondition "all corpus cases and required mutants are closed; TEST source passes canonical formatting Scry and Rust-target compatibility; threat mitigations and nonclaims remain explicit; no runtime semantic result is inferred from structural projection")
+
+    (rosetta
+      (intent "admit TEST design")
+      (values completeness)
+      (outcomes "CODE authoring may begin")
+      (who "review ensemble")
+      (what "admission gate")
+      (when "all proof obligations close")
+      (where "frozen packet")
+      (why "preserve independent oracle")
+      (how "receipt fold")
+      (extent "not runtime readiness")
+      (examples "safe design")))
+
+  (edge
+    (from qualification-bound)
+    (to qualification-withheld)
+    (emit qualification-withheld)
+    (precondition "any mandatory source identity interface corpus call-order state mapping custody observation threat mutant or nonclaim obligation is false incomplete unavailable ambiguous or disputed")
+
+    (rosetta
+      (intent "withhold unsafe or incomplete qualification")
+      (values fail-closed)
+      (outcomes "CODE remains blocked")
+      (who "independent reviewers")
+      (what "withhold gate")
+      (when "an obligation is not proven")
+      (where "qualification record")
+      (why "unknown cannot authorize projection")
+      (how "retain exact issue")
+      (extent "no waiver")
+      (examples "missing case")))
+
+  (signal suite-passed
+    (rosetta
+      (intent "record one bounded qualification family")
+      (values evidence)
+      (outcomes "suite identity and structural status are observable")
+      (who "independent harness")
+      (what "suite receipt")
+      (when "one family passes")
+      (where "private evidence")
+      (why "support staged review")
+      (how "content-free status")
+      (extent "no authority")
+      (examples heartbeat)))
+
+  (signal qualification-safe
+    (rosetta
+      (intent "record TEST-design admission")
+      (values honest-completion)
+      (outcomes "lineage and nonclaims are visible")
+      (who "review ensemble")
+      (what "safe receipt")
+      (when "all families close")
+      (where "qualification evidence")
+      (why "bound CODE input")
+      (how digests)
+      (extent "not runtime proof")
+      (examples admitted)))
+
+  (signal qualification-withheld
+    (rosetta
+      (intent "record an exact qualification hold")
+      (values epistemic-honesty)
+      (outcomes "failed or missing obligation remains actionable")
+      (who "review ensemble")
+      (what "withhold receipt")
+      (when "qualification cannot close")
+      (where "qualification evidence")
+      (why "prevent inference")
+      (how "typed reason")
+      (extent "no CODE authority")
+      (examples "corpus absent"))))

@@ -1,0 +1,1020 @@
+(actor pantheon-sovereign-effect-settlement
+ (states effect-classified operation-prepared effect-authorized
+  authority-pending action-admitted owner-result-observed
+  transition-committed effect-settled effect-pending
+  signal-recovery-outstanding signal-presence-confirmed
+  signal-readmission-confirmed effect-refused)
+ (initial effect-classified)
+ (events (event action-admitted) (event authority-held)
+  (event effect-authorized) (event effect-held) (event effect-refused)
+  (event effect-settled) (event operation-prepared)
+  (event owner-result-observed) (event owner-result-reconciled)
+  (event pure-transition-committed) (event signal-readmitted)
+  (event signal-reconciled) (event signal-recovery-held)
+  (event transition-commit-observed))
+ (compass
+  (intent
+   "settle one classified transition as pure evaluation or one sovereign owner effect through a single reusable prepare authorize act observe commit and signal law without embedding owner-specific policy in the invariant spine")
+  (values owner-preservation least-authority idempotency uncertainty-honesty
+   replay-stability)
+  (outcomes
+   "every governed transition is explicitly classified as evaluation-only or owner-effectful with its sovereign owner and bounded action"
+   "evaluation-only governed transitions produce no owner effect beyond their exact transition-journal commit"
+   "every owner-effectful governed transition durably prepares one operation identity and complete authority context before an inert single-use authority decision then atomically consumes that decision with same-operation action admission observes owner-native action truth commits once and emits only from the confirmed commit"
+   "unavailable ambiguous disputed inconclusive or owner-classified nonterminal authority retains the same prepared operation in authority-pending with no action while definitive denial refuses and fresh exact authority resumes the same operation"
+   "authority-decision issue is inert; exactly one named action-admission owner linearizes current principal standing gate applicability disposition policy revocation decision consumption and same-operation action admission through one owner-qualified atomic admit-or-return-prior primitive; any bound change before that point denies while later revocation does not retroactively cancel an already-admitted action and prevents new admission under the stale epoch"
+   "unknown owner action or commit outcomes are reconciled by exact identity before retry"
+   "every confirmed transition commit atomically binds one stable signal obligation including owner schema codec payload digest immutable creation time and exact bytes or an immutable reconstruction snapshot; unknown refused unavailable or history-lost delivery remains a nonblocking recovery obligation and cannot repeat owner action or transition commit"
+   "definitive refusal no-effect success abnormal effect and unknown remain distinct"
+   "the protocol's own classification is keyed by exact source and destination edge rather than emitted signal: effect-classified to transition-committed is a transition-journal primitive owner effect; effect-classified to operation-prepared is an operation-registry primitive owner effect; operation-prepared to effect-authorized is an authority-owner inert decision issue-or-return-prior effect; operation-prepared to authority-pending is an existing settlement-journal primitive owner effect; operation-prepared to effect-refused is a result-journal primitive owner effect; authority-pending to effect-authorized is uniformly an authority-owner same-identity decision issue-or-return-prior effect and prior truth does not downgrade that classification; authority-pending to effect-refused is a result-journal primitive owner effect; effect-authorized to authority-pending is an existing settlement-journal primitive owner effect with definitive zero-action evidence; effect-authorized to effect-refused is a result-journal primitive owner effect with definitive zero-action evidence; effect-authorized to effect-pending is a settlement-journal primitive owner effect because action admission or action may have occurred; effect-authorized to action-admitted is one action-admission-owner effect that atomically consumes the decision and admits or returns prior truth for the same operation; action-admitted to owner-result-observed is evaluation-only owner lookup; action-admitted to effect-pending is a settlement-journal primitive owner effect that retains unknown admitted-action truth without retry; owner-result-observed to transition-committed is a transition-journal primitive owner effect; owner-result-observed to effect-refused is a result-journal primitive owner effect; owner-result-observed to effect-pending is a settlement-journal primitive owner effect; transition-committed to effect-settled is a signal-owner effect; transition-committed to signal-recovery-outstanding is conservatively a signal-owner effect because admission or delivery may have occurred; signal-recovery-outstanding to signal-presence-confirmed is evaluation-only owner lookup; signal-recovery-outstanding to signal-readmission-confirmed is a signal-owner same-identity admit-or-return-prior effect after owner-proven absence; signal-presence-confirmed to effect-settled and signal-readmission-confirmed to effect-settled are evaluation-only deterministic folds; effect-pending to authority-pending is evaluation-only owner lookup followed by retaining proven zero-action pre-action truth; effect-pending to action-admitted is evaluation-only admission-owner lookup; effect-pending to effect-refused is a result-journal primitive owner effect for a definitive atomicity or identity violation; effect-pending to owner-result-observed is phase-qualified evaluation-only owner lookup; effect-pending to transition-committed is evaluation-only transition-commit lookup and performs no new commit"
+   "the operation registry transition journal result journal settlement journal authority owner action-admission owner and signal owner each expose an exact atomic admit-or-return-prior-truth primitive as the well-founded Bool base case; each primitive has one accountable owner or an owner-qualified proven atomic transaction and no cross-owner pseudo-atomic composition is admitted; those primitives are not recursively mediated by the protocol whose durable state they make possible"
+   "owner-specific timeouts retries measurements and policies remain bound parameters rather than invariant branches"))
+ (narrative
+  (who
+   "the transition evaluator, sovereign action owner, authority owner, Aegis where human consequence applies, durable transition owner, signal owner, and independent verifier")
+  (what
+   "the reusable transition-effect classification settlement and recovery law")
+  (when "for every transition that evaluates or writes durable state")
+  (where
+   "the transition journal, sovereign owner operation registry, authority boundary, and diagnostic evidence surfaces")
+  (why
+   "an unspecified effect boundary permits duplicate action stale authority false completion and lost-signal ambiguity")
+  (how
+   "classify the edge; for pure evaluation commit without owner action; otherwise prepare exact identity, validate current authority and challenge, act once, re-observe owner truth, commit one transition, and emit or recover the original signal from that commit")
+  (extent
+   "one transition attempt and exact owner operation plus the explicitly classified journal and signal primitives that form its well-founded base; no component API retry count timeout threshold human-gate policy business disposition acceptance or rollout; no claim that an unqualified primitive is trustworthy")
+  (examples "a pure eligibility edge commits without mutation"
+   "a Vellum publication is prepared and observed under one operation identity"
+   "a lost commit reply is re-observed before signal recovery"))
+ (rune-source
+  (machine pantheon-sovereign-effect-settlement
+   (rosetta
+    (intent
+     "settle one classified transition as pure evaluation or one sovereign owner effect through a single reusable prepare authorize act observe commit and signal law without embedding owner-specific policy in the invariant spine")
+    (values owner-preservation least-authority idempotency
+     uncertainty-honesty replay-stability)
+    (outcomes
+     "every governed transition is explicitly classified as evaluation-only or owner-effectful with its sovereign owner and bounded action"
+     "evaluation-only governed transitions produce no owner effect beyond their exact transition-journal commit"
+     "every owner-effectful governed transition durably prepares one operation identity and complete authority context before an inert single-use authority decision then atomically consumes that decision with same-operation action admission observes owner-native action truth commits once and emits only from the confirmed commit"
+     "unavailable ambiguous disputed inconclusive or owner-classified nonterminal authority retains the same prepared operation in authority-pending with no action while definitive denial refuses and fresh exact authority resumes the same operation"
+     "authority-decision issue is inert; exactly one named action-admission owner linearizes current principal standing gate applicability disposition policy revocation decision consumption and same-operation action admission through one owner-qualified atomic admit-or-return-prior primitive; any bound change before that point denies while later revocation does not retroactively cancel an already-admitted action and prevents new admission under the stale epoch"
+     "unknown owner action or commit outcomes are reconciled by exact identity before retry"
+     "every confirmed transition commit atomically binds one stable signal obligation including owner schema codec payload digest immutable creation time and exact bytes or an immutable reconstruction snapshot; unknown refused unavailable or history-lost delivery remains a nonblocking recovery obligation and cannot repeat owner action or transition commit"
+     "definitive refusal no-effect success abnormal effect and unknown remain distinct"
+     "the protocol's own classification is keyed by exact source and destination edge rather than emitted signal: effect-classified to transition-committed is a transition-journal primitive owner effect; effect-classified to operation-prepared is an operation-registry primitive owner effect; operation-prepared to effect-authorized is an authority-owner inert decision issue-or-return-prior effect; operation-prepared to authority-pending is an existing settlement-journal primitive owner effect; operation-prepared to effect-refused is a result-journal primitive owner effect; authority-pending to effect-authorized is uniformly an authority-owner same-identity decision issue-or-return-prior effect and prior truth does not downgrade that classification; authority-pending to effect-refused is a result-journal primitive owner effect; effect-authorized to authority-pending is an existing settlement-journal primitive owner effect with definitive zero-action evidence; effect-authorized to effect-refused is a result-journal primitive owner effect with definitive zero-action evidence; effect-authorized to effect-pending is a settlement-journal primitive owner effect because action admission or action may have occurred; effect-authorized to action-admitted is one action-admission-owner effect that atomically consumes the decision and admits or returns prior truth for the same operation; action-admitted to owner-result-observed is evaluation-only owner lookup; action-admitted to effect-pending is a settlement-journal primitive owner effect that retains unknown admitted-action truth without retry; owner-result-observed to transition-committed is a transition-journal primitive owner effect; owner-result-observed to effect-refused is a result-journal primitive owner effect; owner-result-observed to effect-pending is a settlement-journal primitive owner effect; transition-committed to effect-settled is a signal-owner effect; transition-committed to signal-recovery-outstanding is conservatively a signal-owner effect because admission or delivery may have occurred; signal-recovery-outstanding to signal-presence-confirmed is evaluation-only owner lookup; signal-recovery-outstanding to signal-readmission-confirmed is a signal-owner same-identity admit-or-return-prior effect after owner-proven absence; signal-presence-confirmed to effect-settled and signal-readmission-confirmed to effect-settled are evaluation-only deterministic folds; effect-pending to authority-pending is evaluation-only owner lookup followed by retaining proven zero-action pre-action truth; effect-pending to action-admitted is evaluation-only admission-owner lookup; effect-pending to effect-refused is a result-journal primitive owner effect for a definitive atomicity or identity violation; effect-pending to owner-result-observed is phase-qualified evaluation-only owner lookup; effect-pending to transition-committed is evaluation-only transition-commit lookup and performs no new commit"
+     "the operation registry transition journal result journal settlement journal authority owner action-admission owner and signal owner each expose an exact atomic admit-or-return-prior-truth primitive as the well-founded Bool base case; each primitive has one accountable owner or an owner-qualified proven atomic transaction and no cross-owner pseudo-atomic composition is admitted; those primitives are not recursively mediated by the protocol whose durable state they make possible"
+     "owner-specific timeouts retries measurements and policies remain bound parameters rather than invariant branches")
+    (who
+     "the transition evaluator, sovereign action owner, authority owner, Aegis where human consequence applies, durable transition owner, signal owner, and independent verifier")
+    (what
+     "the reusable transition-effect classification settlement and recovery law")
+    (when "for every transition that evaluates or writes durable state")
+    (where
+     "the transition journal, sovereign owner operation registry, authority boundary, and diagnostic evidence surfaces")
+    (why
+     "an unspecified effect boundary permits duplicate action stale authority false completion and lost-signal ambiguity")
+    (how
+     "classify the edge; for pure evaluation commit without owner action; otherwise prepare exact identity, validate current authority and challenge, act once, re-observe owner truth, commit one transition, and emit or recover the original signal from that commit")
+    (extent
+     "one transition attempt and exact owner operation plus the explicitly classified journal and signal primitives that form its well-founded base; no component API retry count timeout threshold human-gate policy business disposition acceptance or rollout; no claim that an unqualified primitive is trustworthy")
+    (examples "a pure eligibility edge commits without mutation"
+     "a Vellum publication is prepared and observed under one operation identity"
+     "a lost commit reply is re-observed before signal recovery"))
+   (initial effect-classified)
+   (state effect-classified
+    (rosetta
+     (intent "classify one exact transition before any durable action")
+     (values explicit-effects)
+     (outcomes
+      "the edge is exactly evaluation-only or owner-effectful and an effectful edge names its sovereign owner bounded action authority scope and observation requirement")
+     (who "the transition designer owner and independent reviewer")
+     (what "one transition effect classification") (when "before execution")
+     (where "the admitted machine edge")
+     (why "unclassified writes evade settlement law")
+     (how "bind classification as reviewed transition evidence")
+     (extent "classification only")
+     (examples
+      "frontier eligibility is evaluation-only; publication is owner-effectful")))
+   (state operation-prepared
+    (rosetta (intent "durably prepare one owner operation before action")
+     (values idempotency lineage)
+     (outcomes
+      "one operation identity and canonical bytes bind cycle edge transition sovereign owner bounded action authenticated session handle artifact lineage named authority human-gate and action-admission owners contract versions authority scope challenge purpose expected inputs initial owner-observed fence and recovery route without accepting a caller-supplied principal as current truth")
+     (who "the transition owner and sovereign action owner")
+     (what "one inert operation record")
+     (when "an owner-effectful edge is eligible")
+     (where "the durable operation registry")
+     (why "recovery needs identity established before delivery")
+     (how "commit preparation without performing the action")
+     (extent "no owner action") (examples "publication operation prepared")))
+   (state effect-authorized
+    (rosetta
+     (intent
+      "prepare one inert authority decision for action-time consumption against the exact operation")
+     (values least-authority freshness)
+     (outcomes
+      "one inert authority-owner decision identity binds the exact prepared operation owner-observed principal and standing evidence session artifact scope challenge current human-gate applicability gate-owner contract and disposition evidence policy revocation epoch fence named action-admission owner and decision contract for later single-use atomic consumption; it is not action admission or bearer authority")
+     (who
+      "the authority owner Aegis when applicable and sovereign action owner")
+     (what "one current action authorization")
+     (when "immediately before owner action")
+     (where "the authority and action-owner boundary")
+     (why "prepared identity is not permission")
+     (how
+      "the authority owner issues or returns prior truth for one nontransferable single-use operation-bound decision after Aegis identity mechanics and accountable human disposition; the named action-admission owner must later revalidate and consume it atomically with same-operation admission")
+     (extent "authorization for one operation only")
+     (examples "the current human challenge authorizes this exact patch")))
+   (state authority-pending
+    (rosetta
+     (intent
+      "retain unresolved authority for the exact prepared operation without acting or allocating a replacement")
+     (values uncertainty-honesty least-authority identity-preservation)
+     (outcomes
+      "the prepared operation authenticated session artifact lineage named authority human-gate and action-admission owners contract versions scope challenge initial fence current known authority facts applicable human-gate question any allocated authority-decision identity known consumption and admission state recovery-ownership state resolution owner and safe next owner-native observation are retained while sovereign action is prohibited")
+     (who
+      "the authority owner accountable human gate owner Aegis when applicable and sovereign action owner")
+     (what "one nonterminal pre-action authority hold")
+     (when
+      "required authority or human-gate truth is unavailable ambiguous disputed or inconclusive")
+     (where
+      "the existing operation registry or settlement journal linked to the prepared operation")
+     (why "unknown authority is neither permission nor definitive denial")
+     (how
+      "retain the same operation and require fresh exact authority observation before action")
+     (extent
+      "pre-action hold only; no sovereign action transition commit or replacement operation")
+     (examples "human-gate applicability is unknown"
+      "the current revocation epoch cannot be observed")))
+   (state action-admitted
+    (rosetta
+     (intent
+      "retain definitive same-operation action admission before observing its owner-native result")
+     (values single-action revocation-ordering idempotency)
+     (outcomes
+      "the exact authority decision is consumed and the original operation is durably admitted once by the named action-admission owner at the revocation linearization point")
+     (who
+      "the action-admission owner sovereign action owner and transition observer")
+     (what "one definitive action admission")
+     (when
+      "current authority validates and atomic same-operation admission succeeds or returns prior truth")
+     (where "the owner-qualified action operation registry")
+     (why
+      "action admission and action-result observation are different facts and must not be collapsed into one edge")
+     (how
+      "retain the admitted operation then observe its result without resubmission")
+     (extent
+      "one admitted operation; no transition commit signal or second action")
+     (examples
+      "the exact publication operation is admitted and awaiting owner result")))
+   (state owner-result-observed
+    (rosetta
+     (intent
+      "perform at most one owner action and retain owner-native truth")
+     (values owner-truth single-action)
+     (outcomes
+      "the exact operation yields definitive success definitive refusal definitive no-effect abnormal effect or unknown without caller reinterpretation")
+     (who "the sovereign action owner and transition observer")
+     (what "one owner result") (when "after current authorization")
+     (where "the owner operation registry")
+     (why "transport or telemetry cannot impersonate owner truth")
+     (how "submit once then re-observe by operation identity")
+     (extent "owner result only; no transition commit")
+     (examples "Vellum returns an accepted revision or unknown delivery")))
+   (state transition-committed
+    (rosetta
+     (intent
+      "commit exactly one eligible transition from current owner truth")
+     (values atomic-decision replay-stability)
+     (outcomes
+      "the authoritative transition journal binds source destination edge operation result checkpoint commit identity stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or an immutable snapshot sufficient to reconstruct them exactly once")
+     (who "the transition owner") (what "one durable transition commit")
+     (when "the current checkpoint and exact owner result enable the edge")
+     (where "the transition journal")
+     (why "owner effect and machine advancement are different facts")
+     (how
+      "compare and commit against the current source then re-observe the commit")
+     (extent "one edge; no signal authority")
+     (examples "the leaf-forged edge commits after Vellum success")))
+   (state effect-settled
+    (rosetta
+     (intent
+      "emit or recover the original signal from the confirmed transition commit")
+     (values derived-observation idempotency)
+     (outcomes
+      "one recognizable signal identity derives only from the exact confirmed commit and replay cannot create another transition or effect")
+     (who "the signal owner and authorized observers")
+     (what "one settled transition result")
+     (when "after commit re-observation")
+     (where "the bounded signal boundary")
+     (why "signals report truth but do not create it")
+     (how "emit once or replay recognizably under the original identity")
+     (extent "signal and settlement only")
+     (examples "a lost signal reply is recovered from the commit")))
+   (state effect-pending
+    (rosetta
+     (intent
+      "hold an unknown owner action or transition-commit outcome without retry")
+     (values uncertainty-honesty no-duplicate-effect)
+     (outcomes
+      "the prepared operation source transition possible effects known observations typed pending phase and owner-linked reconciliation remain exact and any dependent retry is ineligible; pending phase is action-admission-unknown admitted-action-result-unknown or transition-commit-unknown")
+     (who "the relevant sovereign owner and transition owner")
+     (what "one nonterminal settlement hold")
+     (when "owner result or commit result is unknown or stale")
+     (where "the operation and transition journals")
+     (why "unknown delivery cannot be retried as absence")
+     (how "re-observe exact identities and retain blockers")
+     (extent "nonterminal hold; no inferred result")
+     (examples "the owner acted but the commit reply was lost")))
+   (state signal-recovery-outstanding
+    (rosetta
+     (intent
+      "retain an unresolved post-commit signal obligation without blocking authoritative advancement")
+     (values observation-not-authority replay-stability uncertainty-honesty)
+     (outcomes
+      "the exact confirmed commit stable signal-obligation identity immutable signal bytes immutable obligation-creation time signal owner schema and codec versions payload digest known delivery facts safe owner-native lookup and escalation owner are retained while the transition remains advanced")
+     (who
+      "the signal owner transition owner Hermes where selected Oculus and the accountable recovery operator")
+     (what "one nonblocking signal-recovery obligation")
+     (when
+      "signal admission delivery or lookup is unavailable refused unknown or history-lost")
+     (where "the commit-linked signal recovery boundary")
+     (why
+      "notification uncertainty must remain visible without undoing or repeating authoritative work")
+     (how
+      "query or atomically admit the same identity and bytes; escalate history loss; never infer absence from timeout telemetry or compaction")
+     (extent
+      "signal recovery only; no owner action transition commit rollback parent disposition or rollout authority")
+     (examples
+      "Hermes ReplayHistoryLost leaves the stable obligation outstanding"
+      "a lost signal reply is reconciled by exact identity")))
+   (state signal-presence-confirmed
+    (rosetta
+     (intent
+      "retain read-only proof that the original signal obligation already settled")
+     (values owner-truth replay-stability)
+     (outcomes
+      "the exact original signal identity and canonical bytes are confirmed present without mutation")
+     (who "signal owner recovery operator and transition observer")
+     (what "one prior-equivalent signal settlement proof")
+     (when "owner-native lookup confirms exact prior truth")
+     (where "signal owner boundary")
+     (why
+      "presence lookup and readmission must remain independently selectable")
+     (how
+      "retain exact read-only lookup evidence before the common settled fold")
+     (extent
+      "signal presence proof only; no admission action transition commit or authority")
+     (examples "the lost reply is recovered as exact prior delivery")))
+   (state signal-readmission-confirmed
+    (rosetta
+     (intent
+      "retain owner proof that the original absent signal obligation was admitted under the same identity")
+     (values idempotency replay-stability)
+     (outcomes
+      "the exact original signal identity and canonical bytes are confirmed admitted once after proven absence")
+     (who "signal owner recovery operator and transition observer")
+     (what "one same-identity signal readmission proof")
+     (when
+      "owner-proven absence is repaired by atomic same-envelope admission")
+     (where "signal owner boundary")
+     (why
+      "readmission is an owner effect distinct from read-only presence lookup")
+     (how
+      "retain exact admit-or-return-prior evidence before the common settled fold")
+     (extent
+      "signal-owner recovery effect only; no sovereign action transition commit or authority")
+     (examples
+      "the absent original envelope is admitted under its unchanged identity")))
+   (state effect-refused
+    (rosetta
+     (intent
+      "retain a definitive nonadvancing result without converting it into terminal business refusal")
+     (values typed-refusal owner-truth)
+     (outcomes
+      "the exact refusal no-effect abnormal result or stale authorization remains attributable and no transition signal claims advancement")
+     (who "the refusing owner and transition evaluator")
+     (what "one settled nonadvancement")
+     (when "the edge cannot lawfully commit") (where "the result boundary")
+     (why "technical nonadvancement does not decide parent disposition")
+     (how "return exact evidence to the governing frame")
+     (extent "this transition attempt only")
+     (examples "stale authority refuses the owner action")))
+   (edge (from effect-classified) (to transition-committed)
+    (emit pure-transition-committed)
+    (rosetta
+     (intent "commit an evaluation-only transition without owner action")
+     (values purity) (outcomes "one pure edge commits")
+     (who "transition owner") (what "pure commit edge")
+     (when "classification is evaluation-only") (where "transition journal")
+     (why "pure edges need no invented operation")
+     (how "evaluate checkpoint and commit") (extent "one edge")
+     (examples "eligibility advances"))
+    (precondition
+     "the reviewed classification is evaluation-only; the complete current transition checkpoint and edge predicate hold; no sovereign owner action durable external write or human disposition is performed; one authoritative transition commit atomically binds its stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or immutable reconstruction snapshot; and the exact commit and signal envelope are durably re-observed"))
+   (edge (from effect-classified) (to operation-prepared)
+    (emit operation-prepared)
+    (rosetta (intent "prepare an owner-effectful transition")
+     (values identity-before-effect) (outcomes "one inert operation exists")
+     (who "transition and action owners") (what "prepare edge")
+     (when "classification is owner-effectful") (where "operation registry")
+     (why "recovery needs prior identity") (how "bind exact operation facts")
+     (extent "no action") (examples "operation prepared"))
+    (precondition
+     "the reviewed classification is owner-effectful and names one sovereign owner bounded action authenticated session handle artifact lineage authority human-gate and action-admission owners contract versions authority scope challenge purpose expected input observation contract transition identity initial owner-observed fence and recovery route; the action-admission contract names one owner-qualified atomic consume-decision-and-admit-same-operation-or-return-prior primitive rather than composing a distributed pseudo-transaction; the exact operation identity and canonical bytes are durably prepared before action; caller-supplied principal or authority claims are excluded"))
+   (edge (from operation-prepared) (to effect-authorized)
+    (emit effect-authorized)
+    (rosetta (intent "authorize the exact prepared action")
+     (values freshness) (outcomes "one action may be attempted")
+     (who "authority and action owners") (what "authorization edge")
+     (when "current facts match") (where "authority boundary")
+     (why "identity is not authority")
+     (how "validate exact current bindings") (extent "one operation")
+     (examples "authorization current"))
+    (precondition
+     "operation-prepared's outcomes hold; the governing intent revision checkpoint owner-observed current principal standing scope inputs operation identity authenticated session artifact named authority human-gate and action-admission owners contract versions and owner-observed fence remain current; human-gate applicability is owner-determined with unknown treated as applicable; Aegis supplies non-bearer current-principal standing and challenge-mechanics evidence while the accountable human gate owner supplies its current applicability contract and an exact approve disposition for every applicable gate; the authority owner checks the exact operation principal standing session artifact scope policy revocation epoch fence challenge gate applicability gate-owner contract and disposition evidence and issues or returns prior truth for one inert nontransferable single-use decision bound to the named action-admission owner; issue is not the revocation linearization point or action authority; the decision is consumable only through the bound action-admission primitive for this operation and is never caller authority; and no required fact or decision result is unavailable ambiguous disputed inconclusive denied owner-classified as nonapproval or changed"))
+   (edge (from operation-prepared) (to authority-pending)
+    (emit authority-held)
+    (rosetta
+     (intent "hold unresolved authority under the same prepared operation")
+     (values uncertainty-honesty identity-preservation)
+     (outcomes "no action occurs and one exact resolution path remains")
+     (who "authority human-gate and action owners")
+     (what "authority hold edge")
+     (when "required authority truth is incomplete")
+     (where "operation registry or settlement journal")
+     (why "unknown authority cannot authorize or definitively refuse")
+     (how "retain the operation and safe owner-native observation")
+     (extent "pre-action hold only")
+     (examples "revocation state is temporarily unavailable"))
+    (precondition
+     "operation-prepared's outcomes hold; a required current principal standing scope session policy revocation fence human-gate applicability challenge substantive human disposition or authority-decision issue or prior-truth fact is unavailable ambiguous disputed inconclusive or owner-classified as a nonterminal defer rather than definitively denied; the same operation and canonical bytes any allocated decision identity known consumption state resolution owner and safe next observation are retained in the existing operation registry or settlement journal; and no sovereign action replacement operation transition commit or signal occurs"))
+   (edge (from operation-prepared) (to effect-refused) (emit effect-refused)
+    (rosetta (intent "refuse definitive pre-action authority failure")
+     (values least-authority typed-refusal)
+     (outcomes "the prepared operation cannot act or advance")
+     (who "authority human-gate and action owners")
+     (what "authority refusal edge")
+     (when "required authority is definitively denied or incompatible")
+     (where "result journal")
+     (why "definitive denial differs from unavailable truth")
+     (how "retain the exact owner refusal without parent disposition")
+     (extent "this operation only")
+     (examples "the accountable human gate owner rejects the exact action"))
+    (precondition
+     "operation-prepared's outcomes hold; the authority owner action owner or accountable human gate owner returns a definitive denial rejection expired session revoked epoch stale fence scope mismatch changed artifact or other closed incompatibility; no unresolved fact could make that local authorization succeed; and no sovereign action transition commit or advancing signal occurs"))
+   (edge (from authority-pending) (to effect-authorized)
+    (emit effect-authorized)
+    (rosetta
+     (intent "resume the same operation only after fresh exact authority")
+     (values freshness identity-preservation)
+     (outcomes "the original prepared action may be attempted once")
+     (who "authority human-gate and action owners")
+     (what "authority resume edge")
+     (when
+      "every retained authority question becomes definitively satisfied")
+     (where "authority boundary")
+     (why "pending authority cannot be cached or transferred")
+     (how
+      "re-observe every bound fact and retain the original operation identity")
+     (extent "same operation only; no action on this edge")
+     (examples
+      "the exact human challenge is approved while all other bindings remain current"))
+    (precondition
+     "authority-pending's outcomes hold; fresh owner-native observation proves the original governing intent revision checkpoint standing scope inputs artifact operation identity authenticated session named authority human-gate and action-admission owners contract versions policy revocation epoch and every applicable human-gate fact remain exact; either the original fence remains current or the operation owner atomically claims or transfers recovery ownership fences the prior incarnation and returns an owner-native adoption proof without rewriting operation bytes or granting action authority; Aegis supplies only non-bearer identity and challenge evidence; the accountable human gate owner supplies each substantive approve disposition; and the authority owner issues or returns prior truth for the same inert nontransferable single-use operation-bound decision; this edge is uniformly classified as an authority-owner effect even when prior truth is returned; no caller or prior observation is bearer authority; and no action occurs on this edge"))
+   (edge (from authority-pending) (to effect-refused) (emit effect-refused)
+    (rosetta (intent "resolve pending authority to definitive local refusal")
+     (values typed-resolution least-authority)
+     (outcomes "the retained operation remains nonadvancing")
+     (who "authority human-gate and action owners")
+     (what "pending authority refusal edge")
+     (when "fresh owner truth proves denial or incompatibility")
+     (where "result journal")
+     (why
+      "resolved denial must not remain ambiguous or become business disposition")
+     (how "retain the exact resolution and original operation")
+     (extent "this operation only; no parent decision")
+     (examples "the session is definitively revoked"))
+    (precondition
+     "authority-pending's outcomes hold; fresh owner-native observation definitively proves denial rejection expiry revocation stale or conflicting fence scope mismatch changed artifact an owner-classified definitive local refusal disposition or another closed authorization incompatibility for the original operation; a defer remains authority-pending unless the accountable gate owner's admitted contract explicitly classifies that exact disposition as terminal for this attempt; no sovereign action transition commit or advancing signal occurs; and the exact resolution remains local evidence rather than parent or business refusal"))
+   (edge (from effect-authorized) (to authority-pending)
+    (emit authority-held)
+    (rosetta
+     (intent
+      "hold an unavailable action-admission authority decision with proof that no action occurred")
+     (values uncertainty-honesty no-unauthorized-action)
+     (outcomes
+      "the same operation and decision may be reconciled without implying possible sovereign action")
+     (who "authority and action owners")
+     (what "action-admission authority hold edge")
+     (when "decision validation or consumption truth is unavailable")
+     (where "operation registry or settlement journal")
+     (why
+      "pre-action authority uncertainty must not become post-action uncertainty")
+     (how
+      "prove no action admission or action occurred then retain exact decision lookup")
+     (extent "pre-action hold only")
+     (examples
+      "the authority-decision consumption reply is lost before action admission"))
+    (precondition
+     "effect-authorized's outcomes hold; the action owner cannot establish the exact authority decision validation or single-use consumption result because it is unavailable ambiguous disputed or inconclusive; owner-native evidence definitively proves that no sovereign action admission or action occurred; the same operation canonical bytes decision identity known consumption state resolution owner and safe authority-owner lookup are retained; and no replacement decision operation action transition commit or signal occurs"))
+   (edge (from effect-authorized) (to effect-refused) (emit effect-refused)
+    (rosetta
+     (intent
+      "refuse definitive action-admission authority failure before action")
+     (values least-authority typed-refusal)
+     (outcomes "the authorized candidate remains nonacting and nonadvancing")
+     (who "authority and action owners")
+     (what "action-admission authority refusal edge")
+     (when "the authority decision is definitively invalid for action")
+     (where "result journal")
+     (why "definitive invalidity must not masquerade as an owner effect")
+     (how "retain exact decision and zero-action proof")
+     (extent "this operation only")
+     (examples
+      "the decision is bound to another artifact or already consumed by another owner"))
+    (precondition
+     "effect-authorized's outcomes hold; the action-admission owner definitively proves the authority decision is expired or that owner-observed principal standing session gate applicability gate-owner contract approval disposition policy revocation fence operation artifact scope decision or named owner changed is mismatched substituted transferred already consumed by another operation or owner or is otherwise invalid before action-admission linearization; owner-native evidence proves no decision consumption sovereign action admission or action occurred; and no transition commit advancing signal or parent disposition is inferred"))
+   (edge (from effect-authorized) (to effect-pending) (emit effect-held)
+    (rosetta
+     (intent
+      "hold an unknown atomic action-admission or action result without retry")
+     (values uncertainty-honesty no-duplicate-effect)
+     (outcomes
+      "the same operation decision and possible admitted action remain exact for owner-native reconciliation")
+     (who "action-admission and sovereign action owners")
+     (what "action-admission uncertainty edge")
+     (when
+      "atomic admission or subsequent action may have occurred but its result is unknown")
+     (where "action operation registry and settlement journal")
+     (why "a lost admission reply cannot be treated as zero action")
+     (how
+      "retain the exact possible effect and reconcile by the original operation identity")
+     (extent
+      "nonterminal hold; no retry replacement decision or replacement operation")
+     (examples
+      "the consume-decision-and-admit-action reply is lost and admission cannot be excluded"))
+    (precondition
+     "effect-authorized's outcomes hold; the named action-admission owner's atomic consume-decision-and-admit-same-operation-or-return-prior primitive or the admitted action may have taken effect but its exact result is unavailable ambiguous stale disputed conflicting or unknown; zero action cannot be definitively proved; the original operation canonical bytes decision identity possible admission and action effects action-admission-unknown phase reconciliation owner and safe owner-native admission lookup are durably retained; and no decision consumption action admission sovereign action transition commit or signal is retried"))
+   (edge (from effect-authorized) (to action-admitted) (emit action-admitted)
+    (rosetta
+     (intent
+      "atomically consume the inert decision and admit the exact action operation once")
+     (values single-action revocation-ordering)
+     (outcomes
+      "the original operation is definitively admitted exactly once")
+     (who "action-admission owner") (what "atomic action admission edge")
+     (when "the inert decision and every current authority binding validate")
+     (where "owner-qualified action operation registry")
+     (why
+      "decision issue is not action and cross-owner read-then-write is not atomic")
+     (how
+      "consume decision and admit same operation or return prior truth in one owner primitive")
+     (extent "one owner effect; no result claim transition commit or signal")
+     (examples "the exact publication operation is admitted"))
+    (precondition
+     "effect-authorized's outcomes hold; one named action-admission owner atomically re-observes and validates the exact owner-observed current principal standing session policy revocation epoch fence challenge current human-gate applicability gate-owner contract and unwithdrawn disposition operation artifact scope decision and named action owner consumes the decision and admits or returns prior truth for the prepared action under that same operation identity; unknown gate applicability is treated as applicable and pending rather than admitted; any principal standing gate applicability disposition contract session policy revocation fence operation artifact scope or owner change before admission denies or returns to the typed pre-action frontier; this atomic action admission is the revocation linearization point, so later revocation cannot retroactively cancel the already-admitted action and prevents new admission under the stale epoch; the primitive has one accountable owner or an owner-qualified proven atomic transaction and is not a cross-owner read-then-write composition; the decision is not a caller bearer capability; the admitted operation may be executed at most once by its sovereign owner; and no owner-result transition commit or signal is inferred"))
+   (edge (from action-admitted) (to owner-result-observed)
+    (emit owner-result-observed)
+    (rosetta
+     (intent
+      "observe definitive owner truth for the already-admitted action without resubmission")
+     (values owner-truth no-duplicate-effect)
+     (outcomes "one typed owner result exists")
+     (who "sovereign action owner and transition observer")
+     (what "admitted-action observation edge")
+     (when "owner-native result is definitive")
+     (where "owner action operation registry")
+     (why "action truth belongs to the sovereign owner")
+     (how "lookup the original admitted operation identity")
+     (extent "read-only result observation; no new action")
+     (examples "owner result observed for the admitted operation"))
+    (precondition
+     "action-admitted's outcomes hold; owner-native read-only observation of the exact original admitted operation yields definitive success refusal no-effect or abnormal-effect under the retained action-admission identity; no action decision consumption admission transition commit or signal is repeated; and the result remains distinct from transition advancement"))
+   (edge (from action-admitted) (to effect-pending) (emit effect-held)
+    (rosetta
+     (intent
+      "retain unknown result truth for a definitively admitted action without resubmission")
+     (values uncertainty-honesty no-duplicate-effect)
+     (outcomes
+      "the admitted action remains exact and retry remains prohibited")
+     (who "sovereign action owner and reconciliation owner")
+     (what "admitted-action result hold edge")
+     (when "the result of the admitted operation is unavailable or unknown")
+     (where "owner operation registry and settlement journal")
+     (why
+      "definitive admission plus unknown result is a possible effect, not absence")
+     (how "retain the original operation and require owner-native lookup")
+     (extent
+      "nonterminal hold; no resubmission replacement action or transition commit")
+     (examples "the action is admitted but its completion reply is lost"))
+    (precondition
+     "action-admitted's outcomes hold; the exact admitted action result is unavailable ambiguous stale disputed conflicting or unknown; its operation admission decision consumption possible effects admitted-action-result-unknown phase result owner and safe lookup are durably retained; and no action admission action transition commit signal or successor authority is retried"))
+   (edge (from owner-result-observed) (to transition-committed)
+    (emit transition-commit-observed)
+    (rosetta (intent "commit from exact owner truth")
+     (values commit-integrity)
+     (outcomes "one transition commit is confirmed") (who "transition owner")
+     (what "commit edge") (when "owner result enables")
+     (where "transition journal") (why "effect is not advancement")
+     (how "recheck and commit once") (extent "one edge")
+     (examples "commit observed"))
+    (precondition
+     "the exact owner result satisfies the selected edge; the full checkpoint and source state remain current at commit time; the transition owner commits exactly once against that source and operation identity while atomically binding the stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or immutable reconstruction snapshot; the exact commit and signal envelope are re-observed; and an unknown commit reply is re-observed before any retry or signal"))
+   (edge (from owner-result-observed) (to effect-refused)
+    (emit effect-refused)
+    (rosetta (intent "settle definitive nonadvancement")
+     (values typed-refusal) (outcomes "no transition commit occurs")
+     (who "owner and evaluator") (what "refusal edge")
+     (when "owner result cannot enable") (where "result boundary")
+     (why "nonadvancement is evidence") (how "retain exact result")
+     (extent "one attempt") (examples "definitive no-effect"))
+    (precondition
+     "the owner result is a definitive refusal no-effect abnormal effect or success that does not satisfy the exact selected edge; no business or parent terminal disposition is inferred; and no advancing transition signal emits"))
+   (edge (from owner-result-observed) (to effect-pending) (emit effect-held)
+    (rosetta (intent "hold unknown owner or commit truth")
+     (values uncertainty) (outcomes "retry is blocked")
+     (who "owner and transition owners") (what "hold edge")
+     (when "truth is unknown") (where "settlement record")
+     (why "unknown is not absence") (how "retain exact identities")
+     (extent nonterminal) (examples "reply lost"))
+    (precondition
+     "the exact owner result is retained but the subsequent transition commit result is unknown stale or conflicting; exact operation transition source possible commit effect transition-commit-unknown phase and reconciliation owner are durably retained; and dependent commit retry signal or successor authority remains ineligible"))
+   (edge (from transition-committed) (to effect-settled)
+    (emit effect-settled)
+    (rosetta (intent "derive the signal from confirmed commit")
+     (values observation-not-authority) (outcomes "settlement is observable")
+     (who "signal owner") (what "signal edge") (when "commit is confirmed")
+     (where "signal boundary") (why "commit precedes signal")
+     (how "emit or replay original identity") (extent "one signal")
+     (examples "signal recovered"))
+    (precondition
+     "transition-committed's outcomes hold; the exact transition commit stable signal-obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot are owner-natively re-observed; the signal owner atomically admits or returns prior truth for the exact same identity and canonical bytes; owner-native observation definitively confirms delivery or prior-equivalent settlement; and no signal failure can change the committed transition or cause another owner action or transition commit"))
+   (edge (from transition-committed) (to signal-recovery-outstanding)
+    (emit signal-recovery-held)
+    (rosetta
+     (intent
+      "retain unresolved signal-owner truth after authoritative commit")
+     (values uncertainty-honesty observation-not-authority)
+     (outcomes
+      "advancement remains confirmed and recovery remains attributable")
+     (who "signal transition and recovery owners")
+     (what "signal recovery hold edge")
+     (when "signal truth is not definitively settled")
+     (where "commit-linked recovery boundary")
+     (why "notification failure cannot undo or repeat authoritative work")
+     (how
+      "retain stable obligation identity immutable bytes and safe owner lookup")
+     (extent "signal recovery only")
+     (examples "the delivery reply is lost"
+      "Hermes returns ReplayHistoryLost"))
+    (precondition
+     "transition-committed's outcomes hold; the stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact signal bytes or immutable reconstruction snapshot derive only from the confirmed commit; a signal-owner admission or delivery may have occurred but its result or subsequent lookup is unavailable refused unknown or history-lost rather than definitively confirmed; timeout telemetry compaction and Hermes ReplayHistoryLost do not prove absence; the exact known facts safe owner-native lookup and escalation owner are retained while current outstanding age is derived only as diagnostic observation; the committed transition remains advanced; and no owner action transition commit rollback or replacement signal identity occurs"))
+   (edge (from signal-recovery-outstanding) (to signal-presence-confirmed)
+    (emit signal-reconciled)
+    (rosetta
+     (intent
+      "settle the original signal obligation by read-only exact presence lookup")
+     (values replay-stability owner-truth)
+     (outcomes
+      "the confirmed transition reuses its already-settled signal identity")
+     (who "signal owner and recovery operator")
+     (what "signal presence reconciliation edge")
+     (when "the signal owner confirms exact prior truth")
+     (where "signal owner boundary")
+     (why "lookup recovery must not mutate or replay business work")
+     (how
+      "lookup the exact stable identity and compare canonical bytes and envelope")
+     (extent "read-only signal lookup; no action commit or signal admission")
+     (examples "owner lookup recovers the prior equivalent signal"))
+    (precondition
+     "signal-recovery-outstanding's outcomes hold; owner-native read-only lookup confirms the exact original signal identity owner schema and codec versions payload digest and canonical bytes already settled; mutable delivery metadata is excluded from canonical truth; no signal admission sovereign action transition commit rollback or new signal identity occurs; and the lookup result is retained as prior-equivalent settlement"))
+   (edge (from signal-recovery-outstanding) (to signal-readmission-confirmed)
+    (emit signal-readmitted)
+    (rosetta
+     (intent
+      "settle the original signal obligation by same-identity admission only after owner-proven absence")
+     (values idempotency replay-stability)
+     (outcomes
+      "the confirmed transition has exactly one admitted signal under its original identity and bytes")
+     (who "signal owner and recovery operator")
+     (what "signal readmission edge")
+     (when
+      "the signal owner definitively proves the original identity absent")
+     (where "signal owner boundary")
+     (why
+      "absence proof permits notification recovery but never business-work replay")
+     (how
+      "atomically admit or return prior truth for the unchanged identity and canonical bytes")
+     (extent
+      "one signal-owner effect; no sovereign action or transition commit")
+     (examples
+      "the owner proves no signal was admitted then accepts the original envelope"))
+    (precondition
+     "signal-recovery-outstanding's outcomes hold; the signal owner's admitted consistency and retention contract definitively proves the exact original identity absent without relying on timeout telemetry compaction or ReplayHistoryLost; the stable identity owner schema and codec versions payload digest immutable creation time and canonical bytes exactly match the confirmed commit; the signal owner atomically admits or returns prior truth for that unchanged envelope and confirms settlement; mutable delivery metadata is excluded; and no sovereign action transition commit rollback replacement operation or new signal identity occurs"))
+   (edge (from signal-presence-confirmed) (to effect-settled)
+    (emit effect-settled)
+    (rosetta
+     (intent "fold exact prior-presence proof into common settled state")
+     (values deterministic-fold observation-not-authority)
+     (outcomes
+      "the original signal obligation is settled without another owner effect")
+     (who "transition observer") (what "presence settlement fold edge")
+     (when "exact prior-equivalent presence is confirmed")
+     (where "deterministic settlement projection")
+     (why
+      "distinct recovery branches need one unambiguous common terminal fold")
+     (how "project retained presence proof without owner mutation")
+     (extent "evaluation-only fold; no signal admission action or commit")
+     (examples "prior delivery proof folds to effect-settled"))
+    (precondition
+     "signal-presence-confirmed's outcomes hold; the retained exact signal identity canonical bytes and prior-equivalent owner proof remain unchanged; no signal admission owner action transition commit rollback or authority occurs; and the common effect-settled projection preserves the original commit and obligation identity"))
+   (edge (from signal-readmission-confirmed) (to effect-settled)
+    (emit effect-settled)
+    (rosetta
+     (intent
+      "fold exact same-identity readmission proof into common settled state")
+     (values deterministic-fold observation-not-authority)
+     (outcomes
+      "the original signal obligation is settled without another owner effect")
+     (who "transition observer") (what "readmission settlement fold edge")
+     (when "same-envelope readmission is confirmed")
+     (where "deterministic settlement projection")
+     (why
+      "distinct recovery branches need one unambiguous common terminal fold")
+     (how
+      "project retained readmission proof without another owner mutation")
+     (extent "evaluation-only fold; no signal admission action or commit")
+     (examples "same-identity readmission proof folds to effect-settled"))
+    (precondition
+     "signal-readmission-confirmed's outcomes hold; the retained exact signal identity canonical bytes and owner admission proof remain unchanged; no second signal admission owner action transition commit rollback or authority occurs; and the common effect-settled projection preserves the original commit and obligation identity"))
+   (edge (from effect-pending) (to authority-pending) (emit authority-held)
+    (rosetta
+     (intent
+      "recover owner-proven zero admission under the original operation")
+     (values owner-truth identity-preservation)
+     (outcomes
+      "the same operation returns to fresh pre-action authority without retrying admission")
+     (who "action-admission authority and recovery owners")
+     (what "absent-admission recovery edge")
+     (when
+      "the admission owner proves no decision consumption admission or action occurred")
+     (where "action-admission registry and settlement journal")
+     (why
+      "proven absence permits fresh authority but not blind admission retry")
+     (how
+      "observe exact admission identity and retain the original operation for full authority revalidation")
+     (extent
+      "read-only admission lookup and pre-action hold; no decision issue admission or action")
+     (examples
+      "a lost admission reply resolves as definitively not admitted and unconsumed"))
+    (precondition
+     "effect-pending's outcomes hold; the pending phase is action-admission-unknown; owner-native lookup under the admitted consistency contract definitively proves the original operation was not admitted the decision remains unconsumed and no action occurred; the same operation canonical bytes authority context decision identity and recovery ownership are retained; fresh principal standing gate applicability disposition policy revocation fence and all other authority facts must be revalidated from authority-pending before any admission; and no decision issue consumption action admission action transition commit or signal occurs on this edge"))
+   (edge (from effect-pending) (to action-admitted) (emit action-admitted)
+    (rosetta
+     (intent
+      "recover definitive same-operation admission before result observation")
+     (values owner-truth no-duplicate-effect)
+     (outcomes
+      "the original admitted action returns to its explicit result-observation frontier")
+     (who "action-admission owner and transition observer")
+     (what "admission-presence recovery edge")
+     (when "the admission owner confirms exact prior admission")
+     (where "action-admission registry")
+     (why "admission recovery must not skip the result-observation frontier")
+     (how "lookup the original operation and decision consumption record")
+     (extent
+      "read-only admission lookup; no new admission action or result claim")
+     (examples
+      "a lost admission reply resolves as prior-equivalent admission"))
+    (precondition
+     "effect-pending's outcomes hold; the pending phase is action-admission-unknown or admitted-action-result-unknown; owner-native read-only lookup confirms the exact original operation was admitted under the bound decision action-admission owner fence and canonical bytes; mutable reply metadata is excluded; result truth remains unclaimed on this edge; and no decision consumption admission action transition commit or signal is repeated"))
+   (edge (from effect-pending) (to effect-refused) (emit effect-refused)
+    (rosetta
+     (intent
+      "refuse a definitive action-admission atomicity or identity violation")
+     (values fail-closed owner-truth)
+     (outcomes
+      "the original operation remains nonadvancing with the exact contract violation")
+     (who "action-admission owner independent verifier and governing frame")
+     (what "admission recovery refusal edge")
+     (when
+      "owner truth contradicts the admitted atomic or identity contract")
+     (where "result journal")
+     (why
+      "consumed-without-admission or mismatched admission cannot be repaired as absence")
+     (how "retain the exact owner-native conflict and prohibit retry")
+     (extent "local technical refusal; no parent disposition")
+     (examples "the decision is consumed but the same operation is absent"))
+    (precondition
+     "effect-pending's outcomes hold; owner-native lookup definitively proves decision-consumed-without-same-operation-admission admission under changed bytes identity owner or fence multiple admission or another closed violation of the atomic admission contract; no unresolved fact could make that local contract valid; the exact counterexample and remediation owner are retained; and no decision admission action transition commit signal parent disposition or rollout is retried or inferred"))
+   (edge (from effect-pending) (to owner-result-observed)
+    (emit owner-result-reconciled)
+    (rosetta (intent "reconcile an unknown owner action")
+     (values owner-truth) (outcomes "evaluation may continue")
+     (who "sovereign owner") (what "owner reconciliation edge")
+     (when "owner truth becomes available") (where "owner registry")
+     (why "retry requires truth") (how "lookup exact operation")
+     (extent "no new action") (examples "prior success recovered"))
+    (precondition
+     "effect-pending's outcomes hold; either the pending phase is admitted-action-result-unknown with the exact original admission already confirmed or the pending phase is transition-commit-unknown with the definitive owner result retained and the transition journal proves the exact commit absent; owner-native read-only lookup of the exact retained admitted operation yields or reaffirms a definitive current result; action-admission-unknown cannot use this edge and must first resolve to authority-pending action-admitted or effect-refused; a found commit must use transition-commit recovery and an unknown commit remains pending; no decision consumption admission or owner action occurs; and the result returns to commit or refusal evaluation under the current checkpoint"))
+   (edge (from effect-pending) (to transition-committed)
+    (emit transition-commit-observed)
+    (rosetta (intent "recover an unknown transition commit")
+     (values replay-stability) (outcomes "the original commit is confirmed")
+     (who "transition owner") (what "commit recovery edge")
+     (when "commit truth becomes available") (where "transition journal")
+     (why "unknown commit cannot be repeated")
+     (how "lookup exact transition identity") (extent "no new commit")
+     (examples "commit recovered"))
+    (precondition
+     "effect-pending's outcomes hold; the pending phase is transition-commit-unknown; owner-native lookup of the exact retained transition identity proves the original commit already occurred with the retained source edge operation and result; action-admission-unknown and admitted-action-result-unknown cannot use this edge; no new commit admission or owner action occurs; and signal recovery uses the original identity"))
+   (signal pure-transition-committed
+    (rosetta (intent "announce a confirmed pure commit")
+     (values traceability) (outcomes "pure advancement is observable")
+     (who "authorized observers") (what "pure signal")
+     (when "commit is confirmed") (where "transition evidence")
+     (why "pure still needs provenance")
+     (how "emit exact transition identity") (extent "no owner effect")
+     (examples "pure commit")))
+   (signal operation-prepared
+    (rosetta (intent "announce inert preparation") (values lineage)
+     (outcomes "operation identity is observable") (who owners)
+     (what "prepare signal") (when "preparation commits")
+     (where "operation record") (why "identity precedes effect")
+     (how "emit exact operation lineage") (extent "no action")
+     (examples prepared)))
+   (signal effect-authorized
+    (rosetta (intent "announce current bounded authorization")
+     (values least-authority)
+     (outcomes
+      "a content-minimal authorization phase and decision-reference digest are observable without decision bytes credentials principal claims or transferable capability")
+     (who owners) (what "authorization signal")
+     (when "authorization commits") (where "authority evidence")
+     (why "action scope must orient")
+     (how
+      "emit only closed phase operation lineage and non-bearer decision-reference digest")
+     (extent "diagnostic orientation for one operation; no action authority")
+     (examples authorized)))
+   (signal authority-held
+    (rosetta
+     (intent
+      "announce unresolved pre-action authority for the retained operation")
+     (values uncertainty-honesty identity-preservation)
+     (outcomes
+      "the missing fact resolution owner and action prohibition are observable")
+     (who "authority human-gate action and operator observers")
+     (what "authority hold signal") (when "authority-pending is retained")
+     (where "operator evidence boundary")
+     (why "unknown authority needs orientation without becoming permission")
+     (how
+      "emit content-minimal operation phase owner and safe-next-observation identities")
+     (extent "no authorization action parent disposition or rollout")
+     (examples "the current revocation epoch is unavailable")))
+   (signal action-admitted
+    (rosetta
+     (intent
+      "announce definitive same-operation action admission without claiming its result")
+     (values revocation-ordering traceability)
+     (outcomes
+      "the action-admission phase and content-minimal operation lineage are observable")
+     (who
+      "action-admission owner sovereign action owner and authorized observers")
+     (what "action admission signal")
+     (when
+      "atomic consume-decision-and-admit-same-operation succeeds or returns prior truth")
+     (where "owner evidence boundary")
+     (why
+      "operators must distinguish inert decision issue admission and result")
+     (how
+      "emit closed phase operation lineage and non-bearer admission-reference digest")
+     (extent
+      "diagnostic orientation only; no bearer authority result transition or rollout claim")
+     (examples "the exact publication operation is admitted")))
+   (signal owner-result-observed
+    (rosetta (intent "announce typed owner truth") (values owner-truth)
+     (outcomes "result class is observable") (who "transition owner")
+     (what "owner-result signal") (when "result is observed")
+     (where "owner evidence") (why "effect differs from commit")
+     (how "emit content-free lineage") (extent "no transition authority")
+     (examples "result observed")))
+   (signal transition-commit-observed
+    (rosetta (intent "announce confirmed transition commit")
+     (values commit-integrity) (outcomes "commit truth is observable")
+     (who "signal owner") (what "commit signal")
+     (when "commit is re-observed") (where "transition journal")
+     (why "advancement needs owner truth") (how "emit exact commit identity")
+     (extent "one transition") (examples "commit observed")))
+   (signal effect-settled
+    (rosetta (intent "announce settled effectful transition")
+     (values derived-observation) (outcomes "settlement is observable")
+     (who "authorized observers") (what "settlement signal")
+     (when "signal derives from commit") (where "signal boundary")
+     (why "operators need orientation") (how "emit original identity")
+     (extent "no new authority") (examples "effect settled")))
+   (signal signal-recovery-held
+    (rosetta (intent "announce a nonblocking unresolved signal obligation")
+     (values uncertainty-honesty observation-not-authority)
+     (outcomes
+      "the stable obligation resolution owner escalation route and oldest age are observable while advancement remains confirmed")
+     (who "signal recovery SRE and authorized observers")
+     (what "signal recovery hold signal")
+     (when "signal-recovery-outstanding is retained")
+     (where "Oculus and operator evidence boundaries")
+     (why
+      "notification uncertainty must remain actionable without affecting truth")
+     (how
+      "emit closed phase identities and content-minimal RED USE and golden-signal facts")
+     (extent
+      "diagnostic and recovery orientation only; no control authority")
+     (examples "ReplayHistoryLost is escalated without repeating the commit")))
+   (signal signal-reconciled
+    (rosetta
+     (intent "announce read-only recovery of prior signal-owner truth")
+     (values owner-truth replay-stability)
+     (outcomes
+      "the original settled signal identity is observable as prior equivalent")
+     (who "signal recovery and authorized observers")
+     (what "signal presence recovery signal")
+     (when "exact lookup confirms prior settlement")
+     (where "Oculus boundary")
+     (why "lookup recovery must remain distinguishable from mutation")
+     (how "emit content-minimal obligation and owner-result identities")
+     (extent "no signal admission action commit or authority")
+     (examples "the lost delivery reply is reconciled")))
+   (signal signal-readmitted
+    (rosetta
+     (intent
+      "announce owner-confirmed same-identity signal admission after proven absence")
+     (values idempotency traceability)
+     (outcomes
+      "the recovered signal-owner effect is observable without implying business replay")
+     (who "signal recovery and authorized observers")
+     (what "signal readmission signal")
+     (when "same-envelope admission confirms") (where "Oculus boundary")
+     (why "operators must distinguish lookup from mutation")
+     (how "emit content-minimal obligation operation and result identities")
+     (extent
+      "signal-owner effect only; no sovereign action transition commit or authority")
+     (examples "proven absence is repaired under the original identity")))
+   (signal effect-refused
+    (rosetta (intent "announce definitive nonadvancement") (values honesty)
+     (outcomes "refusal evidence is observable") (who "governing frame")
+     (what "refusal signal") (when "nonadvancement settles")
+     (where "result boundary") (why "parent needs evidence")
+     (how "emit exact result lineage") (extent "no terminal parent decision")
+     (examples "effect refused")))
+   (signal effect-held
+    (rosetta (intent "announce settlement uncertainty") (values uncertainty)
+     (outcomes "reconciliation is observable") (who "resolution owners")
+     (what "hold signal") (when "pending commits")
+     (where "operator evidence") (why "unknown must orient")
+     (how "emit exact operation and transition identities")
+     (extent "no retry or advancement") (examples "effect held")))
+   (signal owner-result-reconciled
+    (rosetta (intent "announce recovered owner truth") (values recovery)
+     (outcomes "reconciliation is observable") (who "transition owner")
+     (what "recovery signal") (when "owner lookup settles")
+     (where "owner evidence") (why "recovery differs from retry")
+     (how "emit retained identity and result") (extent "no new action")
+     (examples "result reconciled")))
+   (epistemic-tier maybe)))
+ (rungs (rung effect-classified choose) (rung operation-prepared choose)
+  (rung effect-authorized choose) (rung authority-pending choose)
+  (rung action-admitted choose) (rung owner-result-observed choose)
+  (rung transition-committed choose) (rung effect-pending choose)
+  (rung signal-recovery-outstanding choose)
+  (rung signal-presence-confirmed compelled)
+  (rung signal-readmission-confirmed compelled))
+ (postconditions
+  (postcondition (state effect-classified)
+   ("the edge is exactly evaluation-only or owner-effectful and an effectful edge names its sovereign owner bounded action authority scope and observation requirement"))
+  (postcondition (state operation-prepared)
+   ("one operation identity and canonical bytes bind cycle edge transition sovereign owner bounded action authenticated session handle artifact lineage named authority human-gate and action-admission owners contract versions authority scope challenge purpose expected inputs initial owner-observed fence and recovery route without accepting a caller-supplied principal as current truth"))
+  (postcondition (state effect-authorized)
+   ("one inert authority-owner decision identity binds the exact prepared operation owner-observed principal and standing evidence session artifact scope challenge current human-gate applicability gate-owner contract and disposition evidence policy revocation epoch fence named action-admission owner and decision contract for later single-use atomic consumption; it is not action admission or bearer authority"))
+  (postcondition (state authority-pending)
+   ("the prepared operation authenticated session artifact lineage named authority human-gate and action-admission owners contract versions scope challenge initial fence current known authority facts applicable human-gate question any allocated authority-decision identity known consumption and admission state recovery-ownership state resolution owner and safe next owner-native observation are retained while sovereign action is prohibited"))
+  (postcondition (state action-admitted)
+   ("the exact authority decision is consumed and the original operation is durably admitted once by the named action-admission owner at the revocation linearization point"))
+  (postcondition (state owner-result-observed)
+   ("the exact operation yields definitive success definitive refusal definitive no-effect abnormal effect or unknown without caller reinterpretation"))
+  (postcondition (state transition-committed)
+   ("the authoritative transition journal binds source destination edge operation result checkpoint commit identity stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or an immutable snapshot sufficient to reconstruct them exactly once"))
+  (postcondition (state effect-settled)
+   ("one recognizable signal identity derives only from the exact confirmed commit and replay cannot create another transition or effect"))
+  (postcondition (state effect-pending)
+   ("the prepared operation source transition possible effects known observations typed pending phase and owner-linked reconciliation remain exact and any dependent retry is ineligible; pending phase is action-admission-unknown admitted-action-result-unknown or transition-commit-unknown"))
+  (postcondition (state signal-recovery-outstanding)
+   ("the exact confirmed commit stable signal-obligation identity immutable signal bytes immutable obligation-creation time signal owner schema and codec versions payload digest known delivery facts safe owner-native lookup and escalation owner are retained while the transition remains advanced"))
+  (postcondition (state signal-presence-confirmed)
+   ("the exact original signal identity and canonical bytes are confirmed present without mutation"))
+  (postcondition (state signal-readmission-confirmed)
+   ("the exact original signal identity and canonical bytes are confirmed admitted once after proven absence"))
+  (postcondition (state effect-refused)
+   ("the exact refusal no-effect abnormal result or stale authorization remains attributable and no transition signal claims advancement")))
+ (transitions
+  (transition (from effect-classified) (to transition-committed)
+   (on pure-transition-committed)
+   (precondition
+    "the reviewed classification is evaluation-only; the complete current transition checkpoint and edge predicate hold; no sovereign owner action durable external write or human disposition is performed; one authoritative transition commit atomically binds its stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or immutable reconstruction snapshot; and the exact commit and signal envelope are durably re-observed"))
+  (transition (from effect-classified) (to operation-prepared)
+   (on operation-prepared)
+   (precondition
+    "the reviewed classification is owner-effectful and names one sovereign owner bounded action authenticated session handle artifact lineage authority human-gate and action-admission owners contract versions authority scope challenge purpose expected input observation contract transition identity initial owner-observed fence and recovery route; the action-admission contract names one owner-qualified atomic consume-decision-and-admit-same-operation-or-return-prior primitive rather than composing a distributed pseudo-transaction; the exact operation identity and canonical bytes are durably prepared before action; caller-supplied principal or authority claims are excluded"))
+  (transition (from operation-prepared) (to effect-authorized)
+   (on effect-authorized)
+   (precondition
+    "operation-prepared's outcomes hold; the governing intent revision checkpoint owner-observed current principal standing scope inputs operation identity authenticated session artifact named authority human-gate and action-admission owners contract versions and owner-observed fence remain current; human-gate applicability is owner-determined with unknown treated as applicable; Aegis supplies non-bearer current-principal standing and challenge-mechanics evidence while the accountable human gate owner supplies its current applicability contract and an exact approve disposition for every applicable gate; the authority owner checks the exact operation principal standing session artifact scope policy revocation epoch fence challenge gate applicability gate-owner contract and disposition evidence and issues or returns prior truth for one inert nontransferable single-use decision bound to the named action-admission owner; issue is not the revocation linearization point or action authority; the decision is consumable only through the bound action-admission primitive for this operation and is never caller authority; and no required fact or decision result is unavailable ambiguous disputed inconclusive denied owner-classified as nonapproval or changed"))
+  (transition (from operation-prepared) (to authority-pending)
+   (on authority-held)
+   (precondition
+    "operation-prepared's outcomes hold; a required current principal standing scope session policy revocation fence human-gate applicability challenge substantive human disposition or authority-decision issue or prior-truth fact is unavailable ambiguous disputed inconclusive or owner-classified as a nonterminal defer rather than definitively denied; the same operation and canonical bytes any allocated decision identity known consumption state resolution owner and safe next observation are retained in the existing operation registry or settlement journal; and no sovereign action replacement operation transition commit or signal occurs"))
+  (transition (from operation-prepared) (to effect-refused)
+   (on effect-refused)
+   (precondition
+    "operation-prepared's outcomes hold; the authority owner action owner or accountable human gate owner returns a definitive denial rejection expired session revoked epoch stale fence scope mismatch changed artifact or other closed incompatibility; no unresolved fact could make that local authorization succeed; and no sovereign action transition commit or advancing signal occurs"))
+  (transition (from authority-pending) (to effect-authorized)
+   (on effect-authorized)
+   (precondition
+    "authority-pending's outcomes hold; fresh owner-native observation proves the original governing intent revision checkpoint standing scope inputs artifact operation identity authenticated session named authority human-gate and action-admission owners contract versions policy revocation epoch and every applicable human-gate fact remain exact; either the original fence remains current or the operation owner atomically claims or transfers recovery ownership fences the prior incarnation and returns an owner-native adoption proof without rewriting operation bytes or granting action authority; Aegis supplies only non-bearer identity and challenge evidence; the accountable human gate owner supplies each substantive approve disposition; and the authority owner issues or returns prior truth for the same inert nontransferable single-use operation-bound decision; this edge is uniformly classified as an authority-owner effect even when prior truth is returned; no caller or prior observation is bearer authority; and no action occurs on this edge"))
+  (transition (from authority-pending) (to effect-refused)
+   (on effect-refused)
+   (precondition
+    "authority-pending's outcomes hold; fresh owner-native observation definitively proves denial rejection expiry revocation stale or conflicting fence scope mismatch changed artifact an owner-classified definitive local refusal disposition or another closed authorization incompatibility for the original operation; a defer remains authority-pending unless the accountable gate owner's admitted contract explicitly classifies that exact disposition as terminal for this attempt; no sovereign action transition commit or advancing signal occurs; and the exact resolution remains local evidence rather than parent or business refusal"))
+  (transition (from effect-authorized) (to authority-pending)
+   (on authority-held)
+   (precondition
+    "effect-authorized's outcomes hold; the action owner cannot establish the exact authority decision validation or single-use consumption result because it is unavailable ambiguous disputed or inconclusive; owner-native evidence definitively proves that no sovereign action admission or action occurred; the same operation canonical bytes decision identity known consumption state resolution owner and safe authority-owner lookup are retained; and no replacement decision operation action transition commit or signal occurs"))
+  (transition (from effect-authorized) (to effect-refused)
+   (on effect-refused)
+   (precondition
+    "effect-authorized's outcomes hold; the action-admission owner definitively proves the authority decision is expired or that owner-observed principal standing session gate applicability gate-owner contract approval disposition policy revocation fence operation artifact scope decision or named owner changed is mismatched substituted transferred already consumed by another operation or owner or is otherwise invalid before action-admission linearization; owner-native evidence proves no decision consumption sovereign action admission or action occurred; and no transition commit advancing signal or parent disposition is inferred"))
+  (transition (from effect-authorized) (to effect-pending) (on effect-held)
+   (precondition
+    "effect-authorized's outcomes hold; the named action-admission owner's atomic consume-decision-and-admit-same-operation-or-return-prior primitive or the admitted action may have taken effect but its exact result is unavailable ambiguous stale disputed conflicting or unknown; zero action cannot be definitively proved; the original operation canonical bytes decision identity possible admission and action effects action-admission-unknown phase reconciliation owner and safe owner-native admission lookup are durably retained; and no decision consumption action admission sovereign action transition commit or signal is retried"))
+  (transition (from effect-authorized) (to action-admitted)
+   (on action-admitted)
+   (precondition
+    "effect-authorized's outcomes hold; one named action-admission owner atomically re-observes and validates the exact owner-observed current principal standing session policy revocation epoch fence challenge current human-gate applicability gate-owner contract and unwithdrawn disposition operation artifact scope decision and named action owner consumes the decision and admits or returns prior truth for the prepared action under that same operation identity; unknown gate applicability is treated as applicable and pending rather than admitted; any principal standing gate applicability disposition contract session policy revocation fence operation artifact scope or owner change before admission denies or returns to the typed pre-action frontier; this atomic action admission is the revocation linearization point, so later revocation cannot retroactively cancel the already-admitted action and prevents new admission under the stale epoch; the primitive has one accountable owner or an owner-qualified proven atomic transaction and is not a cross-owner read-then-write composition; the decision is not a caller bearer capability; the admitted operation may be executed at most once by its sovereign owner; and no owner-result transition commit or signal is inferred"))
+  (transition (from action-admitted) (to owner-result-observed)
+   (on owner-result-observed)
+   (precondition
+    "action-admitted's outcomes hold; owner-native read-only observation of the exact original admitted operation yields definitive success refusal no-effect or abnormal-effect under the retained action-admission identity; no action decision consumption admission transition commit or signal is repeated; and the result remains distinct from transition advancement"))
+  (transition (from action-admitted) (to effect-pending) (on effect-held)
+   (precondition
+    "action-admitted's outcomes hold; the exact admitted action result is unavailable ambiguous stale disputed conflicting or unknown; its operation admission decision consumption possible effects admitted-action-result-unknown phase result owner and safe lookup are durably retained; and no action admission action transition commit signal or successor authority is retried"))
+  (transition (from owner-result-observed) (to transition-committed)
+   (on transition-commit-observed)
+   (precondition
+    "the exact owner result satisfies the selected edge; the full checkpoint and source state remain current at commit time; the transition owner commits exactly once against that source and operation identity while atomically binding the stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact bytes or immutable reconstruction snapshot; the exact commit and signal envelope are re-observed; and an unknown commit reply is re-observed before any retry or signal"))
+  (transition (from owner-result-observed) (to effect-refused)
+   (on effect-refused)
+   (precondition
+    "the owner result is a definitive refusal no-effect abnormal effect or success that does not satisfy the exact selected edge; no business or parent terminal disposition is inferred; and no advancing transition signal emits"))
+  (transition (from owner-result-observed) (to effect-pending)
+   (on effect-held)
+   (precondition
+    "the exact owner result is retained but the subsequent transition commit result is unknown stale or conflicting; exact operation transition source possible commit effect transition-commit-unknown phase and reconciliation owner are durably retained; and dependent commit retry signal or successor authority remains ineligible"))
+  (transition (from transition-committed) (to effect-settled)
+   (on effect-settled)
+   (precondition
+    "transition-committed's outcomes hold; the exact transition commit stable signal-obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot are owner-natively re-observed; the signal owner atomically admits or returns prior truth for the exact same identity and canonical bytes; owner-native observation definitively confirms delivery or prior-equivalent settlement; and no signal failure can change the committed transition or cause another owner action or transition commit"))
+  (transition (from transition-committed) (to signal-recovery-outstanding)
+   (on signal-recovery-held)
+   (precondition
+    "transition-committed's outcomes hold; the stable signal-obligation identity signal owner schema and codec versions canonical payload digest immutable creation time and exact signal bytes or immutable reconstruction snapshot derive only from the confirmed commit; a signal-owner admission or delivery may have occurred but its result or subsequent lookup is unavailable refused unknown or history-lost rather than definitively confirmed; timeout telemetry compaction and Hermes ReplayHistoryLost do not prove absence; the exact known facts safe owner-native lookup and escalation owner are retained while current outstanding age is derived only as diagnostic observation; the committed transition remains advanced; and no owner action transition commit rollback or replacement signal identity occurs"))
+  (transition (from signal-recovery-outstanding)
+   (to signal-presence-confirmed) (on signal-reconciled)
+   (precondition
+    "signal-recovery-outstanding's outcomes hold; owner-native read-only lookup confirms the exact original signal identity owner schema and codec versions payload digest and canonical bytes already settled; mutable delivery metadata is excluded from canonical truth; no signal admission sovereign action transition commit rollback or new signal identity occurs; and the lookup result is retained as prior-equivalent settlement"))
+  (transition (from signal-recovery-outstanding)
+   (to signal-readmission-confirmed) (on signal-readmitted)
+   (precondition
+    "signal-recovery-outstanding's outcomes hold; the signal owner's admitted consistency and retention contract definitively proves the exact original identity absent without relying on timeout telemetry compaction or ReplayHistoryLost; the stable identity owner schema and codec versions payload digest immutable creation time and canonical bytes exactly match the confirmed commit; the signal owner atomically admits or returns prior truth for that unchanged envelope and confirms settlement; mutable delivery metadata is excluded; and no sovereign action transition commit rollback replacement operation or new signal identity occurs"))
+  (transition (from signal-presence-confirmed) (to effect-settled)
+   (on effect-settled)
+   (precondition
+    "signal-presence-confirmed's outcomes hold; the retained exact signal identity canonical bytes and prior-equivalent owner proof remain unchanged; no signal admission owner action transition commit rollback or authority occurs; and the common effect-settled projection preserves the original commit and obligation identity"))
+  (transition (from signal-readmission-confirmed) (to effect-settled)
+   (on effect-settled)
+   (precondition
+    "signal-readmission-confirmed's outcomes hold; the retained exact signal identity canonical bytes and owner admission proof remain unchanged; no second signal admission owner action transition commit rollback or authority occurs; and the common effect-settled projection preserves the original commit and obligation identity"))
+  (transition (from effect-pending) (to authority-pending)
+   (on authority-held)
+   (precondition
+    "effect-pending's outcomes hold; the pending phase is action-admission-unknown; owner-native lookup under the admitted consistency contract definitively proves the original operation was not admitted the decision remains unconsumed and no action occurred; the same operation canonical bytes authority context decision identity and recovery ownership are retained; fresh principal standing gate applicability disposition policy revocation fence and all other authority facts must be revalidated from authority-pending before any admission; and no decision issue consumption action admission action transition commit or signal occurs on this edge"))
+  (transition (from effect-pending) (to action-admitted) (on action-admitted)
+   (precondition
+    "effect-pending's outcomes hold; the pending phase is action-admission-unknown or admitted-action-result-unknown; owner-native read-only lookup confirms the exact original operation was admitted under the bound decision action-admission owner fence and canonical bytes; mutable reply metadata is excluded; result truth remains unclaimed on this edge; and no decision consumption admission action transition commit or signal is repeated"))
+  (transition (from effect-pending) (to effect-refused) (on effect-refused)
+   (precondition
+    "effect-pending's outcomes hold; owner-native lookup definitively proves decision-consumed-without-same-operation-admission admission under changed bytes identity owner or fence multiple admission or another closed violation of the atomic admission contract; no unresolved fact could make that local contract valid; the exact counterexample and remediation owner are retained; and no decision admission action transition commit signal parent disposition or rollout is retried or inferred"))
+  (transition (from effect-pending) (to owner-result-observed)
+   (on owner-result-reconciled)
+   (precondition
+    "effect-pending's outcomes hold; either the pending phase is admitted-action-result-unknown with the exact original admission already confirmed or the pending phase is transition-commit-unknown with the definitive owner result retained and the transition journal proves the exact commit absent; owner-native read-only lookup of the exact retained admitted operation yields or reaffirms a definitive current result; action-admission-unknown cannot use this edge and must first resolve to authority-pending action-admitted or effect-refused; a found commit must use transition-commit recovery and an unknown commit remains pending; no decision consumption admission or owner action occurs; and the result returns to commit or refusal evaluation under the current checkpoint"))
+  (transition (from effect-pending) (to transition-committed)
+   (on transition-commit-observed)
+   (precondition
+    "effect-pending's outcomes hold; the pending phase is transition-commit-unknown; owner-native lookup of the exact retained transition identity proves the original commit already occurred with the retained source edge operation and result; action-admission-unknown and admitted-action-result-unknown cannot use this edge; no new commit admission or owner action occurs; and signal recovery uses the original identity"))))

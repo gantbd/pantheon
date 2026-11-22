@@ -1,0 +1,169 @@
+(machine aegis-v2-owner-mapping-tests
+  (rosetta
+    (intent "independently qualify the additive Aegis V2 owner mapping against restart identity crash atomicity exact budget close destruction resource binding downgrade refusal and observer invariance before any Rust projection")
+    (values independent-evidence adversarial-testing exact-lineage epistemic-honesty semantic-preservation)
+    (outcomes "a closed independently authored manifest classifies the V2 mapping safe unsafe or inconclusive" "safe requires every deterministic trace property crash cut golden fixture and semantic mutant to settle" "unsafe or missing evidence forbids projection")
+    (who "independent identity persistence protocol security test-harness and operations reviewers")
+    (what "one qualification machine for the Aegis V2 owner mapping")
+    (when "after design review and before Scry Smith Rust integration or publication")
+    (where "pure model tests plus separately qualified real-store and real-socket tests")
+    (why "a coherent owner design can still hide restart collision split commit budget drift or downgrade behavior")
+    (how "bind exact lineage; execute hostile traces and crash cuts; preserve V1 golden bytes; kill weakened mutants; and compare observer-enabled and observer-disabled state")
+    (extent "design qualification only; no runtime correctness availability performance cryptographic strength production acceptance rollout or migration claim")
+    (examples "raw handle zero reused after restart has a different session identity" "a crash after atomic commit exposes complete command and outbox truth" "AEGISW01 is refused by a V2-required client"))
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind an independent closed challenge manifest and exact source lineage")
+      (values reproducibility independence)
+      (outcomes "every mandatory trace property crash cut fixture observer mode threat and mutant is named before execution")
+      (who "independent qualification owner")
+      (what "closed V2 mapping suite")
+      (when "before running checks")
+      (where "qualification boundary")
+      (why "selective tests can hide owner-law violations")
+      (how "fix source prior-law profile and tool digests")
+      (extent "no readiness claim")
+      (examples "restart and handle-reuse trace is mandatory")))
+
+  (state qualification-safe
+    (rosetta
+      (intent "retain complete evidence that the mapping preserves every required owner law")
+      (values completeness semantic-preservation)
+      (outcomes "the design becomes eligible for Scry and Smith compatibility inspection only")
+      (who "independent qualification owner")
+      (what "safe mapping result")
+      (when "every mandatory check passes")
+      (where "qualification record")
+      (why "admit the next bounded proof step")
+      (how "conjoin all exact results")
+      (extent "not implementation or runtime readiness")
+      (examples "all crash cuts and mutants settle")))
+
+  (state qualification-unsafe
+    (rosetta
+      (intent "retain definitive evidence that the mapping weakens owner law")
+      (values fail-closed attribution)
+      (outcomes "projection is refused and exact failures remain actionable")
+      (who "independent qualification and repair owners")
+      (what "unsafe mapping result")
+      (when "any mandatory check contradicts the contract")
+      (where "qualification record")
+      (why "semantic drift cannot be waived")
+      (how "retain complete counterexamples")
+      (extent "no projection")
+      (examples "session identity repeats after restart")))
+
+  (state qualification-inconclusive
+    (rosetta
+      (intent "retain unavailable ambiguous disputed or incomplete evidence without advancing")
+      (values epistemic-honesty bounded-rerun)
+      (outcomes "projection remains withheld with the exact gap owner and rerun named")
+      (who "independent qualification and evidence owners")
+      (what "inconclusive mapping result")
+      (when "no contradiction is proven but evidence is incomplete")
+      (where "qualification record")
+      (why "absence of a failing test is not safety")
+      (how "name the missing evidence and bounded recovery")
+      (extent "no readiness claim")
+      (examples "atomic store crash harness unavailable")))
+
+  (edge
+    (from suite-bound)
+    (to qualification-safe)
+    (emit qualification-safe)
+
+    (rosetta
+      (intent "qualify the V2 mapping design")
+      (values complete-evidence)
+      (outcomes "all required law is preserved")
+      (who "independent qualification owner")
+      (what "safe fold")
+      (when "all checks settle safe")
+      (where "qualification suite")
+      (why "permit structural tool inspection")
+      (how "logical conjunction")
+      (extent "design only")
+      (examples "all mutants killed"))
+    (precondition "the exact V2 owner-mapping source prior Aegis lease-owner source bound compatibility profile and independent manifest digests reproduce; a fresh-store trace commits incarnation one before serving and each clean crash or forced restart trace commits exactly one strictly larger incarnation before reuse; simulated raw session handle and generation reuse across different incarnations never repeats the domain-separated session identity and never admits an old session grant decision replay or close identity; duplicate startup contenders prove one winner while conflict indeterminate acknowledgement invalid record incarnation overflow clock unavailability and clock regression all fence without listening; the owner record demonstrably contains the embedded authority checkpoint incarnation generation sessions grants decisions replay results close dispositions and source outbox under one atomic revision; crash injection before atomic publication exposes the complete old record while crash after publication before reply exposes the complete new record and exact replay observes it without a second mutation outbox append or budget charge; no crash cut exposes a grant without session evidence a result without charge a close without destruction or an owner fact without its outbox obligation; a budget table independently covers initial budget one two and maximum with open zero-cost exact replay zero-cost explicit close zero-cost close observation zero-cost close acknowledgement each first-seen authenticated application command exactly one cost every typed semantic refusal exactly one cost malformed or unauthenticated traffic zero owner cost and checked no-underflow behavior; the command consuming the last request settles its exact typed result and request-exhausted close in one revision with remaining zero; explicit idle revoked shutdown recovery-fenced and request-exhausted close traces atomically destroy every session-owned grant and pending decision authority before reply retain exact final budget and destroyed set and make every later session grant or decision use stale; close observation requires a newly authenticated same-principal session while a different principal session identity alone and guessed close identity disclose nothing; unacknowledged close evidence survives retention pressure and capacity refuses new sessions rather than evicting it; acknowledged evidence remains until the profile minimum retention time and later absence is history-unavailable; accepted issue attenuate authorize and compound traces prove no-widening scope common epoch minimum expiry exact principal session grant action and resource binding while wrong resource action owner incarnation session grant epoch expiry or scope refuses distinctly; every accepted decision response echoes the exact owner vector and resource; byte-for-byte V1 golden request reply handshake refusal and fixture corpora remain unchanged; V2 golden fixtures use distinct AEGISW02 magic and exact version digest codec clock budget close and feature fields; a V2-required client definitively refuses V1 absent digest wrong digest unknown mandatory feature altered budget law altered close law and any silent or explicit downgrade offer without opening a session; NotSent is possible only before any V2 request transmission while any post-send invalid missing malformed impossible wrong-resource wrong-incarnation wrong-session or conflicting owner reply is OutcomeUnknown and fences without retry; required mutants for raw-handle identity omitted authenticated-session binding fixed incarnation non-atomic startup caller-controlled time clock-regression acceptance deadline extension charge-after-effect zero-cost refusal double-charge replay budget underflow last-command-result loss grant-survives-close decision-authority-survives-close early close eviction unauthenticated close observation missing resource binding mixed epoch widened scope V1 frame mutation downgrade fallback split owner-outbox commit telemetry-authority and unavailable-as-denied are all killed; disabled enabled backpressured saturated and failed RED rate error duration USE live-session live-grant replay close remaining-budget outbox capacity utilization and saturation plus golden availability latency errors saturation recovery-age and delivery-debt observers produce identical owner revisions verdicts identities budgets close sets and wire replies; every emitted measurement remains bounded and contains no principal credential core session resource scope path prompt message bearer or destroyed identity; STRIDE covers spoofed incarnation split owner replay grant substitution resource confusion scope widening downgrade storage rollback clock manipulation close disclosure and denial of service; LINDDUN covers session linkability principal disclosure resource disclosure telemetry content and retention; exact nonclaims remain explicit; and an independently authored trace oracle rather than the CODE machine implementation determines expected results"))
+
+  (edge
+    (from suite-bound)
+    (to qualification-unsafe)
+    (emit qualification-unsafe)
+
+    (rosetta
+      (intent "refuse a weakened V2 mapping")
+      (values fail-closed)
+      (outcomes "counterexample is retained")
+      (who "independent qualification owner")
+      (what "unsafe fold")
+      (when "a mandatory check fails")
+      (where "qualification suite")
+      (why "prevent false proof")
+      (how "closed contradiction")
+      (extent "no waiver")
+      (examples "outbox commits without owner fact"))
+    (precondition "any mandatory lineage independence restart handle-reuse incarnation identity atomic-record crash-cut budget close destruction close retention resource binding common-epoch no-widening compatibility downgrade uncertainty replay codec observer privacy threat or nonclaim check definitively contradicts the canonical V2 owner-mapping outcome"))
+
+  (edge
+    (from suite-bound)
+    (to qualification-inconclusive)
+    (emit qualification-inconclusive)
+
+    (rosetta
+      (intent "hold incomplete V2 mapping evidence")
+      (values epistemic-honesty)
+      (outcomes "no safety or projection claim is made")
+      (who "independent qualification owner")
+      (what "inconclusive fold")
+      (when "required evidence cannot settle")
+      (where "qualification suite")
+      (why "unknown is not safe")
+      (how "bounded named rerun")
+      (extent "no projection readiness")
+      (examples "real-store crash cut missing"))
+    (precondition "no mandatory check is definitively unsafe but at least one required lineage independence restart handle-reuse incarnation identity atomic-record crash-cut budget close destruction close retention resource binding common-epoch no-widening compatibility downgrade uncertainty replay codec observer privacy threat or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence accountable owner and bounded rerun are retained"))
+
+  (signal qualification-safe
+    (rosetta
+      (intent "announce complete mapping qualification")
+      (values evidence)
+      (outcomes "safe design status and lineage are observable")
+      (who "authorized reviewers")
+      (what "safe signal")
+      (when "all checks pass")
+      (where "qualification evidence")
+      (why "orient structural tool inspection")
+      (how "emit status and digests")
+      (extent "not runtime readiness")
+      (examples "mapping safe")))
+
+  (signal qualification-unsafe
+    (rosetta
+      (intent "announce definitive mapping failure")
+      (values actionable-failure)
+      (outcomes "failed classes and counterexamples are observable")
+      (who "authorized reviewers")
+      (what "unsafe signal")
+      (when "a check fails")
+      (where "qualification evidence")
+      (why "orient repair")
+      (how "emit bounded failure classes")
+      (extent "no waiver")
+      (examples "mapping unsafe")))
+
+  (signal qualification-inconclusive
+    (rosetta
+      (intent "announce incomplete mapping evidence")
+      (values epistemic-honesty)
+      (outcomes "missing classes owner and rerun are observable")
+      (who "authorized reviewers")
+      (what "inconclusive signal")
+      (when "evidence is incomplete")
+      (where "qualification evidence")
+      (why "orient bounded completion")
+      (how "emit missing classes")
+      (extent "no safety claim")
+      (examples "mapping inconclusive"))))

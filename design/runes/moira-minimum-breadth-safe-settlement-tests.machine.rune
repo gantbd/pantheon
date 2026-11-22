@@ -1,0 +1,451 @@
+(machine moira-minimum-breadth-safe-settlement-tests
+  (rosetta
+    (intent "independently qualify the minimum breadth-safe Moira settlement design with closed deadline authority dispatch settlement instrumentation and threat oracles without using implementation or telemetry as truth")
+    (values independence boundary-testing mutant-sensitivity exact-counters epistemic-honesty)
+    (outcomes "invalid deadline and lease vectors refuse before Claim with claims zero" "claim expiry reconstruction and raw authority escape mutants fail" "missed safe dispatch Aegis denial total Daimon pre-provider refusals and NotSent take exact zero-provider Fail mappings" "unclassified zero-effect refusal remains Active under Andon" "unknown authority or effect takes FenceUncertain" "lost settlement reply becomes OutcomeUnknown with no resend or ReadyForReview" "Completed Fail and FenceUncertain branches are mutually exclusive" "ReadyForReview remains distinct from Done" "observability cannot alter any verdict" "the broader abc1c335 blocker remains visible")
+    (who "independent TEST owner security reviewer operations reviewer and human sponsor")
+    (what "one closed design-level qualification suite and oracle")
+    (when "after design candidate freeze and before any CODE projection implementation integration or runtime")
+    (where "independent design harness specification only")
+    (why "a plausible narrow happy path does not prove lease containment or uncertainty safety")
+    (how "bind exact sources enumerate decision and failure vectors assert effect counters kill bounded mutants and retain unsafe or inconclusive outcomes")
+    (extent "TEST FSM design only; no fixture execution generated controller runtime pass or admission claim")
+    (examples "deadline plus margin equal to expiry is rejected" "OutcomeUnknown produces one fence and zero redispatch"))
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind exact design evidence oracle threats instrumentation and forbidden inputs")
+      (values reproducibility independence)
+      (outcomes "the suite cannot read implementation CODE generated projection runtime telemetry verdicts or hidden expected values")
+      (who "independent TEST owner")
+      (what "closed suite envelope")
+      (when "before qualification")
+      (where "TEST boundary")
+      (why "oracle contamination creates false confidence")
+      (how "hash-bind public design facts and independently authored expectations")
+      (extent "no verdict")
+      (examples "raw lease is not a TEST input")))
+
+  (state custody-qualified
+    (rosetta
+      (intent "prove one exact claim and private authority custody")
+      (values least-authority)
+      (outcomes "owner expiry is exact" "raw-client lease grant and second-claim mutants fail")
+      (who "custody oracle")
+      (what "claim qualification")
+      (when "pre-Claim deadline suite passes")
+      (where "owner seam model")
+      (why "settlement authority is non-bearer")
+      (how "compare exact owner receipt and public surface")
+      (extent "one claim")
+      (examples "reconstructed expiry mutant fails")))
+
+  (state deadline-qualified
+    (rosetta
+      (intent "prove deterministic deadline and lease invalidity refuses before Claim")
+      (values boundary-completeness)
+      (outcomes "valid interior values pass to Claim eligibility" "zero duration zero margin invalid value overflow equality reversed and mixed-clock vectors refuse with claims zero")
+      (who "deadline oracle")
+      (what "deadline matrix")
+      (when "suite bound")
+      (where "pure arithmetic model")
+      (why "no heartbeat renewal exists")
+      (how "test both sides of every ordering boundary")
+      (extent "one pre-Claim inequality")
+      (examples "expiry minus margin minus one tick passes")))
+
+  (state authority-qualified
+    (rosetta
+      (intent "prove exact Aegis Daimon local-only and empty-tool admission")
+      (values no-widening)
+      (outcomes "stale substituted expired mismatched or wider decisions refuse" "tool and fallback counters remain zero")
+      (who "authority oracle")
+      (what "downstream gate matrix")
+      (when "deadline proven")
+      (where "owner evidence model")
+      (why "dispatch must be bounded")
+      (how "mutate each bound identity and capability independently")
+      (extent "one provider call maximum")
+      (examples "shell capability mutant fails")))
+
+  (state settlement-qualified
+    (rosetta
+      (intent "prove total result classification and exact owner settlement")
+      (values mutual-exclusion no-replay human-gating)
+      (outcomes "Completed takes Complete only" "Failed Cancelled TimedOut take their exact Fail mappings only" "unknown effects take FenceUncertain only" "all paths have provider calls at most one and retry fallback renewal zero" "success proposes ReadyForReview never Done")
+      (who "settlement oracle")
+      (what "decision and failure matrices")
+      (when "authority qualified")
+      (where "result and Chronos boundaries")
+      (why "certainty classes must not collapse")
+      (how "assert exact request variant mapping counters and terminal nonclaims")
+      (extent "one claim lifecycle")
+      (examples "Cancelled maps Policy Terminal")))
+
+  (state instrumentation-qualified
+    (rosetta
+      (intent "prove bounded RED USE golden-signals evidence is content-free and nonauthoritative")
+      (values observer-invariance privacy)
+      (outcomes "enabled disabled backpressured and failed modes preserve identical semantic vectors" "labels remain closed and low-cardinality")
+      (who "operations and privacy oracle")
+      (what "instrumentation qualification")
+      (when "settlement qualified")
+      (where "observation boundary")
+      (why "telemetry cannot settle work")
+      (how "compare all semantic counters under four observer modes")
+      (extent "no Oculus delivery claim")
+      (examples "lost metric does not change FenceUncertain")))
+
+  (state threat-qualified
+    (rosetta
+      (intent "prove every bounded threat has a control oracle or explicit residual owner")
+      (values defense-in-depth residual-honesty)
+      (outcomes "mandatory mutants fail" "side-channel compromised-owner and clock-integrity residuals remain explicit")
+      (who "security reviewer")
+      (what "threat qualification")
+      (when "instrumentation qualified")
+      (where "threat register")
+      (why "functional closure is not security closure")
+      (how "map each threat to a case and disposition")
+      (extent "design threats only")
+      (examples "telemetry-authority mutant fails")))
+
+  (state test-candidate-review-ready
+    (rosetta
+      (intent "present the TEST design for independent review without self-admission")
+      (values accountability)
+      (outcomes "the exact oracle matrices threats instrumentation and nonclaims are reviewable")
+      (who "independent reviewers and human sponsor")
+      (what "TEST candidate")
+      (when "all design checks are specified")
+      (where "review boundary")
+      (why "authored tests are not executed proof")
+      (how "bind exact packet hashes")
+      (extent "not admitted or executed")
+      (examples "candidate may be rejected")))
+
+  (state test-unsafe
+    (rosetta
+      (intent "retain a definitive invariant contradiction")
+      (values fail-closed)
+      (outcomes "no admission and exact failed vector retained")
+      (who "independent oracle")
+      (what "unsafe verdict")
+      (when "a mandatory invariant fails")
+      (where "qualification record")
+      (why "prevent weakened projection")
+      (how "retain counterexample")
+      (extent "no waiver")
+      (examples "equality admitted")))
+
+  (state test-inconclusive
+    (rosetta
+      (intent "retain unavailable ambiguous or disputed evidence")
+      (values epistemic-honesty)
+      (outcomes "no admission and exact resolution owner retained")
+      (who "independent oracle and evidence owner")
+      (what "inconclusive verdict")
+      (when "mandatory evidence is incomplete")
+      (where "qualification record")
+      (why "unexecuted design is not pass")
+      (how "name bounded next check")
+      (extent "no pass inference")
+      (examples "material-aware projection remains blocked")))
+
+  (edge
+    (from suite-bound)
+    (to deadline-qualified)
+    (emit deadline-suite-specified)
+
+    (rosetta
+      (intent "specify pre-Claim deadline and lease tests")
+      (values independence boundaries)
+      (outcomes "invalid cases prove claims zero")
+      (who "deadline oracle")
+      (what "pre-Claim gate")
+      (when "basis exact")
+      (where suite)
+      (why "invalid work must not create a claim")
+      (how "closed arithmetic vectors")
+      (extent "design only")
+      (examples "equality refuses"))
+    (precondition "prior candidate lineage remains exact as DESIGN 47b9c140d0916389fa8c6d44391be9d80832786cb566d7a262e389fe86b1d5ca TEST 2b0decae24c4b05476b42c47a847767ac01008b939b2d2d6db04b4760b29f922 instrumentation d454afcf63008135140c0d889aa2fe66aec169cfaacfd9af006ef764d218d003 oracle b0ede48832b56f6601bb1d8586d7acb5c90a1adcec3cc63d5722dac8f6d00a64 threat 648b0e95f7316392536778c31a980f9c4dd32a8ee40d740c4362ad64cf1f12c8 and packet 0167455589b5be2d3041cda012f045215177cacf46eacf8224ae88610ef4a05d; the corrected candidate DESIGN FSM TEST FSM oracle instrumentation threat register provenance matrix and blocked receipt identities are exact; TEST inputs exclude implementation CODE IR generated output runtime traces telemetry verdicts raw clients grants leases worker handles hidden expected counters composer artifacts and inherited Aegis authority; independent vectors cover positive margin strict interior nearest representable interior zero lease duration zero margin invalid time attempt deadline after requested expiry checked-add overflow exact equality mixed clock domains and now after deadline; every invalid vector has claims provider calls tools settlements retries fallbacks and renewals zero"))
+
+  (edge
+    (from deadline-qualified)
+    (to custody-qualified)
+    (emit custody-suite-specified)
+
+    (rosetta
+      (intent "specify custody and post-Claim safe dispatch tests")
+      (values private-authority exact-expiry)
+      (outcomes "custody cases and missed-safe-dispatch mapping close")
+      (who "custody oracle")
+      (what "claim gate")
+      (when "pre-Claim deadline passes")
+      (where suite)
+      (why "no renewal")
+      (how "owner receipt and zero-provider vectors")
+      (extent "design only")
+      (examples "missed safe dispatch maps ResourceUnavailable Retry"))
+    (precondition "custody vectors prove exact owner expires_at one claim no reconstruction no second claim no raw-client export no renewal and no long-running state; a safe dispatch still inside the strict owner-expiry bound may advance; a missed safe dispatch after valid Claim proves provider_calls zero and maps exactly to Fail ResourceUnavailable Retry with no local retry fallback or renewal"))
+
+  (edge
+    (from custody-qualified)
+    (to authority-qualified)
+    (emit authority-suite-specified)
+
+    (rosetta
+      (intent "specify authority tests")
+      (values no-widening)
+      (outcomes "authority cases closed")
+      (who "authority oracle")
+      (what "authority gate")
+      (when "deadline closed")
+      (where suite)
+      (why "bound dispatch")
+      (how "identity mutation")
+      (extent "design only")
+      (examples "tool mutant"))
+    (precondition "vectors independently mutate Aegis source TEST principal action resource operation expiry task claim deadline and capability set plus Daimon source TEST refusal class and provider identity; exact current evidence admits only empty tools max_tool_calls zero one local provider and provider_call at most one; every stale mismatch substitution shell filesystem network alternate provider retry or fallback mutant refuses before dispatch"))
+
+  (edge
+    (from authority-qualified)
+    (to settlement-qualified)
+    (emit settlement-suite-specified)
+
+    (rosetta
+      (intent "specify settlement tests")
+      (values exact-certainty)
+      (outcomes "settlement cases closed")
+      (who "settlement oracle")
+      (what "settlement gate")
+      (when "authority closed")
+      (where suite)
+      (why "typed terminality")
+      (how "decision matrix")
+      (extent "design only")
+      (examples "unknown fences"))
+    (precondition "the oracle covers Completed to Complete and proposed ReadyForReview only; Failed to Fail Execution Retry execution; Cancelled to Fail Policy Terminal policy; TimedOut to Fail ResourceUnavailable Retry resource-unavailable; missed safe dispatch after valid Claim to Fail ResourceUnavailable Retry; Aegis definitive zero-effect denial to Fail Policy Terminal without inherited authority; Daimon total pre-provider policy to Policy Terminal unavailable-not-ready to ResourceUnavailable Retry invalid-work to InvalidWork Terminal and proven NotSent to ResourceUnavailable Retry; unclassified proven zero-effect refusal remains Active under Andon and owner reconciliation with no settlement; unknown authority effect refusal or dispatch takes only FenceUncertain; a lost Complete Fail or Fence reply becomes OutcomeUnknown with no resend no ReadyForReview and owner reconciliation only; Complete Fail and Fence are pairwise exclusive; provider_call is zero or one owner-recorded settlement_call is at most one retry fallback tool renewal raw-client Done and acceptance counters are zero"))
+
+  (edge
+    (from settlement-qualified)
+    (to instrumentation-qualified)
+    (emit instrumentation-suite-specified)
+
+    (rosetta
+      (intent "specify observer tests")
+      (values nonauthority)
+      (outcomes "observer cases closed")
+      (who "operations oracle")
+      (what "observer gate")
+      (when "settlement closed")
+      (where suite)
+      (why "telemetry safety")
+      (how "mode comparison")
+      (extent "design only")
+      (examples "sink down"))
+    (precondition "RED request error and duration; USE inflight capacity-one saturation and deadline-headroom; and golden traffic latency errors saturation measurements are bounded content-free and low-cardinality; operation stage outcome certainty and mapping class are closed labels; task identifiers claim lease principal prompt result text paths credentials and event correlation are absent from metric labels; enabled disabled backpressured and failed observers preserve identical decisions owner calls and counters"))
+
+  (edge
+    (from instrumentation-qualified)
+    (to threat-qualified)
+    (emit threat-suite-specified)
+
+    (rosetta
+      (intent "specify threat tests")
+      (values defense)
+      (outcomes "threat cases closed")
+      (who "security oracle")
+      (what "threat gate")
+      (when "observers closed")
+      (where suite)
+      (why "adversarial confidence")
+      (how "mutants and residuals")
+      (extent "design only")
+      (examples "revision confusion"))
+    (precondition "mandatory mutants for claim-before-invalid-deadline expiry reconstruction margin subtraction zero margin equality acceptance arithmetic wrap mixed clock raw-client extraction renewal hidden long-running second claim tool widening inherited or stale Aegis authority collapsed Daimon refusal incorrect zero-provider mapping unclassified-refusal-to-Fail unclassified-refusal-to-Fence retry fallback second provider Completed-to-Done failure-map swap unknown-authority-to-Fail lost-settlement-resend lost-Complete-to-ReadyForReview telemetry authority and blocker erasure are each assigned an independent rejecting oracle; compromised owner process clock integrity side channels and unavailable material-aware projection remain explicit residuals with owners"))
+
+  (edge
+    (from threat-qualified)
+    (to test-candidate-review-ready)
+    (emit test-candidate-ready)
+
+    (rosetta
+      (intent "present TEST candidate")
+      (values accountability)
+      (outcomes "review packet complete")
+      (who reviewers)
+      (what "candidate edge")
+      (when "specification complete")
+      (where review)
+      (why "independent admission")
+      (how "hash bind")
+      (extent "not executed")
+      (examples candidate))
+    (precondition "all design-level cases counters mutants threats conditional instrumentation rules provenance dissent frictions and nonclaims are fully specified; abc1c335 remains Blocked; no case or mutant has been reported executed or passed; no Scry Smith projection generated controller Rust runtime integration or rollout claim exists"))
+
+  (edge
+    (from suite-bound)
+    (to test-unsafe)
+    (emit test-unsafe)
+
+    (rosetta
+      (intent "refuse contradiction")
+      (values fail-closed)
+      (outcomes "unsafe retained")
+      (who oracle)
+      (what "unsafe edge")
+      (when false)
+      (where suite)
+      (why "prevent weakening")
+      (how counterexample)
+      (extent "no waiver")
+      (examples "Done inferred"))
+    (precondition "any mandatory provenance independence custody deadline authority dispatch settlement ReadyForReview instrumentation privacy threat blocker dissent or nonclaim assertion is definitively false"))
+
+  (edge
+    (from suite-bound)
+    (to test-inconclusive)
+    (emit test-inconclusive)
+
+    (rosetta
+      (intent "hold incomplete proof")
+      (values honesty)
+      (outcomes "inconclusive retained")
+      (who oracle)
+      (what "hold edge")
+      (when incomplete)
+      (where suite)
+      (why "unknown is not pass")
+      (how "named rerun")
+      (extent "no admission")
+      (examples "unexecuted cases"))
+    (precondition "no mandatory assertion is definitively false but at least one provenance independence custody deadline authority dispatch settlement instrumentation threat blocker dissent or nonclaim result is unavailable ambiguous disputed unexecuted or incomplete; the exact evidence owner and bounded next check are retained"))
+
+  (signal custody-suite-specified
+    (rosetta
+      (intent "announce custody suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples custody)))
+
+  (signal deadline-suite-specified
+    (rosetta
+      (intent "announce deadline suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples deadline)))
+
+  (signal authority-suite-specified
+    (rosetta
+      (intent "announce authority suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples authority)))
+
+  (signal settlement-suite-specified
+    (rosetta
+      (intent "announce settlement suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples settlement)))
+
+  (signal instrumentation-suite-specified
+    (rosetta
+      (intent "announce instrumentation suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples observer)))
+
+  (signal threat-suite-specified
+    (rosetta
+      (intent "announce threat suite")
+      (values evidence)
+      (outcomes specified)
+      (who reviewers)
+      (what "suite signal")
+      (when closed)
+      (where TEST)
+      (why orient)
+      (how content-free)
+      (extent "not run")
+      (examples threat)))
+
+  (signal test-candidate-ready
+    (rosetta
+      (intent "announce TEST candidate")
+      (values accountability)
+      (outcomes reviewable)
+      (who reviewers)
+      (what "candidate signal")
+      (when complete)
+      (where review)
+      (why "independent admission")
+      (how "hash bound")
+      (extent "not admitted")
+      (examples candidate)))
+
+  (signal test-unsafe
+    (rosetta
+      (intent "announce unsafe TEST design")
+      (values fail-closed)
+      (outcomes unsafe)
+      (who reviewers)
+      (what "unsafe signal")
+      (when false)
+      (where review)
+      (why repair)
+      (how typed)
+      (extent "no waiver")
+      (examples unsafe)))
+
+  (signal test-inconclusive
+    (rosetta
+      (intent "announce incomplete TEST evidence")
+      (values honesty)
+      (outcomes inconclusive)
+      (who reviewers)
+      (what "hold signal")
+      (when incomplete)
+      (where review)
+      (why resolve)
+      (how typed)
+      (extent "no pass")
+      (examples inconclusive))))

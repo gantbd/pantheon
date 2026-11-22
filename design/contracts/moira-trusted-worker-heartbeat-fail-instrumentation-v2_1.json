@@ -1,0 +1,55 @@
+{
+  "schema": "MoiraTrustedWorkerHeartbeatFailInstrumentationV2_1",
+  "version": "2.1",
+  "disposition": "candidate_for_accountable_owner_admission",
+  "telemetry_nonauthority": true,
+  "closed_types": {
+    "ResultWithheldStageV2_1": ["Heartbeat.AdvanceTime", "Heartbeat.Effect", "Fail.AdvanceTime", "Fail.Effect"]
+  },
+  "sources": {
+    "ChronosWorkerSignalsV1": {
+      "owner": "chronos-service",
+      "source_sha256": "c85dcd5cebdd8d01f877b6a13cc241663d43a7bd0699121481f5dae0ae3d2847",
+      "reuse_without_redefinition": ["calls", "by_operation", "by_operation_residence", "stages", "executions", "unauthorized", "limited", "withheld", "domain_refused", "empty", "residence_buckets", "residence_time", "saturated"],
+      "operation_indices": {"AdvanceTime":0,"Heartbeat":6,"Fail":9},
+      "rules": ["snapshot or bounded delta only", "counter saturation retained", "zero samples is not zero latency", "not an effect or progress oracle"]
+    },
+    "MoiraAdapterSignalsV2_1": {
+      "owner": "moira-chronos-worker",
+      "fields": [
+        {"name":"requests","type":"u64"},
+        {"name":"preflight_refused","type":"[u64;7]","order":["InvalidIntent","NoActiveAttempt","ExecutionNotBound","EvidenceMismatch","UnsupportedDisposition","ExpiryOverflow","Fenced"]},
+        {"name":"private_commits","type":"[u64;2]","order":["HeartbeatExpiry","FailCustodyRelease"]},
+        {"name":"receipts","type":"[u64;2]","order":["Heartbeat","Fail"]},
+        {"name":"fenced","type":"u64"},
+        {"name":"outcome_unknown","type":"[u64;2]","order":["ResultWithheld","Transport"]},
+        {"name":"inflight","type":"u64","rule":"0 or 1; adapter state only"},
+        {"name":"saturated","type":"bool"}
+      ],
+      "prohibited_duplicates": ["owner calls", "owner operation outcomes", "owner residence", "unauthorized", "limited", "withheld", "domain_refused", "empty"]
+    }
+  },
+  "outcome_mapping": [
+    {"owner":"Unauthorized","worker_signal":"unauthorized","adapter":"none","extension":"OwnerRefusedUnauthorized","state":"Fenced"},
+    {"owner":"Limit","worker_signal":"limited","adapter":"none","extension":"OwnerRefusedLimit","state":"Fenced"},
+    {"owner":"ResultWithheld","stage":"Heartbeat.AdvanceTime","worker_signal":"withheld","adapter":"outcome_unknown[ResultWithheld]","extension":"ResultWithheld { stage: Heartbeat.AdvanceTime }","state":"Fenced","replay":"forbidden"},
+    {"owner":"ResultWithheld","stage":"Heartbeat.Effect","worker_signal":"withheld","adapter":"outcome_unknown[ResultWithheld]","extension":"ResultWithheld { stage: Heartbeat.Effect }","state":"Fenced","replay":"forbidden"},
+    {"owner":"ResultWithheld","stage":"Fail.AdvanceTime","worker_signal":"withheld","adapter":"outcome_unknown[ResultWithheld]","extension":"ResultWithheld { stage: Fail.AdvanceTime }","state":"Fenced","replay":"forbidden"},
+    {"owner":"ResultWithheld","stage":"Fail.Effect","worker_signal":"withheld","adapter":"outcome_unknown[ResultWithheld]","extension":"ResultWithheld { stage: Fail.Effect }","state":"Fenced","replay":"forbidden"},
+    {"owner":"transport error","worker_signal":"unavailable","adapter":"outcome_unknown[Transport]","extension":"TransportOutcomeUnknown { operation }","state":"Fenced"},
+    {"owner":"matching domain error","worker_signal":"domain_refused","adapter":"none","extension":"DomainRefused { operation }","state":"Fenced"},
+    {"owner":"wrong CommandOutcomeV2 variant","worker_signal":"execution retained by owner","adapter":"fenced","extension":"WrongCommandOutcome { operation }","state":"Fenced"}
+  ],
+  "red_use_golden": {
+    "RED": ["ChronosWorkerSignalsV1 calls/executions/refusals/residence", "MoiraAdapterSignalsV2_1 preflight_refused"],
+    "USE": ["MoiraAdapterSignalsV2_1 inflight/fenced", "ChronosWorkerSignalsV1 saturated"],
+    "golden": ["bounded request/refusal/unknown/fenced counts", "owner residence buckets"],
+    "unavailable": ["CPU", "RSS", "queue depth", "exporter delivery", "network latency", "provider progress"]
+  },
+  "privacy": {
+    "allowed_dimensions": ["operation", "stage", "closed outcome"],
+    "prohibited": ["task identity", "attempt", "revision", "effect or execution identity", "lease", "grant", "EngineTime", "free text", "error text", "host", "path", "URL", "random correlation as metric label"]
+  },
+  "delivery": "best effort, lossy, noncausal, and nonauthoritative; missing, duplicate, reordered, unattributable, or saturated observations cannot change state, fence, replay decision, owner-effect claim, or verdict",
+  "nonclaims": ["not an Oculus sink", "not durable delivery", "not semantic proof", "not owner admission", "not runtime instrumentation"]
+}

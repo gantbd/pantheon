@@ -2,16 +2,18 @@
   (rosetta
     (intent "deliver Pantheon from one stable governing intent through lossless machine refinement, forged code and test projections, owner-qualified evidence, and accountable human disposition")
     (values semantic-preservation owner-preservation holofractal-recursion epistemic-honesty least-authority)
-    (outcomes "every executable artifact and Chronos work item is traceable to an admitted machine obligation and exact governing-intent identity" "each recursively refined leaf preserves parent meaning, refuses unsupported projection, and folds typed owner evidence back into its parent" "only owner-qualified evidence and required human gates can advance the delivered outcome")
+    (outcomes "every executable artifact and Chronos work item is traceable to an admitted machine obligation and exact governing-intent identity" "each recursively refined leaf preserves parent meaning, refuses unsupported projection, and folds typed owner evidence back into its parent" "every recursive frame is admitted and settled by pantheon-recursive-frame-settlement, including exclusive leaf-or-refinement shape, strict-rank termination, child-local return, parent-only commit, child-refusal evidence, and rebound retention" "every edge is classified and any durable owner action is settled by pantheon-sovereign-effect-settlement, including prepare authorize act observe commit and recover-signal order" "the closed edge-effect classification is: semantics-reviewed review-record owner effect; machine-admitted evaluation-only; frontier-admitted Chronos owner effect; leaf-forged Vellum owner effect; owner-qualified qualification-owner effect; evidence-folded evaluation-only parent commit; outcome-disposed human-disposition owner effect; frontier-resumed Chronos owner effect; cycle-held cycle-journal owner effect; cycle-rebound cycle-journal owner effect; pending-refreshed cycle-journal owner effect; terminal-refusal-recorded disposition-journal owner effect" "the same preparation, authority, owner-truth, uncertainty, evidence-fold, and human-disposition law remains invariant across changes in altitude, breadth, depth, direction, and navigation path" "traversal may proceed inward, outward, upward, downward, laterally, or through a proven semantic fold to a non-adjacent eligible frontier without bypassing or weakening any invariant" "every resumption rebinds the exact intent machine state evidence authority standing dissent and open obligations, revalidates anything that may be stale, and grants no authority from elapsed time or prior momentum" "the machine's common protected-advancement checkpoint is one named obligation evaluated at transition time: the bound intent revision remains current, source outcomes hold, consumed authority standing admission and evidence are current and owner-native, human-gate applicability comes from the governing intent or its named authority with unknown applicability treated as applicable, applicable gates carry challenge-bound Aegis presence, and stale unknown or unverifiable inputs refuse advancement; edge clauses may strengthen but never redefine or narrow it" "routing is exhaustive and precedence-ordered: one eligible advancement may commit; transient noneligibility that clears under source-local re-evaluation remains at the source; any condition needing an external owner gate or disposition enters cycle-pending; an explicit governing terminal-refusal criterion reaches outcome-disposed only through cycle-pending; and only complete governing-root evidence reaches attained disposition" "diagnostic observations bind measured operation or resource interval and exact lineage; count attempts unique commits equivalent replays refusals unknowns and pending reconciliation separately; measure latency state dwell evidence age pending backlog and approval load; retain the failed clause and coverage gaps; and never become signals receipts or authority" "only owner-qualified evidence and required human gates can advance the delivered outcome")
     (who "the accountable human sponsor, affected stakeholders, product manager, constrained delivery agents, sovereign component owners, and independent verifiers")
     (what "the canonical center-out delivery and planning machine")
     (when "for every material Pantheon journey, planning refinement, implementation, test, acceptance, and rollout decision")
     (where "Vellum intent artifacts, Rune and Scry semantics, Smith projections, Chronos planning, owner execution boundaries, Agora deliberation, and observable evidence surfaces")
     (why "prompt-to-code drift, speculative decomposition, shadow ownership, and unverifiable completion destroy the meaning the system exists to preserve")
-    (how "bind exact intent, review Rosetta and holes, admit one canonical Rune, select only the compelled frontier, recursively refine bounded leaf machines, forge code and tests, qualify real owner behavior, monadically fold receipts upward, and require named-human disposition wherever standing or consequence demands it")
-    (extent "delivery governance and evidence composition only; no component effect, task mutation, acceptance, prioritization, authority expansion, or rollout is implied by structural projection")
+    (how "bind exact intent, review Rosetta and holes, admit one canonical Rune, select the smallest compelled frontier in the current coordinate frame, recursively refine or semantically fold across bounded machine frames, forge code and tests, qualify real owner behavior, monadically fold receipts toward the governing obligation, and require named-human disposition wherever standing or consequence demands it")
+    (extent "an invariant delivery spine, common advancement checkpoint, and evidence-composition law across arbitrary bounded coordinate frames; not a fixed component itinerary, linear traversal order, universal decomposition shape, component effect, task mutation, acceptance, prioritization, authority expansion, or rollout")
     (examples "a journey Rune projects a Chronos dependency frontier; one selected obligation refines into a bounded owner Rune whose forged code and tests produce receipts that satisfy the parent edge without rewriting its intent"))
   (initial intent-bound)
+  (ref depends-on pantheon-recursive-frame-settlement)
+  (ref depends-on pantheon-sovereign-effect-settlement)
 
   (state intent-bound
     (context human-impact-decision architecture-flow-review)
@@ -35,7 +37,7 @@
     (rosetta
       (intent "make the governing meaning and its holes explicit before executable projection")
       (values residual-context equitable-review refusal-over-invention)
-      (outcomes "the compass and narrative preserve intent, values, outcomes, context, constraints, examples, non-goals, owners and authority limits" "the review answers whether the right stakeholder ensemble is present and retains every material hole or dissent")
+      (outcomes "the compass and narrative preserve intent, values, outcomes, context, constraints, examples, non-goals, owners and authority limits" "the review answers whether the right stakeholder ensemble is present and binds every material hole, standing gap, or dissent to the obligations it affects, its resolution authority, and whether dependent advancement is blocked")
       (who "independently attributable stakeholders and grounded advisers")
       (what "a reviewed Rosetta and question set")
       (when "after exact intent binding")
@@ -51,7 +53,7 @@
     (rosetta
       (intent "admit one canonical machine without weakening reviewed meaning")
       (values compiler-integrity total-traceability)
-      (outcomes "Scry accepts the exact canonical Rune and every reviewed semantic claim is represented or retained as an explicit unresolved gate" "machine path, obligations, state identities, source identity and typed-IR identity are reproducible")
+      (outcomes "Scry accepts the exact canonical Rune and revision-bound trace evidence maps every reviewed claim nonclaim and gate to an admitted obligation or explicit unresolved gate" "the mandatory-path inventory is bound to the reviewed obligations gates and nonclaims and covers every permitted advancement material nonadvancement recovery continuation owner-effect and uncertain-commit route in the admitted scope" "identified mandatory paths include their expected advancement and refusal cases under independent coverage review" "machine path, obligations, state identities, source identity and typed-IR identity are reproducible")
       (who "Rune and Scry under independent review")
       (what "the canonical executable semantic blueprint")
       (when "after Rosetta review is adequate for the bounded scope")
@@ -67,13 +69,13 @@
     (rosetta
       (intent "select the smallest currently compelled frontier and expose adjacent discoveries without executing them")
       (values center-out-planning bounded-work anti-speculation)
-      (outcomes "Chronos binds the root machine identity, current state, eligible obligation, exact dependencies, resolution links, and evidence needed to advance" "only the compelled critical-path leaf is admitted for execution while adjacent gaps remain classified backlog or required follow-up")
+      (outcomes "Chronos binds the root machine identity, current state, eligible obligation, exact dependencies, resolution links, satisfied prerequisites, open enforced obligations, and evidence needed to advance" "the selected frontier records its altitude, breadth, depth, direction, parent obligation, and navigation provenance without making those coordinates part of the governing meaning" "only the compelled critical-path leaf is admitted for execution while adjacent gaps remain classified backlog or required follow-up" "a semantic fold to a non-adjacent frontier is eligible only when exact lineage accounts for every crossed obligation, valid evidence satisfies every destination prerequisite, and every other open obligation retains its enforcement, standing, and uncertainty; visual or topological proximity grants no bypass")
       (who "Chronos, the product manager, and the separately authorized planning authority")
       (what "one owner-backed executable planning frontier")
       (when "after machine admission and before recursive decomposition")
       (where "the canonical Chronos roadmap")
       (why "drilling into a convenient subsystem before proving its parent obligation creates costly semantic drift")
-      (how "project states and edges into dependency-aware work packets and select by machine eligibility, owner evidence, risk, and human disposition")
+      (how "project states and edges into dependency-aware work packets; choose the current coordinate frame; select by machine eligibility, owner evidence, risk, and human disposition; and retain the proof for any inward, outward, lateral, or folded traversal")
       (extent "planning projection only; no silent priority, status, lease, or acceptance mutation")
       (examples "the open edge selects an owner-result receipt; UI polish is captured but not executed on that frontier")))
 
@@ -83,7 +85,7 @@
     (rosetta
       (intent "recursively refine the selected obligation into context-bounded forged code and test projections")
       (values holofractal-law same-semantics-independent-oracles bounded-context)
-      (outcomes "each child machine names its parent obligation and proves that its outcomes satisfy rather than broaden or narrow that obligation" "Smith target-verifies implementation and independently useful test oracles with exact source, IR, compiler and target lineage")
+      (outcomes "each required child is a separately identified bound machine instance that traverses this same spine with explicit parent obligation current state evidence and return condition, so partial progress remains resumable without impersonating parent completion" "each child machine binds its parent obligation, exact governing intent, inherited gates, required child obligations, and return condition, then supplies a reviewed refinement argument proving that its outcomes satisfy rather than broaden or narrow the parent's satisfaction conditions" "recursion may change scale, shape, breadth, depth, or direction while preserving the same admission and advancement law, governing invariants, and explicit nonclaims" "Smith target-verifies implementation and independently useful test oracles capable of detecting shared projection drift with exact source, IR, compiler and target lineage")
       (who "bounded implementation and verification workers using Rune, Scry, Smith, Dendrite and Vellum")
       (what "one or more recursively forged executable leaves")
       (when "after the exact frontier is owner-admitted")
@@ -97,16 +99,16 @@
     (context live-verification external-calls)
 
     (rosetta
-      (intent "qualify the forged leaf against real sovereign owner behavior and observable failure modes")
+      (intent "qualify the complete required child set against real sovereign owner behavior and observable failure modes")
       (values real-process-evidence uncertainty-honesty red-use-golden-signals)
-      (outcomes "focused deterministic, property, adversarial, restart, lost-reply and real-process checks produce exact owner receipts or typed refusals" "events, logs, metrics and traces orient diagnosis without impersonating durable effects, authority, acceptance or completion")
+      (outcomes "focused deterministic, property, adversarial, restart, lost-reply and real-process checks keep success, refusal, unknown, and pending reconciliation distinct while producing exact revision-operation-scope-bound owner receipts" "authoritative owner results are re-observed after uncertain delivery and replay-safe advancement is proven before an effect is established" "applicable RED, USE, and golden-signal observations and known coverage gaps orient diagnosis without impersonating durable effects, authority, acceptance or completion")
       (who "the sovereign component owner and independent verifier")
-      (what "runtime qualification of one forged leaf")
+      (what "runtime qualification of every required child instance for the selected frontier")
       (when "after target verification and bounded publication")
       (where "owner processes, focused harnesses, Oculus and retained evidence artifacts")
       (why "compiler correctness does not prove deployed owner facts or journey behavior")
       (how "run risk-proportional focused gates, preserve unknown outcomes, reconcile exact operations, and retain provenance and diagnostic evidence")
-      (extent "qualified owner behavior for the selected leaf; no parent completion until evidence folds successfully")
+      (extent "qualified owner behavior for the exact required child set; no parent completion until its admitted composition law folds successfully")
       (examples "a restarted daemon returns the same result receipt after reply loss and exposes bounded RED, USE and golden-signal evidence")))
 
   (state evidence-folded
@@ -115,7 +117,7 @@
     (rosetta
       (intent "monadically fold exact child evidence into the parent obligation without additive semantic mutation")
       (values compositional-proof no-laundering replay-stability)
-      (outcomes "the parent transition consumes only typed child receipts whose identities, nonclaims and required owner observations match its precondition" "zero, multiple, stale, conflicting, uncertain or semantically broader evidence refuses and remains actionable")
+      (outcomes "the parent transition consumes one unambiguous admissible composition of all required typed child receipts whose membership identities nonclaims required owner observations valid dependency ordering and permitted regrouping equivalence match its precondition" "the composition may contain multiple distinct receipts, but missing, partial, stale, conflicting, uncertain, semantically broader, ambiguously composed, or non-idempotently replayed evidence refuses and remains actionable" "each return independently re-evaluates the parent, may advance only one already enabled parent edge, and re-enters frontier selection under the same law when required work remains")
       (who "the parent machine evaluator and independent reviewer")
       (what "one evidence-preserving recursive return")
       (when "after every required leaf is owner-qualified")
@@ -125,20 +127,36 @@
       (extent "one parent transition only; no inferred neighboring state or downstream authority")
       (examples "the child receipt satisfies result binding but grants no Agora publication or Chronos completion")))
 
+  (state cycle-pending
+    (context operator-transition-decision claiming-completion)
+
+    (rosetta
+      (intent "hold a nonadvancing cycle explicitly when continuation cannot yet lawfully proceed")
+      (values uncertainty-honesty no-momentum-authority resumability)
+      (outcomes "the exact source state intent revision machine state evidence authority standing dissent open obligations prepared or in-flight operation identities required child instance identities states and cycles interruption reason and owner-linked resolution are durably retained" "attributable diagnostic annotations may refresh the pending reason resolution owner and evidence without advancing or rewriting retained history" "no protected action advancement acceptance or terminal signal occurs while the cycle is pending" "diagnostic observations expose the pending reason age approval load and affected obligation without becoming authority")
+      (who "the current machine owner, applicable sovereign owners, planning authority, and accountable human authorities")
+      (what "one explicit nonterminal pending continuation")
+      (when "a pause interruption stale dependency unresolved gate uncertain owner result or material dispute prevents lawful advancement")
+      (where "the revision-bound cycle record, Chronos resolution link, Aegis when a human gate is applicable, and observable evidence surfaces")
+      (why "silence timeout and interrupted execution cannot be mistaken for refusal completion or permission to continue")
+      (how "commit the pending snapshot before emitting its signal, preserve every open obligation and nonclaim, and await fresh owner-native evidence or disposition")
+      (extent "one held evaluation cycle; no terminal refusal attainment acceptance priority change or owner effect")
+      (examples "a stale planning authorization holds the cycle with its resolution owner until a fresh cycle can rebind it")))
+
   (state outcome-disposed
     (context user-acceptance-review claiming-completion)
 
     (rosetta
-      (intent "close the bounded outcome only after exact evidence and every required human disposition")
+      (intent "dispose one bounded evaluation cycle as attained or terminally refused without conflating pending continuation")
       (values accountable-acceptance honest-completion reversibility)
-      (outcomes "the governing outcome is either demonstrably achieved, explicitly refused, or remains pending with an actionable owner-linked resolution" "any consequential acceptance, go-no-go or rollout decision carries the named human authority and challenged artifact identity")
+      (outcomes "the bounded evaluation cycle records exactly one of demonstrably achieved under its satisfaction evidence or terminally refused under its governing refusal evidence" "pending continuation remains in cycle-pending and can never enter this state" "unresolved material gates block attainment and acceptance" "any consequential acceptance, go-no-go or rollout decision carries evidence of Aegis presence plus the named human authority, challenged artifact identity, scope, dissent, and owner-native re-observation of the resulting effect")
       (who "the accountable acceptance owner, sponsor, affected stakeholders and sovereign owners")
-      (what "the terminal disposition of the bounded delivery machine")
-      (when "after recursive evidence reaches the root and required gates are answered")
-      (where "Chronos, Aegis, Vellum review artifacts and the operator agenda")
+      (what "the explicit disposition of one bounded evaluation cycle")
+      (when "after recursive evidence reaches the root for attainment or any source state satisfies an explicit governing terminal-refusal criterion")
+      (where "Chronos, Vellum review artifacts, the operator agenda, and Aegis present at every applicable human gate, challenge, and recorded disposition")
       (why "agents, tests, ensembles and green telemetry cannot impersonate accountable human judgment")
       (how "present exact outcomes and dissent, obtain owner-native dispositions, re-observe resulting state, and retain rollback or follow-up paths")
-      (extent "the exact bounded objective only; no blanket approval for adjacent work")
+      (extent "the exact bounded objective only; no blanket approval for adjacent work; rollback follow-up or superseding work begins a newly bound cycle and is not a transition of this disposed cycle")
       (examples "the sponsor approves the exact release candidate while a separate backlog item remains open")))
 
   (edge
@@ -158,7 +176,7 @@
       (how "review and retain holes")
       (extent "no executable claim")
       (examples "intent reviewed"))
-    (precondition "intent-bound's outcomes hold; the review is independently attributable, asks whether the right ensemble is present, preserves every promised outcome and non-goal, and leaves every material unresolved meaning as a typed hole"))
+    (precondition "the common protected-advancement checkpoint holds; intent-bound's outcomes hold; an attributable review record asks whether the right ensemble is present, records the standing established for the bounded scope, preserves conflicting judgments plus every promised outcome and non-goal, and binds every material hole standing gap dissent or blocking dispute to its affected obligations resolution authority and blocking effect while permitting scoped review of unaffected obligations"))
 
   (edge
     (from rosetta-reviewed)
@@ -177,7 +195,7 @@
       (how "canonicalize validate and prove")
       (extent "no runtime claim")
       (examples "machine admitted"))
-    (precondition "rosetta-reviewed's outcomes hold; exact canonical source and typed IR preserve all resolved semantics and explicit gates, Scry admits them without unsupported deletion or reinterpretation, and mandatory paths have zero failures"))
+    (precondition "the common protected-advancement checkpoint holds; rosetta-reviewed's outcomes hold; every hole that prevents faithful semantic admission has an attributable disposition from its recorded resolution authority while an admitted gate may remain open only as an explicit blocker of named downstream obligations; revision-bound trace evidence maps every reviewed claim nonclaim hole standing gap dissent and gate to admitted obligations or explicit unresolved gates with blocking effects; the mandatory-path inventory is bound to reviewed obligations gates and nonclaims and covers every permitted advancement material nonadvancement recovery continuation owner-effect and uncertain-commit route; independent coverage review finds no unsupported omission deletion or reinterpretation; exact canonical source and typed IR are reproducible; and Scry reports zero mandatory-path failures"))
 
   (edge
     (from rune-admitted)
@@ -196,7 +214,7 @@
       (how "project obligations and dependencies")
       (extent "one frontier")
       (examples "frontier admitted"))
-    (precondition "rune-admitted's outcomes hold; Chronos projects the exact root identity and current obligation, all prerequisites and blockers have owner-linked resolution, adjacent discoveries are classified without execution, and the selected leaf is the smallest compelled critical-path work"))
+    (precondition "the common protected-advancement checkpoint holds; rune-admitted's outcomes hold; the separately authorized planning decision binds the evaluated machine state evidence authority standing and rationale for selecting the smallest compelled critical-path work; equally eligible or disputed candidates remain nonadvancing until attributable planning disposition retains scope rationale dissent and a fresh eligibility check; Chronos projects the exact root identity current obligation satisfied prerequisites open enforced obligations and owner-linked resolutions without treating a linked resolution as satisfaction; adjacent discoveries are classified without execution; the selected frontier records its altitude breadth depth direction and navigation frame; and any semantic fold accounts for every crossed obligation and gate, carries every other open obligation with enforcement standing and uncertainty intact, proves valid satisfaction evidence for every destination prerequisite, and grants no bypass authority"))
 
   (edge
     (from frontier-selected)
@@ -215,7 +233,7 @@
       (how "refine prove forge and review")
       (extent "candidate artifacts")
       (examples "leaf forged"))
-    (precondition "frontier-selected's outcomes hold; every child binds the exact parent obligation, fits its admitted context and authority budget, retains parent nonclaims, passes Scry and Smith target verification, and publishes code and test changes only through revision-bound Vellum owner actions"))
+    (precondition "the common protected-advancement checkpoint holds; frontier-selected's outcomes hold; pantheon-recursive-frame-settlement exclusively admits the selected obligation as a directly executable rank-zero leaf or a finite strict-rank refinement and binds every required child instance parent obligation current state evidence gates nonclaims and return condition; every child supplies an independently reviewed refinement argument, fits its admitted context and authority budget, provides a test oracle capable of detecting shared projection drift, and passes Scry and Smith target verification; pantheon-sovereign-effect-settlement classifies each edge and settles every forging or Vellum publication action under one prepared operation with current owner admission authorization applicable Aegis challenge owner-native re-observation durable commit and recoverable signal; unknown operation or commit results enter reconciliation and prohibit a new attempt for the obligation"))
 
   (edge
     (from leaf-forged)
@@ -234,7 +252,7 @@
       (how "execute focused gates and retain receipts")
       (extent "selected leaf")
       (examples "owner qualified"))
-    (precondition "leaf-forged's outcomes hold; focused risk-proportional gates exercise success refusal uncertainty restart and adversarial cases against the real owner boundary, retain exact provenance, and instrumentation follows RED USE and golden-signal guidance without becoming authority"))
+    (precondition "the common protected-advancement checkpoint holds; leaf-forged's outcomes hold for the exact required child set; focused risk-proportional gates exercise success refusal unknown pending-reconciliation restart lost-reply and adversarial cases against the real owner boundary; a refusal advances only when the selected obligation explicitly accepts that exact refusal evidence and otherwise blocks; unknown and pending reconciliation remain nonadvancing with the exact retained obligation operation identity and owner-linked reconciliation path; every accepted owner observation and independent verification is bound to exact revision operation and scope; authoritative results are re-observed after uncertainty and replay-safe advancement is proven; the selected operation receipt remains distinct from qualification coverage; applicable RED USE and golden-signal observations plus coverage gaps retain exact lineage without becoming authority; pantheon-sovereign-effect-settlement governs every effectful qualification; and every required child instance reaches owner qualification before pantheon-recursive-frame-settlement may prepare its local return"))
 
   (edge
     (from owner-qualified)
@@ -253,7 +271,7 @@
       (how "join lineage receipts and nonclaims")
       (extent "one parent edge")
       (examples "evidence folded"))
-    (precondition "owner-qualified's outcomes hold; exact child lineage and owner receipts match the parent precondition, zero or multiple eligible interpretations refuse, no child nonclaim is laundered into authority, and the parent advances exactly one compelled edge"))
+    (precondition "the common protected-advancement checkpoint holds; owner-qualified's outcomes hold; pantheon-recursive-frame-settlement binds each required refinement to its parent obligation governing intent inherited gates required child obligations and return condition and admits one exact local satisfied or refused return only after the complete required child set settles; the parent evaluator alone commits the single enabled parent edge against the exact admissible composition and the child closes locally only after re-observing that parent commit; a terminally refused child remains attributable parent evidence for authorized re-refinement hold or terminal disposition and never decides the parent automatically; missing partial pending stale conflicting uncertain broader ambiguous or non-idempotently replayed compositions remain nonadvancing; every crossed obligation and gate is accounted for, valid evidence satisfies every destination prerequisite, every other open obligation retains enforcement standing and uncertainty, and no child nonclaim is laundered into authority"))
 
   (edge
     (from evidence-folded)
@@ -272,7 +290,132 @@
       (how "present challenge decide and re-observe")
       (extent "exact objective")
       (examples "outcome disposed"))
-    (precondition "evidence-folded's outcomes hold at the governing root; every required owner observation is current, every admitted stakeholder finding is disposed or explicitly pending, and each consequential acceptance go-no-go or rollout decision has the exact named-human receipt rather than agent test ensemble or silence substitution"))
+    (precondition "the common protected-advancement checkpoint holds; evidence-folded's outcomes hold at the governing root with no required work remaining; every required owner observation is current and owner-native; attainment satisfies the exact governing outcome evidence; every applicable blocking gate and finding is resolved while attributed dissent and its authorized disposition are retained even when disagreement remains; every applicable human gate challenge and recorded disposition carries challenge-bound evidence of Aegis presence; and each consequential acceptance go-no-go or rollout decision binds the exact named-human authority challenged artifact scope dissent and re-observed resulting owner effect rather than agent test ensemble telemetry or silence substitution"))
+
+  (edge
+    (from evidence-folded)
+    (to frontier-selected)
+    (emit frontier-resumed)
+
+    (rosetta
+      (intent "return a committed non-root fold to selection when required work remains")
+      (values recursive-continuation no-bypass)
+      (outcomes "one freshly rebound frontier is eligible under the same law")
+      (who "the parent evaluator and planning authority")
+      (what "recursive return edge")
+      (when "the fold is committed below the governing root or root work remains")
+      (where "the parent machine and Chronos frontier")
+      (why "child completion does not imply root disposition")
+      (how "rebind and revalidate the retained frame before selection")
+      (extent "one return to selection; no inferred completion")
+      (examples "a qualified child returns while a sibling obligation remains"))
+    (precondition "the common protected-advancement checkpoint holds; evidence-folded's outcomes hold; the committed fold is below the governing root or exact required work remains under an explicit root-completion predicate; the retained intent parent frame machine state evidence authority standing dissent and open obligations are freshly rebound; the separately authorized planning decision again establishes the smallest compelled frontier, tie and dispute handling, exact Chronos obligations dependencies and resolutions, and any fold eligibility; affected prerequisites are revalidated; no prior-cycle authority is carried forward; frontier-selected's outcomes hold at commitment; and the governing-root completion predicate for outcome disposition does not hold"))
+
+  (edge
+    (from intent-bound)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted intent binding") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "binding cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "standing is stale"))
+    (precondition "intent-bound cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations in-flight operation identities reason and owner-linked resolution are durably committed before the cycle-held signal"))
+
+  (edge
+    (from rosetta-reviewed)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted semantic review") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "review cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "a blocking dispute remains"))
+    (precondition "rosetta-reviewed cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations in-flight operation identities reason and owner-linked resolution are durably committed before the cycle-held signal"))
+
+  (edge
+    (from rune-admitted)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted frontier admission") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "selection cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "planning authority is stale"))
+    (precondition "rune-admitted cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations in-flight operation identities reason and owner-linked resolution are durably committed before the cycle-held signal"))
+
+  (edge
+    (from frontier-selected)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted refinement") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "forging cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "owner admission is unknown"))
+    (precondition "frontier-selected cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations prepared or in-flight operation identities reason and owner-linked reconciliation are durably committed before the cycle-held signal"))
+
+  (edge
+    (from leaf-forged)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted owner qualification") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "qualification cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "an owner reply is lost"))
+    (precondition "leaf-forged cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations prepared or in-flight operation identities reason and owner-linked reconciliation are durably committed before the cycle-held signal"))
+
+  (edge
+    (from owner-qualified)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted evidence composition") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "folding cannot advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "returns conflict"))
+    (precondition "owner-qualified cannot lawfully advance because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result competing return material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations prepared or in-flight operation identities reason and owner-linked reconciliation are durably committed before the cycle-held signal"))
+
+  (edge
+    (from evidence-folded)
+    (to cycle-pending)
+    (emit cycle-held)
+    (rosetta (intent "hold interrupted root or recursive disposition") (values uncertainty) (outcomes "the exact cycle is retained without advancement") (who "machine owner") (what "pending edge") (when "neither return nor disposition can advance") (where "cycle record") (why "pause is not permission") (how "commit a pending snapshot") (extent "nonterminal hold") (examples "a human gate remains open"))
+    (precondition "evidence-folded can lawfully reach neither frontier-selected nor attained outcome-disposed because of a pause interruption stale or unknown dependency unresolved material gate uncertain owner result material dispute or satisfied explicit terminal-refusal criterion; the exact source state intent revision evidence authority standing dissent open obligations prepared or in-flight operation identities reason and owner-linked reconciliation are durably committed before the cycle-held signal"))
+
+  (edge
+    (from cycle-pending)
+    (to intent-bound)
+    (emit cycle-rebound)
+
+    (rosetta
+      (intent "start a fresh bounded cycle from retained pending truth")
+      (values fresh-authority preserved-evidence)
+      (outcomes "the current admitted intent and all retained obligations are rebound without momentum authority")
+      (who "machine owner and applicable authorities")
+      (what "fresh-cycle rebinding edge")
+      (when "owner-native evidence or disposition permits re-evaluation")
+      (where "the new revision-bound cycle record")
+      (why "continuation must not inherit stale permission")
+      (how "create a new cycle identity and revalidate every mutable dependency")
+      (extent "re-entry at intent binding; no automatic advancement")
+      (examples "fresh planning authority reopens a held frontier"))
+    (precondition "the common protected-advancement checkpoint's current-intent owner-truth standing Aegis and stale-input clauses hold for rebinding while its source-outcome clause is satisfied by cycle-pending; a new cycle identity binds the current admitted intent revision and the exact retained source state evidence authority standing dissent open obligations operation identities and required child instance identities states and cycles; pantheon-sovereign-effect-settlement reconciles every retained operation to an exact result or carries it as a blocking unknown; pantheon-recursive-frame-settlement reconciles every live child to a current state or carries it as a blocking unknown and prohibits duplicate child instantiation for the same obligation; the continuation route re-evaluates every admitted obligation from intent-bound and may use still-current evidence only where its exact scope discharges that obligation; a superseding intent requires attributable disposition of every affected retained obligation and prior receipts remain attributable but stale until requalified; authority expiry scope comes from the governing intent and named authority owners with strict cycle-scoped expiry as the default; and elapsed time prior momentum or the pending signal grants no authority"))
+
+  (edge
+    (from cycle-pending)
+    (to cycle-pending)
+    (emit pending-refreshed)
+
+    (rosetta
+      (intent "refresh attributable pending diagnostics without advancing or rewriting history")
+      (values auditability nonadvancement)
+      (outcomes "new reason evidence or resolution ownership is appended to the held cycle")
+      (who "the pending-record owner and applicable resolution authority")
+      (what "pending annotation edge")
+      (when "the held condition changes but lawful continuation remains unavailable")
+      (where "the append-only pending record")
+      (why "long-lived holds need current orientation without silent mutation")
+      (how "append attributable evidence and preserve prior entries")
+      (extent "one cycle-journal append only; no protected advancement or external owner effect")
+      (examples "the resolution owner changes while the gate remains open"))
+    (precondition "cycle-pending's outcomes hold; the exact pending reason evidence resolution owner dwell or approval load changed attributably; prior history remains immutable; all open obligations in-flight operations authority standing and dissent remain bound; and no advancement terminal refusal or acceptance signal is emitted"))
+
+  (edge
+    (from cycle-pending)
+    (to outcome-disposed)
+    (emit terminal-refusal-recorded)
+
+    (rosetta
+      (intent "record a governing terminal refusal without laundering a pending hold")
+      (values explicit-refusal accountable-closure)
+      (outcomes "the exact refusal criterion and authority terminally dispose the bounded cycle")
+      (who "the governing refusal authority and affected stakeholders")
+      (what "terminal-refusal edge")
+      (when "the bound objective's explicit refusal criterion is satisfied")
+      (where "the disposition record and Aegis when human judgment applies")
+      (why "an explicit refusal is different from uncertainty or delay")
+      (how "bind criterion evidence authority dissent and owner-native re-observation")
+      (extent "terminal refusal of the exact bounded objective only")
+      (examples "the accountable owner refuses the exact unsafe rollout"))
+    (precondition "the common protected-advancement checkpoint's current-intent owner-truth standing Aegis and stale-input clauses hold for terminal disposition while its source-outcome clause is satisfied by cycle-pending; the exact governing terminal-refusal criterion for the bounded objective is satisfied by current owner-native evidence and its named authority; no unknown stale merely pending withdrawal or supersession substitutes unless the governing intent explicitly defines it as terminal refusal; applicable human challenge and disposition carry challenge-bound Aegis presence; any resulting owner effect follows prepared-operation authorization action observation commit and signal order; and the durable refusal commit precedes the terminal-refusal-recorded signal"))
 
   (signal semantics-reviewed
     (rosetta
@@ -323,7 +466,7 @@
       (outcomes "projection identity is observable")
       (who reviewers)
       (what "forge signal")
-      (when "targets verify")
+      (when "target verification and authorized revision-bound publication complete")
       (where "delivery evidence")
       (why "generated artifacts need provenance")
       (how "emit source IR compiler and target identities")
@@ -358,17 +501,87 @@
       (extent "one edge")
       (examples "evidence folded")))
 
+  (signal frontier-resumed
+    (rosetta
+      (intent "announce a committed recursive return to frontier selection")
+      (values resumability lineage)
+      (outcomes "the rebound parent frame and remaining obligation are observable")
+      (who "authorized planners and reviewers")
+      (what "recursive-continuation signal")
+      (when "the return transition is durably committed")
+      (where "the recursive controller and Chronos")
+      (why "remaining work must not disappear behind child success")
+      (how "emit exact cycle edge transition parent and obligation identities")
+      (extent "diagnostic orientation only; no authority")
+      (examples "a sibling frontier becomes eligible")))
+
+  (signal cycle-held
+    (rosetta
+      (intent "announce an explicit nonadvancing pending cycle")
+      (values uncertainty-honesty)
+      (outcomes "the held obligation reason age and resolution owner are observable")
+      (who "authorized operators stakeholders and reviewers")
+      (what "pending-cycle signal")
+      (when "the pending snapshot is durably committed")
+      (where "the operator agenda and diagnostic evidence")
+      (why "blocked and unknown work must be orienting without becoming terminal")
+      (how "emit exact cycle source obligation and resolution lineage")
+      (extent "diagnostic status only; no advancement refusal or acceptance")
+      (examples "a lost owner reply holds the cycle")))
+
+  (signal pending-refreshed
+    (rosetta
+      (intent "announce an attributable append-only refresh of a held cycle")
+      (values orientation auditability)
+      (outcomes "updated pending diagnostics are observable without advancement")
+      (who "authorized operators stakeholders and reviewers")
+      (what "pending-refresh signal")
+      (when "the append-only refresh is durably committed")
+      (where "the operator agenda and diagnostic evidence")
+      (why "long-lived holds need current resolution context")
+      (how "emit exact cycle annotation and prior-entry lineage")
+      (extent "diagnostic refresh only; no authority or state advancement")
+      (examples "a new owner-linked resolution estimate is appended")))
+
+  (signal cycle-rebound
+    (rosetta
+      (intent "announce a freshly rebound evaluation cycle")
+      (values freshness no-momentum-authority)
+      (outcomes "the new cycle and retained lineage are observable")
+      (who "authorized operators and reviewers")
+      (what "cycle-rebinding signal")
+      (when "fresh rebinding is durably committed")
+      (where "the cycle record")
+      (why "resumption must expose its new authority and evidence boundary")
+      (how "emit prior and new cycle identities plus revalidation result identities")
+      (extent "re-entry only; no protected advancement")
+      (examples "a held cycle restarts at intent binding")))
+
+  (signal terminal-refusal-recorded
+    (rosetta
+      (intent "announce an exact terminal refusal")
+      (values accountable-refusal)
+      (outcomes "the governing criterion evidence and authority are observable")
+      (who "affected stakeholders and authorized reviewers")
+      (what "terminal-refusal signal")
+      (when "the refusal transition is durably committed")
+      (where "the disposition record and operator agenda")
+      (why "refusal must remain distinct from pending unknown or failure")
+      (how "emit exact cycle criterion evidence authority and effect identities")
+      (extent "the exact bounded objective only")
+      (examples "an unsafe rollout is explicitly refused")))
+
   (signal outcome-disposed
     (rosetta
-      (intent "announce bounded disposition")
+      (intent "announce bounded evaluation-cycle disposition")
       (values accountability)
-      (outcomes "decision and authority are observable")
+      (outcomes "attainment is observable without conflation with refusal or pending continuation")
       (who stakeholders)
       (what "disposition signal")
-      (when "root gate resolves")
+      (when "the bounded evaluation cycle durably records attained disposition")
       (where "operator agenda")
       (why "completion requires accountability")
       (how "emit exact disposition receipt")
       (extent "one objective")
       (examples "outcome disposed")))
-  (epistemic-tier bool))
+  (epistemic-tier maybe))

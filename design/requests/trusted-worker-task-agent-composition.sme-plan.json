@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fold_load_id": "rune/sme/triggers",
+  "lattice_load_id": "pantheon/design/pantheon-concerns",
+  "tags": [
+    "stating-a-design-decision",
+    "external-calls",
+    "access-control-decision",
+    "designing-test-harness",
+    "security-test-design"
+  ],
+  "depth": "activated",
+  "max_roles": 8,
+  "max_surface_bytes": 131072
+}

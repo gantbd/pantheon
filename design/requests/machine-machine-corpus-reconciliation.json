@@ -1,0 +1,119 @@
+{
+  "machine_load_id": "rune/fsm/bounded-agent-development",
+  "fold_load_id": "rune/sme/triggers",
+  "tags": [
+    "reviewing-fsm-semantics",
+    "supervising-child-sagas",
+    "instrumenting-test-pathways",
+    "claiming-completion"
+  ],
+  "visited_states": [
+    "task-admitted",
+    "ensemble-fit-reviewed",
+    "design-admitted",
+    "machine-validated",
+    "projection-prepared",
+    "capability-refused"
+  ],
+  "observations": [
+    {
+      "id": "machine-authoring",
+      "summary": "Reviewed Rosetta and explicit topology must become legal Rune, exact typed IR, and a private Smith-compatible candidate without invented law or publication authority.",
+      "material": true,
+      "source": "runtime",
+      "kind": "activity",
+      "evidence_refs": [
+        "design/runes/pantheon-claimed-task-local-agent-settlement.machine.rune",
+        "Pantheon rune.author exact-source refusal"
+      ],
+      "mappings": [
+        {
+          "kind": "fsm",
+          "id": "rune/fsm/rune-authoring",
+          "digest": "sha256:55133d7d2a57bbabcad145174bed4582a43ca391e7cc68f48df9dcf37a5fd15a"
+        }
+      ]
+    },
+    {
+      "id": "bounded-owner-development",
+      "summary": "A task must progress through stakeholder challenge, machine proof, fail-closed projection, Vellum-owned publication, independent verification, and human acceptance without shell authority.",
+      "material": true,
+      "source": "fsm",
+      "kind": "activity",
+      "evidence_refs": [
+        "design/runes/pantheon-managing-director-operating-model.machine.rune"
+      ],
+      "mappings": [
+        {
+          "kind": "fsm",
+          "id": "rune/fsm/bounded-agent-development",
+          "digest": "sha256:88833c7cfeaf56f85e943637a455460394b014e2444a50467516ee30c3553d15"
+        }
+      ]
+    },
+    {
+      "id": "task-room-participation",
+      "summary": "One exact Chronos attempt must bind one Agora room and one owner-observed agent participation, with OutcomeUnknown fenced and reconciled from owner truth.",
+      "material": true,
+      "source": "fsm",
+      "kind": "interaction",
+      "evidence_refs": [
+        "design/runes/pantheon-claimed-task-local-agent-settlement.machine.rune"
+      ],
+      "mappings": [
+        {
+          "kind": "fsm",
+          "id": "rune/fsm/task-agent-journey",
+          "digest": "sha256:8518731fa357cb1536004ff8e84b8e2459b08f5c5cbeb7e5596d230971b95765"
+        }
+      ]
+    },
+    {
+      "id": "instrumented-qualification",
+      "summary": "Code and tests derive from the machine and require pathway evidence, RED/USE/golden signals, real verification, adversarial validation, and finding triage before completion.",
+      "material": true,
+      "source": "fsm",
+      "kind": "activity",
+      "evidence_refs": [
+        "design/runes/aegis-v2-owner-mapping-tests.machine.rune"
+      ],
+      "mappings": [
+        {
+          "kind": "fsm",
+          "id": "rune/fsm/instrumented-tdd",
+          "digest": "sha256:d9d0592e8a1e620d92e8146964a5c5163a6b3994c5103c1e8c674aee28f72dca"
+        }
+      ]
+    },
+    {
+      "id": "corpus-learning-loop",
+      "summary": "Consequential lessons and frictions must be compared against exact current FSM and SME identities, classified, then reviewed before any corpus mutation.",
+      "material": true,
+      "source": "runtime",
+      "kind": "interaction",
+      "evidence_refs": [
+        "design/evidence/trusted-worker-task-agent-refusal-review.md",
+        "Dendrite live registry 127.0.0.1:64832"
+      ],
+      "mappings": [
+        {
+          "kind": "fsm",
+          "id": "dendrite/fsm/corpus-reconciliation",
+          "digest": "sha256:547dd609a99c77362b78ec6b9529db0fbc0fc920c8c244df537a2a52c2cc4b29"
+        }
+      ]
+    },
+    {
+      "id": "cross-machine-composition-law",
+      "summary": "Existing machine machines need one explicit composition algebra that binds child state, receipt, refusal, and authority semantics without flattening them into a monolithic workflow.",
+      "material": true,
+      "source": "agent",
+      "kind": "interaction",
+      "evidence_refs": [
+        "design/runes/pantheon-claimed-task-local-agent-settlement.machine.rune",
+        "design/evidence/pantheon-bootstrap-authority-lease-contract.md"
+      ],
+      "mappings": []
+    }
+  ]
+}

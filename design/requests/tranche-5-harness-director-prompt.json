@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "session": "71717171717171717171717171717171",
+  "turn": "72727272727272727272727272727272",
+  "expected_revision": 1,
+  "now": 101,
+  "execution": {
+    "execution_id": "73737373737373737373737373737373",
+    "task_key": "0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d",
+    "task_incarnation": 1,
+    "attempt_number": 1,
+    "principal": "02020202020202020202020202020202",
+    "profile": "03030303030303030303030303030303",
+    "idempotency_key": "76767676767676767676767676767676",
+    "context": [],
+    "tools": [],
+    "budget": {
+      "max_elapsed_millis": 180000,
+      "max_input_tokens": 20000,
+      "max_output_tokens": 10000,
+      "max_tool_calls": 1,
+      "max_context_bytes": 524288,
+      "max_output_bytes": 262144
+    }
+  }
+}

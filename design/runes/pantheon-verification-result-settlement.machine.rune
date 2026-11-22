@@ -1,0 +1,490 @@
+(machine pantheon-verification-result-settlement
+  (rosetta
+    (intent "compose one frozen development candidate with exact Vellum, Daimon, Aegis, Moira, and Chronos owner evidence so Moira can durably record a definitive verification result without Pantheon inventing execution truth or prematurely settling the parent task")
+    (values semantic-preservation owner-truth exact-lineage no-blind-retry least-authority honest-uncertainty)
+    (outcomes "passed and failed verification results can be recorded only against the exact active task attempt, frozen candidate, prepared verification effect, governed profile, and owner-observed execution" "cancelled or timed-out execution remains incomplete and grants no parent advancement" "uncertain execution or publication remains fenced until exact owner reconciliation" "verification publication never completes, accepts, retries, releases, or reviews the Chronos task")
+    (who "the Pantheon composition host, Moira journey and verification-result owner, Chronos trusted worker, Vellum candidate owner, Daimon execution owner, Aegis authority owner, independent verifier, Oculus observer, and accountable human reviewer")
+    (what "the owner-bound child settlement for bounded-agent-development's candidate-frozen to verification-recorded edge")
+    (when "after one exact candidate is frozen and before an acceptance packet can enter human review")
+    (where "a Moira-owned journey checkpoint joined to exact read-only Vellum and Daimon observations plus non-bearer Aegis attribution")
+    (why "a valid JSON envelope, green command, model report, or successful transport cannot become durable verification truth, task success, human acceptance, or rollout authority")
+    (how "bind the frozen candidate and current attempt; derive and persist one verification effect before dispatch; freshly authorize and execute through existing owners; re-observe exact source and execution facts; atomically record a digest-bound result in Moira; reconcile lost replies by operation identity; disclose content-free telemetry without claiming Oculus publication")
+    (extent "one verification operation for one immutable candidate; no source mutation, arbitrary command, task completion, human disposition, go-no-go, deployment, or rollout")
+    (examples "a failed governed test is recorded definitively and sends the parent back for repair without completing Chronos" "a lost Moira publication reply is reconciled by exact operation lookup before any resend" "an uncertain Daimon execution fences the child and the Chronos attempt"))
+  (initial candidate-bound)
+
+  (state candidate-bound
+    (rosetta
+      (intent "bind one current Chronos attempt to one immutable Vellum candidate and admitted verification profile")
+      (values immutable-identity current-work)
+      (outcomes "the journey, task key, incarnation, attempt, Chronos revision, Vellum workspace/document/revision/digest, Rune source/IR/Smith lineage, verification profile digest, and independent-verifier identity are exact and current")
+      (who "Moira, Chronos, Vellum, Rune, Smith, and the independent verifier")
+      (what "verification candidate admission")
+      (when "after candidate freeze and before effect preparation")
+      (where "the Moira journey checkpoint")
+      (why "verification must not drift to another source revision, task attempt, compiler lineage, or profile")
+      (how "join owner-issued identities and refuse caller-substituted aliases")
+      (extent "identity binding only; no execution or authority")
+      (examples "candidate three binds Vellum revision twelve and Chronos attempt two")))
+
+  (state effect-prepared
+    (rosetta
+      (intent "durably prepare one exact verification effect before authorization or dispatch")
+      (values prepare-before-effect replay-safety)
+      (outcomes "Moira owns one operation and effect identity bound to the candidate, task attempt, fixed verification capability, complete argv/profile digest, budgets, expected evidence shape, and reconciliation route")
+      (who "Moira derives the effect; Daimon and Aegis have not yet acted")
+      (what "verification effect preparation")
+      (when "the candidate binding is complete")
+      (where "the durable Moira checkpoint")
+      (why "a dispatched command needs a stable identity for restart and lost-reply recovery")
+      (how "derive bounded identities and persist the complete request without bearer material")
+      (extent "one prepared effect; no dispatch, retry, or task settlement")
+      (examples "effect nine names verification.test.run.v1 and its immutable command profile")))
+
+  (state owner-facts-observed
+    (rosetta
+      (intent "reconcile the verification envelope against current sovereign owner facts")
+      (values owner-observation attribution)
+      (outcomes "Vellum still reports the exact frozen source; Aegis attribution matches the prepared effect and policy epoch; Daimon reports the exact execution, evidence/output digests, bounded output, duration, and a definitive passed or failed result; supplied envelope and owner facts agree")
+      (who "Vellum, Aegis, Daimon, Moira, and the independent verifier")
+      (what "definitive owner-evidence join")
+      (when "after dispatch or exact execution lookup returns a definitive result")
+      (where "the private composition boundary")
+      (why "pre-publication validation checks shape and coherence but cannot authenticate owner references")
+      (how "re-observe each owner by exact identity and compare every security-relevant field")
+      (extent "read-only reconciliation; no Moira publication or Chronos mutation")
+      (examples "Daimon reports failed with nonzero exit and the same output digest carried by the private envelope")))
+
+  (state result-recorded
+    (rosetta
+      (intent "retain one exact definitive verification result under Moira ownership")
+      (values durable-evidence idempotency)
+      (outcomes "one versioned Moira receipt binds the operation, journey revision, task attempt, frozen candidate, profile, authority attribution, execution, result, evidence digest, nonclaims, and storage revision; matching replay is stable and conflicting reuse refuses")
+      (who "Moira is the durable result owner; Pantheon observes the receipt")
+      (what "terminal successful verification publication")
+      (when "the atomic owner mutation is definitively observed")
+      (where "the Moira journey store")
+      (why "the parent transition needs independently checkable durable evidence rather than process output")
+      (how "apply once by operation identity and return the exact owner receipt")
+      (extent "verification evidence only; the Chronos attempt remains active and human acceptance remains ahead")
+      (examples "a failed test receipt advances the parent to verification-recorded, which then classifies repair")))
+
+  (state execution-incomplete
+    (rosetta
+      (intent "retain a definitive cancellation or timeout without claiming verification completion")
+      (values bounded-execution honest-incompletion)
+      (outcomes "the exact incomplete execution and consumed budget are attributable; no verification result is published and no parent transition succeeds")
+      (who "Daimon, Moira, and the verification policy owner")
+      (what "actionable incomplete execution")
+      (when "Daimon definitively reports cancelled or timed-out")
+      (where "the Moira journey checkpoint and operator agenda")
+      (why "stopping definitively is not the same as evaluating the candidate")
+      (how "retain the owner receipt and require a fresh policy/budget/authority decision before another effect")
+      (extent "one incomplete execution; no automatic retry")
+      (examples "the test exceeds its admitted duration and returns timed-out")))
+
+  (state execution-unknown
+    (rosetta
+      (intent "fence an execution that may have occurred without a definitive Daimon result")
+      (values no-blind-retry epistemic-honesty)
+      (outcomes "the exact effect and execution identities, task attempt, candidate, last known evidence, and Daimon lookup route remain durable; dispatch stops")
+      (who "Moira supervisor, Daimon owner, and Chronos trusted worker")
+      (what "execution uncertainty fence")
+      (when "dispatch or result delivery is uncertain")
+      (where "the Moira checkpoint, Chronos uncertainty state, and operator agenda")
+      (why "another execution could duplicate effects or produce conflicting evidence")
+      (how "fence the attempt and query Daimon by exact execution identity")
+      (extent "one unresolved execution")
+      (examples "the Daimon reply is lost after the test process may have completed")))
+
+  (state publication-unknown
+    (rosetta
+      (intent "fence a Moira result publication whose durable settlement reply was lost")
+      (values owner-reconciliation no-blind-retry)
+      (outcomes "the exact publication operation and proposed result digest remain durable; no second mutation is sent before owner lookup")
+      (who "Moira result owner and Pantheon composition host")
+      (what "publication uncertainty fence")
+      (when "the store may have committed but no definitive receipt returned")
+      (where "the composition checkpoint and operator agenda")
+      (why "transport loss does not prove mutation absence")
+      (how "lookup the exact operation in Moira and compare the complete retained receipt")
+      (extent "one possibly committed result")
+      (examples "the owner connection closes after an atomic store commit")))
+
+  (state refused
+    (rosetta
+      (intent "stop a mismatched, stale, unauthorized, unsupported, or invalid verification publication")
+      (values fail-closed actionable-orientation)
+      (outcomes "the refusing owner, mismatched obligation, safe recovery action, and unchanged candidate identity are explicit; no result or task transition is claimed")
+      (who "the sovereign owner detecting the violation")
+      (what "terminal verification refusal")
+      (when "any required identity, capability, authority, owner fact, bound, or lineage check fails")
+      (where "before or at the refusing owner boundary")
+      (why "weakening or substituting evidence to obtain progress is forbidden")
+      (how "return a typed content-minimal refusal and link owner remediation")
+      (extent "one refused operation")
+      (examples "Vellum revision changed after candidate freeze")))
+
+  (edge
+    (from candidate-bound)
+    (to effect-prepared)
+    (emit verification-effect-prepared)
+
+    (rosetta
+      (intent "prepare exact verification work")
+      (values replay-safety)
+      (outcomes "one durable effect is ready for fresh authorization")
+      (who Moira)
+      (what "effect preparation")
+      (when "candidate identity is current")
+      (where "journey store")
+      (why "dispatch needs durable identity")
+      (how "derive and persist")
+      (extent "one effect")
+      (examples "effect nine prepared"))
+    (precondition "candidate-bound's outcomes hold and the exact verification capability, immutable profile, budgets, expected evidence, operation identity, and reconciliation route are admitted"))
+
+  (edge
+    (from candidate-bound)
+    (to refused)
+    (emit verification-request-refused)
+
+    (rosetta
+      (intent "reject invalid candidate admission")
+      (values fail-closed)
+      (outcomes "no effect is prepared")
+      (who "the refusing owner")
+      (what "admission refusal")
+      (when "identity or lineage is invalid")
+      (where "before preparation")
+      (why "verification cannot repair a stale candidate")
+      (how "return typed orientation")
+      (extent "one request")
+      (examples "wrong attempt refuses"))
+    (precondition "a required candidate, attempt, profile, verifier, or lineage fact is absent, stale, conflicting, or outside bounds"))
+
+  (edge
+    (from effect-prepared)
+    (to owner-facts-observed)
+    (emit verification-owners-observed)
+
+    (rosetta
+      (intent "join definitive owner facts")
+      (values owner-truth)
+      (outcomes "passed or failed evidence is exact")
+      (who "Vellum, Aegis, Daimon, and Moira")
+      (what "owner reconciliation")
+      (when "execution settles definitively")
+      (where "private composition")
+      (why "envelope fields are claims until observed")
+      (how "compare exact receipts")
+      (extent "one execution")
+      (examples "failed result observed"))
+    (precondition "effect-prepared's outcomes hold; fresh Aegis authorization preceded exactly one Daimon dispatch; Vellum candidate identity remains exact; Daimon returns passed or failed with coherent exit, duration, bounded output, evidence and output digests; and every envelope field matches the owner observations"))
+
+  (edge
+    (from effect-prepared)
+    (to execution-incomplete)
+    (emit verification-execution-incomplete)
+
+    (rosetta
+      (intent "retain definitive incompletion")
+      (values honest-bounds)
+      (outcomes "no result publication succeeds")
+      (who "Daimon and Moira")
+      (what "incomplete execution")
+      (when "cancelled or timed-out")
+      (where "journey checkpoint")
+      (why "incomplete is not verified")
+      (how "retain exact receipt")
+      (extent "one execution")
+      (examples "timeout retained"))
+    (precondition "effect-prepared's outcomes hold and Daimon definitively reports cancelled or timed-out for the exact execution"))
+
+  (edge
+    (from effect-prepared)
+    (to execution-unknown)
+    (emit verification-execution-unknown)
+
+    (rosetta
+      (intent "fence uncertain execution")
+      (values no-blind-retry)
+      (outcomes "dispatch stops pending lookup")
+      (who "Moira, Daimon, and Chronos")
+      (what "uncertainty transition")
+      (when "execution settlement is unknown")
+      (where "journey and task owner")
+      (why "duplicate execution is unsafe")
+      (how "retain identity and fence")
+      (extent "one execution")
+      (examples "reply lost"))
+    (precondition "the exact Daimon execution may have occurred but its definitive result is unavailable"))
+
+  (edge
+    (from execution-incomplete)
+    (to effect-prepared)
+    (emit verification-retry-prepared)
+
+    (rosetta
+      (intent "prepare a separately authorized retry")
+      (values explicit-retry)
+      (outcomes "a fresh effect replaces no prior fact")
+      (who "verification policy owner, Aegis, and Moira")
+      (what "retry preparation")
+      (when "budget and policy admit another run")
+      (where "journey store")
+      (why "cancel or timeout grants no ambient retry")
+      (how "derive a new effect after explicit decision")
+      (extent "one new effect")
+      (examples "a larger admitted timeout is prepared"))
+    (precondition "execution-incomplete's outcomes hold and a current explicit policy decision admits a fresh effect, budget, operation identity, and Aegis authorization cycle without reusing the prior execution identity"))
+
+  (edge
+    (from execution-unknown)
+    (to owner-facts-observed)
+    (emit exact-execution-reconciled)
+
+    (rosetta
+      (intent "recover definitive existing execution evidence")
+      (values recovery-without-retry)
+      (outcomes "the prior result is reused")
+      (who "Daimon and Moira")
+      (what "presence reconciliation")
+      (when "lookup settles")
+      (where "journey store")
+      (why "existing work must not be repeated")
+      (how "bind exact owner result")
+      (extent "one execution")
+      (examples "restart lookup finds failed"))
+    (precondition "execution-unknown's outcomes hold and exact Daimon lookup returns a definitive passed or failed result matching the prepared effect and frozen candidate"))
+
+  (edge
+    (from owner-facts-observed)
+    (to result-recorded)
+    (emit verification-result-recorded)
+
+    (rosetta
+      (intent "publish exact verification truth")
+      (values durable-evidence)
+      (outcomes "one stable Moira receipt exists")
+      (who Moira)
+      (what "result publication")
+      (when "owner facts are exact")
+      (where "journey store")
+      (why "parent composition needs durable evidence")
+      (how "atomic idempotent apply")
+      (extent "one result")
+      (examples "failed evidence recorded"))
+    (precondition "owner-facts-observed's outcomes hold and Moira atomically returns the exact operation-bound result receipt and storage revision"))
+
+  (edge
+    (from owner-facts-observed)
+    (to publication-unknown)
+    (emit verification-publication-unknown)
+
+    (rosetta
+      (intent "fence uncertain result publication")
+      (values no-blind-retry)
+      (outcomes "no second write is sent")
+      (who "Moira and Pantheon")
+      (what "publication fence")
+      (when "reply is lost")
+      (where "composition checkpoint")
+      (why "commit may have occurred")
+      (how "retain operation for lookup")
+      (extent "one publication")
+      (examples "store reply lost"))
+    (precondition "the exact Moira result mutation may have committed but no definitive owner receipt is available"))
+
+  (edge
+    (from publication-unknown)
+    (to result-recorded)
+    (emit exact-publication-reconciled)
+
+    (rosetta
+      (intent "recover existing durable result")
+      (values recovery-without-retry)
+      (outcomes "the original receipt advances")
+      (who Moira)
+      (what "publication presence reconciliation")
+      (when "lookup finds exact operation")
+      (where "journey store")
+      (why "existing mutation must be reused")
+      (how "compare complete receipt")
+      (extent "one result")
+      (examples "operation lookup finds receipt"))
+    (precondition "publication-unknown's outcomes hold and Moira lookup finds the exact operation with a complete matching result and storage revision"))
+
+  (edge
+    (from publication-unknown)
+    (to owner-facts-observed)
+    (emit publication-absence-reconciled)
+
+    (rosetta
+      (intent "permit the same idempotent publication only after proven absence")
+      (values safe-recovery)
+      (outcomes "owner facts remain unchanged and current")
+      (who Moira)
+      (what "publication absence reconciliation")
+      (when "lookup definitively finds no operation")
+      (where "journey store")
+      (why "absence is the retry precondition")
+      (how "return without changing operation identity")
+      (extent "one publication opportunity")
+      (examples "owner proves no commit"))
+    (precondition "publication-unknown's outcomes hold and Moira definitively proves the exact operation absent while the task attempt, candidate, owner facts, and proposed result digest remain current"))
+
+  (signal verification-effect-prepared
+    (rosetta
+      (intent "announce durable effect preparation")
+      (values traceability)
+      (outcomes "authorization may begin")
+      (who operators)
+      (what "effect signal")
+      (when "effect persists")
+      (where "Hermes and Oculus")
+      (why "dispatch frontier is observable")
+      (how "emit content-free identity")
+      (extent "one signal")
+      (examples "effect prepared")))
+
+  (signal verification-request-refused
+    (rosetta
+      (intent "announce actionable admission refusal")
+      (values orientation)
+      (outcomes "no effect is implied")
+      (who operators)
+      (what "refusal signal")
+      (when "admission fails")
+      (where "operator agenda")
+      (why "blocked work needs an owner")
+      (how "emit refusal class")
+      (extent "one signal")
+      (examples "stale candidate")))
+
+  (signal verification-owners-observed
+    (rosetta
+      (intent "announce exact definitive owner join")
+      (values attribution)
+      (outcomes "publication may begin")
+      (who operators)
+      (what "owner evidence signal")
+      (when "facts reconcile")
+      (where "Hermes and Oculus")
+      (why "claims become attributable")
+      (how "emit digests and gaps")
+      (extent "one signal")
+      (examples "owners observed")))
+
+  (signal verification-execution-incomplete
+    (rosetta
+      (intent "announce definitive incompletion")
+      (values honesty)
+      (outcomes "policy decision is requested")
+      (who operators)
+      (what "incomplete signal")
+      (when "cancelled or timed-out")
+      (where "operator agenda")
+      (why "incomplete cannot advance")
+      (how "emit owner disposition")
+      (extent "one signal")
+      (examples "timed out")))
+
+  (signal verification-execution-unknown
+    (rosetta
+      (intent "announce execution uncertainty")
+      (values no-blind-retry)
+      (outcomes "lookup is required")
+      (who operators)
+      (what "uncertainty signal")
+      (when "result is unknown")
+      (where "operator agenda")
+      (why "duplicate execution is unsafe")
+      (how "emit reconciliation identity")
+      (extent "one signal")
+      (examples "reply lost")))
+
+  (signal verification-retry-prepared
+    (rosetta
+      (intent "announce a newly admitted retry effect")
+      (values explicit-retry)
+      (outcomes "fresh authorization may begin")
+      (who operators)
+      (what "retry signal")
+      (when "policy admits")
+      (where "Hermes and Oculus")
+      (why "retry must be attributable")
+      (how "emit new effect identity")
+      (extent "one signal")
+      (examples "retry prepared")))
+
+  (signal exact-execution-reconciled
+    (rosetta
+      (intent "announce recovered execution truth")
+      (values recovery)
+      (outcomes "publication may continue")
+      (who operators)
+      (what "reconciliation signal")
+      (when "lookup settles")
+      (where "Hermes and Oculus")
+      (why "recovery is distinct from retry")
+      (how "emit owner receipt reference")
+      (extent "one signal")
+      (examples "failed result recovered")))
+
+  (signal verification-result-recorded
+    (rosetta
+      (intent "announce durable verification evidence")
+      (values owner-truth)
+      (outcomes "the parent may evaluate its verification-recorded transition")
+      (who "parent evaluator and operators")
+      (what "result signal")
+      (when "Moira receipt is definitive")
+      (where "Hermes and Oculus")
+      (why "parent success requires durable child settlement")
+      (how "emit receipt and lineage references")
+      (extent "one signal; no task completion")
+      (examples "failed result recorded")))
+
+  (signal verification-publication-unknown
+    (rosetta
+      (intent "announce publication uncertainty")
+      (values no-blind-retry)
+      (outcomes "owner lookup is required")
+      (who operators)
+      (what "publication fence signal")
+      (when "reply is lost")
+      (where "operator agenda")
+      (why "commit may exist")
+      (how "emit operation identity")
+      (extent "one signal")
+      (examples "store reply lost")))
+
+  (signal exact-publication-reconciled
+    (rosetta
+      (intent "announce recovered durable result")
+      (values recovery)
+      (outcomes "parent evaluation may continue")
+      (who "parent evaluator and operators")
+      (what "publication recovery signal")
+      (when "receipt is found")
+      (where "Hermes and Oculus")
+      (why "existing mutation is truth")
+      (how "emit exact receipt reference")
+      (extent "one signal")
+      (examples "receipt found")))
+
+  (signal publication-absence-reconciled
+    (rosetta
+      (intent "announce proven mutation absence")
+      (values safe-recovery)
+      (outcomes "same operation may be resubmitted")
+      (who operators)
+      (what "absence signal")
+      (when "owner proves absence")
+      (where "operator agenda")
+      (why "timeout is insufficient")
+      (how "emit lookup evidence")
+      (extent "one signal")
+      (examples "operation absent")))
+  (epistemic-tier bool))

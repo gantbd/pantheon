@@ -1,0 +1,1266 @@
+(machine vellum-revision-bound-change-set-owner
+  (rosetta
+    (intent "own one immutable revision-bound multi-document change-set from coherent capture through private proposal candidate freeze logical publication and exact reconciliation without manufacturing atomic filesystem persistence")
+    (values owner-sovereignty immutable-capture closed-read-write-sets revision-safety atomic-visibility separation-of-duties no-blind-retry epistemic-honesty observer-invariance)
+    (outcomes "one Vellum owner binds a coherent immutable workspace snapshot containing every declared read dependency and write destination" "one private proposal retains exact base and proposed bytes semantic diff validation lineage and a caller-reserved owner-admitted non-bearer operation identity without changing the workspace" "proposal NotSent proves no owner effect while proposal OutcomeUnknown is reconciled only by the original operation identity and canonical input digest" "each actual proposal send or qualified-absent retry requires a fresh Aegis decision bound to the exact operation input resource and owner vector" "independent qualification freezes the complete candidate and removes designer mutation authority" "one accepted publication changes every declared Vellum document or none under one owner revision and one durable owner receipt" "filesystem materialization remains a separately reported persistence concern and is never called atomic merely because logical publication is atomic" "NotSent and OutcomeUnknown remain distinct for every effectful boundary and exact operation lookup reconciles prior owner truth without blind redispatch" "logical artifact eligibility and physical cleanup evidence remain distinct" "RED USE and golden-signal observations are content-free and nonauthoritative")
+    (who "the sovereign Vellum change-set owner, qualified snapshot and storage adapters, independent verifier, accountable human publication approver, and nonauthoritative observers")
+    (what "the smallest owner contract for workspace.changeset.propose.v1 and its revision-bound logical publication")
+    (when "after exact generated buffers and lineage exist and before any workspace-visible change")
+    (where "Vellum-owned immutable buffers, proposal journal, workspace revision store, and operation evidence store")
+    (why "existing single-document snapshots, atomic in-memory edits, and single-document durable lookup cannot be chained into atomic multi-file proposal or publication")
+    (how "capture a coherent closed snapshot, retain a private proposal, independently validate and freeze it, require explicit human publication authority, publish all logical document revisions in one owner transaction, and reconcile uncertainty by original operation identity")
+    (extent "design contract only; no Rust, service, wire, filesystem transaction, UI, rollout, performance, availability, or production-readiness claim")
+    (examples "two changed files and one new generated test are proposed privately against one workspace generation" "a lost publication reply is looked up rather than replayed"))
+  (initial owner-bound)
+
+  (state owner-bound
+    (rosetta
+      (intent "bind the sole workspace proposal and logical-publication authority")
+      (values least-authority exact-profile)
+      (outcomes "one immutable owner profile fixes workspace identity incarnation codec digest limits path identity policy operation retention and logical publication semantics")
+      (who "Vellum composition owner")
+      (what "qualified change-set owner profile")
+      (when "before capture")
+      (where "Vellum owner boundary")
+      (why "ambient paths and deployment defaults cannot define document authority")
+      (how "bind exact owner and adapter identities plus closed limits")
+      (extent "no document read or mutation")
+      (examples "the profile fixes maximum read and write document counts")))
+
+  (state snapshot-sealed
+    (rosetta
+      (intent "retain one coherent immutable multi-document base")
+      (values coherent-capture exact-identity)
+      (outcomes "the snapshot binds owner incarnation workspace identity generation and an ordered closed read set of canonical document identities revisions byte digests and immutable buffer identities" "the write set is an ordered subset plus explicitly owner-admissible new document identities and destinations")
+      (who "Vellum change-set owner")
+      (what "immutable workspace snapshot")
+      (when "all dependencies are simultaneously current")
+      (where "owner snapshot store")
+      (why "separate reads can mix generations and hide dependency drift")
+      (how "capture under one owner observation boundary and canonicalize identities before disclosure")
+      (extent "disclosure is not edit or publication authority")
+      (examples "source code configuration and unchanged schema dependency share one snapshot identity")))
+
+  (state proposal-access-refused
+    (rosetta
+      (intent "retain a typed proposal reservation or Aegis access refusal before the refused attempt can reach Vellum")
+      (values least-authority exact-counters no-owner-effect)
+      (outcomes "the refusal names reservation initial-authority NotSent-resend-authority or Absent-retry-authority stage" "reserve decision allow send crossed record lookup retry revoke and cleanup counters remain direct and exact" "no Vellum proposal admission mutation refusal receipt or cleanup is inferred")
+      (who "qualified operation-identity Aegis and Pantheon owners")
+      (what "pre-transport proposal access refusal")
+      (when "reservation or fresh attempt authority is definitively refused before transport")
+      (where "proposal access boundary")
+      (why "an authority refusal must not be folded into an owner refusal or transport attempt")
+      (how "retain the typed stage direct counter vector and bounded remediation without invoking transport")
+      (extent "the refused attempt has no send cross retry or Vellum owner effect")
+      (examples "proposal resend budget is exhausted before transport")))
+
+  (state proposal-retained
+    (rosetta
+      (intent "retain one private revision-bound change-set without changing workspace truth")
+      (values private-custody complete-provenance)
+      (outcomes "the owner retains exact base snapshot proposed bytes create replace or delete dispositions semantic diff validation packet lineage closed read and write sets and stable operation identity under one proposal digest" "a matching proposal receipt grants observation but no mutation publication approval merge execution or rollout authority")
+      (who "Vellum proposal owner")
+      (what "private change-set proposal")
+      (when "the proposal is complete and within profile bounds")
+      (where "durable private proposal journal")
+      (why "generated outputs need owner custody before review without becoming source changes")
+      (how "validate all identities and bytes then atomically retain the complete proposal record")
+      (extent "no workspace-visible revision and no filesystem write")
+      (examples "a four-document generated patch is available for review")))
+
+  (state proposal-not-sent
+    (rosetta
+      (intent "retain definitive evidence that no proposal request byte crossed the Vellum owner boundary")
+      (values definite-no-effect retry-separation)
+      (outcomes "the exact operation identity input digest snapshot and sealed buffers remain attributable while the Vellum owner has no proposal record from this attempt" "any separately obtained Aegis decision remains consumed according to Aegis truth and is never refunded inferred or reused" "no lookup success refusal proposal custody or owner mutation is inferred")
+      (who "qualified proposal transport and Pantheon operator")
+      (what "proposal NotSent disposition")
+      (when "transport proves zero proposal request bytes were transferred")
+      (where "proposal access boundary")
+      (why "definite non-delivery is different from uncertain owner truth")
+      (how "retain the transport disposition and original immutable input without calling owner lookup")
+      (extent "one attempt; any later policy-authorized send requires a fresh Aegis decision and is separately counted")
+      (examples "connection setup fails before the first proposal byte")))
+
+  (state proposal-outcome-unknown
+    (rosetta
+      (intent "fence proposal custody whose owner outcome is not yet known")
+      (values maybe-preservation no-blind-retry)
+      (outcomes "the exact caller-reserved operation allocation identity canonical input digest snapshot sealed buffers and unknown owner-admission disposition remain retained" "the identity is never described as owner-admitted unless exact Complete evidence proves its first-use binding" "no second proposal new operation success refusal absence candidate freeze or publication is inferred")
+      (who "Vellum proposal owner and Pantheon operator")
+      (what "uncertain proposal retention")
+      (when "some proposal bytes may have crossed the owner boundary without a trustworthy receipt")
+      (where "proposal operation reconciliation boundary")
+      (why "a lost accepted receipt can make redispatch conflict with prior truth")
+      (how "perform read-only lookup under the original operation identity and exact canonical input digest")
+      (extent "fenced until exact owner evidence settles or remains unavailable")
+      (examples "proposal journal commits before the reply connection fails")))
+
+  (state proposal-retry-not-sent
+    (rosetta
+      (intent "retain definitive zero-delivery evidence for the sole authorized proposal resend")
+      (values bounded-retry definite-no-effect)
+      (outcomes "the original operation and input remain unmodified while both initial and retry attempt dispositions and distinct Aegis decisions are retained" "no further proposal send is authorized")
+      (who "qualified transport Pantheon and Aegis owners")
+      (what "terminal proposal retry NotSent")
+      (when "the one authorized resend transfers zero proposal bytes")
+      (where "proposal access boundary")
+      (why "a safe retry budget must still terminate")
+      (how "retain both attempt receipts and close the resend budget")
+      (extent "no Vellum proposal effect")
+      (examples "initial and retry connections both fail before send")))
+
+  (state candidate-frozen
+    (rosetta
+      (intent "freeze one independently qualified candidate and end designer mutation authority")
+      (values separation-of-duties independent-evidence)
+      (outcomes "the candidate binds exact proposal digest independent oracle results threat review semantic diff and qualification identity" "no designer generator or verifier can alter the candidate bytes lineage read set write set or approval question")
+      (who "independent verifier and Vellum owner")
+      (what "immutable publication candidate")
+      (when "all mandatory independent checks settle safe")
+      (where "Vellum candidate store")
+      (why "post-verification edits invalidate the evidence")
+      (how "seal the proposal and transition authority to the accountable human publication gate")
+      (extent "freeze is not approval or publication")
+      (examples "the designing ensemble can inspect but cannot amend the frozen candidate")))
+
+  (state publication-access-refused
+    (rosetta
+      (intent "retain a typed publication reservation or Aegis access refusal before the refused attempt can reach Vellum")
+      (values least-authority human-gate exact-counters no-owner-effect)
+      (outcomes "the refusal names reservation initial-authority NotSent-resend-authority or Absent-retry-authority stage" "reserve decision allow send crossed record lookup retry revoke and cleanup counters remain direct and exact" "the frozen candidate and approval are not publication authority and no Vellum publication mutation receipt or cleanup is inferred")
+      (who "qualified operation-identity Aegis Pantheon and accountable human-approval owners")
+      (what "pre-transport publication access refusal")
+      (when "reservation or fresh attempt authority is definitively refused before transport")
+      (where "publication access boundary")
+      (why "human approval cannot substitute for denied Aegis authority")
+      (how "retain the typed stage direct counter vector and bounded remediation without invoking transport")
+      (extent "the refused attempt has no send cross retry or Vellum owner effect")
+      (examples "publication resource binding is refused before transport")))
+
+  (state publication-settled
+    (rosetta
+      (intent "retain one definitive logical publication outcome")
+      (values all-or-none-visibility durable-evidence)
+      (outcomes "accepted publication advances every declared Vellum destination under one owner generation and returns one durable receipt binding prior snapshot proposal candidate distinct publication operation approval canonical input and exact successor identities" "every definite refusal settles in the refused state with zero logical successors" "per-document filesystem persistence dispositions remain explicit and separate")
+      (who "Vellum change-set owner")
+      (what "logical publication result")
+      (when "an accountable human authorizes the exact frozen candidate and every base remains current")
+      (where "Vellum workspace revision store and operation evidence store")
+      (why "partial visibility and inferred durability weaken review and recovery")
+      (how "compare the complete read set then commit all logical destinations and the operation receipt in one owner transaction")
+      (extent "no claim that multiple host files changed atomically or durably")
+      (examples "all three successor documents become visible at generation forty-two")))
+
+  (state publication-unknown
+    (rosetta
+      (intent "fence a publication whose owner outcome is not yet known")
+      (values maybe-preservation no-redispatch)
+      (outcomes "the distinct caller-reserved publication operation allocation identity canonical publication input digest proposal receipt candidate approval Aegis decision and last confirmed owner generation remain retained while publication admission is explicitly unknown" "no retry replacement proposal success refusal absence or persistence result is inferred")
+      (who "Vellum owner and operator")
+      (what "uncertain publication custody")
+      (when "a request may have crossed the owner boundary without a trustworthy result")
+      (where "operation reconciliation boundary")
+      (why "a second publication can conflict with a successful first publication")
+      (how "lookup only by the original operation identity and exact input digest")
+      (extent "no liveness claim")
+      (examples "connection loss after commit before receipt")))
+
+  (state publication-not-sent
+    (rosetta
+      (intent "retain definitive evidence that the initial publication request did not reach Vellum")
+      (values definite-no-effect retry-separation)
+      (outcomes "the distinct caller-reserved publication operation allocation identity canonical publication input digest candidate approval and consumed Aegis decision remain attributable" "no publication owner record success refusal or absence is inferred")
+      (who "qualified publication transport Pantheon and Aegis owners")
+      (what "initial publication NotSent")
+      (when "zero publication request bytes cross the owner boundary")
+      (where "publication access boundary")
+      (why "zero delivery permits only a separately authorized bounded resend")
+      (how "retain exact transport and authority evidence without owner lookup")
+      (extent "one initial attempt")
+      (examples "publication connection fails before send")))
+
+  (state publication-retry-not-sent
+    (rosetta
+      (intent "retain definitive zero-delivery evidence for the sole authorized publication resend")
+      (values bounded-retry definite-no-effect)
+      (outcomes "the distinct publication operation and input remain unmodified while both attempt dispositions and fresh Aegis decisions are retained" "no further publication send is authorized")
+      (who "qualified publication transport Pantheon and Aegis owners")
+      (what "terminal publication retry NotSent")
+      (when "the one authorized publication resend transfers zero bytes")
+      (where "publication access boundary")
+      (why "bounded safe retry cannot become an availability loop")
+      (how "retain both attempt receipts and close the resend budget")
+      (extent "no Vellum publication effect")
+      (examples "publication resend is NotSent")))
+
+  (state refused
+    (rosetta
+      (intent "retain a definitive typed refusal with no partial artifact or mutation")
+      (values fail-closed actionable-orientation)
+      (outcomes "the owner names the exact stage class identity and bounded next action while atomically revoking logical eligibility of every partial proposal candidate or publication artifact" "physical buffer cleanup has a separate bounded disposition and evidence and is never inferred from eligibility revocation")
+      (who "Vellum owner and operator")
+      (what "definitive refusal")
+      (when "a required fact is definitively invalid stale unauthorized conflicting or over limit")
+      (where "owner result boundary")
+      (why "partial admission can be mistaken for usable truth")
+      (how "return a closed refusal, revoke the complete result-set identity in one owner transition, and report cleanup separately")
+      (extent "no retry authorization beyond correcting the named cause")
+      (examples "one stale unchanged dependency refuses the entire publication")))
+
+  (edge
+    (from owner-bound)
+    (to snapshot-sealed)
+    (emit snapshot-sealed)
+    (precondition "the owner profile workspace identity and incarnation are current; the requested read set is nonempty closed ordered duplicate-free and within document and byte limits; every existing document resolves to one canonical Vellum identity with exact revision digest and immutable buffer; every proposed new destination has owner admission and cannot alias an existing or peer destination under path separator case Unicode normalization symlink mount or workspace-root rules; every semantic dependency required by the declared validation is in the read set; one owner observation proves all entries share one workspace generation; and no ambient host path credential or write capability enters the snapshot")
+
+    (rosetta
+      (intent "seal one coherent base")
+      (values exact-read-set)
+      (outcomes "one immutable snapshot exists")
+      (who "Vellum owner")
+      (what "snapshot capture")
+      (when "all documents are current")
+      (where "snapshot store")
+      (why "prevent mixed bases")
+      (how "one owner observation")
+      (extent "read only")
+      (examples "three documents at generation nine")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-access-refused)
+    (emit proposal-access-refused)
+    (precondition "the proposal operation reservation is missing malformed bearer unstable wrong-phase wrong-owner unpersisted or otherwise definitively refused without a durable allocation by the qualified identity provider before any Aegis decision or transport invocation; the typed stage is reservation-invalid; reserve=0 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; no proposal owner admission result-set eligibility change physical cleanup or authority is inferred")
+
+    (rosetta
+      (intent "refuse invalid proposal operation reservation")
+      (values exact-stage no-effect)
+      (outcomes "reservation refusal is terminal for this attempt with the all-zero boundary vector")
+      (who "qualified operation-identity provider")
+      (what "proposal reservation refusal")
+      (when "reservation cannot establish exact nonauthoritative provenance")
+      (where "proposal identity boundary")
+      (why "transport cannot safely name the owner operation")
+      (how "return the typed reservation refusal before Aegis or transport")
+      (extent terminal)
+      (examples "unpersisted reservation refused")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-access-refused)
+    (emit proposal-access-refused)
+    (precondition "a durable proposal reservation already exists but a duplicate reuse or collision is attempted; the original allocation record remains exact and no new reservation or Vellum use occurs; the typed stage is reservation-conflict; reserve=1 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; the original reservation grants no authority and no proposal owner or cleanup fact is inferred")
+
+    (rosetta
+      (intent "refuse proposal reservation duplication reuse or collision")
+      (values original-provenance anti-substitution no-effect)
+      (outcomes "the original reservation survives and the conflicting use has no effect")
+      (who "qualified operation-identity provider")
+      (what "proposal reservation conflict")
+      (when "an allocated identity is duplicated reused or collides")
+      (where "proposal identity boundary")
+      (why "collision cannot erase provenance or become a new allocation")
+      (how "retain one reserve counter and zero decision allow transport owner retry revoke and cleanup counters")
+      (extent terminal)
+      (examples "duplicate proposal operation refused")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-access-refused)
+    (emit proposal-access-refused)
+    (precondition "one qualified proposal operation reservation exists but the first Aegis disposition is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is initial-authority; reserve=1 decision=1 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; transport and Vellum are not invoked and no proposal result-set or cleanup fact is inferred")
+
+    (rosetta
+      (intent "refuse an unauthorized initial proposal attempt")
+      (values fresh-authority exact-counters)
+      (outcomes "the Aegis refusal is retained separately from allow transport and owner outcomes")
+      (who "Aegis V2 owner")
+      (what "initial proposal authority refusal")
+      (when "the exact attempt is not allowed")
+      (where "proposal authority boundary")
+      (why "a denied decision cannot be converted into a send")
+      (how "retain one decision and zero allow send cross owner retry revoke and cleanup counters")
+      (extent terminal)
+      (examples "proposal budget exhausted")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-retained)
+    (emit proposal-retained)
+    (precondition "before transmission a qualified operation-identity provider allocates and durably persists one caller-reserved owner-scoped nonzero stable non-bearer identity from a profile-fixed collision-resistant namespace, binds its provider profile incarnation and allocation receipt, and grants no authority; on first use Vellum atomically admits that identity only by binding the canonical proposal input digest while the same identity with different input conflicts; the exact snapshot identity complete ordered read set closed write set create replace or delete disposition base and proposed buffer identity byte digest semantic diff validation packet Rune Scry Smith and independent evidence lineage and declared limits are present; a fresh qualified Aegis V2 decision binds the exact proposal action resource operation identity canonical input digest authority identity owner incarnation session principal epoch deadline remaining budget and decision revision, is current at send, and is consumed according to Aegis owner truth without cache reuse; destinations are unique canonical authorized and bounded; each replacement base belongs to the snapshot; each creation uses prior owner admission; each deletion names an existing destination; no undeclared read write callback command template executable content or direct persistence capability exists; the owner atomically retains either the complete proposal plus receipt or no proposal; and initial_send_count accepted_count and Aegis_decision_count each equal one while not_sent outcome_unknown refused retry and lookup counts equal zero")
+
+    (rosetta
+      (intent "retain a private proposal")
+      (values complete-custody)
+      (outcomes "proposal is reviewable but inert")
+      (who "Vellum proposal owner")
+      (what "proposal admission")
+      (when "inputs are complete")
+      (where "proposal journal")
+      (why "separate generation from mutation")
+      (how "atomic retain")
+      (extent "no workspace change")
+      (examples "proposal p is retained")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-not-sent)
+    (emit proposal-not-sent)
+    (precondition "the exact proposal operation input is complete and immutable and a fresh Aegis decision was obtained for this attempt, but qualified transport proves zero proposal request bytes crossed the Vellum owner boundary; the Vellum owner was not consulted and no proposal lookup mutation refusal acceptance or absence is inferred; initial_send_count not_sent_count and Aegis_decision_count each equal one while accepted outcome_unknown refused retry lookup and owner_mutation counts equal zero; and the decision is never reused or refunded by inference")
+
+    (rosetta
+      (intent "classify definite non-delivery")
+      (values no-effect-truth)
+      (outcomes "the Vellum attempt is NotSent")
+      (who "qualified transport")
+      (what "proposal access disposition")
+      (when "zero proposal bytes transfer")
+      (where "proposal boundary")
+      (why "NotSent is not OutcomeUnknown")
+      (how "retain exact transport and Aegis evidence")
+      (extent "one attempt")
+      (examples "socket unavailable before send")))
+
+  (edge
+    (from snapshot-sealed)
+    (to proposal-outcome-unknown)
+    (emit proposal-outcome-unknown)
+    (precondition "some or all exact proposal request bytes may have crossed the Vellum owner boundary after a fresh exact Aegis decision, but no authenticated matching accepted or refused proposal receipt is available; the original caller-reserved operation allocation receipt canonical input digest snapshot sealed buffers and Aegis decision remain retained while owner admission is explicitly unknown; initial_send_count outcome_unknown_count and Aegis_decision_count each equal one while accepted not_sent refused retry and lookup counts equal zero; and no retry new identity candidate freeze or publication action occurs")
+
+    (rosetta
+      (intent "fence uncertain proposal custody")
+      (values maybe-preservation)
+      (outcomes "lookup is the only next Vellum owner operation")
+      (who "Pantheon and Vellum")
+      (what "proposal uncertainty")
+      (when "reply truth is unavailable")
+      (where "proposal boundary")
+      (why "unknown may hide success")
+      (how "retain original identity input and authority evidence")
+      (extent "no redispatch")
+      (examples "reply lost after possible commit")))
+
+  (edge
+    (from snapshot-sealed)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "an initial proposal request crossed the owner boundary under a fresh exact Aegis decision and Vellum returns one authenticated definite typed refusal bound to the caller-reserved operation identity canonical input digest workspace snapshot and refusal revision; initial_send_count refused_count and Aegis_decision_count each equal one while accepted not_sent outcome_unknown retry lookup and proposal_record counts equal zero; no partial custody exists; logical eligibility is revoked and cleanup evidence remains separate")
+
+    (rosetta
+      (intent "settle definite initial proposal refusal")
+      (values owner-truth)
+      (outcomes "proposal custody is definitively refused")
+      (who "Vellum proposal owner")
+      (what "post-send proposal refusal")
+      (when "owner semantics reject the exact input")
+      (where "proposal boundary")
+      (why "definite refusal is neither NotSent nor OutcomeUnknown")
+      (how "validate and retain the typed owner receipt")
+      (extent terminal)
+      (examples "stale snapshot refused")))
+
+  (edge
+    (from proposal-not-sent)
+    (to proposal-access-refused)
+    (emit proposal-access-refused)
+    (precondition "the initial proposal attempt settled NotSent with reserve=1 decision=1 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0, but the required fresh Aegis disposition for the one policy-authorized unchanged resend is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is NotSent-resend-authority; the terminal vector is reserve=1 decision=2 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; the refused resend is not a retry or transport attempt and Vellum is not invoked")
+
+    (rosetta
+      (intent "refuse proposal resend without fresh authority")
+      (values exact-counters no-reuse)
+      (outcomes "the prior NotSent remains true and the refused resend has no effect")
+      (who "Aegis V2 owner")
+      (what "proposal NotSent resend authority refusal")
+      (when "the fresh resend decision does not allow")
+      (where "proposal authority boundary")
+      (why "the initial allow is consumed and cannot authorize a resend")
+      (how "record the second decision without incrementing allow send crossed record lookup retry revoke or cleanup")
+      (extent terminal)
+      (examples "NotSent then exhausted budget")))
+
+  (edge
+    (from proposal-not-sent)
+    (to proposal-retained)
+    (emit proposal-retained)
+    (precondition "policy authorizes exactly one resend of the unchanged caller-reserved proposal operation and canonical input after initial NotSent; a new current Aegis V2 decision independently binds and charges that resend; the resend crosses the owner boundary and Vellum returns the exact accepted atomic proposal receipt; the initial and retry counters each equal one and no later resend is permitted")
+
+    (rosetta
+      (intent "complete one authorized NotSent resend")
+      (values fresh-authority bounded-retry)
+      (outcomes "the identical proposal is retained")
+      (who "Aegis Vellum and Pantheon")
+      (what "proposal NotSent recovery")
+      (when "fresh authority and unchanged input hold")
+      (where "proposal boundary")
+      (why "NotSent alone permits only a new authorized attempt")
+      (how "authorize freshly and send identical bytes once")
+      (extent "one resend")
+      (examples "NotSent then Accepted")))
+
+  (edge
+    (from proposal-not-sent)
+    (to proposal-retry-not-sent)
+    (emit proposal-retry-not-sent)
+    (precondition "policy authorizes exactly one resend of the unchanged proposal operation and input after initial NotSent; a new current Aegis decision binds and charges the resend; qualified transport again proves zero proposal request bytes crossed; initial_send_count is one retry_send_count is one Vellum accepted refused and unknown counts remain zero and no later resend is authorized")
+
+    (rosetta
+      (intent "close a twice-NotSent proposal")
+      (values bounded-retry)
+      (outcomes "no Vellum effect occurred")
+      (who "qualified transport")
+      (what "proposal retry NotSent")
+      (when "the resend transfers zero bytes")
+      (where "proposal boundary")
+      (why "bounded retries must terminate")
+      (how "retain exact counters")
+      (extent terminal)
+      (examples "NotSent then NotSent")))
+
+  (edge
+    (from proposal-not-sent)
+    (to proposal-outcome-unknown)
+    (emit proposal-outcome-unknown)
+    (precondition "policy authorizes exactly one resend of the unchanged proposal operation and input after initial NotSent; a new current Aegis decision binds and charges the resend; some resend bytes may cross but no trustworthy owner result returns; owner admission remains unknown initial_send_count and retry_send_count each equal one and no later resend occurs before lookup")
+
+    (rosetta
+      (intent "fence an uncertain proposal resend")
+      (values maybe-preservation)
+      (outcomes "lookup is the only next Vellum operation")
+      (who "Aegis Vellum and Pantheon")
+      (what "proposal retry uncertainty")
+      (when "resend outcome is unknown")
+      (where "proposal boundary")
+      (why "unknown may hide acceptance")
+      (how "retain both attempts and original identity")
+      (extent "no further resend")
+      (examples "NotSent then OutcomeUnknown")))
+
+  (edge
+    (from proposal-not-sent)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "policy authorizes exactly one resend of the unchanged proposal operation and input after initial NotSent; a new current Aegis decision binds and charges the resend; Vellum returns one authenticated definite typed refusal bound to the exact identity and input; initial_send_count and retry_send_count each equal one and no proposal record partial custody or later resend exists")
+
+    (rosetta
+      (intent "settle definite proposal resend refusal")
+      (values owner-truth)
+      (outcomes "proposal custody is refused")
+      (who "Vellum proposal owner")
+      (what "proposal resend refusal")
+      (when "owner definitively rejects")
+      (where "proposal boundary")
+      (why "definite refusal closes retry")
+      (how "retain typed receipt and counters")
+      (extent terminal)
+      (examples "NotSent then stale refusal")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-retained)
+    (emit proposal-reconciled)
+    (precondition "read-only lookup under the original caller-reserved operation identity and exact canonical input digest returns authenticated Complete with a proposal receipt whose workspace incarnation snapshot read and write sets proposed bytes semantic diff validation lineage input digest and admitted operation identity all match; the receipt is observed without redispatch or a new Aegis decision and grants no publication authority")
+
+    (rosetta
+      (intent "recover exact retained proposal truth")
+      (values owner-evidence)
+      (outcomes "the original proposal is retained")
+      (who "Vellum lookup owner")
+      (what "proposal Complete recovery")
+      (when "lookup returns exact truth")
+      (where "proposal journal")
+      (why "owner evidence settles custody")
+      (how "validate the complete receipt")
+      (extent "no retry")
+      (examples "Complete recovers lost receipt")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-access-refused)
+    (emit proposal-access-refused)
+    (precondition "the initial proposal attempt settled OutcomeUnknown and read-only lookup under the original identity and input returned qualified complete-history DefinitivelyAbsent, establishing reserve=1 decision=1 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0, but the required fresh Aegis disposition for the unchanged absent retry is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is Absent-retry-authority; the terminal vector is reserve=1 decision=2 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0; no retry transport second crossing owner effect revocation or cleanup occurs")
+
+    (rosetta
+      (intent "refuse proposal absent retry without fresh authority")
+      (values qualified-absence exact-counters no-reuse)
+      (outcomes "qualified absence remains owner truth and the refused retry has no effect")
+      (who "Aegis V2 and Vellum lookup owners")
+      (what "proposal Absent retry authority refusal")
+      (when "lookup proves absence but the fresh retry decision does not allow")
+      (where "proposal reconciliation authority boundary")
+      (why "absence does not grant effect authority")
+      (how "retain lookup and second decision while leaving allow send crossed record retry revoke and cleanup unchanged")
+      (extent terminal)
+      (examples "Absent then wrong resource refusal")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-retained)
+    (emit proposal-reconciled)
+    (precondition "read-only lookup under the original caller-reserved operation identity and exact canonical input digest returns DefinitivelyAbsent from a qualified complete retained operation history; the snapshot and sealed input remain byte-identical; one fresh qualified Aegis V2 decision separately binds and charges the identical retry attempt under the same operation input resource and current owner vector; one policy-authorized same-identity same-input retransmission returns the exact accepted proposal receipt; initial_send_count is one absent_retry_count is one accepted_count is one and no later absent retry is permitted")
+
+    (rosetta
+      (intent "perform one proven-absent retransmission")
+      (values bounded-retry fresh-authority)
+      (outcomes "the identical proposal is retained")
+      (who "Aegis Vellum and Pantheon")
+      (what "proposal Absent recovery")
+      (when "absence and fresh authority are exact")
+      (where "proposal boundary")
+      (why "only complete history plus current authority permits another effect")
+      (how "authorize freshly then resend identical bytes once")
+      (extent "one absent retry maximum")
+      (examples "Absent then accepted")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-retry-not-sent)
+    (emit proposal-retry-not-sent)
+    (precondition "qualified complete-history lookup returns DefinitivelyAbsent for the original operation and input; one fresh Aegis decision binds and charges the unchanged absent retry; qualified transport proves zero retry bytes crossed; initial_send_count is one absent_retry_count is one accepted refused and second-unknown counts remain zero and no later retry is authorized")
+
+    (rosetta
+      (intent "settle an absent-authorized retry as NotSent")
+      (values exact-counters)
+      (outcomes "no Vellum retry effect occurred")
+      (who "Aegis qualified transport and Pantheon")
+      (what "proposal absent-retry NotSent")
+      (when "retry transfers zero bytes")
+      (where "proposal boundary")
+      (why "NotSent must not become owner absence or acceptance")
+      (how "retain fresh authority and counters")
+      (extent terminal)
+      (examples "Unknown Absent then NotSent")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "qualified complete-history lookup returns DefinitivelyAbsent for the original operation and input; one fresh Aegis decision binds and charges the unchanged absent retry; Vellum returns one authenticated definite typed refusal bound to that operation input workspace and refusal revision; initial_send_count absent_retry_count and refused_count each equal one accepted_count remains zero and no later retry occurs")
+
+    (rosetta
+      (intent "settle an absent-authorized retry refusal")
+      (values owner-truth exact-counters)
+      (outcomes "proposal custody is refused")
+      (who "Aegis and Vellum owners")
+      (what "proposal absent-retry refusal")
+      (when "owner definitively rejects")
+      (where "proposal boundary")
+      (why "definite refusal closes reconciliation")
+      (how "retain fresh authority receipt refusal and counters")
+      (extent terminal)
+      (examples "Unknown Absent then stale refusal")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-outcome-unknown)
+    (emit proposal-still-unknown)
+    (precondition "lookup returns Pending OutcomeUnknown Unavailable HistoryGap malformed contradictory or unauthenticated evidence, or qualified complete-history lookup returns DefinitivelyAbsent followed by one unchanged retransmission under a fresh separately charged Aegis decision whose owner result is OutcomeUnknown; the exact original operation and input remain unchanged; initial_send_count and any absent_retry_count are retained independently; no further retransmission replacement operation Aegis effect freeze or publication occurs")
+
+    (rosetta
+      (intent "retain unresolved proposal truth")
+      (values epistemic-honesty)
+      (outcomes "proposal custody remains fenced")
+      (who "Vellum owner and Pantheon")
+      (what "incomplete lookup")
+      (when "owner history cannot settle")
+      (where "proposal reconciliation")
+      (why "incomplete history is not absence")
+      (how "retain exact disposition")
+      (extent "read-only observation only")
+      (examples "history gap stays unknown")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "lookup returns RequestConflict, the same operation identity is bound to a different canonical input digest, Complete carries any mismatched proposal receipt field, the operation allocation receipt or provider provenance fails, or DefinitivelyAbsent is observed after the single absent-retry budget is exhausted; logical eligibility of the complete sealed set is revoked atomically, cleanup disposition remains separate, and no proposal success freeze or publication is inferred")
+
+    (rosetta
+      (intent "refuse conflicting proposal identity")
+      (values anti-substitution)
+      (outcomes "proposal custody is not claimed")
+      (who "Vellum owner and Pantheon")
+      (what "proposal reconciliation refusal")
+      (when "owner truth conflicts")
+      (where "proposal boundary")
+      (why "identity conflicts cannot be repaired")
+      (how "retain exact conflict and revoke eligibility")
+      (extent terminal)
+      (examples "same operation different digest")))
+
+  (edge
+    (from proposal-retained)
+    (to candidate-frozen)
+    (emit candidate-frozen)
+    (precondition "the proposal record remains byte-identical; an independent oracle that does not reuse generator implementation verifies complete manifest coverage exact diff reconstruction source and destination identity semantic obligations tests instrumentation privacy and threat checks; every mandatory result is safe with no missing ambiguous disputed or waived class; all snapshot documents re-observe at the exact bound revision and digest; the complete candidate is sealed under one digest; and designer generator and verifier mutation capabilities for that candidate are destroyed before the freeze receipt is returned")
+
+    (rosetta
+      (intent "freeze qualified bytes")
+      (values independent-proof)
+      (outcomes "candidate is immutable")
+      (who "independent verifier and owner")
+      (what "candidate freeze")
+      (when "all evidence is safe")
+      (where "candidate store")
+      (why "protect IV and V")
+      (how "seal and transition authority")
+      (extent "not approval")
+      (examples "candidate c is frozen")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-access-refused)
+    (emit publication-access-refused)
+    (precondition "the distinct publication operation reservation is missing malformed bearer unstable wrong-phase wrong-owner unpersisted or otherwise definitively refused without a durable allocation by the qualified identity provider before any Aegis decision or transport invocation; the exact frozen candidate and human approval remain nonauthoritative inputs; the typed stage is reservation-invalid; reserve=0 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; no publication admission logical successor receipt eligibility change or physical cleanup is inferred")
+
+    (rosetta
+      (intent "refuse invalid publication operation reservation")
+      (values exact-stage human-gate no-effect)
+      (outcomes "publication reservation refusal is terminal for this attempt with the all-zero boundary vector")
+      (who "qualified operation-identity provider")
+      (what "publication reservation refusal")
+      (when "the distinct publication operation provenance is not exact")
+      (where "publication identity boundary")
+      (why "proposal identity candidate and approval cannot substitute for publication identity")
+      (how "return the typed reservation refusal before Aegis or transport")
+      (extent terminal)
+      (examples "proposal identity reuse refused")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-access-refused)
+    (emit publication-access-refused)
+    (precondition "a durable distinct publication reservation already exists but a duplicate reuse collision or proposal-identity substitution is attempted; the original allocation record remains exact and no new reservation or Vellum use occurs; the typed stage is reservation-conflict; reserve=1 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; the frozen candidate and approval grant no effect authority and no publication owner or cleanup fact is inferred")
+
+    (rosetta
+      (intent "refuse publication reservation duplication reuse collision or phase substitution")
+      (values phase-separation original-provenance anti-substitution)
+      (outcomes "the original reservation survives and the conflicting use has no publication effect")
+      (who "qualified operation-identity provider")
+      (what "publication reservation conflict")
+      (when "an allocated identity is duplicated reused collides or crosses phases")
+      (where "publication identity boundary")
+      (why "proposal identity and publication identity are non-substitutable")
+      (how "retain one reserve counter and zero decision allow transport owner retry revoke and cleanup counters")
+      (extent terminal)
+      (examples "proposal operation reused for publication")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-access-refused)
+    (emit publication-access-refused)
+    (precondition "one qualified distinct publication operation reservation and exact human approval exist but the first Aegis disposition is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-approval wrong-candidate wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is initial-authority; reserve=1 decision=1 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; transport and Vellum are not invoked and no publication result-set or cleanup fact is inferred")
+
+    (rosetta
+      (intent "refuse an unauthorized initial publication attempt")
+      (values fresh-authority human-gate exact-counters)
+      (outcomes "the Aegis refusal is retained separately from approval allow transport and owner outcomes")
+      (who "Aegis V2 owner")
+      (what "initial publication authority refusal")
+      (when "the exact publication attempt is not allowed")
+      (where "publication authority boundary")
+      (why "human approval does not override denied effect authority")
+      (how "retain one decision and zero allow send cross owner retry revoke and cleanup counters")
+      (extent terminal)
+      (examples "publication candidate binding mismatch")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-settled)
+    (emit publication-settled)
+    (precondition "an authenticated accountable human explicitly approves the exact candidate digest and publication question; the approval is unexpired purpose-bound and not an agent inference; a qualified operation-identity provider allocates and durably persists one caller-reserved publication operation identity distinct from the proposal operation under its own profile-fixed namespace and allocation receipt; the canonical publication input digest binds that publication identity proposal receipt candidate digest approval receipt workspace snapshot complete read and write sets and requested disposition; a fresh qualified Aegis V2 decision binds and charges the exact publication action resource publication operation input approval candidate authority identity owner incarnation session principal epoch deadline remaining budget and decision revision; the owner incarnation workspace identity snapshot generation complete read-set revisions and digests destination admission and candidate bytes remain exact; Vellum first-use admits the publication identity only by binding that canonical input digest; one compare-and-swap owner transaction publishes every create replace and delete logical document revision together with successor workspace generation publication operation input digest and durable receipt or publishes none; exact replay returns prior truth without another publication; the same publication identity with different input conflicts; initial_send_count accepted_count Aegis_decision_count owner_mutation_count and receipt_count each equal one while not_sent outcome_unknown refused retry lookup and partial_success counts equal zero; and the receipt distinguishes logical publication from each later filesystem persistence state and does not imply acceptance execution deployment rollout or go-no-go")
+
+    (rosetta
+      (intent "publish all logical destinations or none")
+      (values human-gate atomic-visibility)
+      (outcomes "one definitive owner result exists")
+      (who "human approver and Vellum owner")
+      (what "logical publication")
+      (when "candidate and base remain exact")
+      (where "workspace revision store")
+      (why "prevent partial source truth")
+      (how "one owner transaction")
+      (extent "filesystem persistence separate")
+      (examples "generation ten commits all successors")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-not-sent)
+    (emit publication-not-sent)
+    (precondition "the distinct caller-reserved publication operation allocation and canonical input are durable and a fresh exact Aegis publication decision is consumed for the initial attempt, but qualified transport proves zero publication request bytes crossed the Vellum owner boundary; Vellum was not consulted, publication admission does not exist, initial_send_count not_sent_count and Aegis_decision_count each equal one while accepted outcome_unknown refused retry lookup owner_mutation and logical_successor counts equal zero, and no success refusal absence or lookup is inferred")
+
+    (rosetta
+      (intent "classify initial publication non-delivery")
+      (values definite-no-effect)
+      (outcomes "the initial publication attempt is NotSent")
+      (who "qualified transport")
+      (what "publication NotSent")
+      (when "zero publication bytes transfer")
+      (where "publication boundary")
+      (why "NotSent is not owner truth")
+      (how "retain operation input approval candidate Aegis and transport evidence")
+      (extent "one initial attempt")
+      (examples "connection fails before publication send")))
+
+  (edge
+    (from candidate-frozen)
+    (to publication-unknown)
+    (emit publication-outcome-unknown)
+    (precondition "some initial publication request bytes may have reached the Vellum owner after a fresh exact Aegis publication decision but an exact matching accepted or refused receipt is unavailable invalid contradictory or lost; the distinct caller-reserved publication operation allocation identity canonical publication input digest proposal receipt candidate approval snapshot and Aegis decision are retained while publication admission is explicitly unknown; initial_send_count outcome_unknown_count and Aegis_decision_count each equal one while accepted not_sent refused retry and lookup counts equal zero; and no second publication operation or resend occurs before lookup")
+
+    (rosetta
+      (intent "fence uncertain publication")
+      (values maybe)
+      (outcomes "redispatch is prohibited")
+      (who "Vellum operator")
+      (what "unknown transition")
+      (when "owner truth is unavailable")
+      (where "reconciliation boundary")
+      (why "unknown is not absent")
+      (how "retain exact identity")
+      (extent terminal)
+      (examples "reply lost")))
+
+  (edge
+    (from candidate-frozen)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "an initial publication request crosses the owner boundary under a fresh exact Aegis publication decision and Vellum returns one authenticated definite typed refusal bound to the distinct publication operation canonical input proposal candidate approval snapshot and refusal revision; initial_send_count refused_count and Aegis_decision_count each equal one while accepted not_sent outcome_unknown retry lookup owner_mutation logical_successor and publication_receipt counts equal zero; no partial publication exists; eligibility is revoked and physical cleanup evidence remains separate")
+
+    (rosetta
+      (intent "settle definite initial publication refusal")
+      (values owner-truth)
+      (outcomes "publication is definitively refused")
+      (who "Vellum publication owner")
+      (what "post-send publication refusal")
+      (when "owner semantics reject the exact publication")
+      (where "publication boundary")
+      (why "definite refusal is not unknown")
+      (how "validate and retain typed refusal")
+      (extent terminal)
+      (examples "approval expired at owner")))
+
+  (edge
+    (from publication-not-sent)
+    (to publication-access-refused)
+    (emit publication-access-refused)
+    (precondition "the initial publication attempt settled NotSent with reserve=1 decision=1 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0, but the required fresh Aegis disposition for the one policy-authorized unchanged resend is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-approval wrong-candidate wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is NotSent-resend-authority; the terminal vector is reserve=1 decision=2 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; the refused resend is not a retry or transport attempt and Vellum is not invoked")
+
+    (rosetta
+      (intent "refuse publication resend without fresh authority")
+      (values human-gate exact-counters no-reuse)
+      (outcomes "the prior NotSent remains true and the refused resend has no publication effect")
+      (who "Aegis V2 owner")
+      (what "publication NotSent resend authority refusal")
+      (when "the fresh resend decision does not allow")
+      (where "publication authority boundary")
+      (why "approval and the consumed initial allow cannot authorize another attempt")
+      (how "record the second decision without incrementing allow send crossed record lookup retry revoke or cleanup")
+      (extent terminal)
+      (examples "publication NotSent then expired authority")))
+
+  (edge
+    (from publication-not-sent)
+    (to publication-settled)
+    (emit publication-settled)
+    (precondition "policy authorizes exactly one resend of the unchanged distinct publication operation and canonical input after initial NotSent; one fresh Aegis V2 decision independently binds and charges the resend including approval and candidate; Vellum accepts the resend and atomically publishes all logical successors with the exact durable publication receipt; initial_send_count and retry_send_count each equal one and no later resend occurs")
+
+    (rosetta
+      (intent "complete one authorized publication resend")
+      (values fresh-authority bounded-retry)
+      (outcomes "logical publication settles accepted")
+      (who "Aegis Vellum and Pantheon")
+      (what "publication NotSent recovery")
+      (when "fresh authority and unchanged input hold")
+      (where "publication boundary")
+      (why "NotSent permits only a new authorized attempt")
+      (how "authorize freshly and resend identical bytes once")
+      (extent "one resend")
+      (examples "NotSent then accepted")))
+
+  (edge
+    (from publication-not-sent)
+    (to publication-retry-not-sent)
+    (emit publication-retry-not-sent)
+    (precondition "policy authorizes exactly one resend of the unchanged publication operation and input after initial NotSent; one fresh Aegis decision binds and charges the resend; qualified transport again proves zero publication request bytes crossed; initial_send_count and retry_send_count each equal one while accepted refused and unknown counts remain zero and no later resend is authorized")
+
+    (rosetta
+      (intent "close a twice-NotSent publication")
+      (values bounded-retry)
+      (outcomes "no publication effect occurred")
+      (who "qualified transport")
+      (what "publication retry NotSent")
+      (when "resend transfers zero bytes")
+      (where "publication boundary")
+      (why "bounded retry must terminate")
+      (how "retain exact counters")
+      (extent terminal)
+      (examples "NotSent then NotSent")))
+
+  (edge
+    (from publication-not-sent)
+    (to publication-unknown)
+    (emit publication-outcome-unknown)
+    (precondition "policy authorizes exactly one resend of the unchanged publication operation and input after initial NotSent; one fresh Aegis decision binds and charges the resend; some bytes may cross but no trustworthy owner result returns; publication admission remains unknown initial_send_count and retry_send_count each equal one and no later resend occurs before lookup")
+
+    (rosetta
+      (intent "fence an uncertain publication resend")
+      (values maybe-preservation)
+      (outcomes "lookup is the only next Vellum operation")
+      (who "Aegis Vellum and Pantheon")
+      (what "publication retry uncertainty")
+      (when "resend outcome is unknown")
+      (where "publication boundary")
+      (why "unknown may hide commit")
+      (how "retain both attempts and publication identity")
+      (extent "no further resend")
+      (examples "NotSent then OutcomeUnknown")))
+
+  (edge
+    (from publication-not-sent)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "policy authorizes exactly one resend of the unchanged publication operation and input after initial NotSent; one fresh Aegis decision binds and charges the resend; Vellum returns one authenticated definite typed refusal bound to the exact publication identity input proposal candidate approval and snapshot; initial_send_count and retry_send_count each equal one and no logical successor receipt partial publication or later resend exists")
+
+    (rosetta
+      (intent "settle definite publication resend refusal")
+      (values owner-truth)
+      (outcomes "publication is refused")
+      (who "Vellum publication owner")
+      (what "publication resend refusal")
+      (when "owner definitively rejects")
+      (where "publication boundary")
+      (why "definite refusal closes retry")
+      (how "retain typed receipt and counters")
+      (extent terminal)
+      (examples "NotSent then stale refusal")))
+
+  (edge
+    (from publication-unknown)
+    (to publication-settled)
+    (emit publication-reconciled)
+    (precondition "read-only lookup under the distinct caller-reserved publication operation identity and canonical publication input digest returns authenticated Complete with a durable receipt whose admitted publication identity proposal receipt candidate digest human approval snapshot read and write sets successor generation document set and input digest all match; the result is observed without redispatch or a new Aegis decision")
+
+    (rosetta
+      (intent "recover exact completed publication")
+      (values owner-evidence)
+      (outcomes "the original publication is settled")
+      (who "Vellum lookup owner")
+      (what "publication Complete recovery")
+      (when "lookup returns exact truth")
+      (where "publication evidence store")
+      (why "owner evidence settles commit")
+      (how "validate the complete receipt")
+      (extent "no retry")
+      (examples "Complete returns generation ten")))
+
+  (edge
+    (from publication-unknown)
+    (to publication-access-refused)
+    (emit publication-access-refused)
+    (precondition "the initial publication attempt settled OutcomeUnknown and read-only lookup under the original publication identity and input returned qualified complete-history DefinitivelyAbsent, establishing reserve=1 decision=1 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0, but the required fresh Aegis disposition for the unchanged publication absent retry is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-approval wrong-candidate wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; the typed stage is Absent-retry-authority; the terminal vector is reserve=1 decision=2 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0; no retry transport second crossing owner effect logical successor revocation or cleanup occurs")
+
+    (rosetta
+      (intent "refuse publication absent retry without fresh authority")
+      (values qualified-absence human-gate exact-counters no-reuse)
+      (outcomes "qualified absence remains owner truth and the refused retry has no publication effect")
+      (who "Aegis V2 and Vellum lookup owners")
+      (what "publication Absent retry authority refusal")
+      (when "lookup proves absence but the fresh retry decision does not allow")
+      (where "publication reconciliation authority boundary")
+      (why "absence and human approval do not grant effect authority")
+      (how "retain lookup and second decision while leaving allow send crossed record retry revoke and cleanup unchanged")
+      (extent terminal)
+      (examples "publication Absent then exhausted budget")))
+
+  (edge
+    (from publication-unknown)
+    (to publication-settled)
+    (emit publication-reconciled)
+    (precondition "read-only lookup under the distinct publication operation and input returns DefinitivelyAbsent from qualified complete retained operation history; proposal candidate approval snapshot and canonical publication input remain exact; one fresh qualified Aegis V2 decision binds and charges the identical publication retry including action resource operation input approval candidate and current owner vector; one same-identity same-input retry atomically publishes all successors and returns the exact receipt; initial_send_count absent_retry_count and accepted_count each equal one and no later retry occurs")
+
+    (rosetta
+      (intent "complete one proven-absent publication retry")
+      (values fresh-authority bounded-retry)
+      (outcomes "logical publication settles accepted")
+      (who "Aegis Vellum and Pantheon")
+      (what "publication Absent recovery")
+      (when "absence and fresh authority are exact")
+      (where "publication boundary")
+      (why "only complete history plus current authority permits another effect")
+      (how "authorize freshly then resend identical bytes once")
+      (extent "one absent retry")
+      (examples "Unknown Absent then accepted")))
+
+  (edge
+    (from publication-unknown)
+    (to publication-retry-not-sent)
+    (emit publication-retry-not-sent)
+    (precondition "qualified complete-history lookup returns DefinitivelyAbsent for the distinct publication operation and input; one fresh Aegis decision binds and charges the identical retry including approval and candidate; qualified transport proves zero retry bytes crossed; initial_send_count and absent_retry_count each equal one while accepted refused and second-unknown counts remain zero and no later retry is authorized")
+
+    (rosetta
+      (intent "settle an absent-authorized publication retry as NotSent")
+      (values exact-counters)
+      (outcomes "no retry publication effect occurred")
+      (who "Aegis qualified transport and Pantheon")
+      (what "publication absent-retry NotSent")
+      (when "retry transfers zero bytes")
+      (where "publication boundary")
+      (why "NotSent cannot become owner absence or success")
+      (how "retain authority and counters")
+      (extent terminal)
+      (examples "Unknown Absent then NotSent")))
+
+  (edge
+    (from publication-unknown)
+    (to publication-unknown)
+    (emit publication-still-unknown)
+    (precondition "lookup returns Pending OutcomeUnknown Unavailable HistoryGap malformed contradictory or unauthenticated evidence, or qualified complete-history lookup returns DefinitivelyAbsent followed by one unchanged retry under a fresh separately charged Aegis publication decision whose result is OutcomeUnknown; the distinct publication operation and input remain unchanged; initial_send_count and any absent_retry_count are retained independently; no further resend replacement operation Aegis effect or publication inference occurs")
+
+    (rosetta
+      (intent "retain unresolved publication truth")
+      (values epistemic-honesty)
+      (outcomes "publication remains fenced")
+      (who "Vellum and Pantheon")
+      (what "incomplete publication lookup")
+      (when "owner history cannot settle")
+      (where "publication reconciliation")
+      (why "incomplete history is not absence")
+      (how "retain exact disposition")
+      (extent "read-only observation only")
+      (examples "history gap stays unknown")))
+
+  (edge
+    (from publication-unknown)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "lookup returns RequestConflict, the distinct publication operation identity is bound to a different input digest, Complete carries any mismatched proposal candidate approval snapshot successor or receipt field, the publication operation allocation provenance fails, or qualified DefinitivelyAbsent is followed by one fresh-authorized identical retry that returns an authenticated definite typed refusal; logical eligibility is revoked, cleanup evidence remains separate, exact initial lookup retry and refusal counters are retained, and no publication success is inferred")
+
+    (rosetta
+      (intent "refuse conflicting or definitively refused publication")
+      (values anti-substitution owner-truth)
+      (outcomes "publication success is not claimed")
+      (who "Vellum and Pantheon")
+      (what "publication reconciliation refusal")
+      (when "owner truth conflicts or rejects")
+      (where "publication boundary")
+      (why "conflict and refusal close retry")
+      (how "retain exact receipt and counters")
+      (extent terminal)
+      (examples "same publication ID different digest")))
+
+  (edge
+    (from owner-bound)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "the owner profile workspace identity incarnation adapter identity path policy operation retention codec or limit is missing unsupported ambiguous invalid stale or contradictory")
+
+    (rosetta
+      (intent "refuse an unqualified owner")
+      (values fail-closed)
+      (outcomes "no capture")
+      (who "Vellum owner")
+      (what "owner refusal")
+      (when "profile fails")
+      (where admission)
+      (why "authority is not inferred")
+      (how "typed refusal")
+      (extent terminal)
+      (examples "unknown path policy")))
+
+  (edge
+    (from snapshot-sealed)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "any read dependency write destination revision digest buffer identity canonical identity admission semantic dependency or bound is missing duplicated aliased unauthorized stale changed malformed oversized ambiguous or outside the exact workspace")
+
+    (rosetta
+      (intent "refuse an invalid proposal base")
+      (values no-partial-admission)
+      (outcomes "no proposal")
+      (who "Vellum owner")
+      (what "snapshot refusal")
+      (when "base is invalid")
+      (where "proposal boundary")
+      (why "mixed truth is unsafe")
+      (how "name exact mismatch")
+      (extent terminal)
+      (examples "dependency drift")))
+
+  (edge
+    (from proposal-retained)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "the proposal changes after retention or any mandatory independent lineage manifest diff reconstruction oracle threat privacy instrumentation or source-freshness result is definitively unsafe")
+
+    (rosetta
+      (intent "refuse an unsafe candidate")
+      (values independent-evidence)
+      (outcomes "candidate is not frozen")
+      (who "verifier and owner")
+      (what "qualification refusal")
+      (when "evidence contradicts")
+      (where "candidate boundary")
+      (why "generation is not proof")
+      (how "retain counterexample")
+      (extent terminal)
+      (examples "diff omits one byte")))
+
+  (edge
+    (from candidate-frozen)
+    (to refused)
+    (emit change-set-refused)
+    (precondition "human approval is absent invalid expired for another candidate or inferred from agent output; any owner workspace snapshot read-set destination candidate or operation fact is definitively stale conflicting unauthorized or changed before publication; or the owner cannot commit all logical destinations and its receipt atomically")
+
+    (rosetta
+      (intent "refuse unsafe publication")
+      (values human-authority revision-safety)
+      (outcomes "workspace remains unchanged")
+      (who "Vellum owner")
+      (what "publication refusal")
+      (when "a definitive precondition fails")
+      (where "publication boundary")
+      (why "approval and freshness are exact")
+      (how "all-or-none refusal")
+      (extent terminal)
+      (examples "one dependency revision changed")))
+
+  (signal snapshot-sealed
+    (rosetta
+      (intent "observe coherent capture")
+      (values red-use-golden)
+      (outcomes "rate duration read-set count bytes capacity and refusal class are visible")
+      (who operators)
+      (what "content-free capture signal")
+      (when "capture settles")
+      (where "Oculus export")
+      (why "explain pressure")
+      (how "bounded labels and digests")
+      (extent "no paths source bytes prompts principals or credentials")
+      (examples "capture duration")))
+
+  (signal proposal-retained
+    (rosetta
+      (intent "observe proposal custody")
+      (values red-use-golden)
+      (outcomes "rate errors duration live proposals retained bytes capacity saturation and age are visible")
+      (who operators)
+      (what "content-free proposal signal")
+      (when "proposal settles")
+      (where "Oculus export")
+      (why "explain owner health")
+      (how "bounded measurements")
+      (extent "telemetry cannot authorize or alter truth")
+      (examples "proposal saturation")))
+
+  (signal proposal-not-sent
+    (rosetta
+      (intent "observe definite proposal non-delivery")
+      (values red)
+      (outcomes "NotSent rate duration owner and bounded next action are visible")
+      (who operators)
+      (what "content-free access signal")
+      (when "zero-byte delivery settles")
+      (where "Oculus export")
+      (why "separate safe non-delivery from uncertainty")
+      (how "closed disposition and opaque correlation")
+      (extent "no proposal or Aegis decision content")
+      (examples "proposal NotSent")))
+
+  (signal proposal-outcome-unknown
+    (rosetta
+      (intent "observe unresolved proposal custody")
+      (values golden-signal)
+      (outcomes "unknown rate age owner and lookup next action are visible")
+      (who operators)
+      (what "proposal uncertainty signal")
+      (when "proposal truth is unknown")
+      (where "Oculus export")
+      (why "prevent blind retry")
+      (how "opaque correlation")
+      (extent "no proposal content")
+      (examples "proposal unknown")))
+
+  (signal proposal-reconciled
+    (rosetta
+      (intent "observe exact proposal recovery")
+      (values golden-signal)
+      (outcomes "lookup disposition age and retry count are visible")
+      (who operators)
+      (what "proposal reconciliation signal")
+      (when "owner lookup settles custody")
+      (where "Oculus export")
+      (why "owner evidence must orient recovery")
+      (how "bounded content-free disposition")
+      (extent nonauthoritative)
+      (examples "Complete found")))
+
+  (signal proposal-still-unknown
+    (rosetta
+      (intent "observe continuing proposal uncertainty")
+      (values epistemic-honesty)
+      (outcomes "incomplete lookup class and age are visible")
+      (who operators)
+      (what "proposal pending signal")
+      (when "lookup cannot settle")
+      (where "Oculus export")
+      (why "history gap is not absence")
+      (how "closed disposition")
+      (extent "no content")
+      (examples "history gap")))
+
+  (signal proposal-retry-not-sent
+    (rosetta
+      (intent "observe exhausted proposal resend with definite non-delivery")
+      (values red)
+      (outcomes "initial and retry NotSent counters and closed resend budget are visible")
+      (who operators)
+      (what "proposal retry terminal signal")
+      (when "authorized resend transfers zero bytes")
+      (where "Oculus export")
+      (why "bounded retry termination must be visible")
+      (how "content-free counters")
+      (extent "no proposal content")
+      (examples "proposal retry NotSent")))
+
+  (signal proposal-access-refused
+    (rosetta
+      (intent "observe typed pre-transport proposal access refusal without manufacturing owner truth")
+      (values red-use-golden nonauthority)
+      (outcomes "phase stage reservation-refusal Aegis-decision Aegis-allow Aegis-refusal send crossed lookup retry owner-record revoke and cleanup direct counters are separately visible" "Aegis refusal is never folded into transport or Vellum refusal")
+      (who operators)
+      (what "content-free proposal access refusal signal")
+      (when "reservation or Aegis settles refused before transport")
+      (where "Oculus export")
+      (why "operators must distinguish identity Aegis transport and owner boundaries")
+      (how "closed phase and stage labels plus direct bounded counters")
+      (extent "telemetry cannot decide allow infer Vellum truth or reveal identities inputs principals approvals or content")
+      (examples "Aegis decision one allow zero refusal one send zero")))
+
+  (signal candidate-frozen
+    (rosetta
+      (intent "observe candidate freeze")
+      (values evidence)
+      (outcomes "candidate identity evidence count and age are visible")
+      (who reviewers)
+      (what "freeze signal")
+      (when "freeze settles")
+      (where "Oculus export")
+      (why "orient human review")
+      (how "opaque identities")
+      (extent "no generated bytes")
+      (examples "candidate ready")))
+
+  (signal publication-settled
+    (rosetta
+      (intent "observe definitive publication")
+      (values red-use-golden)
+      (outcomes "rate errors duration changed document count logical generation pending persistence count saturation and recovery age are visible")
+      (who operators)
+      (what "settlement signal")
+      (when "publication settles")
+      (where "Oculus export")
+      (why "distinguish logical and persistent state")
+      (how "content-free disposition")
+      (extent "no acceptance or rollout authority")
+      (examples "three logical changes two persisted one pending")))
+
+  (signal publication-outcome-unknown
+    (rosetta
+      (intent "observe unresolved owner truth")
+      (values golden-signal)
+      (outcomes "unknown rate age owner and lookup next action are visible")
+      (who operators)
+      (what "uncertainty signal")
+      (when "result is unknown")
+      (where "Oculus export")
+      (why "prevent blind retry")
+      (how "opaque correlation")
+      (extent "no content")
+      (examples "publication unknown")))
+
+  (signal publication-not-sent
+    (rosetta
+      (intent "observe definite initial publication non-delivery")
+      (values red)
+      (outcomes "initial NotSent rate duration and bounded next action are visible")
+      (who operators)
+      (what "publication NotSent signal")
+      (when "zero publication bytes transfer")
+      (where "Oculus export")
+      (why "separate no-effect from uncertainty")
+      (how "closed disposition")
+      (extent "no publication content")
+      (examples "publication NotSent")))
+
+  (signal publication-retry-not-sent
+    (rosetta
+      (intent "observe exhausted publication resend with definite non-delivery")
+      (values red)
+      (outcomes "initial and retry NotSent counters and closed resend budget are visible")
+      (who operators)
+      (what "publication retry terminal signal")
+      (when "authorized resend transfers zero bytes")
+      (where "Oculus export")
+      (why "bounded retry termination must be visible")
+      (how "content-free counters")
+      (extent "no publication content")
+      (examples "publication retry NotSent")))
+
+  (signal publication-access-refused
+    (rosetta
+      (intent "observe typed pre-transport publication access refusal without manufacturing owner truth")
+      (values red-use-golden nonauthority)
+      (outcomes "phase stage reservation-refusal Aegis-decision Aegis-allow Aegis-refusal send crossed lookup retry owner-record revoke and cleanup direct counters are separately visible" "Aegis refusal remains distinct from human approval transport and Vellum refusal")
+      (who operators)
+      (what "content-free publication access refusal signal")
+      (when "reservation or Aegis settles refused before transport")
+      (where "Oculus export")
+      (why "operators must distinguish approval identity Aegis transport and owner boundaries")
+      (how "closed phase and stage labels plus direct bounded counters")
+      (extent "telemetry cannot decide allow infer Vellum truth or reveal identities inputs principals approvals candidates or content")
+      (examples "Aegis decision two allow one refusal one send one")))
+
+  (signal publication-still-unknown
+    (rosetta
+      (intent "observe continuing publication uncertainty")
+      (values epistemic-honesty)
+      (outcomes "incomplete lookup class age and retry count are visible")
+      (who operators)
+      (what "publication pending signal")
+      (when "lookup cannot settle")
+      (where "Oculus export")
+      (why "history gap is not absence")
+      (how "closed disposition")
+      (extent "no content")
+      (examples "publication history gap")))
+
+  (signal publication-reconciled
+    (rosetta
+      (intent "observe recovery")
+      (values golden-signal)
+      (outcomes "lookup disposition age and no-redispatch evidence are visible")
+      (who operators)
+      (what "reconciliation signal")
+      (when "lookup settles")
+      (where "Oculus export")
+      (why "prove recovery path")
+      (how "bounded disposition")
+      (extent nonauthoritative)
+      (examples "complete found")))
+
+  (signal change-set-refused
+    (rosetta
+      (intent "observe actionable refusal")
+      (values red)
+      (outcomes "stage class and accountable resolution owner are visible")
+      (who operators)
+      (what "refusal signal")
+      (when "definite failure settles")
+      (where "Oculus export")
+      (why "orient repair")
+      (how "closed labels")
+      (extent "no content")
+      (examples "stale read set")))
+  (epistemic-tier bool))

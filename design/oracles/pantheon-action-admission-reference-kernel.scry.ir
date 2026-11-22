@@ -1,0 +1,408 @@
+(actor pantheon-action-admission-reference-kernel
+ (states request-bound admission-applied admission-replayed authority-pending
+  admission-refused observation-present observation-absent-unconsumed
+  observation-contract-violation observation-pending)
+ (initial request-bound)
+ (events (event admission-applied) (event admission-refused)
+  (event admission-replayed) (event authority-pending)
+  (event observation-absent-unconsumed)
+  (event observation-contract-violation) (event observation-pending)
+  (event observation-present))
+ (compass
+  (intent
+   "provide one bounded effect-free executable oracle for an action owner's atomic consume-decision-and-admit-or-return-prior primitive without claiming production authority persistence or sovereign action")
+  (values owner-sovereignty atomicity idempotency revocation-ordering
+   exact-recovery bounded-resources epistemic-honesty)
+  (outcomes
+   "every admission replay and recovery claim first proves that the executing reference profile is the named action-admission owner"
+   "a new operation is admitted only when its exact inert decision is unconsumed and every current owner-observed authority fact still matches"
+   "after immutable profile ownership an exact replay returns the original admission before considering later mutable authority changes"
+   "definitive structural identity consumption capacity revision owner or authority mismatch refuses before an unavailable-only authority condition may pend so every immutable input has one outcome"
+   "recovery distinguishes exact presence absent-and-unconsumed contract violation and temporary observation unavailability"
+   "no reference result grants authority performs the sovereign action proves durability settles Chronos satisfies a human gate or authorizes rollout"))
+ (narrative
+  (who
+   "the sovereign action owner profile Pantheon's effect-free reference kernel independent verifier and accountable reviewers")
+  (what
+   "one finite in-memory conformance oracle for decision consumption operation admission replay and recovery")
+  (when
+   "after the sovereign-effect law requires action admission and before any production owner profile is accepted")
+  (where
+   "a bounded deterministic kernel with no ambient clock filesystem network shell or component authority")
+  (why
+   "separate authorization and action-owner calls cannot prove the required revocation linearization point")
+  (how
+   "compare immutable executing-profile ownership first; compare opaque owner-native facts and versioned canonical context digests; examine prior operation truth next; reject any remaining definitive failure; pend only unavailable authority with no definitive failure; otherwise atomically bind one unconsumed decision to one exact operation after current revalidation by the named admission owner; expose exact read-only recovery")
+  (extent
+   "semantic reference only; no cryptography serialization persistence migration transport retry scheduling component API change business action or rollout")
+  (examples "a fresh current decision admits operation seven"
+   "the same operation and bytes replay after revocation"
+   "a decision reused for another operation refuses"
+   "a lost reply is reconciled by exact lookup"))
+ (rune-source
+  (machine pantheon-action-admission-reference-kernel
+   (rosetta
+    (intent
+     "provide one bounded effect-free executable oracle for an action owner's atomic consume-decision-and-admit-or-return-prior primitive without claiming production authority persistence or sovereign action")
+    (values owner-sovereignty atomicity idempotency revocation-ordering
+     exact-recovery bounded-resources epistemic-honesty)
+    (outcomes
+     "every admission replay and recovery claim first proves that the executing reference profile is the named action-admission owner"
+     "a new operation is admitted only when its exact inert decision is unconsumed and every current owner-observed authority fact still matches"
+     "after immutable profile ownership an exact replay returns the original admission before considering later mutable authority changes"
+     "definitive structural identity consumption capacity revision owner or authority mismatch refuses before an unavailable-only authority condition may pend so every immutable input has one outcome"
+     "recovery distinguishes exact presence absent-and-unconsumed contract violation and temporary observation unavailability"
+     "no reference result grants authority performs the sovereign action proves durability settles Chronos satisfies a human gate or authorizes rollout")
+    (who
+     "the sovereign action owner profile Pantheon's effect-free reference kernel independent verifier and accountable reviewers")
+    (what
+     "one finite in-memory conformance oracle for decision consumption operation admission replay and recovery")
+    (when
+     "after the sovereign-effect law requires action admission and before any production owner profile is accepted")
+    (where
+     "a bounded deterministic kernel with no ambient clock filesystem network shell or component authority")
+    (why
+     "separate authorization and action-owner calls cannot prove the required revocation linearization point")
+    (how
+     "compare immutable executing-profile ownership first; compare opaque owner-native facts and versioned canonical context digests; examine prior operation truth next; reject any remaining definitive failure; pend only unavailable authority with no definitive failure; otherwise atomically bind one unconsumed decision to one exact operation after current revalidation by the named admission owner; expose exact read-only recovery")
+    (extent
+     "semantic reference only; no cryptography serialization persistence migration transport retry scheduling component API change business action or rollout")
+    (examples "a fresh current decision admits operation seven"
+     "the same operation and bytes replay after revocation"
+     "a decision reused for another operation refuses"
+     "a lost reply is reconciled by exact lookup"))
+   (initial request-bound)
+   (state request-bound
+    (rosetta
+     (intent
+      "bind one closed admission or observation request to opaque owner-native identities exact canonical digests current authority facts and finite limits")
+     (values typed-boundary no-ambient-authority)
+     (outcomes
+      "the request is fully available for deterministic evaluation without inventing owner truth")
+     (who "reference caller and kernel") (what "one inert request")
+     (when "at the pure API boundary") (where "owned memory")
+     (why "caller-shaped data must not mutate the owner registry unchecked")
+     (how "construct closed values before evaluation")
+     (extent "request binding only")
+     (examples
+      "an admission request contains one complete decision operation and current authority snapshot")))
+   (state admission-applied
+    (rosetta
+     (intent
+      "atomically consume one current decision and retain one exact new operation admission")
+     (values atomicity single-use least-authority)
+     (outcomes
+      "the decision and operation are mutually bound at one monotone admission revision and replayed is false")
+     (who "reference action owner") (what "one new admission")
+     (when
+      "the operation is absent the decision is unconsumed current authority exactly matches and capacity remains")
+     (where "the bounded decision and operation registries")
+     (why
+      "revocation and action admission need one owner-qualified linearization point")
+     (how "validate then insert both bindings as one kernel step")
+     (extent "admission only; no sovereign action")
+     (examples "decision eleven admits operation seven at revision three")))
+   (state admission-replayed
+    (rosetta
+     (intent
+      "return exact prior admission without revalidating later authority or consuming again")
+     (values idempotency prior-truth revocation-ordering)
+     (outcomes
+      "the original revision and record return unchanged and replayed is true")
+     (who "reference action owner") (what "one prior-equivalent admission")
+     (when
+      "the operation decision and complete semantic record exactly match retained truth")
+     (where "the bounded registries")
+     (why
+      "later revocation prevents new work but cannot rewrite an already admitted fact")
+     (how
+      "resolve exact operation presence before current-authority and capacity gates")
+     (extent "read-only replay")
+     (examples
+      "a reply lost before revocation is recovered after revocation")))
+   (state authority-pending
+    (rosetta
+     (intent
+      "retain nonpermission when a required current owner fact cannot be observed")
+     (values uncertainty-honesty no-action)
+     (outcomes
+      "no decision or operation binding changes and the unavailable fact remains attributable")
+     (who "reference action owner and fact owner")
+     (what "one nonterminal admission hold")
+     (when
+      "a new admission requires a current fact whose observation is unavailable")
+     (where "the admission boundary")
+     (why "unknown authority is neither permission nor definitive denial")
+     (how "return a closed pending reason without mutation")
+     (extent "new admission only; exact prior replay remains observable")
+     (examples "the revocation epoch cannot currently be observed")))
+   (state admission-refused
+    (rosetta
+     (intent
+      "refuse invalid stale conflicting exhausted or noncurrent admission without mutation")
+     (values fail-closed actionable-attribution)
+     (outcomes
+      "a closed reason names the violated invariant and prior truth remains unchanged")
+     (who "reference action owner") (what "one definitive nonadmission")
+     (when
+      "validation authority consumption identity byte capacity or revision law fails")
+     (where "the admission boundary")
+     (why "a decision is inert and nontransferable")
+     (how
+      "check exact prior operation conflict then closed invariants before atomic insertion")
+     (extent "one refused request")
+     (examples "decision eleven is already consumed by operation seven")))
+   (state observation-present
+    (rosetta
+     (intent
+      "return exact owner proof that the expected operation is admitted under the expected consumed decision")
+     (values owner-truth exact-recovery)
+     (outcomes
+      "the retained record and original receipt return without mutation")
+     (who "reference action owner and recovery caller")
+     (what "one exact presence observation")
+     (when "both registry bindings and complete expected semantics agree")
+     (where "the bounded registries")
+     (why "transport loss must be reconciled from owner truth")
+     (how "compare both directions and the complete record")
+     (extent "read-only lookup")
+     (examples "operation seven and decision eleven are mutually present")))
+   (state observation-absent-unconsumed
+    (rosetta
+     (intent
+      "return exact owner proof that neither the expected operation nor decision consumption exists")
+     (values authoritative-absence safe-retry)
+     (outcomes
+      "absence and nonconsumption are jointly established without mutation")
+     (who "reference action owner and recovery caller")
+     (what "one exact zero-admission observation")
+     (when "the operation is absent and the decision is unconsumed")
+     (where "both bounded registries")
+     (why
+      "operation absence alone cannot prove that admission did not consume the decision")
+     (how "read both exact keys in one owner observation")
+     (extent "read-only lookup at the observed revision")
+     (examples "a request lost before admission is safe to resubmit")))
+   (state observation-contract-violation
+    (rosetta
+     (intent
+      "surface inconsistent substituted or partially retained admission truth as a contract violation")
+     (values tamper-evidence fail-closed)
+     (outcomes
+      "no retry or successful admission is inferred and the conflicting owner facts remain attributable")
+     (who
+      "reference action owner independent verifier and recovery operator")
+     (what "one definitive invariant violation")
+     (when "one binding is missing contradictory or semantically different")
+     (where "the owner registries")
+     (why "partial truth cannot be normalized into presence or absence")
+     (how "compare operation decision and complete record bidirectionally")
+     (extent "diagnostic observation only")
+     (examples
+      "the decision points to operation eight while operation seven names it")))
+   (state observation-pending
+    (rosetta
+     (intent
+      "preserve uncertainty when owner observation is temporarily unavailable")
+     (values epistemic-honesty no-duplicate-effect)
+     (outcomes
+      "presence absence and violation remain unclaimed and resubmission stays ineligible")
+     (who "reference observation boundary and recovery caller")
+     (what "one nonterminal observation hold")
+     (when "the exact owner observation cannot be obtained")
+     (where "outside the always-available pure registry core")
+     (why "timeout is not absence")
+     (how
+      "return a closed pending result without inspecting or changing state")
+     (extent "transport or adapter availability only")
+     (examples
+      "the owner endpoint is unavailable after a lost admission reply")))
+   (edge (from request-bound) (to admission-applied) (emit admission-applied)
+    (rosetta (intent "admit one new exact operation") (values atomicity)
+     (outcomes "one mutual binding exists") (who "reference owner")
+     (what "new admission") (when "all new-entry predicates hold")
+     (where "bounded registries") (why "prove the base primitive")
+     (how "single checked mutation") (extent "one admission")
+     (examples "fresh operation"))
+    (precondition
+     "the command is admit; all identities digests limits and the proposed record are valid; the executing reference profile identity exactly equals the named action-admission owner; the operation is absent; the decision is registered for exactly this prepared operation identity canonical operation digest cycle edge transition sovereign owner bounded action authenticated session artifact lineage owner-observed principal and standing scope challenge purpose policy revocation epoch fence human-gate applicability named human-gate owner gate-owner contract and version explicitly unwithdrawn approval disposition named authority-decision owner and contract version named action-admission owner and contract version and decision-contract version under one exact versioned authority-context schema and digest; every required current owner-observed fact including artifact challenge named owners contract versions and unwithdrawn disposition is available and exactly equals that binding; the decision is non-bearer and unconsumed; capacity remains; and the admission revision has a checked successor"))
+   (edge (from request-bound) (to admission-replayed)
+    (emit admission-replayed)
+    (rosetta (intent "return exact prior truth") (values idempotency)
+     (outcomes "the original receipt returns") (who "reference owner")
+     (what "matching replay") (when "complete retained truth matches")
+     (where "bounded registries") (why "recover without duplicate action")
+     (how "prior lookup before current gates") (extent "one replay")
+     (examples "reply loss"))
+    (precondition
+     "the command is admit; the executing reference profile identity exactly equals the retained named action-admission owner; and the operation already owns the complete identical admission record while the named decision is consumed by that exact operation; immutable profile ownership is checked first and this edge is then evaluated before mutable current-authority capacity and new-entry revision gates"))
+   (edge (from request-bound) (to authority-pending) (emit authority-pending)
+    (rosetta (intent "hold unavailable current authority")
+     (values uncertainty-honesty) (outcomes "no mutation occurs")
+     (who "reference owner") (what "new-admission hold")
+     (when "a required fact is unavailable") (where "admission boundary")
+     (why "unknown is not permission") (how "closed pending reason")
+     (extent "one request") (examples "epoch unavailable"))
+    (precondition
+     "the command is admit; no exact prior admission exists; every structural profile-identity identity digest operation decision registration consumption capacity and revision invariant definitively passes; every available current principal standing session artifact lineage scope challenge policy revocation fence human-gate applicability human-gate-owner gate-owner contract and version explicitly unwithdrawn disposition authority-decision-owner and contract admission-owner and contract and decision-contract fact matches the exact versioned decision binding; no required fact definitively mismatches; and at least one required current authority fact is unavailable"))
+   (edge (from request-bound) (to admission-refused) (emit admission-refused)
+    (rosetta (intent "refuse unsafe admission") (values fail-closed)
+     (outcomes "state is unchanged") (who "reference owner")
+     (what "definitive refusal") (when "a closed invariant fails")
+     (where "admission boundary") (why "prevent substitution and stale work")
+     (how "typed validation") (extent "one request")
+     (examples "stale epoch"))
+    (precondition
+     "the command is admit; and either the executing reference profile is not the named action-admission owner, which refuses before replay, or no owner-qualified exact prior admission exists and at least one structural identity digest record registration decision-consumption capacity revision or available current-authority validation definitively fails including conflicting operation reuse decision reuse by another operation decision-as-bearer stale withdrawn or substituted prepared-operation authority artifact challenge owner gate or contract binding or malformed input; this definitive refusal takes precedence over any simultaneously unavailable current fact"))
+   (edge (from request-bound) (to observation-present)
+    (emit observation-present)
+    (rosetta (intent "observe exact admission") (values owner-truth)
+     (outcomes "presence is proven") (who "reference owner")
+     (what "presence lookup") (when "both bindings match") (where registries)
+     (why "recover lost reply") (how "bidirectional comparison")
+     (extent "one lookup") (examples present))
+    (precondition
+     "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; owner observation is available; the exact operation exists with the complete expected admission record; and its decision-consumption binding points back to that exact operation"))
+   (edge (from request-bound) (to observation-absent-unconsumed)
+    (emit observation-absent-unconsumed)
+    (rosetta (intent "observe zero admission") (values authoritative-absence)
+     (outcomes "absence and nonconsumption are proven")
+     (who "reference owner") (what "absence lookup")
+     (when "both keys are absent") (where registries)
+     (why "establish safe resubmission") (how "joint lookup")
+     (extent "one lookup") (examples "lost before admission"))
+    (precondition
+     "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; owner observation is available; the exact operation is absent; and the named decision is unconsumed"))
+   (edge (from request-bound) (to observation-contract-violation)
+    (emit observation-contract-violation)
+    (rosetta (intent "surface inconsistent owner truth")
+     (values tamper-evidence) (outcomes "retry is prohibited")
+     (who "reference owner and verifier") (what "violation lookup")
+     (when "bindings disagree") (where registries)
+     (why "partial truth is unsafe") (how "closed comparison")
+     (extent "one lookup") (examples "half binding"))
+    (precondition
+     "the command is observe; and either the executing reference profile is not the expected named action-admission owner, which is checked before owner-state or availability claims, or owner observation is available and the expected operation and decision do not establish either complete exact mutual presence or joint operation-absence and decision-nonconsumption including substituted bytes conflicting decision consumption or a one-sided binding"))
+   (edge (from request-bound) (to observation-pending)
+    (emit observation-pending)
+    (rosetta (intent "hold unavailable observation")
+     (values epistemic-honesty) (outcomes "no owner truth is inferred")
+     (who "observation adapter") (what "lookup hold")
+     (when "owner unavailable") (where "adapter boundary")
+     (why "timeout is not absence") (how "closed pending result")
+     (extent "one lookup") (examples "endpoint unavailable"))
+    (precondition
+     "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; and the exact owner observation is temporarily unavailable; no registry state is inspected changed or inferred"))
+   (signal admission-applied
+    (rosetta (intent "announce one new reference admission")
+     (values traceability)
+     (outcomes
+      "the admission revision is observable without bearer authority")
+     (who "authorized observers") (what "content-minimal applied signal")
+     (when "atomic admission completes") (where "reference evidence")
+     (why "qualify ordering") (how "emit phase and lineage only")
+     (extent "no authority or action") (examples applied)))
+   (signal admission-replayed
+    (rosetta (intent "announce exact prior admission") (values idempotency)
+     (outcomes "prior equivalence is observable")
+     (who "authorized observers") (what "content-minimal replay signal")
+     (when "prior truth matches") (where "reference evidence")
+     (why "qualify recovery") (how "emit phase and lineage only")
+     (extent "no mutation") (examples replayed)))
+   (signal authority-pending
+    (rosetta (intent "announce unavailable current authority")
+     (values uncertainty-honesty) (outcomes "the hold is observable")
+     (who "authorized observers") (what "content-minimal pending signal")
+     (when "a required fact is unavailable") (where "reference evidence")
+     (why "orient resolution") (how "emit closed reason class")
+     (extent "no fact values") (examples pending)))
+   (signal admission-refused
+    (rosetta (intent "announce definitive nonadmission") (values fail-closed)
+     (outcomes "the refusal class is observable")
+     (who "authorized observers") (what "content-minimal refusal signal")
+     (when "a closed invariant fails") (where "reference evidence")
+     (why "orient repair") (how "emit closed reason class")
+     (extent "no authority bytes") (examples refused)))
+   (signal observation-present
+    (rosetta (intent "announce exact presence") (values owner-truth)
+     (outcomes "presence phase is observable") (who "authorized observers")
+     (what "presence signal") (when "mutual bindings match")
+     (where "reference evidence") (why "orient recovery")
+     (how "emit phase and lineage only") (extent "no action")
+     (examples present)))
+   (signal observation-absent-unconsumed
+    (rosetta (intent "announce joint absence and nonconsumption")
+     (values authoritative-absence)
+     (outcomes "safe-resubmission evidence class is observable")
+     (who "authorized observers") (what "absence signal")
+     (when "both keys are absent") (where "reference evidence")
+     (why "orient recovery") (how "emit phase and lineage only")
+     (extent "observed revision only") (examples absent)))
+   (signal observation-contract-violation
+    (rosetta (intent "announce inconsistent owner truth")
+     (values tamper-evidence) (outcomes "retry prohibition is observable")
+     (who "authorized observers") (what "violation signal")
+     (when "bindings conflict") (where "reference evidence")
+     (why "orient containment") (how "emit closed violation class")
+     (extent "no sensitive values") (examples violation)))
+   (signal observation-pending
+    (rosetta (intent "announce unavailable owner observation")
+     (values epistemic-honesty)
+     (outcomes "the unresolved lookup is observable")
+     (who "authorized observers") (what "observation pending signal")
+     (when "the owner cannot be observed") (where "reference evidence")
+     (why "prevent inferred absence") (how "emit availability class")
+     (extent "no owner-state claim") (examples unavailable)))))
+ (rungs (rung request-bound choose))
+ (postconditions
+  (postcondition (state request-bound)
+   ("the request is fully available for deterministic evaluation without inventing owner truth"))
+  (postcondition (state admission-applied)
+   ("the decision and operation are mutually bound at one monotone admission revision and replayed is false"))
+  (postcondition (state admission-replayed)
+   ("the original revision and record return unchanged and replayed is true"))
+  (postcondition (state authority-pending)
+   ("no decision or operation binding changes and the unavailable fact remains attributable"))
+  (postcondition (state admission-refused)
+   ("a closed reason names the violated invariant and prior truth remains unchanged"))
+  (postcondition (state observation-present)
+   ("the retained record and original receipt return without mutation"))
+  (postcondition (state observation-absent-unconsumed)
+   ("absence and nonconsumption are jointly established without mutation"))
+  (postcondition (state observation-contract-violation)
+   ("no retry or successful admission is inferred and the conflicting owner facts remain attributable"))
+  (postcondition (state observation-pending)
+   ("presence absence and violation remain unclaimed and resubmission stays ineligible")))
+ (transitions
+  (transition (from request-bound) (to admission-applied)
+   (on admission-applied)
+   (precondition
+    "the command is admit; all identities digests limits and the proposed record are valid; the executing reference profile identity exactly equals the named action-admission owner; the operation is absent; the decision is registered for exactly this prepared operation identity canonical operation digest cycle edge transition sovereign owner bounded action authenticated session artifact lineage owner-observed principal and standing scope challenge purpose policy revocation epoch fence human-gate applicability named human-gate owner gate-owner contract and version explicitly unwithdrawn approval disposition named authority-decision owner and contract version named action-admission owner and contract version and decision-contract version under one exact versioned authority-context schema and digest; every required current owner-observed fact including artifact challenge named owners contract versions and unwithdrawn disposition is available and exactly equals that binding; the decision is non-bearer and unconsumed; capacity remains; and the admission revision has a checked successor"))
+  (transition (from request-bound) (to admission-replayed)
+   (on admission-replayed)
+   (precondition
+    "the command is admit; the executing reference profile identity exactly equals the retained named action-admission owner; and the operation already owns the complete identical admission record while the named decision is consumed by that exact operation; immutable profile ownership is checked first and this edge is then evaluated before mutable current-authority capacity and new-entry revision gates"))
+  (transition (from request-bound) (to authority-pending)
+   (on authority-pending)
+   (precondition
+    "the command is admit; no exact prior admission exists; every structural profile-identity identity digest operation decision registration consumption capacity and revision invariant definitively passes; every available current principal standing session artifact lineage scope challenge policy revocation fence human-gate applicability human-gate-owner gate-owner contract and version explicitly unwithdrawn disposition authority-decision-owner and contract admission-owner and contract and decision-contract fact matches the exact versioned decision binding; no required fact definitively mismatches; and at least one required current authority fact is unavailable"))
+  (transition (from request-bound) (to admission-refused)
+   (on admission-refused)
+   (precondition
+    "the command is admit; and either the executing reference profile is not the named action-admission owner, which refuses before replay, or no owner-qualified exact prior admission exists and at least one structural identity digest record registration decision-consumption capacity revision or available current-authority validation definitively fails including conflicting operation reuse decision reuse by another operation decision-as-bearer stale withdrawn or substituted prepared-operation authority artifact challenge owner gate or contract binding or malformed input; this definitive refusal takes precedence over any simultaneously unavailable current fact"))
+  (transition (from request-bound) (to observation-present)
+   (on observation-present)
+   (precondition
+    "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; owner observation is available; the exact operation exists with the complete expected admission record; and its decision-consumption binding points back to that exact operation"))
+  (transition (from request-bound) (to observation-absent-unconsumed)
+   (on observation-absent-unconsumed)
+   (precondition
+    "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; owner observation is available; the exact operation is absent; and the named decision is unconsumed"))
+  (transition (from request-bound) (to observation-contract-violation)
+   (on observation-contract-violation)
+   (precondition
+    "the command is observe; and either the executing reference profile is not the expected named action-admission owner, which is checked before owner-state or availability claims, or owner observation is available and the expected operation and decision do not establish either complete exact mutual presence or joint operation-absence and decision-nonconsumption including substituted bytes conflicting decision consumption or a one-sided binding"))
+  (transition (from request-bound) (to observation-pending)
+   (on observation-pending)
+   (precondition
+    "the command is observe; the executing reference profile identity exactly equals the expected named action-admission owner; and the exact owner observation is temporarily unavailable; no registry state is inspected changed or inferred"))))

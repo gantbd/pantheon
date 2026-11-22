@@ -1,0 +1,499 @@
+(machine aegis-v2-owner-mapping
+  (rosetta
+    (intent "map the proven Aegis lease law onto one additive V2 sovereign owner whose durable record makes incarnation identity time budget decisions close evidence and source delivery obligations exact without changing V1")
+    (values owner-sovereignty additive-compatibility nonbearer-identity atomic-evidence exact-budget fail-closed-time no-downgrade observer-invariance)
+    (outcomes "one atomic V2 owner record contains the embedded authority checkpoint owner incarnation next session generation live session grant and decision evidence replay results retained close dispositions and content-minimal source outbox" "each successful owner startup allocates and durably commits one strictly increasing nonzero incarnation before serving while uncertain allocation fences startup" "a domain-separated digest of the exact authenticated owner tuple identifies a session but grants no authority" "one profile-bound boot-continuous nondecreasing owner clock determines deadlines and any unavailable regressed or overflowed reading fences mutation" "each new authenticated application command consumes exactly one request before its semantic fold while open exact replay close close observation and close acknowledgement consume none" "V2 uses an exact distinct compatibility profile and never silently falls back to V1" "close durably destroys every session-owned grant before exposing one bounded authenticated disposition" "accepted decisions bind the exact resource and complete owner vector" "owner facts and source outbox obligations share one revision while Hermes and Oculus remain nonauthoritative")
+    (who "the accountable Aegis V2 owner with independent identity security persistence protocol and operations reviewers")
+    (what "the additive Aegis V2 owner mapping beneath the existing lease contract")
+    (when "before any V2 session is served and on every V2 owner transition")
+    (where "a distinct V2 protocol service wire daemon client and composition profile while V1 remains byte-identical")
+    (why "the current split durable authority and volatile service cannot prove restart-safe identity atomic session evidence exact budget or observable close truth")
+    (how "bind one immutable profile; atomically allocate an incarnation; authenticate and digest-bind sessions; charge commands in the same owner revision as their result; close by destruction; retain authenticated close evidence; and refuse compatibility time storage or outcome uncertainty without inference")
+    (extent "design mapping only; no Rust projection runtime integration cryptographic implementation deployment migration performance acceptance or V1 change")
+    (examples "restart allocates incarnation twelve before reusing raw handle zero" "the last admitted command settles with remaining budget zero and closes the session" "a V2-required client refuses an AEGISW01 peer"))
+  (initial profile-bound)
+
+  (state profile-bound
+    (rosetta
+      (intent "bind every semantic and cryptographic choice before owner startup")
+      (values exact-contract no-ambient-policy)
+      (outcomes "the profile fixes AEGISW02 magic contract version contract digest canonical codec digest algorithm clock domain tick unit maximum idle interval initial request budget outbox capacity replay capacity close capacity minimum close retention and V1 isolation")
+      (who "Aegis composition owner")
+      (what "immutable V2 compatibility profile")
+      (when "before opening the owner store")
+      (where "composition root")
+      (why "deployment defaults must not mutate authority semantics")
+      (how "digest-bind a closed profile and exact prior owner-machine lineage")
+      (extent "no store access session or authority")
+      (examples "V2 requires AEGISW02 and exact contract digest")))
+
+  (state owner-serving
+    (rosetta
+      (intent "serve from one current durable V2 owner incarnation")
+      (values restart-fencing single-owner-truth)
+      (outcomes "the exclusive owner holds a durably committed nonzero incarnation and a current nondecreasing clock witness while the complete owner record and source outbox share one atomic revision")
+      (who "Aegis V2 owner")
+      (what "current owner incarnation")
+      (when "after successful create or recovery")
+      (where "V2 owner store")
+      (why "process lifetime and raw counters are not restart-safe identity")
+      (how "under one exclusive compare-and-swap increment the persisted incarnation exactly once and commit it before listening")
+      (extent "no session exists merely because the owner serves")
+      (examples "incarnation eleven is replaced by committed incarnation twelve")))
+
+  (state session-live
+    (rosetta
+      (intent "own one authenticated bounded V2 session")
+      (values authenticated-ownership bounded-liveness nonbearer-observation)
+      (outcomes "the owner record binds contract digest authority identity incarnation strictly increasing session generation authenticated principal reference authenticated core session identity digest idle deadline initial and remaining request budget and owner revision")
+      (who "Aegis V2 owner")
+      (what "live V2 session lease")
+      (when "after exact V2 negotiation and authentication")
+      (where "V2 owner record")
+      (why "numeric handles and socket liveness do not identify authority")
+      (how "derive the public session identity as the profile-pinned domain-separated digest of canonical contract digest authority identity incarnation session generation principal reference and authenticated core session identity; use it only as correlation")
+      (extent "the identity is not a credential grant or proof of current liveness")
+      (examples "session identity changes across owner restart and handle reuse")))
+
+  (state command-settled
+    (rosetta
+      (intent "settle one first-seen authenticated application command exactly once")
+      (values exact-budget resource-binding idempotent-observation)
+      (outcomes "one owner revision charges exactly one request and atomically retains the command identity canonical input digest typed result remaining budget affected authority evidence and source outbox obligation" "grant results bind owner session principal epoch exact no-widening scope and expiry" "accepted decisions bind exact engine resource action scope principal epoch session grant common epoch minimum expiry incarnation and owner revision")
+      (who "Aegis V2 owner")
+      (what "one application command result")
+      (when "a new well-framed authenticated command reaches a live session before deadline with positive budget")
+      (where "V2 owner record")
+      (why "charging outside the semantic commit permits drift duplicate effects and underflow")
+      (how "reserve the command identity charge one then fold authority checkpoint session evidence replay result and outbox in the same atomic owner revision")
+      (extent "exact replay observes prior truth without another charge; changed input under the same command identity conflicts; wire parse and unauthenticated traffic never consume owner budget")
+      (examples "authorize resource R consumes one and cannot be replayed for Q")))
+
+  (state session-closed
+    (rosetta
+      (intent "make one session terminal and retain exact destruction evidence")
+      (values revocation durable-close bounded-retention)
+      (outcomes "the owner record makes the session terminal destroys every owned grant and pending decision authority and retains a close disposition containing session identity incarnation reason final budget destroyed grant identities and count close time owner revision and observation status")
+      (who "Aegis V2 owner")
+      (what "durable close disposition")
+      (when "explicit close idle deadline last-budget settlement revocation owner shutdown or fenced recovery")
+      (where "V2 owner record")
+      (why "authority must not survive its session and a lost close reply must be reconcilable")
+      (how "atomically mark terminal destroy authority append close evidence and append its source outbox obligation before reply")
+      (extent "close consumes no request and does not claim consumer shutdown or Hermes delivery")
+      (examples "the command consuming the last request settles then the same revision closes and destroys its grants")))
+
+  (state close-observed
+    (rosetta
+      (intent "allow bounded authenticated reconciliation of a retained close disposition")
+      (values least-disclosure reconciliation)
+      (outcomes "only a newly authenticated session for the same principal may observe and acknowledge the exact nonbearer close identity; acknowledgement is durable and retention never ends before both acknowledgement and the profile minimum retention time")
+      (who "Aegis V2 owner and same-principal authenticated client")
+      (what "close observation or acknowledgement")
+      (when "after session close")
+      (where "V2 owner record")
+      (why "session identity alone must not disclose owner evidence")
+      (how "match principal and close identity then atomically retain observation or acknowledgement without restoring authority")
+      (extent "absence after qualified eviction is history unavailable not proof the session never existed")
+      (examples "a fresh authenticated connection observes a lost explicit-close reply")))
+
+  (state compatibility-refused
+    (rosetta
+      (intent "refuse any absent mismatched ambiguous or downgraded V2 contract")
+      (values no-downgrade typed-refusal)
+      (outcomes "the exact compatibility class is returned before session creation and V1 remains a separate explicitly selected profile")
+      (who "Aegis V2 client and owner")
+      (what "compatibility refusal")
+      (when "magic version digest codec profile or feature requirement mismatches")
+      (where "V2 negotiation boundary")
+      (why "connectivity and partial feature overlap do not prove semantic compatibility")
+      (how "compare every bound compatibility field and refuse without fallback")
+      (extent "no session command charge or owner mutation except bounded refusal evidence")
+      (examples "AEGISW01 cannot satisfy a V2-required client")))
+
+  (state owner-fenced
+    (rosetta
+      (intent "stop mutation when exclusive ownership time durability or outcome truth is not exact")
+      (values fail-closed epistemic-honesty)
+      (outcomes "no new session grant decision retry or close-success inference occurs until exact owner recovery proves one current record")
+      (who "Aegis V2 owner")
+      (what "owner fence")
+      (when "incarnation allocation storage commit clock or post-admission result is uncertain invalid unavailable regressed or exhausted")
+      (where "V2 owner boundary")
+      (why "unknown owner truth is not refusal absence or safe retry")
+      (how "retain the last confirmed revision and name the exact recovery lookup without redispatch")
+      (extent "no availability claim")
+      (examples "commit acknowledgement lost after a grant command")))
+
+  (edge
+    (from profile-bound)
+    (to owner-serving)
+    (emit owner-incarnation-committed)
+
+    (rosetta
+      (intent "start one exclusive V2 owner")
+      (values durable-incarnation)
+      (outcomes "one new incarnation is current before serving")
+      (who "Aegis V2 owner")
+      (what "owner startup")
+      (when "store and clock qualify")
+      (where "owner store")
+      (why "fence prior process identity")
+      (how "atomic allocation")
+      (extent "no session")
+      (examples "allocate incarnation twelve"))
+    (precondition "the exact V2 profile and prior lease-owner lineage are bound; one exclusive owner-store lease is proven; create initializes incarnation one while recovery reads the complete prior atomic record and increments its nonzero incarnation with checked arithmetic in one compare-and-swap; the new incarnation owner-start fact and source outbox obligation commit durably before any listener opens; the owner clock yields a profile-domain reading not below the persisted last clock; every counter capacity and codec bound is valid; and any conflict indeterminate acknowledgement overflow invalid record clock regression or clock unavailability is ineligible"))
+
+  (edge
+    (from owner-serving)
+    (to compatibility-refused)
+    (emit compatibility-refused)
+
+    (rosetta
+      (intent "reject an incompatible V2 offer")
+      (values no-downgrade)
+      (outcomes "no V2 session exists")
+      (who "Aegis V2 boundary")
+      (what "compatibility refusal")
+      (when "contract mismatch is definitive")
+      (where negotiation)
+      (why "prevent partial compatibility")
+      (how "typed exact comparison")
+      (extent "no fallback")
+      (examples "wrong digest"))
+    (precondition "the client requires V2 and exact comparison definitively finds absent or wrong AEGISW02 magic version contract digest codec digest algorithm clock domain budget law close law or mandatory feature; no session or command identity exists; the typed mismatch is content-minimal; and neither client nor server attempts V1 automatically"))
+
+  (edge
+    (from profile-bound)
+    (to owner-fenced)
+    (emit owner-fenced)
+
+    (rosetta
+      (intent "fence unsafe startup")
+      (values fail-closed)
+      (outcomes "owner does not serve")
+      (who "Aegis V2 owner")
+      (what "startup fence")
+      (when "owner truth cannot settle")
+      (where "owner store or clock")
+      (why "uncertain incarnation can collide")
+      (how "retain exact fault")
+      (extent "no retry inference")
+      (examples "incarnation commit acknowledgement lost"))
+    (precondition "exclusive ownership incarnation allocation durable commit record decode counter capacity or boot-continuous clock is unavailable invalid conflicting regressed overflowed or outcome-unknown; exact recovery identity is retained; and no listener session or authority mutation is admitted"))
+
+  (edge
+    (from owner-serving)
+    (to session-live)
+    (emit session-opened)
+
+    (rosetta
+      (intent "open one exact V2 session")
+      (values authenticated-bounded-lease)
+      (outcomes "one durable session lease is live")
+      (who "Aegis V2 owner")
+      (what "session open")
+      (when "compatibility and authentication hold")
+      (where "owner record")
+      (why "bind finite authority")
+      (how "atomic generation and identity binding")
+      (extent "no grant")
+      (examples "open generation nine"))
+    (precondition "the peer used AEGISW02 and exactly matched the bound profile; authentication supplies an owner-accepted principal reference and core session identity without credential material; the owner atomically allocates the next positive checked session generation; the profile-pinned domain-separated digest over canonical contract digest authority identity current incarnation generation principal reference and core session identity is new in retained history; the owner clock is current; deadline equals checked current time plus the profile idle interval; initial budget is positive and profile bounded; the complete session-open fact replay seed and content-minimal outbox obligation settle in one durable owner revision; and telemetry cannot affect the result"))
+
+  (edge
+    (from session-live)
+    (to command-settled)
+    (emit command-settled)
+
+    (rosetta
+      (intent "charge and settle a new V2 command")
+      (values exact-once resource-binding)
+      (outcomes "command truth and remaining budget are durable")
+      (who "Aegis V2 owner")
+      (what "application command")
+      (when "session remains current")
+      (where "owner record")
+      (why "prevent duplicate or unbound authority")
+      (how "one atomic semantic fold")
+      (extent "one command identity")
+      (examples "authorize R"))
+    (precondition "the exact current session identity incarnation principal epoch deadline and owner revision match; the owner clock is no later than the deadline; remaining budget is positive; a nonzero command identity is first-seen and its canonical digest is bound; one checked decrement occurs before the semantic fold in the same atomic owner revision; issue and attenuate preserve scope subset common epoch minimum expiry and owning session; authorize binds exact engine resource action scope principal epoch grant session incarnation contract and owner revision in its decision; every closed refusal remains typed and consumes the same one request; the updated embedded authority checkpoint session evidence replay result and content-minimal outbox obligation commit atomically; and observer availability cannot alter truth"))
+
+  (edge
+    (from command-settled)
+    (to session-live)
+    (emit session-continues)
+
+    (rosetta
+      (intent "continue a session with remaining budget and time")
+      (values bounded-liveness)
+      (outcomes "the same session may receive another command")
+      (who "Aegis V2 owner")
+      (what "session continuation")
+      (when "budget remains")
+      (where "owner record")
+      (why "permit bounded work")
+      (how "observe settled owner truth")
+      (extent "no additional charge")
+      (examples "remaining budget seven"))
+    (precondition "the settled command result is durably observable under the exact command identity; remaining budget is positive; the owner clock remains no later than deadline; session principal epoch and incarnation remain current; returning the result does not mutate authority or consume another request; and any lost reply is reconciled by exact replay rather than redispatch"))
+
+  (edge
+    (from session-live)
+    (to session-live)
+    (emit prior-command-observed)
+
+    (rosetta
+      (intent "observe exact prior command truth without re-execution")
+      (values idempotent-replay)
+      (outcomes "prior result and recorded remaining budget are returned")
+      (who "Aegis V2 owner")
+      (what "exact replay observation")
+      (when "the same command identity and digest recur")
+      (where "owner replay registry")
+      (why "recover lost replies safely")
+      (how "read prior owner revision")
+      (extent "no charge mutation or outbox duplication")
+      (examples "observe prior grant issue"))
+    (precondition "the authenticated current session presents a retained command identity with the identical canonical input digest; the owner returns the exact prior typed result decision evidence remaining budget and owner revision; no authority operation budget decrement deadline extension outbox append or telemetry-dependent branch occurs; and a changed digest under that identity is a typed conflict"))
+
+  (edge
+    (from command-settled)
+    (to session-closed)
+    (emit session-closed)
+
+    (rosetta
+      (intent "close after the last admitted request")
+      (values exact-exhaustion destruction)
+      (outcomes "the command result and terminal close are one owner truth")
+      (who "Aegis V2 owner")
+      (what "request exhaustion close")
+      (when "remaining budget becomes zero")
+      (where "owner record")
+      (why "zero budget cannot remain live")
+      (how "same-revision close")
+      (extent "no extra charge")
+      (examples "last authorize settles and closes"))
+    (precondition "the first-seen command consumed the final request and its typed result is complete; in the same atomic owner revision the session becomes terminal with request-exhausted reason every owned grant and pending decision authority is destroyed the close disposition and both command and close source outbox obligations are retained without duplicate identity; the reply exposes the command result plus terminal close identity; and later use is stale"))
+
+  (edge
+    (from session-live)
+    (to session-closed)
+    (emit session-closed)
+
+    (rosetta
+      (intent "close without consuming application budget")
+      (values explicit-lifecycle destruction)
+      (outcomes "one durable terminal disposition exists")
+      (who "Aegis V2 owner")
+      (what "explicit timed revoked shutdown or recovery close")
+      (when "a close cause is exact")
+      (where "owner record")
+      (why "authority cannot outlive owner law")
+      (how "atomic destruction and disposition")
+      (extent "no application charge")
+      (examples "idle deadline closes"))
+    (precondition "exactly one append-only close reason is proven from explicit authenticated close owner-clock deadline expiry epoch revocation orderly owner shutdown or owner-recovery fencing; close requires no remaining budget and consumes none; one atomic owner revision marks the session terminal destroys every session-owned grant and pending decision authority retains exact destroyed identities final budget close time owner revision observation status and source outbox obligation; capacity pressure never evicts an unacknowledged close before minimum retention and instead refuses new sessions; reply occurs only after durable commit"))
+
+  (edge
+    (from session-closed)
+    (to close-observed)
+    (emit close-observed)
+
+    (rosetta
+      (intent "reconcile exact close truth")
+      (values authenticated-observation)
+      (outcomes "close receipt is observed or acknowledged without restoring authority")
+      (who "same-principal authenticated client")
+      (what "close lookup")
+      (when "close evidence remains retained")
+      (where "owner store")
+      (why "resolve lost close replies")
+      (how "principal-bound read or acknowledgement")
+      (extent "session identity grants nothing")
+      (examples "observe request-exhausted close"))
+    (precondition "a newly authenticated current V2 session proves the same principal reference as the retained closed session and supplies its nonbearer close identity; the owner returns the exact retained disposition or atomically marks it acknowledged; observation and acknowledgement consume no application request from the closed session restore no grant and change no close fact; eviction becomes eligible only after acknowledgement plus the profile minimum retention time; and unavailable history remains typed history-unavailable"))
+
+  (edge
+    (from owner-serving)
+    (to owner-fenced)
+    (emit owner-fenced)
+
+    (rosetta
+      (intent "fence a live owner whose truth is uncertain")
+      (values no-inference)
+      (outcomes "mutation stops")
+      (who "Aegis V2 owner")
+      (what "runtime fence")
+      (when "owner primitive fails")
+      (where "owner boundary")
+      (why "prevent split brain or duplicate effects")
+      (how "retain last confirmed revision")
+      (extent "no inferred close")
+      (examples "clock regresses"))
+    (precondition "exclusive owner lease durability acknowledgement record validity counter capacity clock monotonicity or exact result becomes unavailable conflicting invalid regressed overflowed or outcome-unknown; all new mutation and session admission stops; existing authority is treated unusable; the last confirmed record recovery identity and affected sessions are retained; and no failure is relabeled as denial not-sent close success or safe retry"))
+
+  (edge
+    (from session-live)
+    (to owner-fenced)
+    (emit owner-fenced)
+
+    (rosetta
+      (intent "fence an active session when owner truth becomes uncertain")
+      (values no-inference)
+      (outcomes "the live lease and every derived authority become unusable pending exact recovery")
+      (who "Aegis V2 owner")
+      (what "active-session fence")
+      (when "an owner primitive fails before command settlement")
+      (where "owner boundary")
+      (why "uncertain owner truth cannot remain live")
+      (how "stop mutation and retain the recovery identity")
+      (extent "no inferred close refusal or safe retry")
+      (examples "clock becomes unavailable before admission"))
+    (precondition "a live session exists and exclusive owner lease durability record validity counter capacity clock monotonicity or exact admission truth becomes unavailable conflicting invalid regressed overflowed or outcome-unknown before a new command atomically settles; all session grant and decision use stops; the last confirmed record recovery identity and affected session are retained; and neither the command nor a close is inferred"))
+
+  (edge
+    (from command-settled)
+    (to owner-fenced)
+    (emit owner-fenced)
+
+    (rosetta
+      (intent "fence after settlement acknowledgement or continuation truth becomes uncertain")
+      (values no-duplicate-effect)
+      (outcomes "the settled command is not replayed as a new mutation")
+      (who "Aegis V2 owner")
+      (what "post-settlement fence")
+      (when "the owner cannot prove the next exact state")
+      (where "owner boundary")
+      (why "a committed command may already exist")
+      (how "reconcile by command identity and owner revision")
+      (extent "no redispatch close inference or result collapse")
+      (examples "reply lost after atomic commit"))
+    (precondition "a command may have settled but the durable acknowledgement reply continuation or terminal-close truth is unavailable conflicting invalid or outcome-unknown; the exact command identity input digest last confirmed owner revision and recovery lookup are retained; no request is charged again no authority operation is redispatched and no result close or absence is inferred"))
+
+  (signal owner-incarnation-committed
+    (rosetta
+      (intent "announce a current V2 owner")
+      (values orientation)
+      (outcomes "content-free incarnation evidence is observable")
+      (who "authorized operations")
+      (what "owner-start signal")
+      (when "startup commit holds")
+      (where "source outbox")
+      (why "support recovery")
+      (how "emit identity digest and revision only")
+      (extent "not authority")
+      (examples "owner current")))
+
+  (signal compatibility-refused
+    (rosetta
+      (intent "announce exact compatibility refusal")
+      (values actionable-failure)
+      (outcomes "the closed mismatch class is observable")
+      (who "client and authorized operations")
+      (what "compatibility signal")
+      (when "mismatch proven")
+      (where "negotiation result")
+      (why "prevent silent fallback")
+      (how "emit class without secret content")
+      (extent "no session")
+      (examples "contract digest mismatch")))
+
+  (signal session-opened
+    (rosetta
+      (intent "announce a bounded session")
+      (values orientation)
+      (outcomes "content-free open evidence is observable")
+      (who "authorized operations")
+      (what "session-open signal")
+      (when "owner commit holds")
+      (where "source outbox")
+      (why "measure rate and utilization")
+      (how "emit correlation digest budget class and duration only")
+      (extent "no principal credential resource or bearer")
+      (examples "session open")))
+
+  (signal command-settled
+    (rosetta
+      (intent "announce one settled command class")
+      (values red-use-golden)
+      (outcomes "rate error duration utilization saturation and recovery debt can be measured")
+      (who "authorized operations")
+      (what "command-settlement signal")
+      (when "owner commit holds")
+      (where "source outbox")
+      (why "operate without semantic interference")
+      (how "emit class correlation remaining-budget band duration and owner revision without sensitive content")
+      (extent "no principal credential resource scope path prompt message or bearer")
+      (examples "authorize accepted")))
+
+  (signal session-continues
+    (rosetta
+      (intent "announce continued bounded liveness")
+      (values orientation)
+      (outcomes "session utilization remains observable")
+      (who "authorized operations")
+      (what "continuation signal")
+      (when "remaining budget and time hold")
+      (where "derived observation")
+      (why "measure use")
+      (how "content-free gauge")
+      (extent "not a lease or authority witness")
+      (examples "session live")))
+
+  (signal prior-command-observed
+    (rosetta
+      (intent "announce safe replay observation")
+      (values recovery)
+      (outcomes "reconciliation rate and age are measurable")
+      (who "authorized operations")
+      (what "replay signal")
+      (when "prior truth returned")
+      (where "derived observation")
+      (why "detect lost replies")
+      (how "emit correlation and age only")
+      (extent "no redispatch")
+      (examples "prior result observed")))
+
+  (signal session-closed
+    (rosetta
+      (intent "announce exact terminal closure")
+      (values lifecycle-evidence)
+      (outcomes "close rate reason class destruction count and reconciliation age are observable")
+      (who "authorized operations")
+      (what "close signal")
+      (when "durable close holds")
+      (where "source outbox")
+      (why "operate authority lifecycle")
+      (how "emit content-free close class and counts")
+      (extent "no destroyed identifiers or sensitive content")
+      (examples "idle close")))
+
+  (signal close-observed
+    (rosetta
+      (intent "announce close reconciliation")
+      (values recovery)
+      (outcomes "observation and acknowledgement debt are measurable")
+      (who "authorized operations")
+      (what "close-observation signal")
+      (when "qualified lookup settles")
+      (where "source outbox")
+      (why "bound retention pressure")
+      (how "emit status and age only")
+      (extent "no session or principal content")
+      (examples "close acknowledged")))
+
+  (signal owner-fenced
+    (rosetta
+      (intent "announce a nonadvancing owner fence")
+      (values actionable-uncertainty)
+      (outcomes "failure class affected-count recovery identity age and saturation are observable")
+      (who "authorized operations and security")
+      (what "owner-fence signal")
+      (when "mutation stops")
+      (where "last confirmed evidence and recovery channel")
+      (why "orient recovery")
+      (how "emit bounded content-free evidence")
+      (extent "not refusal absence or safety")
+      (examples "store outcome unknown"))))

@@ -1,0 +1,107 @@
+{
+  "schema": "pantheon.minimum-spine.projection.manifest.v1",
+  "scope": "one bounded claim-to-ready-for-review attempt without heartbeat renewal",
+  "mode": "design-only",
+  "inputs": [
+    {"id": "moira-code", "path": "design/runes/moira-minimum-breadth-safe-settlement.machine.rune", "sha256": "35e25c4766b8aa559fb4659dd35d483f49e1eb54d08810d371ccd0c330b7ad37"},
+    {"id": "moira-test", "path": "design/runes/moira-minimum-breadth-safe-settlement-tests.machine.rune", "sha256": "c9aad927e8f1fafec5ac2958766a0e7e3a811ed42c1faf5754aea771fe361b11"},
+    {"id": "moira-instrumentation", "path": "design/contracts/moira-minimum-breadth-safe-settlement-instrumentation.json", "sha256": "8dbfe434e2fb835129f452ffe472d5e003c96b3d3a9fd5c850c1d6bb8cbc80f8"},
+    {"id": "moira-oracle", "path": "design/evidence/moira-minimum-breadth-safe-settlement-test-oracle.json", "sha256": "73c0d5c6e23a199c4452bf962008d1ca48635998f9e4936bab0b1ca50f946611"},
+    {"id": "moira-threat", "path": "design/evidence/moira-minimum-breadth-safe-settlement-threat-register.md", "sha256": "22b09460509038d2fbc843e7c07a0ff37c8660c20afc02a1363bc1f328dfd658"},
+    {"id": "moira-packet", "path": "design/evidence/moira-minimum-breadth-safe-settlement-candidate.md", "sha256": "bc4eed1ae6d342e51eb2728128f6a061698702f73a6242333da272fdda768d4c"},
+    {"id": "aegis-packet", "path": "design/evidence/aegis-v2-minimum-seam-design-admission-candidate.md", "sha256": "cf41338cf66b4607ae2a62ded8d3ba9a8b4e0916cfb0524e87ff88e3ef8ad818"},
+    {"id": "aegis-owner-receipt", "path": "design/evidence/aegis-v2-minimum-seam-owner-admission.md", "sha256": "7cf9c84ae320038e28f0df145123ae8dfc5c39d50965ba09dd2b8b2678d25e1e"},
+    {"id": "daimon-code", "path": "design/runes/daimon-minimum-seam-dispatch-evidence.machine.rune", "sha256": "1b4b3dc28a8ff72a3653f000fb093652890fbf5a3b21f244167336a6b556cd29"},
+    {"id": "daimon-test", "path": "design/runes/daimon-minimum-seam-dispatch-evidence-tests.machine.rune", "sha256": "1689514351e4f3bac7713fab5f5064f9b339c7687cddcad5a2bbaf0b63925b71"},
+    {"id": "daimon-instrumentation", "path": "design/contracts/daimon-minimum-seam-dispatch-evidence-instrumentation.json", "sha256": "117d474b21f04d2091d7256fdf0c77743f3141754c3d27750ac640e36bf3bd57"},
+    {"id": "daimon-threat", "path": "design/evidence/daimon-minimum-seam-dispatch-evidence-threat-register.md", "sha256": "4d596c60567190ee1cad2ffab5206c196909f733d23250b8da499166e799fe7b"},
+    {"id": "daimon-packet", "path": "design/evidence/daimon-minimum-seam-dispatch-evidence-admission-candidate.md", "sha256": "208022a314394c093f6071f8057f3b4857cbca5b2f9825e25481be0a6ca5e4b5"},
+    {"id": "daimon-owner-receipt", "path": "design/evidence/daimon-minimum-seam-dispatch-evidence-owner-admission.md", "sha256": "e5c8c6602f38f2e647ef3445c3dc2585d8c5670fd4bbd4d3e302e74da2c21c56"}
+  ],
+  "prior_art": [
+    {"id": "exact-target-code", "path": "design/runes/daimon-owner-seam-projection-v1.machine.rune", "sha256": "678fa5296df714b7c5365f16458ee5dedb885f15f88a2bfa5edc0cee6f16fc32", "disposition": "reuse-boundary-law-only"},
+    {"id": "exact-target-test", "path": "design/runes/daimon-owner-seam-projection-v1-tests.machine.rune", "sha256": "70b17539604faf79bbbb5e2e7b88dc681ddd262cc629731cc37395b5b5b052e5", "disposition": "reuse-independent-qualification-law-only"},
+    {"id": "exact-target-manifest-contract", "path": "design/contracts/daimon-owner-seam-exact-target-manifest-v1.md", "sha256": "29a74fa56072ac01f975598c906c5dbc18d8beb25bd44c5846f3c61b34da9f29", "disposition": "adapt-closed-manifest-law-no-publication"}
+  ],
+  "design_outputs": [
+    {"id": "composed-code", "path": "design/runes/pantheon-minimum-spine-projection-contract.machine.rune", "sha256": "66f0e878e49ed0a9e4ec3894f7edd50d3c6a014a2a49275aa97984c0b72441b3"},
+    {"id": "composed-test", "path": "design/runes/pantheon-minimum-spine-projection-contract-tests.machine.rune", "sha256": "8aeb85658fee09506f31a001c0032a466d9e9b35a4575d0c86e9c45ad5c7d9c7"},
+    {"id": "composed-instrumentation", "path": "design/contracts/pantheon-minimum-spine-projection-instrumentation.json", "sha256": "109264e593a9960d12613718d74c1fe8d4e25c92c1514458bc74c9109538409f"},
+    {"id": "composed-qualification", "path": "design/evidence/pantheon-minimum-spine-projection-qualification.json", "sha256": "1d53f91d543a3d03705f56893554fc3bf64e361e61b9e45c9f9898579111a428"},
+    {"id": "composed-threat", "path": "design/evidence/pantheon-minimum-spine-projection-threat-register.md", "sha256": "f8f36cb51f67c211cfb96f72bb6322dd93f0f4595290ab6c34047b1cef70c21e"},
+    {"id": "composed-code-ir", "path": "private:/pantheon-minimum-spine-projection-contract-v2.scry.ir", "sha256": "95b8ed436f070e49a188df007cbcf7642c8f4de1308461995cbc692ce357b9c8"},
+    {"id": "composed-test-ir", "path": "private:/pantheon-minimum-spine-projection-contract-tests-v2.scry.ir", "sha256": "66ed4c27ab9ab0f1f4b584a7945478e3c2a5eb1d6600c34b78bfbb9f3bfd006b"}
+  ],
+  "obligations": [
+    {"id": "O01", "name": "immutable-lineage", "transformation": "T01", "fixture_ids": ["F01", "F02", "F20"], "mutant_ids": ["M01", "M20"]},
+    {"id": "O02", "name": "closed-total-breadth-mapping", "transformation": "T02", "fixture_ids": ["F03", "F04"], "mutant_ids": ["M02", "M03"]},
+    {"id": "O03", "name": "authority-deadline-custody", "transformation": "T03", "fixture_ids": ["F05", "F06"], "mutant_ids": ["M04"]},
+    {"id": "O04", "name": "dispatch-effect-provenance", "transformation": "T04", "fixture_ids": ["F07", "F08", "F19"], "mutant_ids": ["M05", "M06", "M08", "M19"]},
+    {"id": "O05", "name": "terminal-and-settlement-truth", "transformation": "T05", "fixture_ids": ["F09", "F10", "F11", "F12", "F17", "F18", "F21"], "mutant_ids": ["M07", "M09", "M14", "M15", "M17", "M18", "M21"]},
+    {"id": "O06", "name": "raw-client-exclusion", "transformation": "T06", "fixture_ids": ["F13"], "mutant_ids": ["M10"]},
+    {"id": "O07", "name": "telemetry-nonauthority", "transformation": "T07", "fixture_ids": ["F14"], "mutant_ids": ["M11", "M16"]},
+    {"id": "O08", "name": "complete-set-custody", "transformation": "T08", "fixture_ids": ["F15", "F16"], "mutant_ids": ["M12", "M13"]}
+  ],
+  "transformations": [
+    {"id": "T01", "kind": "bind-lineage", "obligation_ids": ["O01"]},
+    {"id": "T02", "kind": "bind-closed-mapping", "obligation_ids": ["O02"]},
+    {"id": "T03", "kind": "bind-authority-custody", "obligation_ids": ["O03"]},
+    {"id": "T04", "kind": "bind-dispatch-provenance", "obligation_ids": ["O04"]},
+    {"id": "T05", "kind": "bind-settlement-truth", "obligation_ids": ["O05"]},
+    {"id": "T06", "kind": "remove-raw-client-reachability", "obligation_ids": ["O06"]},
+    {"id": "T07", "kind": "bind-bounded-observation", "obligation_ids": ["O07"]},
+    {"id": "T08", "kind": "seal-complete-result-set", "obligation_ids": ["O08"]}
+  ],
+  "private_destinations": [
+    {"id": "D01", "kind": "typed-adapter-buffer"},
+    {"id": "D02", "kind": "independent-runner-buffer"},
+    {"id": "D03", "kind": "literal-fixture-buffer"},
+    {"id": "D04", "kind": "instrumentation-schema-buffer"},
+    {"id": "D05", "kind": "qualification-result-buffer"}
+  ],
+  "limits": {
+    "maximum_inputs": 32,
+    "maximum_obligations": 32,
+    "maximum_transformations": 32,
+    "maximum_destinations": 16,
+    "maximum_fixtures": 64,
+    "maximum_mutants": 64,
+    "maximum_total_private_bytes": 4194304,
+    "maximum_not_sent_retries": 0,
+    "maximum_outcome_unknown_retries": 0
+  },
+  "forbidden": [
+    "ambient-filesystem-path",
+    "shell",
+    "network",
+    "environment",
+    "clock",
+    "randomness",
+    "dynamic-loading",
+    "callback",
+    "inline-source-template",
+    "raw-client",
+    "string-derived-refusal",
+    "direct-write",
+    "provider-invocation",
+    "chronos-mutation",
+    "integration",
+    "runtime",
+    "done",
+    "deployment",
+    "rollout"
+  ],
+  "fail_closed": {
+    "before_private_output": "zero output",
+    "after_private_output": "revoke complete result-set eligibility",
+    "unsupported_semantics": "refuse",
+    "digest_mismatch": "refuse",
+    "qualification_failure": "abandon all buffers",
+    "lost_settlement_reply": "OutcomeUnknown and no resend"
+  },
+  "retained_external_state": {
+    "full_heartbeat_fail": "Blocked:abc1c335db5f02b66f11cb22d79a36d4d834aa67a7c6d55a89750cfad219c569",
+    "hestia": "owner_unavailable",
+    "chronos": "not_ready"
+  }
+}

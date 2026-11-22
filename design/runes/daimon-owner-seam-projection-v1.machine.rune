@@ -1,0 +1,690 @@
+(machine daimon-owner-seam-projection-v1
+  (rosetta
+    (intent "prepare one exact private multi-file Daimon owner-seam change-set from admitted Rune Scry and Smith lineage without becoming a second compiler or writing owner source")
+    (values semantic-preservation exact-lineage closed-manifest owner-sovereignty separation-of-duties no-blind-retry)
+    (outcomes "every admitted CODE TEST and instrumentation obligation maps bidirectionally and exactly once to one digest-pinned Daimon owner seam transformation destination independent oracle and closed observation schema" "only closed bounded hardened deterministic AST transformations may translate the already admitted Smith lineage into private buffered CODE TEST and instrumentation outputs" "unknown fields unsupported or unbound obligations partial coverage manifest substitution stale or changing semantic read sets ambiguous symbols V1 byte drift unqualified Aegis truth and unsafe observations refuse with zero admitted output" "independent verification binds the complete immutable buffer set before any proposal is offered to Vellum" "Vellum remains the sole publication owner through one owner-atomic revision-bound multi-document operation and no adapter result can edit save publish approve merge accept deploy or roll out a file" "NotSent and OutcomeUnknown remain distinct; unknown is reconciled only through the original owner operation identity and never blindly replayed")
+    (who "Pantheon's bounded owner-seam adapter, Rune, Scry, Smith, Daimon owner maintainers, independent verifier, Vellum publication owner, and accountable human reviewer")
+    (what "one design target for a closed exact-target manifest and private derived-artifact proposal")
+    (when "after CODE and TEST Runes are independently admitted and Smith compatibility is complete, before any owner repository mutation")
+    (where "private Pantheon buffers and a future qualified Vellum derived-change-set proposal boundary")
+    (why "generic Smith controllers preserve machine law but do not bind obligations to Daimon types codecs services tests or observations; hand translation would lose provenance and separation of duties")
+    (how "qualify exact lineage, freeze all semantic read and write documents plus external Aegis truth, admit one canonical signed and digested total manifest, resolve pinned AST symbols without guessing, apply only qualified transformations in memory, recheck the full read set, run separately frozen independent oracles, seal buffers, then offer one owner-atomic revision-bound proposal to Vellum")
+    (extent "design and private preparation only; no second Rune compiler, general Rust generator, arbitrary template, callback, shell, filesystem writer, sibling mutation, publication, human acceptance, go-no-go, deployment or rollout")
+    (examples "one stale Daimon wire source digest refuses before generation" "a complete verified CODE TEST and instrumentation packet is sealed and offered to Vellum without editing Daimon"))
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target-tests)
+  (ref depends-on rune:rune-authoring)
+  (ref depends-on rune:vellum-revision-bound-change-set-owner)
+  (initial request-bound)
+
+  (state request-bound
+    (rosetta
+      (intent "bind one closed projection request manifest and declared private limits without interpreting omissions")
+      (values exact-input closed-schema)
+      (outcomes "the exact request and manifest bytes version profile limits target identity and operation identity are retained" "unknown duplicate aliased recursive executable or out-of-profile fields are refused before tool or target access")
+      (who "Pantheon owner-seam adapter")
+      (what "one inert projection request")
+      (when "at admission")
+      (where "bounded private memory")
+      (why "an extensible request would turn ignored input into latent authority")
+      (how "parse the versioned closed schema without callbacks coercion or defaults")
+      (extent "no source read or output")
+      (examples "an extra command field refuses")))
+
+  (state lineage-qualified
+    (rosetta
+      (intent "bind the admitted CODE TEST Scry Smith and compatibility lineage before target interpretation")
+      (values compiler-authority provenance)
+      (outcomes "exact CODE and TEST source IR Scry profile result Smith version profile target controller compatibility receipt and independent-admission identities agree" "an optional inert workspace.smith digest is retained only as nonauthoritative prior-art evidence and never affects ordering coverage destinations authority transformation or publication" "Smith compatibility is complete with no unsupported obligation and controller lineage matches the sources" "compatibility is retained as necessary but not semantic proof")
+      (who "Rune Scry Smith Pantheon and independent verifier")
+      (what "one immutable compiler lineage set")
+      (when "after request admission")
+      (where "private evidence store")
+      (why "owner projection cannot repair or supersede compiler refusal")
+      (how "recompute every digest and compare the admitted receipts")
+      (extent "read-only lineage proof")
+      (examples "a different Smith binary refuses")))
+
+  (state manifest-admitted
+    (rosetta
+      (intent "prove the exact-target manifest is total closed and owner-bounded")
+      (values total-mapping least-authority)
+      (outcomes "one canonical signed and digested manifest binds CODE TEST Scry Smith Aegis Vellum snapshot read write operation generated patch oracle telemetry and disposition identities without omission extension reorder duplication alias or substitution" "every admitted obligation digest occurs exactly once in the obligation registry and every obligation-to-transformation and transformation-to-obligation relation is an exact inverse" "every transformation binds a closed kind-matched parameter contract schema and immutable Vellum parameter-document identity plus expected patch output and semantic-result digests" "every entry binds target repository revision immutable Vellum source document and revision pinned Rust AST symbol owner seam transformation kind generated destination independent oracle and observation schema" "no entry contains inline source code template command callback arbitrary import or publication authority")
+      (who "Pantheon manifest validator and independent reviewer")
+      (what "one qualified closed manifest")
+      (when "after lineage is exact")
+      (where "private validation boundary")
+      (why "partial or ambiguous coverage would make generated output semantically weaker")
+      (how "compare the exhaustive obligation set to unique manifest entries and closed registries")
+      (extent "mapping proof only")
+      (examples "two entries for one obligation refuse")))
+
+  (state immutable-snapshot-bound
+    (rosetta
+      (intent "freeze the complete semantic read and write set plus external owner truth before manifest admission")
+      (values source-truth compatibility owner-sovereignty)
+      (outcomes "repository revision tree identity and every source or destination are represented by immutable Vellum document identities exact revisions and content digests under one closed read and write set with no ambient path access" "the pinned Rust AST parser resolves every exact symbol once without case Unicode symlink path or symbol guessing" "the complete frozen V1 handshake frame kind field tag decoder and downgrade ledger matches byte-for-byte" "one qualified exact Aegis V2 owner receipt binds authority session principal epoch deadline budget resource decision close downgrade and operation truth without adapter inference cache or widening" "the independent oracle bundle is separately frozen before transformation")
+      (who "Vellum snapshot owner Aegis owner Daimon owner and independent verifier")
+      (what "one immutable semantic snapshot")
+      (when "before transformation")
+      (where "read-only owner snapshot")
+      (why "generation against moving or ambiguous source is unsafe")
+      (how "read only exact Vellum documents through the qualified snapshot owner and bind external receipts without retaining host path read or write authority")
+      (extent "declared target set only")
+      (examples "tag twenty has its frozen V1 meaning")))
+
+  (state total-projection-buffered
+    (rosetta
+      (intent "apply only qualified owner-seam transformations to private buffers")
+      (values deterministic-derivation no-direct-write bounded-transformer)
+      (outcomes "one bounded CODE buffer set one independent TEST buffer set and one instrumentation schema packet are complete or all buffers are abandoned" "each changed byte traces to one manifest entry obligation and transformation receipt and every transformation traces back to its exact obligations" "Smith source IR and controller bytes remain unchanged and the adapter introduces no new machine law" "the pinned transformer uses finite AST nodes time memory files and bytes with no shell network host reads dynamic loading templates callbacks or nondeterministic inputs")
+      (who "qualified Pantheon owner-seam adapter")
+      (what "one private multi-file derived-artifact set")
+      (when "after target freeze")
+      (where "adapter-owned memory only")
+      (why "owner code needs a deterministic bridge while publication remains separate")
+      (how "apply closed AST-aware transformations without executing manifest content and retain a semantic diff ledger")
+      (extent "declared destinations within file and byte limits; no owner write")
+      (examples "append tags twenty-one through thirty-five without renumbering zero through twenty")))
+
+  (state independent-oracle-qualified
+    (rosetta
+      (intent "independently prove the complete buffered owner mapping before proposal")
+      (values independent-oracle semantic-settlement)
+      (outcomes "all manifest obligations transformations literal V1 and downgrade fixtures fifteen-row mappings external Aegis receipt constraints provider-call-zero cases hostile boundary mutants observation allow-lists and target verification pass against the separately frozen independent oracles" "the complete semantic read and write set is re-observed through Vellum and remains identical to the frozen snapshot" "telemetry loss duplication delay reorder or forgery cannot alter any verdict" "CODE TEST and instrumentation buffers are sealed under one result-set digest and designers can no longer mutate them")
+      (who "independent verification owner")
+      (what "one immutable IV and V result set")
+      (when "after all buffers are prepared")
+      (where "separate bounded verification boundary")
+      (why "generator self-agreement is not proof")
+      (how "run declared independent oracles and negative mutants then recheck all source and output identities")
+      (extent "private artifact qualification only")
+      (examples "a generated model tag swap is caught by a literal oracle")))
+
+  (state vellum-proposal-prepared
+    (rosetta
+      (intent "hand one sealed revision-bound proposal to Vellum without publishing it")
+      (values publication-separation revision-safety)
+      (outcomes "Vellum owns one private proposal binding exact workspace and document identities base revisions digests closed read and write sets complete CODE TEST instrumentation bytes patch digest semantic diff IV and V result manifest and operation identity" "one owner-atomic multi-document receipt proves all proposal documents were accepted together with no partial success" "the adapter retains only the proposal receipt and cannot edit save apply approve or publish" "human review and any later publication remain separate Vellum-owned operations")
+      (who "Vellum proposal owner Pantheon observer and accountable human reviewer")
+      (what "one terminal private proposal receipt")
+      (when "only after sealed verification")
+      (where "qualified vellum-revision-bound-change-set-owner logical proposal boundary")
+      (why "the designing and projection actors must not mutate after IV and V")
+      (how "submit once under an exact operation identity and validate the owner receipt")
+      (extent "owner-atomic logical proposal custody only; per-document filesystem persistence remains separately reported and never atomic; runtime handoff is WITHHELD until the owner is projected implemented and independently qualified; no source mutation")
+      (examples "Vellum retains a four-file proposal for later human review")))
+
+  (state refused
+    (rosetta
+      (intent "retain a definite typed refusal without admitting partial output")
+      (values fail-closed actionable-orientation)
+      (outcomes "the exact stage field obligation seam source destination or oracle and resolution owner are named" "all unsealed buffers are discarded and no Vellum proposal or owner mutation occurs")
+      (who "the refusing owner and Pantheon operator")
+      (what "one terminal definite refusal")
+      (when "a required fact definitely fails")
+      (where "private result boundary")
+      (why "partial derived code is more dangerous than no output")
+      (how "return one closed refusal class and next safe action without retry or repair")
+      (extent "one attempt")
+      (examples "unknown Rust symbol refuses")))
+
+  (state private-buffer-abandoned
+    (rosetta
+      (intent "prove every private derived buffer is unusable after a post-projection refusal or conflict")
+      (values no-partial-output revocation-by-disposal)
+      (outcomes "one atomic logical eligibility revocation makes the complete CODE TEST instrumentation patch semantic-diff and result set proposal-ineligible" "separate bounded cleanup or zeroization has its own disposition and evidence and is never claimed atomic" "the abandonment receipt binds the manifest snapshot operation and first failing stage" "no owner source or Vellum proposal mutation occurred")
+      (who "Pantheon buffer owner and independent verifier")
+      (what "one terminal buffer-abandonment receipt")
+      (when "a definitive failure occurs after any derived byte exists or reconciliation finds conflict")
+      (where "private buffer lifecycle")
+      (why "partial or stale buffers must not escape through a later path")
+      (how "atomically revoke result-set eligibility then record separately bounded cleanup evidence")
+      (extent "one projection attempt")
+      (examples "source drift after generation abandons the whole set")))
+
+  (state proposal-outcome-unknown
+    (rosetta
+      (intent "fence an operation that may have crossed an owner boundary")
+      (values maybe-preservation no-blind-retry)
+      (outcomes "the original operation input digest target and sealed buffer identities remain retained" "NotSent is distinct and may return a definite refusal without owner lookup; OutcomeUnknown requires owner lookup" "no source read projection verification or Vellum proposal operation is repeated and no success refusal or absence is inferred")
+      (who "Pantheon operator and the uncertain owner")
+      (what "one terminal uncertain outcome")
+      (when "an effectful owner reply is unavailable ambiguous invalid or contradictory")
+      (where "owner reconciliation boundary")
+      (why "unknown does not authorize retry or publication")
+      (how "observe by original operation identity or remain fenced")
+      (extent "fenced until exact owner reconciliation; no blind replay")
+      (examples "lost Vellum proposal reply fences the original proposal")))
+
+  (state reconciled
+    (rosetta
+      (intent "retain one exact Vellum owner observation for the original proposal operation")
+      (values owner-truth idempotency honesty)
+      (outcomes "owner lookup returns exactly Complete with matching receipt and input digest, qualified DefinitivelyAbsent, RequestConflict, Pending, OutcomeUnknown, Unavailable, or HistoryGap" "Complete may establish the exact prepared proposal; qualified complete-history DefinitivelyAbsent alone may authorize one same-operation retry under the unchanged frozen input and remaining request budget" "RequestConflict revokes eligibility; Pending OutcomeUnknown Unavailable and HistoryGap remain fenced; same operation with different input is always RequestConflict")
+      (who "Vellum proposal owner Pantheon observer and operator")
+      (what "one reconciliation disposition")
+      (when "after proposal OutcomeUnknown")
+      (where "Vellum operation lookup boundary")
+      (why "transport outcome cannot establish owner state")
+      (how "lookup the original caller-reserved owner-scoped operation identity without resubmitting bytes")
+      (extent "one original proposal operation and bounded observation attempts")
+      (examples "Complete with the exact input digest recovers success")))
+
+  (edge
+    (from request-bound)
+    (to lineage-qualified)
+    (emit lineage-qualified)
+    (precondition "the request and exact-target manifest conform to their closed version-one schemas with no unknown duplicate aliased recursive executable or over-limit value; a qualified identity provider durably allocated the nonzero caller-reserved Vellum-owner-scoped nonbearer operation identity under the exact profile and incarnation and produced the exact allocation receipt before manifest signing; no caller-selected executable path write capability or publication authority is present")
+
+    (rosetta
+      (intent "admit exact lineage inspection")
+      (values closed-input)
+      (outcomes "compiler identities may be checked")
+      (who "Pantheon adapter")
+      (what "request admission")
+      (when "schema is exact")
+      (where "private boundary")
+      (why "lineage precedes mapping")
+      (how "retain exact bytes")
+      (extent "no target access")
+      (examples "version one admitted")))
+
+  (edge
+    (from lineage-qualified)
+    (to immutable-snapshot-bound)
+    (emit immutable-snapshot-bound)
+    (precondition "the admitted CODE and TEST Rune source Scry IR profile and result Scry binary Smith version profile target controllers compatibility receipts and independent review receipts all recompute and agree; compatibility is complete with unsupported empty but is not treated as semantic proof; the exact closed Vellum workspace document read and write sets are observed at immutable revisions and digests with no ambient path access; one qualified exact Aegis V2 owner receipt binds authority session principal epoch deadline budget resource decision close downgrade and operation truth; the complete V1 and downgrade ledger and separately owned independent oracle bundle are frozen")
+
+    (rosetta
+      (intent "bind immutable semantic truth")
+      (values provenance owner-sovereignty)
+      (outcomes "one complete snapshot precedes manifest admission")
+      (who "lineage Vellum Aegis Daimon and oracle owners")
+      (what "snapshot gate")
+      (when "all identities and owner truths agree")
+      (where "private evidence and owner snapshots")
+      (why "the manifest must describe frozen truth rather than choose it")
+      (how "compare digests and owner receipts")
+      (extent "no generation")
+      (examples "unsupported empty and Aegis receipt exact")))
+
+  (edge
+    (from immutable-snapshot-bound)
+    (to manifest-admitted)
+    (emit manifest-admitted)
+    (precondition "one canonical RFC8785 manifest envelope verifies the immutable deployment-owned digest and signature profile identities using the exact nonrecursive manifest-only digest preimage and domain-separated signature preimage in the prescribed fail-closed order, then verifies trust policy revision and prior identity and binds exact CODE TEST Scry Smith Aegis Vellum snapshot closed read and write sets pinned AST parser symbols operations generated patch independent oracle telemetry and disposition identities; omitted extra reordered duplicate aliased or substituted entries refuse; the obligation-to-transformation and transformation-to-obligation relations are exact inverses with total coverage and no extras; every transformation binds a kind-matched closed parameter contract schema immutable Vellum parameter document and its digest plus expected patch output and semantic-result digests; every reference is unique closed and supported; no entry carries inline source code template command callback dynamic import authority decision or ambient path")
+
+    (rosetta
+      (intent "admit one canonical total owner mapping")
+      (values totality anti-substitution)
+      (outcomes "bounded projection may begin")
+      (who "manifest validator and independent reviewer")
+      (what "manifest gate")
+      (when "mapping matches the frozen snapshot")
+      (where "private validation")
+      (why "missing or substituted law cannot be inferred")
+      (how "verify canonical envelope signature and bidirectional closed sets")
+      (extent "one manifest revision")
+      (examples "all obligations and transformations cover each other exactly")))
+
+  (edge
+    (from manifest-admitted)
+    (to total-projection-buffered)
+    (emit total-projection-buffered)
+    (precondition "the canonical manifest still matches the immutable snapshot; the pinned AST parser resolves every declared symbol exactly once by document identity AST node and signature without path case Unicode symlink or name guessing; the qualified transformer is identity-pinned finite deterministic and bounded by AST nodes time memory files and bytes with no host reads writes shell network dynamic loading templates callbacks clock randomness locale or environment inputs; every closed transformation kind applies totally; all CODE TEST instrumentation patch and semantic-diff buffers are complete or the entire set is abandoned")
+
+    (rosetta
+      (intent "prepare total private owner outputs")
+      (values deterministic-derivation hardened-transformer)
+      (outcomes "complete bidirectionally traceable buffers exist")
+      (who "owner-seam adapter")
+      (what "projection gate")
+      (when "manifest is admitted")
+      (where "private memory")
+      (why "writes and partial projection remain prohibited")
+      (how "apply pinned closed AST transformations")
+      (extent "bounded outputs")
+      (examples "CODE TEST and instrumentation buffers prepared together")))
+
+  (edge
+    (from total-projection-buffered)
+    (to independent-oracle-qualified)
+    (emit independent-oracle-qualified)
+    (precondition "all CODE TEST and instrumentation outputs are present and within exact file and byte limits; every diff byte traces bidirectionally to one admitted transformation and obligations; no undeclared import destination observation field or authority decision exists; the complete Vellum semantic read and write set Aegis V2 receipt V1 and downgrade ledger canonical manifest and tool identities re-observe exactly as frozen; separately frozen independent oracles prove every CODE TEST instrumentation Aegis non-widening V1 compatibility downgrade provider-call-zero hostile-boundary privacy and telemetry-nonauthority obligation; compatibility alone cannot pass; the complete buffer set patch semantic diff manifest and result are sealed against post-IV-and-V mutation")
+
+    (rosetta
+      (intent "settle independent verification")
+      (values earned-evidence)
+      (outcomes "one immutable verified packet exists")
+      (who "independent verifier")
+      (what "IV and V gate")
+      (when "buffers are complete")
+      (where "verification boundary")
+      (why "generation is not proof")
+      (how "run independent families")
+      (extent "private packet")
+      (examples "fifteen rows pass")))
+
+  (edge
+    (from independent-oracle-qualified)
+    (to vellum-proposal-prepared)
+    (emit vellum-proposal-prepared)
+    (precondition "the verified buffer set manifest patch and result remain byte-identical and sealed; the exact design dependency CODE d860739b0e3d89708e841e3a91b94a7e999fae6f1baec09926166f0b343dade3 TEST 92d6b2b35e968691c958f23dc844c10d7c101e143f7aeaa4af5c1c1703e39555 and independent certainty matrix bd28bd030bf19b029fb2e09c789b16bf85835748c0e5cf66ca5ba88924bc933c remain exact; immediately before the initial send a distinct fresh external Aegis decision binds the caller-reserved operation identity canonical proposal-input digest resource complete owner vector deadline and remaining budget without cached inference; the exact projected implemented and operationally qualified vellum-revision-bound-change-set-owner atomically binds the reserved identity on first use and returns Accepted with a matching owner-atomic logical proposal receipt binding the same input digest workspace document identities base revisions digests closed read and write sets CODE TEST instrumentation semantic diff and verification result; no direct edit save filesystem-persistence merge approval acceptance deployment or rollout occurs; because that owner is not currently implemented this success edge is presently ineligible and runtime handoff remains WITHHELD")
+
+    (rosetta
+      (intent "transfer sealed proposal custody")
+      (values separation-of-duties)
+      (outcomes "Vellum owns review material")
+      (who "Pantheon and Vellum")
+      (what "proposal handoff")
+      (when "verification is sealed")
+      (where "Vellum proposal boundary")
+      (why "publication has a separate owner")
+      (how "submit once and bind receipt")
+      (extent "no mutation")
+      (examples "proposal buffered")))
+
+  (edge
+    (from request-bound)
+    (to refused)
+    (emit projection-refused)
+    (precondition "the request or manifest has an unknown missing duplicate aliased recursive executable contradictory malformed oversized or unsupported field or value")
+
+    (rosetta
+      (intent "refuse invalid input")
+      (values fail-closed)
+      (outcomes "zero target access")
+      (who "schema validator")
+      (what "schema refusal")
+      (when "input is invalid")
+      (where admission)
+      (why "unknown input is authority")
+      (how "name exact path")
+      (extent terminal)
+      (examples "unknown field refuses")))
+
+  (edge
+    (from request-bound)
+    (to refused)
+    (emit projection-refused)
+    (precondition "the request is structurally well formed but the operation allocation provider profile incarnation or receipt is missing untrusted stale wrong-phase wrong-owner unpersisted or otherwise unqualified; reserve=0 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0 and no tool target or owner access occurs")
+    (rosetta (intent "refuse unqualified operation reservation") (values owner-provenance) (outcomes "zero access and one typed reservation refusal") (who "request admission") (what "reservation-invalid refusal") (when "before lineage inspection") (where "closed request boundary") (why "well formed is not trusted") (how "verify provider profile incarnation and allocation receipt") (extent terminal) (examples "wrong provider incarnation refuses")))
+
+  (edge
+    (from request-bound)
+    (to refused)
+    (emit projection-refused)
+    (precondition "the qualified provider reports duplicate reuse or collision for the caller-reserved identity while preserving the original allocation; reserve=1 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0 and no tool target or owner access occurs")
+    (rosetta (intent "refuse conflicting operation reservation") (values anti-substitution) (outcomes "original reservation remains authoritative") (who "operation identity provider") (what "reservation-conflict refusal") (when "before lineage inspection") (where "closed request boundary") (why "collision cannot replace identity") (how "retain original allocation evidence") (extent terminal) (examples "duplicate reservation preserves reserve one")))
+
+  (edge
+    (from lineage-qualified)
+    (to refused)
+    (emit projection-refused)
+    (precondition "any CODE TEST Scry Smith controller compatibility profile or independent-admission identity is missing stale mismatched invalid contradictory or unsupported, compatibility reports any unsupported obligation, or any initial Vellum semantic read or write document identity revision digest target tree pinned AST symbol V1 or downgrade fixture independent-oracle freeze or qualified exact Aegis V2 owner receipt is missing stale unqualified ambiguous conflicting substituted or unavailable before any derived byte exists")
+
+    (rosetta
+      (intent "refuse invalid lineage")
+      (values compiler-authority)
+      (outcomes "zero target access")
+      (who "lineage verifier")
+      (what "lineage refusal")
+      (when "identity fails")
+      (where "evidence boundary")
+      (why "adapter cannot replace Smith")
+      (how "retain mismatch")
+      (extent terminal)
+      (examples "wrong IR refuses")))
+
+  (edge
+    (from immutable-snapshot-bound)
+    (to refused)
+    (emit projection-refused)
+    (precondition "the manifest signature digest canonical ordering revision prior identity or trust policy fails; any entry is omitted extra reordered duplicated aliased or substituted; the obligation-to-transformation and transformation-to-obligation relations are not exact inverses; any repository document symbol seam transformation destination oracle observation schema V1 ledger Aegis receipt operation or limit reference is absent ambiguous unsupported conflicting unsafe or outside the frozen snapshot")
+
+    (rosetta
+      (intent "refuse substituted or incomplete manifest")
+      (values semantic-preservation anti-substitution)
+      (outcomes "no output is admitted")
+      (who "manifest validator")
+      (what "manifest refusal")
+      (when "canonical totality fails")
+      (where "private validation")
+      (why "partial mapping weakens law")
+      (how "name every mismatch")
+      (extent terminal)
+      (examples "reordered entry or missing TEST oracle refuses")))
+
+  (edge
+    (from manifest-admitted)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "AST or parameter resolution generation destination admission traceability source-stability or a deterministic resource limit fails before total projection completes; logical eligibility is revoked for every partial buffer, cleanup is separately evidenced, and owner write and proposal counters remain zero")
+
+    (rosetta
+      (intent "abandon failed generation at first detection")
+      (values no-partial-output)
+      (outcomes "no partial projection remains eligible")
+      (who "bounded transformer")
+      (what "generation abandonment")
+      (when "total preparation fails")
+      (where "private buffers")
+      (why "success state cannot own its own failure")
+      (how "revoke eligibility retain stage then clean separately")
+      (extent terminal)
+      (examples "parameter mismatch abandons from manifest admitted")))
+
+  (edge
+    (from total-projection-buffered)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "any output is missing partial oversized out-of-destination nontraceable nondeterministic or introduces undeclared code import field authority observation or semantic change; any Vellum semantic read or write document Aegis receipt tool manifest or V1 ledger changes during projection; any independent oracle mutant target downgrade or instrumentation noninterference check definitively fails; or the bounded transformer exceeds AST time memory file or byte limits")
+
+    (rosetta
+      (intent "abandon invalid derived output")
+      (values no-partial-output)
+      (outcomes "the complete buffer set becomes ineligible")
+      (who "adapter and verifier")
+      (what "post-buffer refusal")
+      (when "output cannot qualify")
+      (where "private buffers")
+      (why "partial green is not completion")
+      (how "revoke eligibility atomically and evidence cleanup separately")
+      (extent terminal)
+      (examples "source changes during generation")))
+
+  (edge
+    (from independent-oracle-qualified)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "the distinct initial-send Aegis decision is denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget or wrong-decision-revision; reserve=1 decision=1 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=1 cleanup=0; no transport owner effect or inferred Vellum refusal occurs")
+    (rosetta (intent "revoke proposal eligibility on initial authority refusal") (values external-authority) (outcomes "typed initial-authority refusal") (who "Aegis and adapter") (what "pre-transport refusal") (when "before initial send") (where "proposal boundary") (why "denial is not owner refusal") (how "retain full decision tuple and direct vector") (extent terminal) (examples "expired decision sends zero bytes")))
+
+  (edge
+    (from independent-oracle-qualified)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "one fresh exact Aegis decision for attempt ordinal one binds action resource operation canonical input authority identity owner incarnation session principal epoch deadline remaining budget and decision revision; qualified transport proves initial NotSent with reserve=1 decision=1 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=1 cleanup=0; maximum_not_sent_resends is zero; no Vellum refusal absence effect or cleanup is inferred")
+    (rosetta (intent "revoke eligibility after definite initial NotSent") (values transport-truth) (outcomes "zero crossing and no resend") (who "adapter policy") (what "NotSent eligibility decision") (when "initial transport is definitely unsent") (where "proposal boundary") (why "NotSent is not refusal") (how "apply zero-resend policy and retain counters") (extent terminal) (examples "NotSent revokes without cleanup claim")))
+
+  (edge
+    (from independent-oracle-qualified)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "one fresh exact Aegis decision for attempt ordinal one binds the full effect tuple and the crossed initial request returns one authenticated definite owner refusal; reserve=1 decision=1 allow=1 send=1 crossed=1 record=1 lookup=0 retry=0 revoke=1 cleanup=0; the refusal is retained without calling it NotSent or absence")
+    (rosetta (intent "revoke eligibility after definite owner refusal") (values owner-truth) (outcomes "typed owner refusal retained") (who "Vellum owner and adapter") (what "owner-refusal decision") (when "crossed request definitely refuses") (where "proposal boundary") (why "owner refusal is distinct") (how "bind refusal receipt and counters") (extent terminal) (examples "stale base owner refusal")))
+
+  (edge
+    (from independent-oracle-qualified)
+    (to proposal-outcome-unknown)
+    (emit proposal-outcome-unknown)
+    (precondition "the future qualified Vellum proposal request crossed or may have crossed its owner boundary and no exact accepted or refused owner receipt is available; the disposition is OutcomeUnknown rather than NotSent and the exact original operation identity input digest and sealed buffers remain retained")
+
+    (rosetta
+      (intent "fence uncertain proposal custody")
+      (values no-blind-retry)
+      (outcomes "no replay or re-projection occurs before lookup")
+      (who "Pantheon and Vellum")
+      (what "proposal uncertainty")
+      (when "owner truth is unknown")
+      (where "proposal boundary")
+      (why "unknown cannot be retried")
+      (how "retain original operation")
+      (extent "until reconciliation")
+      (examples "lost reply fences")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to proposal-outcome-unknown)
+    (emit proposal-outcome-unknown)
+    (precondition "lookup evidence is malformed unauthenticated stale unqualified ambiguously encoded or not bound to the exact caller-reserved operation and proposal-input digest; no proposal truth is inferred and no retry or re-projection occurs")
+
+    (rosetta
+      (intent "retain uncertainty on invalid lookup evidence")
+      (values maybe-preservation)
+      (outcomes "proposal remains fenced")
+      (who "Vellum owner and Pantheon observer")
+      (what "lookup refusal self-loop")
+      (when "lookup evidence cannot qualify")
+      (where "proposal owner boundary")
+      (why "invalid evidence is not absence")
+      (how "retain exact failure and original operation")
+      (extent "no mutation")
+      (examples "unauthenticated lookup stays unknown")))
+
+  (edge
+    (from proposal-outcome-unknown)
+    (to reconciled)
+    (emit proposal-reconciled)
+    (precondition "Vellum owner lookup for the exact original operation identity returns one typed Complete qualified DefinitivelyAbsent RequestConflict Pending OutcomeUnknown Unavailable or HistoryGap disposition bound to the original input digest or explicitly reports a different digest; lookup performs no proposal mutation")
+
+    (rosetta
+      (intent "observe original proposal truth")
+      (values owner-truth)
+      (outcomes "one exact reconciliation disposition exists")
+      (who "Vellum owner and Pantheon observer")
+      (what "lookup transition")
+      (when "owner lookup settles")
+      (where "proposal owner")
+      (why "transport cannot settle truth")
+      (how "lookup without resend")
+      (extent "one observation")
+      (examples "Complete exact")))
+
+  (edge
+    (from reconciled)
+    (to vellum-proposal-prepared)
+    (emit vellum-proposal-prepared)
+    (precondition "owner lookup returns Complete with the exact original operation identity input digest manifest target read and write sets sealed buffers and owner-atomic logical proposal receipt; no partial document or filesystem-persistence atomicity is claimed")
+
+    (rosetta
+      (intent "recover exact proposal success")
+      (values durable-owner-truth)
+      (outcomes "the exact proposal receipt is retained")
+      (who "Vellum and Pantheon")
+      (what "present recovery")
+      (when "owner truth is exact")
+      (where "lookup boundary")
+      (why "only owner evidence recovers success")
+      (how "validate the complete receipt")
+      (extent "no retry")
+      (examples "Complete exact recovers")))
+
+  (edge
+    (from reconciled)
+    (to vellum-proposal-prepared)
+    (emit vellum-proposal-prepared)
+    (precondition "owner lookup returns qualified complete-history DefinitivelyAbsent for the original operation and input digest; the immutable snapshot manifest sealed buffers and request budget remain unchanged; a distinct fresh external Aegis decision binds the same operation input resource complete owner vector deadline and remaining budget; exactly one retry under the same caller-reserved operation identity is sent and returns the exact accepted owner-atomic logical proposal receipt; no later retry is permitted")
+
+    (rosetta
+      (intent "perform one proven-absent retry")
+      (values bounded-idempotency)
+      (outcomes "one exact proposal receipt is retained")
+      (who "Vellum and Pantheon")
+      (what "absent retry")
+      (when "absence is authoritative")
+      (where "proposal boundary")
+      (why "absence alone can authorize retry")
+      (how "resend identical input once")
+      (extent "one retry maximum")
+      (examples "DefinitivelyAbsent then Accepted")))
+
+  (edge
+    (from reconciled)
+    (to proposal-outcome-unknown)
+    (emit proposal-outcome-unknown)
+    (precondition "lookup returns Pending OutcomeUnknown Unavailable or HistoryGap, or the single qualified-DefinitivelyAbsent retry becomes OutcomeUnknown; no input is changed and no further retry is permitted")
+
+    (rosetta
+      (intent "retain unresolved owner truth")
+      (values maybe-preservation)
+      (outcomes "the original operation remains fenced")
+      (who "Vellum and Pantheon")
+      (what "reconciliation pending")
+      (when "owner truth remains incomplete")
+      (where "lookup boundary")
+      (why "incomplete history is not absence")
+      (how "retain exact disposition")
+      (extent "no mutation")
+      (examples "HistoryGap remains outcome unknown")))
+
+  (edge
+    (from reconciled)
+    (to private-buffer-abandoned)
+    (emit private-buffer-abandoned)
+    (precondition "lookup returns RequestConflict, the same operation identity is bound to a different input digest, Complete carries any mismatched receipt field, qualified DefinitivelyAbsent is observed after retry budget is exhausted, or the one qualified-DefinitivelyAbsent retry is definitely NotSent or refused or lacks its distinct fresh Aegis decision")
+
+    (rosetta
+      (intent "abandon conflicted proposal input")
+      (values anti-substitution)
+      (outcomes "no proposal success is claimed")
+      (who "Vellum and Pantheon")
+      (what "conflict abandonment")
+      (when "owner evidence conflicts")
+      (where "lookup boundary")
+      (why "identity conflict cannot be repaired")
+      (how "discard the sealed set and retain conflict")
+      (extent terminal)
+      (examples "same ID different input conflicts")))
+
+  (signal lineage-qualified
+    (rosetta
+      (intent "observe exact compiler lineage")
+      (values observability)
+      (outcomes "tool and source identities are attributable")
+      (who reviewers)
+      (what "content-free signal")
+      (when "lineage passes")
+      (where "private evidence")
+      (why "compiler provenance matters")
+      (how "emit digests")
+      (extent "no source content")
+      (examples "lineage bound")))
+
+  (signal manifest-admitted
+    (rosetta
+      (intent "observe total manifest qualification")
+      (values observability)
+      (outcomes "obligation and seam counts are attributable")
+      (who reviewers)
+      (what "content-free signal")
+      (when "coverage passes")
+      (where "private evidence")
+      (why "partial coverage must surface")
+      (how "emit counts and digest")
+      (extent "bounded labels")
+      (examples "all obligations mapped")))
+
+  (signal immutable-snapshot-bound
+    (rosetta
+      (intent "observe exact target freeze")
+      (values observability)
+      (outcomes "source and V1 ledger identities are attributable")
+      (who reviewers)
+      (what "content-free signal")
+      (when "target matches")
+      (where "private evidence")
+      (why "drift matters")
+      (how "emit digests")
+      (extent "no target bytes")
+      (examples "target frozen")))
+
+  (signal total-projection-buffered
+    (rosetta
+      (intent "observe private preparation")
+      (values observability)
+      (outcomes "file byte and obligation counts are attributable")
+      (who reviewers)
+      (what "content-free signal")
+      (when "buffers complete")
+      (where "private evidence")
+      (why "capacity matters")
+      (how "emit bounded counts")
+      (extent "no generated bytes")
+      (examples "buffers prepared")))
+
+  (signal independent-oracle-qualified
+    (rosetta
+      (intent "observe independent qualification")
+      (values observability)
+      (outcomes "test mutant and noninterference results are attributable")
+      (who reviewers)
+      (what "content-free signal")
+      (when "IV and V passes")
+      (where "verification evidence")
+      (why "proof must be visible")
+      (how "emit result digests")
+      (extent "no test content")
+      (examples "verification qualified")))
+
+  (signal vellum-proposal-prepared
+    (rosetta
+      (intent "observe Vellum proposal custody")
+      (values owner-truth)
+      (outcomes "proposal identity and review next action are attributable")
+      (who "human reviewer")
+      (what "private proposal signal")
+      (when "Vellum accepts custody")
+      (where "private result")
+      (why "buffering is not publication")
+      (how "emit receipt digest")
+      (extent "no source or patch content")
+      (examples "proposal ready for review")))
+
+  (signal private-buffer-abandoned
+    (rosetta
+      (intent "observe complete buffer abandonment")
+      (values no-partial-output)
+      (outcomes "attempt and failing stage are attributable without generated bytes")
+      (who reviewers)
+      (what "abandonment signal")
+      (when "all buffers become ineligible")
+      (where "private evidence")
+      (why "discard must be visible")
+      (how "emit closed reason and result-set digest")
+      (extent "no source or patch content")
+      (examples "source drift abandoned")))
+
+  (signal proposal-reconciled
+    (rosetta
+      (intent "observe exact proposal lookup")
+      (values owner-truth)
+      (outcomes "Complete DefinitivelyAbsent RequestConflict Pending OutcomeUnknown Unavailable or HistoryGap is attributable")
+      (who operators)
+      (what "reconciliation signal")
+      (when "owner lookup settles")
+      (where "private result")
+      (why "transport is not truth")
+      (how "emit disposition and opaque operation correlation")
+      (extent "no proposal content")
+      (examples "Complete exact")))
+
+  (signal projection-refused
+    (rosetta
+      (intent "observe exact refusal")
+      (values orientation)
+      (outcomes "stage class and owner are attributable")
+      (who operators)
+      (what "refusal signal")
+      (when "definite failure occurs")
+      (where "private result")
+      (why "repair must be owned")
+      (how "emit closed class")
+      (extent "no content")
+      (examples "manifest incomplete")))
+
+  (signal proposal-outcome-unknown
+    (rosetta
+      (intent "observe fenced proposal uncertainty")
+      (values maybe-preservation)
+      (outcomes "operation and owner stage are attributable")
+      (who operators)
+      (what "uncertainty signal")
+      (when "proposal truth is unresolved")
+      (where "private result")
+      (why "unknown blocks retry")
+      (how "emit opaque correlation")
+      (extent "no content")
+      (examples "proposal outcome unknown")))
+  (epistemic-tier bool))

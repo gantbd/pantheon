@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "Brian, declared human sponsor, directed Pantheon to proceed with the recommended action-admission reference-kernel tranche on 2026-11-21; this is design and private projection authority only, not production acceptance or rollout approval",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:ce39148b5e5157df8d70132b90f8f063a32a98f4323c4b251c8e8de4ff996ef6",
+      "sha256:638beb68a9717283be6ece1343083e73825147834acfe040763f134c58f7edf3",
+      "sha256:b83a74f82ac26cdbf8c8858db012a622696a56fde5dcabb893a8b622d073351f",
+      "sha256:2869c1d10081f75fa0db3d32b03cf6476e0303f41ba89027ca49d5121f4d114e"
+    ],
+    "dissent": [
+      "The C&C ensemble reached READY only after total outcome precedence, complete owner and authority binding, staged crash cuts, independent trace fixtures, and immutable executing-profile gates were added.",
+      "A qualified reference projection does not prove component persistence, cryptographic authenticity, production integration, human acceptance, go-no-go, or rollout readiness.",
+      "Pantheon lacks a direct exact-source Smith executable-projection preparation route; this request is mechanically derived and must be compared back to the canonical Rune and artifacts."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "machine": {
+    "name": "pantheon-action-admission-reference-kernel-qualification",
+    "rosetta": {
+      "intent": "independently challenge the action-admission reference kernel across linearization replay revocation substitution boundedness recovery and instrumentation before it can serve as a conformance oracle",
+      "values": [
+        "independence",
+        "adversarial-testing",
+        "semantic-preservation",
+        "observability",
+        "honest-nonclaims"
+      ],
+      "outcomes": [
+        "an independently authored expected-trace manifest and required semantic mutant set classify all mandatory traces algebraic properties crash cuts and observer modes safe unsafe or inconclusive",
+        "only complete safe evidence qualifies the reference kernel",
+        "unsafe and inconclusive evidence cannot be laundered into owner-profile or production readiness"
+      ],
+      "who": "independent verifier security identity distributed-systems test-harness and operations reviewers",
+      "what": "one finite qualification suite for the reference machine and implementation",
+      "when": "after exact Scry and Smith projection and before selecting a production owner profile",
+      "where": "deterministic tests with no ambient authority",
+      "why": "a plausible atomic API is not proof of correct ordering or recovery",
+      "how": "execute an independently authored expected-trace manifest; kill required semantic mutants; inject every staged-transaction and return crash cut; compare exact canonical machine lineage; run paired disabled enabled backpressured and faulted content-free RED USE and golden-signal observers",
+      "extent": "reference semantics only; no production durability cryptography integration availability performance acceptance or rollout claim",
+      "examples": [
+        "revocation before new admission refuses",
+        "revocation after admission preserves exact replay",
+        "a dropped reply is recovered as present",
+        "a one-sided binding is a violation"
+      ]
+    },
+    "initial": "suite-bound",
+    "states": [
+      {
+        "name": "suite-bound",
+        "rosetta": {
+          "intent": "bind exact machine lineage implementation adapter scenarios properties and evidence limits",
+          "values": [
+            "reproducibility",
+            "scope-honesty"
+          ],
+          "outcomes": [
+            "the suite names every mandatory challenge nonclaim independently authored expected trace required mutant crash cut and observer mode"
+          ],
+          "who": "qualification harness",
+          "what": "one closed suite",
+          "when": "before execution",
+          "where": "test memory",
+          "why": "selective tests can hide semantic gaps",
+          "how": "validate lineage and enumerate closed cases",
+          "extent": "suite preparation",
+          "examples": [
+            "the canonical Rune hash is fixed"
+          ]
+        }
+      },
+      {
+        "name": "qualification-safe",
+        "rosetta": {
+          "intent": "retain complete evidence that every mandatory reference property holds",
+          "values": [
+            "evidence",
+            "completeness"
+          ],
+          "outcomes": [
+            "the kernel is eligible only as an effect-free semantic oracle"
+          ],
+          "who": "independent verifier",
+          "what": "safe reference result",
+          "when": "all checks pass",
+          "where": "qualification record",
+          "why": "the next owner profile needs a stable oracle",
+          "how": "conjoin every mandatory result",
+          "extent": "reference qualification only",
+          "examples": [
+            "all exact traces pass"
+          ]
+        }
+      },
+      {
+        "name": "qualification-unsafe",
+        "rosetta": {
+          "intent": "retain definitive evidence that a mandatory invariant fails",
+          "values": [
+            "fail-closed",
+            "actionable-attribution"
+          ],
+          "outcomes": [
+            "qualification refuses and the failing trace remains exact"
+          ],
+          "who": "independent verifier and repair owner",
+          "what": "unsafe result",
+          "when": "a test proves violation",
+          "where": "qualification record",
+          "why": "semantic drift cannot be waived",
+          "how": "report the first and complete failures",
+          "extent": "reference refusal",
+          "examples": [
+            "a stale decision admits"
+          ]
+        }
+      },
+      {
+        "name": "qualification-inconclusive",
+        "rosetta": {
+          "intent": "retain missing ambiguous or unavailable evidence without treating it as safety",
+          "values": [
+            "epistemic-honesty",
+            "bounded-rerun"
+          ],
+          "outcomes": [
+            "qualification remains nonadvancing with a named resolution owner"
+          ],
+          "who": "independent verifier and evidence owner",
+          "what": "inconclusive result",
+          "when": "a required check cannot complete definitively",
+          "where": "qualification record",
+          "why": "absence of a failing result is not proof",
+          "how": "preserve the missing check and bounded rerun",
+          "extent": "no readiness claim",
+          "examples": [
+            "the canonical projection cannot be reproduced"
+          ]
+        }
+      }
+    ],
+    "signals": [
+      {
+        "name": "qualification-safe",
+        "rosetta": {
+          "intent": "announce reference qualification",
+          "values": [
+            "evidence"
+          ],
+          "outcomes": [
+            "safe reference status is observable"
+          ],
+          "who": "authorized reviewers",
+          "what": "safe signal",
+          "when": "all checks pass",
+          "where": "qualification evidence",
+          "why": "orient the next profile",
+          "how": "emit status and lineage",
+          "extent": "no production readiness",
+          "examples": [
+            "safe"
+          ]
+        }
+      },
+      {
+        "name": "qualification-unsafe",
+        "rosetta": {
+          "intent": "announce definitive qualification failure",
+          "values": [
+            "fail-closed"
+          ],
+          "outcomes": [
+            "unsafe status is observable"
+          ],
+          "who": "authorized reviewers",
+          "what": "unsafe signal",
+          "when": "a check fails",
+          "where": "qualification evidence",
+          "why": "orient repair",
+          "how": "emit status and failed check class",
+          "extent": "no waiver",
+          "examples": [
+            "unsafe"
+          ]
+        }
+      },
+      {
+        "name": "qualification-inconclusive",
+        "rosetta": {
+          "intent": "announce incomplete qualification evidence",
+          "values": [
+            "epistemic-honesty"
+          ],
+          "outcomes": [
+            "inconclusive status is observable"
+          ],
+          "who": "authorized reviewers",
+          "what": "inconclusive signal",
+          "when": "evidence is missing",
+          "where": "qualification evidence",
+          "why": "orient bounded rerun",
+          "how": "emit status and missing class",
+          "extent": "no safety claim",
+          "examples": [
+            "inconclusive"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "suite-bound",
+        "to": "qualification-safe",
+        "signal": "qualification-safe",
+        "precondition": "exact Rune Scry IR and Smith Rust lineage reproduce; an independently authored versioned expected-trace manifest whose expected outcomes are not derived from the generated controller covers new admission exact replay conflict replay-after-revocation revocation-before-admission unavailable-only authority mixed unavailable-plus-definitive-mismatch mixed unavailable-plus-consumed-decision mixed unavailable-plus-capacity-exhaustion decision-single-use decision-as-bearer operation-byte-substitution wrong-authority-decision-owner wrong-human-gate-owner wrong-action-admission-owner owner-contract decision-contract and authority-context-schema version substitution artifact-lineage substitution challenge substitution issue-to-admission principal standing session scope policy revocation fence gate-applicability gate-owner-contract and approval-withdrawal change capacity revision exhaustion dropped-reply exact-presence absent-and-unconsumed one-sided-binding contract-violation and unavailable-observation; wrong-executing-profile is separately exercised for new admission exact replay present absent-unconsumed contract-violation and unavailable observation and can never return owner truth; every manifest trace matches both canonical controller and implementation; required semantic mutants for pending-refusal precedence replay-after-current-gates omitted authority-vector fields owner-identity omission one-sided decision-operation binding non-atomic insertion revision wrap or gap mutation on pending or refusal presence-absence collapse and observer influence are all killed; failure injection before staged next-state publication proves exact old state and failure injection after the single publication but before reply proves complete exact new state followed by exact observe and replay with no internal cut exposing a half-binding; exact replay remains available at capacity only for the named executing profile; every refusal and pending result is mutation-free; decision and operation mappings are bidirectional; admitted revision and set are monotone; deterministic identical inputs yield identical outputs; no sovereign action occurs; paired disabled enabled backpressured and faulted RED request error logical-duration USE utilization saturation and golden logical-latency traffic error saturation observers produce identical verdicts and state while bounded content-free telemetry failures remain nonauthoritative; and every nonclaim remains explicit",
+        "rosetta": {
+          "intent": "qualify the reference oracle",
+          "values": [
+            "completeness"
+          ],
+          "outcomes": [
+            "all mandatory evidence holds"
+          ],
+          "who": "independent verifier",
+          "what": "safe fold",
+          "when": "every check passes",
+          "where": "suite",
+          "why": "admit next design step",
+          "how": "logical conjunction",
+          "extent": "reference only",
+          "examples": [
+            "safe"
+          ]
+        }
+      },
+      {
+        "from": "suite-bound",
+        "to": "qualification-unsafe",
+        "signal": "qualification-unsafe",
+        "precondition": "any mandatory lineage trace algebraic mutation-free boundedness instrumentation or nonclaim check definitively contradicts the canonical reference-machine outcome",
+        "rosetta": {
+          "intent": "refuse a broken oracle",
+          "values": [
+            "fail-closed"
+          ],
+          "outcomes": [
+            "the failing invariant is retained"
+          ],
+          "who": "independent verifier",
+          "what": "unsafe fold",
+          "when": "any check definitively fails",
+          "where": "suite",
+          "why": "prevent false proof",
+          "how": "closed failure",
+          "extent": "reference refusal",
+          "examples": [
+            "duplicate decision use"
+          ]
+        }
+      },
+      {
+        "from": "suite-bound",
+        "to": "qualification-inconclusive",
+        "signal": "qualification-inconclusive",
+        "precondition": "no mandatory check is definitively unsafe but at least one required lineage trace algebraic instrumentation or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence resolution owner and bounded rerun are retained",
+        "rosetta": {
+          "intent": "hold incomplete evidence",
+          "values": [
+            "epistemic-honesty"
+          ],
+          "outcomes": [
+            "no safety claim is made"
+          ],
+          "who": "independent verifier",
+          "what": "inconclusive fold",
+          "when": "a check is unavailable",
+          "where": "suite",
+          "why": "unknown is not safe",
+          "how": "named bounded rerun",
+          "extent": "no readiness",
+          "examples": [
+            "tool unavailable"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,711 @@
+(machine pantheon-stage-zero-sovereign-host
+  (rosetta
+    (intent "supervise one bounded Stage 0 host turn from owner-observed position through non-authoritative candidate evaluation existing sovereign-effect settlement commit re-observation and deterministic continuation without becoming a second effect engine")
+    (values owner-preservation semantic-preservation uncertainty-honesty replay-stability least-authority boundedness)
+    (outcomes "one exact request binds authenticated session machine lineage expected owner position destination-only selection and evidence references without accepting caller claims as current truth" "the position and every obligation are resolved from their authoritative owners before the pure Stage 0 adapter may produce one non-authoritative candidate" "the existing pantheon-sovereign-effect-settlement law exclusively owns operation preparation authorization owner action commit and signal recovery" "only an independently re-observed transition commit advances the host turn" "unknown action commit or observation truth enters one typed pending phase with an owner-native lookup and no blind retry" "a continuation receipt is a deterministic projection of the confirmed commit and exact replay returns identical bytes" "local refusal pending and authoritative advancement remain distinct from parent disposition human acceptance and rollout")
+    (who "the position owner evidence owners pure adapter sovereign-effect settlement owners Aegis transition owner signal owner independent verifier and accountable sponsor")
+    (what "one thin sovereign host supervisor turn")
+    (when "after its primitive owners and one concrete owner profile are independently qualified")
+    (where "the bounded Pantheon deterministic host boundary")
+    (why "a host that conflates candidate effect commit signal or receipt can duplicate action or invent advancement")
+    (how "bind exact request; observe current owner truth; evaluate one candidate; bind the existing settlement protocol; re-observe commit and successor; project one deterministic continuation")
+    (extent "one request and at most one transition; no scheduler generic effects framework primitive durability implementation parent mutation acceptance go-no-go or rollout")
+    (examples "a Chronos destination candidate settles through its authoritative transition owner and returns a commit-derived continuation" "a lost action reply enters owner-action pending and permits lookup only"))
+  (ref depends-on rune:pantheon-stage-zero-kernel-admission)
+  (ref depends-on rune:pantheon-sovereign-effect-settlement)
+  (ref depends-on rune:pantheon-recursive-frame-settlement)
+  (ref depends-on rune:aegis-current-principal-observation)
+  (initial turn-received)
+
+  (state turn-received
+    (rosetta
+      (intent "retain one bounded raw host request before admission")
+      (values input-boundedness no-ambient-authority)
+      (outcomes "one finite request envelope is retained without treating any caller field session position evidence classification result receipt or route as current authority")
+      (who "the caller and host admission boundary")
+      (what "one raw host-turn envelope")
+      (when "on bounded host input")
+      (where "the host ingress boundary")
+      (why "admission failure must branch before a valid turn is claimed")
+      (how "retain finite canonical bytes and defer every authority claim to its owner")
+      (extent "raw input only; no owner observation evaluation or effect")
+      (examples "a request is received but not yet authenticated or lineage-qualified")))
+
+  (state turn-bound
+    (rosetta
+      (intent "bind the exact finite request and authenticated host context")
+      (values provenance least-authority)
+      (outcomes "contract version request identity canonical digest authenticated session handle machine instance exact Rune IR Smith and executable lineage owner-native expected position token destination-only selection evidence references required registry versions and owner-observed current host incarnation fence are exact")
+      (who "the caller session owner and host admission boundary")
+      (what "one inert host-turn request")
+      (when "before owner observation or evaluation")
+      (where "the host request boundary")
+      (why "caller claims cannot be current authority")
+      (how "canonicalize bounded fields and reject authority-bearing substitutions")
+      (extent "binding only; no evaluation or owner effect")
+      (examples "an authenticated session handle is bound but no principal string is trusted")))
+
+  (state current-position-observed
+    (rosetta
+      (intent "observe and match the authoritative current owner position")
+      (values owner-truth freshness)
+      (outcomes "the position owner returns its native state frontier and prior-commit reference and they exactly match the request expectation")
+      (who "the authoritative position owner")
+      (what "one current owner position")
+      (when "after request binding")
+      (where "the position-owner query boundary")
+      (why "expected state is not current state")
+      (how "query by machine instance and compare opaque owner-native tokens")
+      (extent "observation only")
+      (examples "a Chronos work item frontier is re-observed")))
+
+  (state candidate-qualified
+    (rosetta
+      (intent "resolve authoritative obligation evidence and evaluate one non-authoritative candidate")
+      (values pure-evaluation evidence-provenance)
+      (outcomes "each obligation resolves through its closed owner registry and the admitted Stage 0 adapter returns one lineage-bound destination and signal candidate")
+      (who "the evidence owners resolver registry and pure Stage 0 adapter")
+      (what "one non-authoritative candidate")
+      (when "the current position exactly matches")
+      (where "the pure evaluation boundary")
+      (why "candidate eligibility must not impersonate commit")
+      (how "validate owner-native evidence then invoke the admitted deterministic adapter")
+      (extent "evaluation only; no operation action commit or signal")
+      (examples "a destination is eligible but has not advanced")))
+
+  (state settlement-bound
+    (rosetta
+      (intent "bind the exact candidate edge to the existing sovereign-effect settlement protocol")
+      (values explicit-effects owner-preservation)
+      (outcomes "the exact child invocation binds machine lineage source destination classification catalog revision proposed operation and transition identities owners authority scope observation contract recovery route and current host fence while durable operation admission remains exclusively inside the canonical child")
+      (who "the effect-catalog operation-registry transition and sovereign-action owners")
+      (what "one bound sovereign settlement")
+      (when "after candidate qualification")
+      (where "the pantheon-sovereign-effect-settlement boundary")
+      (why "the supervisor must delegate rather than duplicate settlement law")
+      (how "classify by exact lineage source and destination then invoke the canonical child protocol")
+      (extent "one child settlement; no supervisor-owned action")
+      (examples "an evaluation-only edge commits through the transition journal" "an owner-effectful edge prepares before action")))
+
+  (state turn-pending
+    (rosetta
+      (intent "retain one unresolved owner truth and prohibit unsafe progress")
+      (values uncertainty-honesty no-blind-retry)
+      (outcomes "one closed pending phase retains request operation transition possible effects known facts resolution owner safe lookup and whether new action is prohibited")
+      (who "the relevant admission position evidence classification action transition or signal owner")
+      (what "one nonterminal host-turn hold")
+      (when "required owner truth is unavailable ambiguous stale conflicting or unknown")
+      (where "the owner-linked pending record")
+      (why "timeout and transport loss are not absence")
+      (how "retain exact identities and permit only the named owner-native observation")
+      (extent "no new candidate operation action or commit")
+      (examples "an unknown action reply permits observe-action only")))
+
+  (state commit-reobserved
+    (rosetta
+      (intent "confirm the authoritative transition commit and its successor under the owner-qualified concurrency model")
+      (values atomic-advancement owner-truth)
+      (outcomes "the transition owner returns the same admitted commit or prior equivalent and proves its immutable successor by either a retained per-instance lease or an owner-native uninterrupted descendant-chain proof")
+      (who "the authoritative transition and position owners")
+      (what "one confirmed advancement")
+      (when "the child settlement reports a commit")
+      (where "the transition journal and position-owner boundaries")
+      (why "owner action and signal are not machine advancement")
+      (how "observe commit identity and historical successor then apply the profile's qualified lease or descendant proof")
+      (extent "one committed edge; no parent consumption")
+      (examples "the committed Chronos status and successor revision are re-observed")))
+
+  (state continuation-returned
+    (rosetta
+      (intent "project and return one deterministic continuation from the confirmed commit")
+      (values replay-stability parent-ownership)
+      (outcomes "one versioned canonical receipt binds predecessor candidate settlement commit immutable successor stable signal-obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot while exact replay returns identical receipt bytes")
+      (who "the continuation projector and governing parent frame")
+      (what "one historical commit-derived continuation")
+      (when "after commit and successor re-observation")
+      (where "the child return boundary")
+      (why "a receipt reports a commit but grants no future authority")
+      (how "project only from retained confirmed owner facts")
+      (extent "historical evidence only; no parent completion acceptance or rollout")
+      (examples "a prior-equivalent replay returns the same receipt digest")))
+
+  (state turn-refused
+    (rosetta
+      (intent "retain a definitive local nonadvancement without deciding the governing frame")
+      (values typed-refusal fail-closed)
+      (outcomes "the exact failed obligation and owner evidence remain attributable and no advancement continuation or success signal is claimed")
+      (who "the refusing owner host verifier and governing frame")
+      (what "one local technical refusal")
+      (when "a required fact is definitively incompatible")
+      (where "the host-turn evidence boundary")
+      (why "technical refusal is evidence rather than business disposition")
+      (how "return a closed refusal family with exact lineage and owner references")
+      (extent "this turn only")
+      (examples "an expected-position conflict refuses without rebasing")))
+
+  (edge
+    (from turn-received)
+    (to turn-bound)
+    (emit turn-bound)
+
+    (rosetta
+      (intent "admit the exact request and current fenced host context")
+      (values provenance least-authority fencing)
+      (outcomes "one valid inert turn is bound")
+      (who "session lineage incarnation and host admission owners")
+      (what "request admission edge")
+      (when "raw bounded input is present")
+      (where "host admission boundary")
+      (why "validity and authority must be owner-observed")
+      (how "canonicalize request and observe current session lineage and fence")
+      (extent "binding only; no evaluation or effect")
+      (examples "the current incarnation fence is observed rather than caller supplied"))
+    (precondition "turn-received's outcomes hold; the request contract identity canonical digest destination-only selection evidence references and owner-native expected position token are valid and within an owner-qualified bound manifest; the authenticated session and exact machine Rune IR Smith executable resolver and catalog lineages are current; the fence owner supplies the current host incarnation and owner-native fencing epoch; none are caller authority; and no owner effect occurs"))
+
+  (edge
+    (from turn-bound)
+    (to current-position-observed)
+    (emit current-position-observed)
+
+    (rosetta
+      (intent "bind current owner position")
+      (values owner-truth)
+      (outcomes "the expected and current positions match")
+      (who "position owner")
+      (what "position observation edge")
+      (when "request admission is exact")
+      (where "position boundary")
+      (why "expectation needs confirmation")
+      (how "observe and compare owner-native tokens")
+      (extent "one lookup")
+      (examples "frontier matches"))
+    (precondition "turn-bound's outcomes hold; the authenticated session remains current; the position owner returns an exact owner-native state frontier and prior-commit reference; and every returned field matches the request expectation without rebasing coercion or invented revision semantics"))
+
+  (edge
+    (from current-position-observed)
+    (to candidate-qualified)
+    (emit candidate-qualified)
+
+    (rosetta
+      (intent "evaluate from owner-derived evidence")
+      (values purity)
+      (outcomes "one non-authoritative candidate exists")
+      (who "evidence owners and adapter")
+      (what "candidate edge")
+      (when "position is current")
+      (where "pure adapter")
+      (why "eligibility must be deterministic")
+      (how "resolve validate and evaluate")
+      (extent "no effect")
+      (examples "candidate generated"))
+    (precondition "current-position-observed's outcomes hold; every required obligation key resolves through one admitted authoritative owner contract; every observation matches identity scope authority freshness and lineage; missing resolver is refused and unavailable ambiguous stale or inconclusive evidence is held; and the canonical Stage 0 adapter produces exactly one candidate without owner effect"))
+
+  (edge
+    (from candidate-qualified)
+    (to settlement-bound)
+    (emit settlement-bound)
+
+    (rosetta
+      (intent "delegate exact edge settlement")
+      (values explicit-effects)
+      (outcomes "one canonical child settlement is bound")
+      (who "settlement owners")
+      (what "settlement bind edge")
+      (when "candidate is exact")
+      (where "sovereign-effect protocol")
+      (why "effects require one law")
+      (how "classify and bind exact identities")
+      (extent "one child")
+      (examples "owner effect classified"))
+    (precondition "candidate-qualified's outcomes hold; the exact machine lineage source and destination resolve one unambiguous current effect classification; the emitted signal matches but is not the classification key; proposed operation transition identity authority human-gate action-admission action observation recovery and owner-observed host-fence identities are exact; the concrete profile names one owner-qualified atomic consume-decision-and-admit-same-operation-or-return-prior capability that re-observes owner-native current principal standing human-gate applicability gate-owner contract and unwithdrawn disposition and revalidates current session revocation epoch operation scope artifact lineage and fence at action admission rather than composing a cross-owner read then write; unknown gate applicability remains pending; and the canonical pantheon-sovereign-effect-settlement child invocation is bound without the supervisor claiming durable operation or action admission"))
+
+  (edge
+    (from settlement-bound)
+    (to commit-reobserved)
+    (emit commit-reobserved)
+
+    (rosetta
+      (intent "accept only confirmed child commit")
+      (values atomic-advancement)
+      (outcomes "the exact successor is authoritative")
+      (who "settlement transition and position owners")
+      (what "commit confirmation edge")
+      (when "the child reports commit")
+      (where "owner journals")
+      (why "settlement report needs owner confirmation")
+      (how "observe commit then successor")
+      (extent "one edge")
+      (examples "commit and frontier match"))
+    (precondition "settlement-bound's outcomes hold; the canonical sovereign-effect child reaches transition-committed effect-settled or signal-recovery-outstanding under its own law and current owner-observed fence; the transition owner returns the exact commit identity immutable successor full immutable signal envelope and canonical facts; signal-recovery-outstanding confirms advancement while retaining a stable nonblocking recovery obligation; the concrete owner profile either proves that a retained per-instance lease prevented later transition until continuation projection or supplies an owner-native uninterrupted descendant-chain proof from the committed successor to the current frontier; and signal recovery remains separately linked without blocking advancement"))
+
+  (edge
+    (from settlement-bound)
+    (to turn-pending)
+    (emit turn-held)
+
+    (rosetta
+      (intent "hold unresolved settlement truth")
+      (values uncertainty)
+      (outcomes "unsafe progress is blocked")
+      (who "resolution owner")
+      (what "settlement hold edge")
+      (when "truth is unknown")
+      (where "pending record")
+      (why "unknown blocks retry")
+      (how "retain phase and safe lookup")
+      (extent nonterminal)
+      (examples "commit reply lost"))
+    (precondition "settlement-bound's outcomes hold; the child settlement or required owner observation is unavailable ambiguous stale conflicting or unknown; the pending phase is one of child-authority-pending action-admission-unknown admitted-action-result-unknown transition-commit-unknown or commit-reobservation-unavailable; child-authority-pending is only a host routing label while all unresolved authority truth and recovery remain inside the canonical sovereign-effect child and cannot be repaired by a supervisor edge; signal recovery after a confirmed commit remains a linked nonblocking obligation rather than a host-turn pending phase; exact possible effects and resolution owner are retained; and no prohibited new action occurs"))
+
+  (edge
+    (from settlement-bound)
+    (to turn-refused)
+    (emit turn-refused)
+
+    (rosetta
+      (intent "return definitive settlement nonadvancement")
+      (values typed-refusal)
+      (outcomes "no advancement is claimed")
+      (who "refusing owner")
+      (what "settlement refusal edge")
+      (when "failure is definitive")
+      (where "turn evidence")
+      (why "definitive failure differs from pending")
+      (how "retain closed refusal")
+      (extent "local only")
+      (examples "authority denied"))
+    (precondition "settlement-bound's outcomes hold; one required owner returns a definitive closed refusal no-effect abnormal effect identity conflict transition conflict or resource-bound failure; no transition commit is confirmed; and no parent business disposition is inferred"))
+
+  (edge
+    (from turn-pending)
+    (to commit-reobserved)
+    (emit commit-reconciled)
+
+    (rosetta
+      (intent "resolve the original pending identity to confirmed commit")
+      (values reconciliation)
+      (outcomes "the original successor is authoritative")
+      (who "resolution transition and position owners")
+      (what "commit reconciliation edge")
+      (when "lookup confirms commit")
+      (where "owner journals")
+      (why "recovery must preserve identity")
+      (how "lookup only then re-observe")
+      (extent "original operation only")
+      (examples "lost commit reply recovered"))
+    (precondition "turn-pending's outcomes hold; the named owner-native lookup confirms the original operation and exact transition commit without new action; the position owner re-observes the exact successor; all identities lineage and canonical bytes match; and no retry or replacement operation occurred"))
+
+  (edge
+    (from turn-pending)
+    (to turn-refused)
+    (emit pending-refused)
+
+    (rosetta
+      (intent "resolve pending truth to definitive nonadvancement")
+      (values typed-resolution)
+      (outcomes "the original turn is locally refused")
+      (who "resolution owner")
+      (what "pending refusal edge")
+      (when "lookup proves incompatibility or permanent absence before effect")
+      (where "owner evidence")
+      (why "resolved absence differs from unknown")
+      (how "retain exact resolution")
+      (extent "original turn only")
+      (examples "pre-effect operation definitively absent and now ineligible"))
+    (precondition "turn-pending's outcomes hold; owner-native observation definitively proves a closed refusal or proves that a strictly pre-effect pending operation was absent and is permanently ineligible; every possible effect is settled; and the refusal retains the original identities without claiming parent disposition"))
+
+  (edge
+    (from turn-pending)
+    (to turn-bound)
+    (emit turn-rebound)
+
+    (rosetta
+      (intent "rebind only a proven pre-effect hold")
+      (values safe-resumption)
+      (outcomes "fresh evaluation cannot race an old effect")
+      (who "resolution and request owners")
+      (what "pre-effect rebound edge")
+      (when "the original request is definitively effect-free")
+      (where "host request boundary")
+      (why "post-effect re-evaluation can duplicate action")
+      (how "prove absence then bind fresh owner evidence")
+      (extent "no new action on this edge")
+      (examples "position lookup becomes available before preparation"))
+    (precondition "turn-pending's outcomes hold; the pending phase is strictly position-unavailable evidence-unavailable or classification-unavailable before operation preparation or possible owner action; every possible operation action commit and signal effect is definitively absent; fresh owner position evidence and effect-catalog observations needed for the retained phase are available; and the rebound retains the prior request and pending identities so position evidence and classification are re-observed in order"))
+
+  (edge
+    (from turn-pending)
+    (to settlement-bound)
+    (emit settlement-reconciled)
+
+    (rosetta
+      (intent "resume the original sovereign child at the exact owner-proven recovery frontier")
+      (values identity-preservation no-blind-retry)
+      (outcomes "the same child resumes at authority-pending action-admitted owner-result-observed or transition-committed according to exact owner-native truth without blind retry")
+      (who "action-admission sovereign-action transition and settlement owners")
+      (what "settlement reconciliation edge")
+      (when "admission action or commit truth becomes definitive")
+      (where "sovereign-effect protocol")
+      (why "resolved owner truth must re-enter the child without skipping its admission result or commit frontier")
+      (how "resume the retained child at the exact canonical recovery state under the same identities")
+      (extent "original settlement only; no supervisor-owned admission action or commit")
+      (examples "proven absent admission resumes at authority-pending" "confirmed admission resumes at action-admitted" "action success with absent commit resumes at owner-result-observed"))
+    (precondition "turn-pending's outcomes hold; the pending phase is child-authority-pending action-admission-unknown admitted-action-result-unknown transition-commit-unknown or recovery-ownership-unresolved; fresh owner-native truth yields exactly one canonical child recovery frontier: child-authority-pending resumes only the same child's authority-pending edge and may remain pending authorize or refuse under its law; not-admitted with unconsumed decision and zero action returns to authority-pending for full fresh authority; exact prior admission returns to action-admitted; definitive result for a confirmed admission returns to owner-result-observed; exact prior commit returns to transition-committed; consumed-without-admission identity conflict or another atomic-contract violation refuses; unknown remains pending; the current source remains exact; either the original owner-observed host fence remains current or the operation owner atomically claims or transfers recovery ownership fences the prior incarnation and returns an owner-native adoption proof without rewriting original operation bytes; unavailable or ambiguous transfer evidence remains pending as recovery-ownership-unresolved and definitive ownership conflict refuses; the same canonical sovereign-effect child resumes under the original operation decision admission and transition identities; and no decision consumption admission sovereign action replacement operation transition commit or new candidate occurs on this supervisor edge"))
+
+  (edge
+    (from turn-bound)
+    (to turn-pending)
+    (emit turn-held)
+
+    (rosetta
+      (intent "hold unavailable current position truth")
+      (values uncertainty-honesty)
+      (outcomes "position lookup may resume safely")
+      (who "position owner")
+      (what "position hold edge")
+      (when "current position is unavailable or ambiguous")
+      (where "owner-linked pending record")
+      (why "unavailable is not conflict")
+      (how "retain request and safe lookup")
+      (extent "no evaluation or effect")
+      (examples "position owner is temporarily unavailable"))
+    (precondition "turn-bound's outcomes hold; the authoritative current position is unavailable ambiguous stale or inconclusive rather than definitively conflicting; the pending phase is position-unavailable with its resolution owner and exact safe lookup; and no candidate operation action commit or signal exists"))
+
+  (edge
+    (from current-position-observed)
+    (to turn-pending)
+    (emit turn-held)
+
+    (rosetta
+      (intent "hold unavailable obligation evidence")
+      (values uncertainty-honesty)
+      (outcomes "evidence lookup may resume safely")
+      (who "evidence owner")
+      (what "evidence hold edge")
+      (when "required evidence is unavailable or inconclusive")
+      (where "owner-linked pending record")
+      (why "unknown is not false")
+      (how "retain owner reference and safe lookup")
+      (extent "no candidate or effect")
+      (examples "a required owner observation is temporarily unavailable"))
+    (precondition "current-position-observed's outcomes hold; at least one required authoritative evidence observation is unavailable ambiguous stale or inconclusive rather than definitively incompatible; the pending phase is evidence-unavailable with its resolution owner and exact safe lookup; and no candidate operation action commit or signal exists"))
+
+  (edge
+    (from commit-reobserved)
+    (to continuation-returned)
+    (emit continuation-returned)
+
+    (rosetta
+      (intent "return commit-derived continuation")
+      (values replay-stability)
+      (outcomes "one deterministic receipt is returned")
+      (who "continuation projector")
+      (what "continuation edge")
+      (when "successor is confirmed")
+      (where "return boundary")
+      (why "parent needs bounded historical evidence")
+      (how "project canonical receipt bytes")
+      (extent "no future authority")
+      (examples "replay bytes match"))
+    (precondition "commit-reobserved's outcomes hold; the projector uses only the exact contract owner request lineage predecessor candidate evidence classification operation owner-result commit immutable committed successor stable signal-obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot; mutable signal delivery status current-frontier observation and delivery metadata are excluded; the receipt digest is canonical; and replay returns identical bytes"))
+
+  (edge
+    (from turn-received)
+    (to turn-refused)
+    (emit turn-refused)
+
+    (rosetta
+      (intent "refuse invalid request admission")
+      (values fail-closed)
+      (outcomes "invalid authority-bearing input cannot progress")
+      (who "host admission boundary")
+      (what "admission refusal edge")
+      (when "request is definitively invalid")
+      (where "request boundary")
+      (why "bad identity must fail before observation")
+      (how "return closed refusal")
+      (extent "no owner effect")
+      (examples "lineage mismatch"))
+    (precondition "turn-received's outcomes hold; the request has definitively absent or invalid authentication invalid canonical bytes unsupported contract or lineage duplicate conflicting or extra evidence references an authority-bearing caller assertion an exceeded owner-qualified bound or an identity reused with different bytes; the failure is definitive; and no owner effect occurs"))
+
+  (edge
+    (from turn-bound)
+    (to turn-refused)
+    (emit turn-refused)
+
+    (rosetta
+      (intent "refuse definitive position conflict")
+      (values owner-truth)
+      (outcomes "no automatic rebase occurs")
+      (who "position owner")
+      (what "position refusal edge")
+      (when "current and expected conflict")
+      (where "position boundary")
+      (why "rebase changes intent")
+      (how "retain owner-native conflict")
+      (extent "no evaluation")
+      (examples "frontier changed"))
+    (precondition "turn-bound's outcomes hold; the position owner definitively returns a current state frontier or prior-commit reference that conflicts with the exact expectation; no coercion automatic rebase or invented revision conversion occurs; and no candidate is evaluated"))
+
+  (edge
+    (from current-position-observed)
+    (to turn-refused)
+    (emit turn-refused)
+
+    (rosetta
+      (intent "refuse definitive evidence or candidate failure")
+      (values fail-closed)
+      (outcomes "no settlement is prepared")
+      (who "evidence and adapter owners")
+      (what "candidate refusal edge")
+      (when "required truth is definitively incompatible")
+      (where "evaluation boundary")
+      (why "unsupported cannot become false or success")
+      (how "retain exact failed obligation")
+      (extent "no effect")
+      (examples "unsupported resolver"))
+    (precondition "current-position-observed's outcomes hold; an evidence owner or adapter returns a definitive invalid stale misbound duplicate extra denied unsupported no-eligible-transition missing-selection or ineligible-selection failure; no pending fact could change that local conclusion; and no candidate operation action commit or signal is prepared"))
+
+  (edge
+    (from candidate-qualified)
+    (to turn-pending)
+    (emit turn-held)
+
+    (rosetta
+      (intent "hold unavailable effect classification")
+      (values uncertainty-honesty explicit-effects)
+      (outcomes "classification uncertainty cannot become settlement")
+      (who "effect-catalog owner")
+      (what "classification hold edge")
+      (when "the exact edge classification is unavailable or ambiguous")
+      (where "owner-linked pending record")
+      (why "missing classification is not evaluation-only")
+      (how "retain exact edge and safe catalog lookup")
+      (extent "no operation action commit or signal")
+      (examples "the required catalog revision is unavailable"))
+    (precondition "candidate-qualified's outcomes hold; the exact machine-lineage source destination and catalog-revision classification is unavailable ambiguous stale disputed or inconclusive rather than definitively unsupported; the pending phase is classification-unavailable with its resolution owner and safe lookup; and no settlement operation action commit or signal is prepared"))
+
+  (edge
+    (from candidate-qualified)
+    (to turn-refused)
+    (emit turn-refused)
+
+    (rosetta
+      (intent "refuse definitive effect-classification failure")
+      (values fail-closed explicit-effects)
+      (outcomes "an unclassified edge cannot settle")
+      (who "effect-catalog owner")
+      (what "classification refusal edge")
+      (when "the exact edge is unsupported or conflicts")
+      (where "evaluation boundary")
+      (why "the signal cannot substitute for edge classification")
+      (how "retain the exact catalog failure")
+      (extent "no operation action commit or signal")
+      (examples "two current catalog entries conflict"))
+    (precondition "candidate-qualified's outcomes hold; the exact machine-lineage source destination and catalog revision yields a definitive missing unsupported stale conflicting or scope-mismatched classification; no unresolved fact could change that conclusion; and no settlement operation action commit or signal is prepared"))
+
+  (edge
+    (from turn-received)
+    (to turn-pending)
+    (emit turn-held)
+
+    (rosetta
+      (intent "hold unavailable admission owner truth")
+      (values uncertainty-honesty)
+      (outcomes "session lineage or fence observation may resume safely")
+      (who "session lineage or fence owner")
+      (what "admission hold edge")
+      (when "required owner truth is unavailable rather than invalid")
+      (where "owner-linked pending record")
+      (why "unavailable authentication or fencing is not definitive denial")
+      (how "retain request and safe owner lookup")
+      (extent "no admitted turn evaluation or effect")
+      (examples "the current fencing epoch cannot be observed"))
+    (precondition "turn-received's outcomes hold; a required current session lineage registry or host-incarnation fence observation is unavailable ambiguous stale disputed or inconclusive rather than definitively invalid; the pending phase is admission-unavailable with its resolution owner and safe lookup; and no turn is admitted"))
+
+  (edge
+    (from turn-pending)
+    (to turn-received)
+    (emit turn-rebound)
+
+    (rosetta
+      (intent "retry admission only after fresh owner truth")
+      (values safe-resumption)
+      (outcomes "the original raw request can be re-admitted without bypass")
+      (who "admission resolution owner")
+      (what "admission rebound edge")
+      (when "admission owner truth becomes available")
+      (where "host ingress boundary")
+      (why "pending admission must not jump to valid turn")
+      (how "retain raw request and re-run full admission")
+      (extent "no evaluation or effect")
+      (examples "the fence owner returns a fresh current epoch"))
+    (precondition "turn-pending's outcomes hold; the pending phase is admission-unavailable; fresh owner-native session lineage or fence evidence is available; no candidate operation action commit or signal exists; and the original raw request and pending identities are retained for full readmission"))
+
+  (signal turn-bound
+    (rosetta
+      (intent "report exact request and fenced host admission")
+      (values provenance fencing)
+      (outcomes "the request lineage session and host-incarnation identities are observable")
+      (who "diagnostic observers")
+      (what "turn admission signal")
+      (when "admission succeeds")
+      (where "Oculus boundary")
+      (why "raw input and admitted work must remain distinct")
+      (how "emit content-minimal identities")
+      (extent "no authority or owner effect")
+      (examples "the turn is admitted under the current fence")))
+
+  (signal current-position-observed
+    (rosetta
+      (intent "report exact position observation")
+      (values orientation)
+      (outcomes "the matched frontier identity is observable")
+      (who "diagnostic observers")
+      (what "position signal")
+      (when "position matches")
+      (where "Oculus boundary")
+      (why "phase progress needs attribution")
+      (how "emit content-minimal identities")
+      (extent "no authority")
+      (examples "position phase complete")))
+
+  (signal candidate-qualified
+    (rosetta
+      (intent "report pure candidate availability")
+      (values candidate-not-commit)
+      (outcomes "candidate identity is observable")
+      (who "diagnostic observers")
+      (what "candidate signal")
+      (when "evaluation succeeds")
+      (where "Oculus boundary")
+      (why "evaluation and advancement differ")
+      (how "emit lineage and counts")
+      (extent "no authority")
+      (examples "candidate ready")))
+
+  (signal settlement-bound
+    (rosetta
+      (intent "report child settlement binding")
+      (values provenance)
+      (outcomes "operation and transition identities are observable")
+      (who "settlement observers")
+      (what "settlement signal")
+      (when "child binds")
+      (where "Oculus boundary")
+      (why "recovery needs correlation")
+      (how "emit closed identifiers")
+      (extent "no authorization")
+      (examples "settlement prepared")))
+
+  (signal turn-held
+    (rosetta
+      (intent "report typed nonterminal uncertainty")
+      (values uncertainty-honesty)
+      (outcomes "phase resolution owner and safe lookup are observable")
+      (who "resolution observers")
+      (what "pending signal")
+      (when "truth is unresolved")
+      (where "Oculus boundary")
+      (why "unknown must not disappear")
+      (how "emit closed phase and content-minimal identities")
+      (extent "no retry authority")
+      (examples "action unknown")))
+
+  (signal commit-reobserved
+    (rosetta
+      (intent "report authoritative advancement")
+      (values owner-truth)
+      (outcomes "commit and successor identities are observable")
+      (who "authorized observers")
+      (what "commit signal")
+      (when "owner truth matches")
+      (where "Oculus boundary")
+      (why "advancement needs provenance")
+      (how "emit content-minimal identities")
+      (extent "no parent authority")
+      (examples "commit confirmed")))
+
+  (signal commit-reconciled
+    (rosetta
+      (intent "report recovered authoritative advancement")
+      (values reconciliation)
+      (outcomes "the original commit is observable")
+      (who "authorized observers")
+      (what "recovery signal")
+      (when "lookup confirms")
+      (where "Oculus boundary")
+      (why "recovery needs attribution")
+      (how "emit original identities")
+      (extent "no new action")
+      (examples "lost reply recovered")))
+
+  (signal continuation-returned
+    (rosetta
+      (intent "report deterministic child return")
+      (values parent-ownership)
+      (outcomes "receipt lineage and digest are observable")
+      (who "governing parent")
+      (what "continuation signal")
+      (when "receipt projects")
+      (where "return boundary")
+      (why "parent evaluates independently")
+      (how "return canonical receipt")
+      (extent "no acceptance or rollout")
+      (examples "continuation ready")))
+
+  (signal turn-refused
+    (rosetta
+      (intent "report definitive local nonadvancement")
+      (values typed-refusal)
+      (outcomes "refusal family and owner reference are observable")
+      (who "governing frame")
+      (what "refusal signal")
+      (when "failure is definitive")
+      (where "return boundary")
+      (why "local failure needs exact evidence")
+      (how "return closed refusal")
+      (extent "no parent disposition")
+      (examples "position conflict")))
+
+  (signal pending-refused
+    (rosetta
+      (intent "report pending resolution to refusal")
+      (values typed-resolution)
+      (outcomes "original pending identity remains attributable")
+      (who "governing frame")
+      (what "resolved refusal signal")
+      (when "owner lookup is definitive")
+      (where "return boundary")
+      (why "resolution lineage matters")
+      (how "return original and resolution identities")
+      (extent "no parent disposition")
+      (examples "operation definitively absent")))
+
+  (signal turn-rebound
+    (rosetta
+      (intent "report safe pre-effect resumption")
+      (values resumability)
+      (outcomes "prior pending and fresh request identities are linked")
+      (who "host observers")
+      (what "rebound signal")
+      (when "all possible effects are absent")
+      (where "host boundary")
+      (why "resumption must not hide retries")
+      (how "emit content-minimal lineage")
+      (extent "no effect")
+      (examples "evidence now available")))
+
+  (signal settlement-reconciled
+    (rosetta
+      (intent "report lookup-only recovery and commit resumption of the original settlement")
+      (values identity-preservation)
+      (outcomes "the retained operation owner result and absent commit proof are observable")
+      (who "settlement observers")
+      (what "post-action reconciliation signal")
+      (when "lookup resolves action truth and commit absence")
+      (where "Oculus boundary")
+      (why "commit resumption must not resemble action retry")
+      (how "emit original operation result and transition identities")
+      (extent "no sovereign action or parent authority")
+      (examples "the same child resumes at owner-result-observed"))))

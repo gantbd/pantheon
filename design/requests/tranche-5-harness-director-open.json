@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "session": "71717171717171717171717171717171",
+  "workspace": "06060606060606060606060606060606",
+  "now": 100,
+  "execution": {
+    "execution_id": "73737373737373737373737373737373",
+    "task_key": "0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d",
+    "task_incarnation": 1,
+    "attempt_number": 1,
+    "principal": "02020202020202020202020202020202",
+    "profile": "03030303030303030303030303030303",
+    "idempotency_key": "75757575757575757575757575757575",
+    "context": [],
+    "tools": [],
+    "budget": {
+      "max_elapsed_millis": 180000,
+      "max_input_tokens": 20000,
+      "max_output_tokens": 10000,
+      "max_tool_calls": 1,
+      "max_context_bytes": 524288,
+      "max_output_bytes": 262144
+    }
+  },
+  "budget": {
+    "max_elapsed_millis": 180000,
+    "max_turns": 2,
+    "max_events": 256,
+    "max_event_bytes": 65536,
+    "max_prompt_bytes": 16384,
+    "max_permission_requests": 0
+  }
+}

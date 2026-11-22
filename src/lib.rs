@@ -2,6 +2,7 @@
 #![forbid(unsafe_code)]
 
 mod agenda;
+pub mod deterministic;
 mod shell;
 mod theme;
 mod workbench;

@@ -1,0 +1,54 @@
+{
+  "boundary": "private Rune author preparation only; process_contract is not an operating-system sandbox; no prose inference, caller-selected executable, shell, workspace mutation, publication, approval, task mutation, go-no-go, or rollout authority",
+  "capability": "rune.author.v1",
+  "complete": false,
+  "confinement": {
+    "caller_selects_executable": false,
+    "environment_cleared": true,
+    "intentional_network_capability": false,
+    "intentional_workspace_binding": false,
+    "mode": "process_contract",
+    "nonclaim": "the child still executes as Pantheon's operating-system principal; omitted bindings and cleared environment do not revoke ambient filesystem or network access available to that principal",
+    "os_sandbox": false
+  },
+  "machine_state": "author_refusal_returned",
+  "next_action": "follow the Rune-owned next action without deleting or weakening an obligation",
+  "observation": {
+    "adapter_errors": 0,
+    "classification": "owner_refusal",
+    "duration_ms": 8,
+    "oculus_published": false,
+    "publication": "inline_private_result_only",
+    "requests": 1,
+    "saturation": {
+      "deadline_ms": 45000,
+      "request_limit_bytes": 262144,
+      "stderr_limit_bytes": 65536,
+      "stdout_limit_bytes": 16777216
+    },
+    "schema": "rune.author.observation.v1",
+    "traffic": {
+      "request_bytes": 1892,
+      "stderr_bytes": 0,
+      "stdout_bytes": 351
+    }
+  },
+  "owner_outcome": {
+    "boundary": "canonical candidate construction, exact Scry validation, and private target-verified Smith projection only; no model inference, caller-selected tool path, workspace mutation, task mutation, approval, publication, or rollout authority",
+    "path": "$.exact_sources",
+    "reason": "unknown field",
+    "status": "refused",
+    "version": 1
+  },
+  "peer": "rune",
+  "request_sha256": "sha256:25718772364c54f2b4ec72dc751ed47b3eec31167753b652bd884d693892fcf0",
+  "signal": "author-refusal-returned",
+  "status": "refused",
+  "toolchain": {
+    "rune_author_sha256": "sha256:961c7b23d98e21fd277a462dfcf8d2172a9ffe325e319597b4a3512eb5d7bedc",
+    "rustc_sha256": "sha256:b829b733131d4e1673eeebd1f34d06ae1e9ff4977b051313cf42e2a9e79ecf1c",
+    "scry_sha256": "sha256:23a89c6d1695dec0ad4d0ea46f5c7f99362978c808b99a45a3b22bbb0a0b54df",
+    "smith_sha256": "sha256:e7c493cf532bb6f5531fb952fba3d5c4cf857686c661555fadb6eefbc366928a"
+  },
+  "version": 1
+}

@@ -1,0 +1,970 @@
+(machine moira-minimum-breadth-safe-settlement
+  (rosetta
+    (intent "design the minimum breadth-safe Moira settlement seam for one privately retained Chronos claim one deadline-bounded no-tool local dispatch and exactly one Complete Fail or FenceUncertain owner settlement without weakening the full blocked Heartbeat plus Fail design")
+    (values owner-truth strict-deadline-algebra least-authority single-effect typed-certainty human-gating honest-blockers)
+    (outcomes "invalid deadline or lease input refuses before Claim" "the exact owner-returned claim expiry remains private and unchanged" "a missed safe dispatch after valid Claim with proven zero provider effect maps to Fail ResourceUnavailable Retry" "Aegis zero-effect denial maps to Fail Policy Terminal" "Daimon definitive pre-provider policy unavailable-not-ready and invalid-work refusals map totally to Fail" "proven NotSent with zero provider calls maps to Fail ResourceUnavailable Retry" "unclassified zero-effect refusal remains Active under Andon and owner reconciliation" "unknown effect or authority maps only to FenceUncertain" "Completed proposes ReadyForReview through Complete" "a lost settlement reply remains OutcomeUnknown with no resend or ReadyForReview" "no retry fallback raw-client extraction renewal long-running behavior Done or acceptance exists" "the full Heartbeat plus Fail projection remains Blocked under abc1c335")
+    (who "the Moira settlement design owner Chronos authority owner Aegis security owner Daimon refusal owner independent test owner human sponsor and projection-toolchain owner")
+    (what "one bounded design candidate and its explicit refusal uncertainty and blocked-projection boundaries")
+    (when "before TEST admission CODE projection implementation integration or runtime")
+    (where "canonical Pantheon design evidence only")
+    (why "a narrow lease-contained attempt can prove the settlement spine without pretending the general renewable worker is executable")
+    (how "bind exact owner evidence retain one claim prove strict time inequality admit empty tools dispatch once classify effect certainty and invoke exactly one typed settlement")
+    (extent "design candidate only; no admission implementation projection test execution runtime or rollout claim")
+    (examples "a result Completed before the attempt deadline permits one Complete proposal to ReadyForReview" "a lost Daimon reply permits only FenceUncertain"))
+  (initial design-basis-bound)
+
+  (state design-basis-bound
+    (rosetta
+      (intent "bind the exact parent settlement ambient root owner worker verification blocker and recharter identities")
+      (values provenance scope-control)
+      (outcomes "the minimum seam cannot overwrite the broader parent or its actual blocked projection truth")
+      (who "design custodian")
+      (what "immutable design basis")
+      (when "before reasoning")
+      (where "design boundary")
+      (why "a narrow candidate must not erase stronger prior law")
+      (how "hash-bind every supplied root and this recharter")
+      (extent "no owner effect")
+      (examples "abc1c335 remains Blocked")))
+
+  (state claim-custody-proven
+    (rosetta
+      (intent "retain exactly one owner-issued claim after deterministic deadline and lease validity is proven without exporting mutation authority")
+      (values private-custody exact-identity)
+      (outcomes "task incarnation attempt lease and exact owner expires_at remain privately bound" "no raw client lease grant or worker accessor exists")
+      (who "Moira trusted-worker owner")
+      (what "single claim custody")
+      (when "after pre-Claim deadline admission")
+      (where "private owner wrapper")
+      (why "settlement authority must not become a bearer")
+      (how "retain the exact Running claim returned by Chronos")
+      (extent "one task and one claim")
+      (examples "expires_at is copied from owner output not reconstructed")))
+
+  (state deadline-proven
+    (rosetta
+      (intent "prove deterministic deadline and lease inputs before Claim and establish the strict requested lease-containment bound")
+      (values algebraic-safety no-equality no-overflow)
+      (outcomes "claim time configured lease duration attempt_deadline and explicit positive safety_margin are valid" "checked requested expiry and deadline bound additions succeed" "attempt_deadline plus safety_margin is strictly less than requested expiry" "invalid overflow or equality refuses before Claim")
+      (who "Moira deadline gate")
+      (what "strict lease-containment proof")
+      (when "before Claim authority or dispatch")
+      (where "deterministic preflight")
+      (why "this slice deliberately has no heartbeat renewal")
+      (how "use one owner clock domain and checked ordered arithmetic")
+      (extent "one pre-Claim attempt deadline only")
+      (examples "deadline plus margin equal to expiry refuses")))
+
+  (state downstream-authority-proven
+    (rosetta
+      (intent "admit only exact current Aegis V2 and Daimon refusal-fidelity evidence for one empty-tool local call")
+      (values no-widening typed-refusal local-only)
+      (outcomes "Aegis decision binds this task claim operation deadline and empty capability set" "Daimon preserves every refusal and uncertainty class" "tool count and tool-call budget are zero")
+      (who "Aegis and Daimon owners")
+      (what "bounded dispatch admission")
+      (when "after deadline proof")
+      (where "owner decision boundaries")
+      (why "model execution cannot inherit ambient authority")
+      (how "bind exact admitted source and TEST identities then reject stale substituted or wider evidence")
+      (extent "one qualified local provider call")
+      (examples "shell filesystem and network capabilities are empty")))
+
+  (state completed-result-bound
+    (rosetta
+      (intent "bind one definitive Completed result for the exact attempt")
+      (values exact-result no-self-acceptance)
+      (outcomes "the result is definitive current deadline-contained and attributable" "no retry fallback or second dispatch occurred")
+      (who "Daimon result owner and Moira")
+      (what "Completed classification")
+      (when "after the only dispatch")
+      (where "result seam")
+      (why "Complete requires known success")
+      (how "match exact task incarnation attempt operation and result receipt")
+      (extent "technical completion only")
+      (examples "Completed is not Done")))
+
+  (state known-noncompletion-bound
+    (rosetta
+      (intent "bind one definitive Failed Cancelled or TimedOut result to its total Fail mapping")
+      (values totality typed-policy)
+      (outcomes "Failed maps Execution Retry" "Cancelled maps Policy Terminal" "TimedOut maps ResourceUnavailable Retry" "no caller selects class disposition or reason")
+      (who "Daimon result owner and Moira")
+      (what "known noncompletion classification")
+      (when "after the only dispatch")
+      (where "result seam")
+      (why "known failure must not be mislabeled uncertain")
+      (how "apply the closed mapping exactly once")
+      (extent "three result variants only")
+      (examples "TimedOut maps ResourceUnavailable Retry without local retry")))
+
+  (state zero-provider-noncompletion-bound
+    (rosetta
+      (intent "bind one classified definitive zero-provider noncompletion to its owner-approved Fail mapping")
+      (values total-fidelity no-fabricated-model-result)
+      (outcomes "missed safe dispatch and proven NotSent map ResourceUnavailable Retry" "Aegis policy denial maps Policy Terminal" "Daimon policy unavailable-not-ready and invalid-work refusals map respectively Policy Terminal ResourceUnavailable Retry and InvalidWork Terminal")
+      (who "Moira Aegis Daimon and Chronos owners")
+      (what "classified pre-provider noncompletion")
+      (when "one valid Claim exists and provider_call equals zero")
+      (where "authority and dispatch admission seams")
+      (why "a live claim requires exact settlement without inventing a model result")
+      (how "retain the typed owner refusal and apply only its total mapping")
+      (extent "classified zero-provider outcomes only")
+      (examples "NotSent maps ResourceUnavailable Retry")))
+
+  (state unclassified-zero-effect-held
+    (rosetta
+      (intent "retain an unclassified but proven zero-provider refusal without inventing Fail or uncertainty")
+      (values andon epistemic-honesty active-custody)
+      (outcomes "the claim remains Active" "Andon stops all new effects" "owner reconciliation owns classification" "no Fail Complete Fence retry fallback renewal or release is inferred")
+      (who "Moira owner operator and classification owner")
+      (what "Active Andon hold")
+      (when "zero provider effect is proven but no total refusal mapping exists")
+      (where "pre-provider owner seam")
+      (why "known zero effect is not effect uncertainty and cannot be fabricated as a failure class")
+      (how "retain exact refusal and stop")
+      (extent "bounded reconciliation hold only")
+      (examples "unknown refusal taxonomy remains Active")))
+
+  (state uncertain-effect-bound
+    (rosetta
+      (intent "retain any ambiguous effect or refusal outcome without inference")
+      (values epistemic-honesty no-replay)
+      (outcomes "original operation and uncertainty remain bound" "no retry fallback Complete or Fail occurs")
+      (who "Daimon refusal owner and Moira")
+      (what "uncertainty classification")
+      (when "dispatch or refusal truth is not definitive")
+      (where "effect-certainty seam")
+      (why "unknown is neither success nor known failure")
+      (how "preserve typed OutcomeUnknown or refusal uncertainty")
+      (extent "one original operation")
+      (examples "lost post-send reply remains unknown")))
+
+  (state ready-for-review-proposed
+    (rosetta
+      (intent "propose technical completion to Chronos without human acceptance")
+      (values owner-settlement human-gating)
+      (outcomes "one Complete owner request is proposed for the same live claim" "only a definitive Chronos receipt may establish ReadyForReview" "Done remains absent")
+      (who "Moira retained worker and Chronos owner")
+      (what "Complete settlement proposal")
+      (when "Completed evidence is definitive and within deadline")
+      (where "Chronos worker boundary")
+      (why "technical delivery requires separate human review")
+      (how "send Complete once and retain exact owner result")
+      (extent "ReadyForReview only")
+      (examples "human sponsor decides Done later")))
+
+  (state known-failure-settled
+    (rosetta
+      (intent "settle a definitive noncompletion through Chronos Fail once")
+      (values exact-mapping owner-disposition)
+      (outcomes "one Fail request carries only the closed mapped class disposition and reason" "no local retry follows Retry disposition")
+      (who "Moira retained worker and Chronos owner")
+      (what "Fail settlement")
+      (when "known noncompletion remains deadline-contained")
+      (where "Chronos worker boundary")
+      (why "the owner must settle the lease")
+      (how "send exact Fail once and retain the owner disposition")
+      (extent "no normalized status claim")
+      (examples "Failed maps to Execution Retry but this seam stops")))
+
+  (state uncertainty-fenced
+    (rosetta
+      (intent "settle effect uncertainty only through FenceUncertain")
+      (values no-duplicate-effect owner-reconciliation)
+      (outcomes "one fence request names the same claim and original operation" "no redispatch retry fallback Complete or Fail occurs")
+      (who "Moira retained worker and Chronos owner")
+      (what "uncertainty settlement")
+      (when "effect or refusal certainty is unknown")
+      (where "Chronos worker boundary")
+      (why "only the owner may reconcile uncertain effects")
+      (how "send or retain exact FenceUncertain disposition once")
+      (extent "no resolution inference")
+      (examples "post-send reply loss fences")))
+
+  (state settlement-outcome-unknown
+    (rosetta
+      (intent "retain a lost Complete Fail or Fence reply as OutcomeUnknown without a second mutation")
+      (values no-resend no-inferred-settlement owner-reconciliation)
+      (outcomes "the original settlement operation remains exact" "no ReadyForReview failure or fence state is claimed" "owner lookup or reconciliation is the only continuation")
+      (who "Moira retained worker and Chronos owner")
+      (what "settlement certainty hold")
+      (when "a settlement request may have crossed but its reply is not definitive")
+      (where "Chronos worker boundary")
+      (why "resending may duplicate or contradict an applied settlement")
+      (how "retain original operation and disable further mutation")
+      (extent "no resend Complete Fail Fence retry fallback or ReadyForReview")
+      (examples "lost Complete reply")))
+
+  (state candidate-review-ready
+    (rosetta
+      (intent "present the bounded design packet for independent admission without self-admitting")
+      (values accountability dissent nonclaims)
+      (outcomes "design TEST instrumentation threat provenance matrices friction and blockers are complete" "human and independent owners retain every admission decision")
+      (who "independent reviewers and human sponsor")
+      (what "candidate packet")
+      (when "all design branches are closed")
+      (where "review boundary")
+      (why "design completeness is not executable truth")
+      (how "join exact artifact hashes and explicit nonclaims")
+      (extent "candidate only")
+      (examples "review may reject the deadline disposition")))
+
+  (state design-refused
+    (rosetta
+      (intent "retain a definitive design or runtime admission refusal")
+      (values fail-closed)
+      (outcomes "no dispatch or settlement is inferred" "the exact failed gate remains actionable")
+      (who "owning gate")
+      (what "typed refusal")
+      (when "identity deadline authority mapping or certainty is definitively invalid")
+      (where "failing boundary")
+      (why "unsafe breadth must not leak in")
+      (how "retain exact refusal and effect count")
+      (extent "no fallback")
+      (examples "deadline equality refuses")))
+
+  (state design-inconclusive
+    (rosetta
+      (intent "retain missing ambiguous or disputed evidence")
+      (values epistemic-honesty)
+      (outcomes "candidate admission pauses with a named resolution owner")
+      (who "evidence owner")
+      (what "inconclusive design")
+      (when "mandatory evidence cannot settle")
+      (where "review boundary")
+      (why "absence of contradiction is not proof")
+      (how "name missing evidence and bounded next check")
+      (extent "no self-admission")
+      (examples "clock-domain ordering is unproven")))
+
+  (state full-owner-projection-blocked
+    (rosetta
+      (intent "preserve the actual broader Heartbeat plus Fail projection blocker")
+      (values semantic-preservation blocker-honesty)
+      (outcomes "abc1c335 remains the authoritative blocked receipt" "the minimum candidate makes no claim to resolve material-aware Smith projection")
+      (who "Rune Smith and owner-projection resolution owner")
+      (what "retained Blocked truth")
+      (when "the full renewable owner design is considered")
+      (where "projection boundary")
+      (why "a narrow design cannot launder a weak executable")
+      (how "bind and preserve the exact receipt")
+      (extent "full Heartbeat plus Fail route")
+      (examples "generic FSM Rust remains insufficient")))
+
+  (edge
+    (from design-basis-bound)
+    (to deadline-proven)
+    (emit deadline-qualified)
+
+    (rosetta
+      (intent "prove deterministic deadline and lease validity before Claim")
+      (values checked-arithmetic no-premature-claim)
+      (outcomes "invalid overflow and equality refuse with claims zero")
+      (who "deadline gate")
+      (what "pre-Claim time proof")
+      (when "basis exact")
+      (where "deterministic preflight")
+      (why "invalid work must not create a lease")
+      (how "checked claim-time lease and deadline algebra")
+      (extent "one candidate before Claim")
+      (examples "equality refuses with claims zero"))
+    (precondition "the recharter path is /root/delegation_spine_program_director/minimum_moira_settlement_design_director/minimum_settlement_design_supervisor; prior candidate lineage remains explicit as DESIGN 47b9c140d0916389fa8c6d44391be9d80832786cb566d7a262e389fe86b1d5ca TEST 2b0decae24c4b05476b42c47a847767ac01008b939b2d2d6db04b4760b29f922 instrumentation d454afcf63008135140c0d889aa2fe66aec169cfaacfd9af006ef764d218d003 oracle b0ede48832b56f6601bb1d8586d7acb5c90a1adcec3cc63d5722dac8f6d00a64 threat 648b0e95f7316392536778c31a980f9c4dd32a8ee40d740c4362ad64cf1f12c8 and packet 0167455589b5be2d3041cda012f045215177cacf46eacf8224ae88610ef4a05d; exact evidence identities reproduce: ambient root 31a2854baab344505ddaddf94f2ae27b4d1a5ea8684880d873122482876d6b63 settlement 82f4f4021bf1096a3ef7b27923ff8af232c46825376beb066e6784bf5c415a37 settlement TEST 1a1b48a54bef709c88eb0247b68e9170f1087b616b05ca16c9e7f58af886826f worker be776c7f1d84e8b25d0e831ca40177db13d274675f8e7ba4545e66c8e2f59dc1 verification 090affd002f65ed17818eb1353f357285fcfda93afe576a0adc6b4a99830a3c5 and blocked receipt abc1c335db5f02b66f11cb22d79a36d4d834aa67a7c6d55a89750cfad219c569; claim_time configured_lease_duration attempt_deadline and safety_margin share one qualified owner clock domain; configured lease and safety margin are explicit finite and greater than zero; claim_time.checked_add(configured_lease_duration) and attempt_deadline.checked_add(safety_margin) both succeed; the deadline bound is strictly less than the requested expiry; invalid representation zero duration zero margin overflow equality reversed ordering mixed clocks or now after deadline refuses before Claim with claims provider calls and settlements zero"))
+
+  (edge
+    (from deadline-proven)
+    (to claim-custody-proven)
+    (emit claim-custody-qualified)
+
+    (rosetta
+      (intent "qualify one exact private claim and rebind the pre-Claim proof to owner expiry")
+      (values custody exact-expiry)
+      (outcomes "claim facts retained and safe dispatch remains possible")
+      (who "Moira and Chronos owners")
+      (what "claim custody gate")
+      (when "pre-Claim inputs are valid")
+      (where "private wrapper")
+      (why "owner expiry is canonical")
+      (how "retain exact Running claim and compare the strict bound")
+      (extent "one claim")
+      (examples "owner expires_at retained"))
+    (precondition "exactly one task is claimed once after pre-Claim validation; the exact owner-returned Running claim binds task incarnation attempt private lease and owner_expires_at; no raw client lease grant worker reconstruction or second claim exists; the already checked deadline bound remains strictly less than owner_expires_at at the safe dispatch point; admission grants no inherited Aegis authority"))
+
+  (edge
+    (from claim-custody-proven)
+    (to downstream-authority-proven)
+    (emit downstream-authority-qualified)
+
+    (rosetta
+      (intent "qualify exact authority and refusal gates")
+      (values least-authority)
+      (outcomes "dispatch may be considered")
+      (who "Aegis and Daimon")
+      (what "authority gate")
+      (when "deadline holds")
+      (where "owner seams")
+      (why "prevent widening")
+      (how "exact lineage")
+      (extent "one no-tool dispatch")
+      (examples "max tool calls zero"))
+    (precondition "Aegis V2 owner mapping design identity b54aecead1782b7e9a212d1e01b10e462cec7487b3c00fe4604a29725d1ea667 and TEST identity 7f9598094da712e87e326011dfe944c20429c1bcb5e80c99123567b15bf8fa83 reproduce but convey no inherited authority; Daimon refusal-fidelity V2 target design identity c7a6fb381e16ef287d1e78750a6fc946c78dd9a71e441850de5341c290fc4330 and TEST identity 87c4053c2ed8301e1f3465f9cc1367ee4948413e6b0a67d0e1f298f6a0ffa1c9 reproduce; the deployed owners separately prove current qualification; one fresh Aegis owner decision binds the exact task claim operation local provider attempt_deadline empty capability set max_tool_calls zero and expiry; Daimon preserves total policy unavailable-not-ready invalid-work NotSent definitive refusal and OutcomeUnknown classes; no shell filesystem network tool retry fallback or alternative provider is admitted"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to completed-result-bound)
+    (emit completed-result-definitive)
+
+    (rosetta
+      (intent "classify definitive completion")
+      (values exactness)
+      (outcomes "Completed bound")
+      (who "Daimon owner")
+      (what "success branch")
+      (when "one dispatch returns")
+      (where "result seam")
+      (why "permit Complete")
+      (how "exact receipt")
+      (extent "one call")
+      (examples Completed))
+    (precondition "one and only one local provider dispatch occurs before attempt_deadline with tool calls zero; Daimon returns one definitive Completed receipt bound to the exact task incarnation attempt operation provider and result digest; no refusal uncertainty retry fallback second provider or contradictory result exists"))
+
+  (edge
+    (from claim-custody-proven)
+    (to zero-provider-noncompletion-bound)
+    (emit zero-provider-noncompletion-definitive)
+
+    (rosetta
+      (intent "classify a missed safe dispatch after valid Claim")
+      (values no-provider-effect exact-fail-mapping)
+      (outcomes "ResourceUnavailable Retry is bound")
+      (who "Moira deadline owner")
+      (what "missed safe dispatch branch")
+      (when "the valid claim can no longer reach dispatch inside the strict bound")
+      (where "pre-provider deadline seam")
+      (why "the live claim must not orphan")
+      (how "prove provider calls zero and bind the fixed mapping")
+      (extent "one claimed attempt")
+      (examples "dispatch window missed"))
+    (precondition "pre-Claim deadline and lease validation succeeded and one exact Claim is Active; before provider dispatch the safe dispatch point is missed while provider_calls equals zero and effect absence is definitive; the only mapping is ResourceUnavailable Retry resource-unavailable; no renewal retry fallback or provider effect exists"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to zero-provider-noncompletion-bound)
+    (emit zero-provider-noncompletion-definitive)
+
+    (rosetta
+      (intent "classify an Aegis zero-effect denial")
+      (values authority-fidelity no-provider-effect)
+      (outcomes "Policy Terminal is bound")
+      (who "Aegis and Moira owners")
+      (what "Aegis denial branch")
+      (when "fresh authority definitively denies before dispatch")
+      (where "authority seam")
+      (why "known denial is not uncertainty")
+      (how "retain exact denial and zero provider calls")
+      (extent "one claimed attempt")
+      (examples "policy denial"))
+    (precondition "one fresh Aegis owner request returns a definitive zero-effect denial bound to the exact task claim action resource and operation; provider_calls equals zero; the only mapping is Policy Terminal policy; no inherited Aegis authority fallback retry or provider effect exists"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to zero-provider-noncompletion-bound)
+    (emit zero-provider-noncompletion-definitive)
+
+    (rosetta
+      (intent "classify a total Daimon pre-provider refusal or proven NotSent")
+      (values refusal-fidelity no-provider-effect)
+      (outcomes "policy unavailable-not-ready invalid-work and NotSent retain exact mappings")
+      (who "Daimon and Moira owners")
+      (what "Daimon refusal branch")
+      (when "provider_calls is definitively zero")
+      (where "dispatch seam")
+      (why "typed refusal must settle without fabrication")
+      (how "apply the total refusal mapping")
+      (extent "one claimed attempt")
+      (examples NotSent))
+    (precondition "Daimon refusal-fidelity proves provider_calls equals zero and exactly one classified outcome: policy maps Policy Terminal policy; unavailable or not-ready maps ResourceUnavailable Retry resource-unavailable; invalid-work maps InvalidWork Terminal invalid-work; proven NotSent maps ResourceUnavailable Retry resource-unavailable; no other class is accepted and no retry fallback or provider effect exists"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to unclassified-zero-effect-held)
+    (emit zero-effect-andon-held)
+
+    (rosetta
+      (intent "hold an unclassified zero-effect refusal")
+      (values andon no-invention)
+      (outcomes "Active custody and reconciliation remain")
+      (who "Moira operator and classification owner")
+      (what "Andon branch")
+      (when "zero provider effect is proven but mapping is not total")
+      (where "pre-provider seam")
+      (why "do not fabricate Fail or Fence")
+      (how "retain refusal and stop")
+      (extent "no new effect")
+      (examples "unclassified refusal"))
+    (precondition "provider_calls equals zero and effect absence is definitive but the refusal does not match Aegis policy denial Daimon policy unavailable-not-ready invalid-work or proven NotSent; the exact refusal remains Active under Andon; no Complete Fail Fence retry fallback renewal release or provider dispatch occurs; owner reconciliation owns classification"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to known-noncompletion-bound)
+    (emit known-noncompletion-definitive)
+
+    (rosetta
+      (intent "classify definitive noncompletion")
+      (values total-mapping)
+      (outcomes "known failure bound")
+      (who "Daimon owner")
+      (what "failure branch")
+      (when "one dispatch returns")
+      (where "result seam")
+      (why "permit Fail")
+      (how "closed mapping")
+      (extent "three variants")
+      (examples Cancelled))
+    (precondition "one and only one local provider dispatch occurs with tool calls zero and returns one definitive exact Failed Cancelled or TimedOut receipt before attempt_deadline; Failed maps only to Execution Retry execution; Cancelled maps only to Policy Terminal policy; TimedOut maps only to ResourceUnavailable Retry resource-unavailable; caller text and caller-selected mapping are absent; Retry grants no local redispatch or fallback"))
+
+  (edge
+    (from downstream-authority-proven)
+    (to uncertain-effect-bound)
+    (emit effect-uncertain)
+
+    (rosetta
+      (intent "classify uncertainty")
+      (values no-inference)
+      (outcomes "unknown bound")
+      (who "Daimon owner")
+      (what "uncertainty branch")
+      (when "truth is ambiguous")
+      (where "result seam")
+      (why "prevent duplicate effect")
+      (how "retain original operation")
+      (extent "no retry")
+      (examples "post-send loss"))
+    (precondition "the fresh Aegis authority effect the original Daimon dispatch or any refusal outcome is OutcomeUnknown unavailable contradictory ResultWithheld after possible effect or otherwise not definitive; the exact original operation is retained; no second authority request provider call tool call retry fallback Complete or Fail occurs"))
+
+  (edge
+    (from completed-result-bound)
+    (to ready-for-review-proposed)
+    (emit complete-proposed)
+
+    (rosetta
+      (intent "propose Complete once")
+      (values owner-truth)
+      (outcomes "ReadyForReview may be established")
+      (who Chronos)
+      (what "Complete edge")
+      (when "success definitive")
+      (where "owner boundary")
+      (why "technical settlement")
+      (how "one Complete")
+      (extent "no Done")
+      (examples ReadyForReview))
+    (precondition "the same privately retained claim remains live and deadline-contained; one WorkerRequestV1 Complete is sent with the retained task and lease; only exact definitive Chronos owner evidence may establish ReadyForReview; refusal or uncertainty cannot be reported as ReadyForReview; Done acceptance go-no-go and rollout are absent"))
+
+  (edge
+    (from known-noncompletion-bound)
+    (to known-failure-settled)
+    (emit fail-settled)
+
+    (rosetta
+      (intent "settle Fail once")
+      (values exact-policy)
+      (outcomes "known failure owner-settled")
+      (who Chronos)
+      (what "Fail edge")
+      (when "noncompletion definitive")
+      (where "owner boundary")
+      (why "discharge claim")
+      (how "one mapped Fail")
+      (extent "no local retry")
+      (examples "Execution Retry"))
+    (precondition "the same privately retained claim remains live and deadline-contained; one WorkerRequestV1 Fail is sent with exact retained task lease owner time and the closed mapping; Chronos owner evidence supplies the resulting disposition; the seam makes no second claim dispatch retry fallback release or normalized status assertion"))
+
+  (edge
+    (from zero-provider-noncompletion-bound)
+    (to known-failure-settled)
+    (emit fail-settled)
+
+    (rosetta
+      (intent "settle a classified zero-provider noncompletion once")
+      (values exact-owner-mapping no-orphan)
+      (outcomes "the live claim receives one exact Fail")
+      (who "Moira retained worker and Chronos owner")
+      (what "pre-provider Fail edge")
+      (when "mapping and zero provider calls are definitive")
+      (where "Chronos worker boundary")
+      (why "discharge the claim without fabricating a model result")
+      (how "send one fixed mapped Fail")
+      (extent "no local retry")
+      (examples "NotSent becomes ResourceUnavailable Retry"))
+    (precondition "the same privately retained claim remains live; provider_calls equals zero; exactly one admitted mapping is retained: missed safe dispatch ResourceUnavailable Retry, Aegis denial Policy Terminal, Daimon policy Policy Terminal, Daimon unavailable-not-ready ResourceUnavailable Retry, Daimon invalid-work InvalidWork Terminal, or proven NotSent ResourceUnavailable Retry; one WorkerRequestV1 Fail is sent and no provider retry fallback renewal Complete or Fence occurs"))
+
+  (edge
+    (from uncertain-effect-bound)
+    (to uncertainty-fenced)
+    (emit fence-settled)
+
+    (rosetta
+      (intent "settle uncertainty once")
+      (values no-duplicate-effect)
+      (outcomes "unknown effect fenced")
+      (who Chronos)
+      (what "Fence edge")
+      (when "uncertainty bound")
+      (where "owner boundary")
+      (why "owner reconciliation")
+      (how "one FenceUncertain")
+      (extent "no inference")
+      (examples OutcomeUnknown))
+    (precondition "one WorkerRequestV1 FenceUncertain binds the exact privately retained task lease owner time and original operation uncertainty; no Complete Fail retry fallback renewal release resolution or redispatch is inferred; any uncertainty about the fence itself remains retained for owner reconciliation"))
+
+  (edge
+    (from completed-result-bound)
+    (to settlement-outcome-unknown)
+    (emit settlement-outcome-unknown)
+
+    (rosetta
+      (intent "retain lost Complete reply")
+      (values no-resend)
+      (outcomes "ReadyForReview remains unclaimed")
+      (who "Moira and Chronos")
+      (what "Complete uncertainty edge")
+      (when "Complete may have crossed without definitive reply")
+      (where "settlement seam")
+      (why "avoid duplicate settlement")
+      (how "retain original operation")
+      (extent "owner reconciliation only")
+      (examples "lost Complete reply"))
+    (precondition "the original Complete request may have crossed but no definitive owner reply or observation exists; the operation becomes OutcomeUnknown; no Complete resend Fence Fail ReadyForReview or Done claim occurs; only owner lookup or reconciliation may continue"))
+
+  (edge
+    (from known-noncompletion-bound)
+    (to settlement-outcome-unknown)
+    (emit settlement-outcome-unknown)
+
+    (rosetta
+      (intent "retain lost Fail reply")
+      (values no-resend)
+      (outcomes "failure settlement remains unclaimed")
+      (who "Moira and Chronos")
+      (what "Fail uncertainty edge")
+      (when "Fail may have crossed without definitive reply")
+      (where "settlement seam")
+      (why "avoid duplicate settlement")
+      (how "retain original operation")
+      (extent "owner reconciliation only")
+      (examples "lost Fail reply"))
+    (precondition "the original Fail request may have crossed but no definitive owner reply or observation exists; the operation becomes OutcomeUnknown; no Fail resend Fence Complete or resulting status claim occurs; only owner lookup or reconciliation may continue"))
+
+  (edge
+    (from zero-provider-noncompletion-bound)
+    (to settlement-outcome-unknown)
+    (emit settlement-outcome-unknown)
+
+    (rosetta
+      (intent "retain lost mapped Fail reply")
+      (values no-resend)
+      (outcomes "mapped settlement remains unclaimed")
+      (who "Moira and Chronos")
+      (what "mapped Fail uncertainty edge")
+      (when "mapped Fail may have crossed without definitive reply")
+      (where "settlement seam")
+      (why "avoid duplicate settlement")
+      (how "retain original operation and mapping")
+      (extent "owner reconciliation only")
+      (examples "lost NotSent Fail reply"))
+    (precondition "the original mapped Fail request may have crossed but no definitive owner reply or observation exists; the operation becomes OutcomeUnknown; no Fail resend Fence Complete or resulting status claim occurs; only owner lookup or reconciliation may continue"))
+
+  (edge
+    (from uncertain-effect-bound)
+    (to settlement-outcome-unknown)
+    (emit settlement-outcome-unknown)
+
+    (rosetta
+      (intent "retain lost Fence reply")
+      (values no-resend)
+      (outcomes "fence settlement remains unclaimed")
+      (who "Moira and Chronos")
+      (what "Fence uncertainty edge")
+      (when "Fence may have crossed without definitive reply")
+      (where "settlement seam")
+      (why "avoid duplicate settlement")
+      (how "retain original fence operation")
+      (extent "owner reconciliation only")
+      (examples "lost Fence reply"))
+    (precondition "the original FenceUncertain request may have crossed but no definitive owner reply or observation exists; the settlement becomes OutcomeUnknown; no Fence resend Complete Fail ReadyForReview or resolution claim occurs; only owner lookup or reconciliation may continue"))
+
+  (edge
+    (from ready-for-review-proposed)
+    (to candidate-review-ready)
+    (emit candidate-packet-ready)
+
+    (rosetta
+      (intent "close completed branch design")
+      (values accountability)
+      (outcomes "candidate complete")
+      (who reviewers)
+      (what "review edge")
+      (when "branch closed")
+      (where design)
+      (why "independent admission")
+      (how "bind packet")
+      (extent "candidate only")
+      (examples "not admitted"))
+    (precondition "Complete branch decision matrix TEST oracle instrumentation threats provenance dissent nonclaims friction and the preserved Blocked receipt are all present and internally consistent"))
+
+  (edge
+    (from known-failure-settled)
+    (to candidate-review-ready)
+    (emit candidate-packet-ready)
+
+    (rosetta
+      (intent "close known-failure branch design")
+      (values accountability)
+      (outcomes "candidate complete")
+      (who reviewers)
+      (what "review edge")
+      (when "branch closed")
+      (where design)
+      (why "independent admission")
+      (how "bind packet")
+      (extent "candidate only")
+      (examples "not admitted"))
+    (precondition "Fail branch decision matrix TEST oracle instrumentation threats provenance dissent nonclaims friction and the preserved Blocked receipt are all present and internally consistent"))
+
+  (edge
+    (from uncertainty-fenced)
+    (to candidate-review-ready)
+    (emit candidate-packet-ready)
+
+    (rosetta
+      (intent "close uncertainty branch design")
+      (values accountability)
+      (outcomes "candidate complete")
+      (who reviewers)
+      (what "review edge")
+      (when "branch closed")
+      (where design)
+      (why "independent admission")
+      (how "bind packet")
+      (extent "candidate only")
+      (examples "not admitted"))
+    (precondition "Fence branch decision matrix TEST oracle instrumentation threats provenance dissent nonclaims friction and the preserved Blocked receipt are all present and internally consistent"))
+
+  (edge
+    (from unclassified-zero-effect-held)
+    (to candidate-review-ready)
+    (emit candidate-packet-ready)
+
+    (rosetta
+      (intent "close unclassified refusal hold design")
+      (values andon accountability)
+      (outcomes "Active reconciliation branch is reviewable")
+      (who reviewers)
+      (what "review edge")
+      (when "hold semantics are explicit")
+      (where design)
+      (why "independent admission")
+      (how "bind packet")
+      (extent "candidate only")
+      (examples "Active Andon"))
+    (precondition "the unclassified zero-effect branch preserves Active custody Andon owner reconciliation and zero new effects; no Fail Fence retry fallback renewal release or long-running permission is inferred; packet evidence and nonclaims are complete"))
+
+  (edge
+    (from settlement-outcome-unknown)
+    (to candidate-review-ready)
+    (emit candidate-packet-ready)
+
+    (rosetta
+      (intent "close lost settlement reply design")
+      (values no-resend accountability)
+      (outcomes "OutcomeUnknown reconciliation branch is reviewable")
+      (who reviewers)
+      (what "review edge")
+      (when "unknown semantics are explicit")
+      (where design)
+      (why "independent admission")
+      (how "bind packet")
+      (extent "candidate only")
+      (examples "lost Fail reply"))
+    (precondition "the original settlement operation and OutcomeUnknown posture are retained; no resend second Fence ReadyForReview status or owner truth is inferred; only owner lookup and reconciliation remain; packet evidence and nonclaims are complete"))
+
+  (edge
+    (from design-basis-bound)
+    (to full-owner-projection-blocked)
+    (emit full-owner-route-blocked)
+
+    (rosetta
+      (intent "retain actual broader blocker")
+      (values blocker-honesty)
+      (outcomes "blocked truth preserved")
+      (who "projection owner")
+      (what "blocked edge")
+      (when "full design considered")
+      (where "Smith route")
+      (why "no weak executable")
+      (how "exact receipt")
+      (extent "full owner design")
+      (examples abc1c335))
+    (precondition "design/evidence/moira-v2_1-owner-projection-route-blocked.md reproduces SHA-256 abc1c335db5f02b66f11cb22d79a36d4d834aa67a7c6d55a89750cfad219c569 and no independently admitted material-aware projection resolution supersedes it"))
+
+  (edge
+    (from design-basis-bound)
+    (to design-refused)
+    (emit design-refused)
+
+    (rosetta
+      (intent "refuse definitive violation")
+      (values fail-closed)
+      (outcomes "no unsafe advancement")
+      (who "owning gate")
+      (what "refusal edge")
+      (when "law violated")
+      (where design)
+      (why "preserve safety")
+      (how "typed refusal")
+      (extent "no fallback")
+      (examples "margin equality"))
+    (precondition "any mandatory provenance claim custody deadline inequality authority tool-free single-dispatch certainty settlement ReadyForReview human-gate instrumentation privacy threat blocker or nonclaim requirement is definitively false"))
+
+  (edge
+    (from design-basis-bound)
+    (to design-inconclusive)
+    (emit design-inconclusive)
+
+    (rosetta
+      (intent "hold incomplete evidence")
+      (values honesty)
+      (outcomes "no admission")
+      (who "evidence owner")
+      (what "hold edge")
+      (when "evidence missing")
+      (where design)
+      (why "unknown is not safe")
+      (how "named resolution")
+      (extent "no self-admission")
+      (examples "clock domain unqualified"))
+    (precondition "no mandatory requirement is definitively false but at least one provenance claim custody deadline authority dispatch certainty settlement instrumentation threat blocker dissent or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence resolution owner and bounded next check are retained"))
+
+  (signal claim-custody-qualified
+    (rosetta
+      (intent "announce claim custody design")
+      (values evidence)
+      (outcomes "custody visible")
+      (who reviewers)
+      (what "claim signal")
+      (when qualified)
+      (where design)
+      (why "orient review")
+      (how content-free)
+      (extent "no authority")
+      (examples qualified)))
+
+  (signal deadline-qualified
+    (rosetta
+      (intent "announce deadline design")
+      (values evidence)
+      (outcomes "deadline visible")
+      (who reviewers)
+      (what "deadline signal")
+      (when qualified)
+      (where design)
+      (why "orient review")
+      (how content-free)
+      (extent "no runtime")
+      (examples strict)))
+
+  (signal downstream-authority-qualified
+    (rosetta
+      (intent "announce authority design")
+      (values evidence)
+      (outcomes "gate visible")
+      (who reviewers)
+      (what "authority signal")
+      (when qualified)
+      (where design)
+      (why "orient review")
+      (how content-free)
+      (extent "no grant")
+      (examples "empty tools")))
+
+  (signal completed-result-definitive
+    (rosetta
+      (intent "announce Completed branch")
+      (values evidence)
+      (outcomes "branch visible")
+      (who reviewers)
+      (what "result signal")
+      (when definitive)
+      (where design)
+      (why "orient settlement")
+      (how typed)
+      (extent "no Done")
+      (examples Completed)))
+
+  (signal known-noncompletion-definitive
+    (rosetta
+      (intent "announce known noncompletion")
+      (values evidence)
+      (outcomes "branch visible")
+      (who reviewers)
+      (what "result signal")
+      (when definitive)
+      (where design)
+      (why "orient settlement")
+      (how typed)
+      (extent "no retry")
+      (examples TimedOut)))
+
+  (signal zero-provider-noncompletion-definitive
+    (rosetta
+      (intent "announce classified zero-provider noncompletion")
+      (values evidence)
+      (outcomes "mapping visible")
+      (who reviewers)
+      (what "zero-provider signal")
+      (when definitive)
+      (where design)
+      (why "orient Fail settlement")
+      (how typed)
+      (extent "no provider effect")
+      (examples NotSent)))
+
+  (signal zero-effect-andon-held
+    (rosetta
+      (intent "announce unclassified zero-effect hold")
+      (values andon honesty)
+      (outcomes "Active reconciliation visible")
+      (who reviewers)
+      (what "Andon signal")
+      (when unclassified)
+      (where design)
+      (why "orient owner decision")
+      (how typed)
+      (extent "no new effect")
+      (examples "Active hold")))
+
+  (signal effect-uncertain
+    (rosetta
+      (intent "announce uncertainty")
+      (values honesty)
+      (outcomes "branch visible")
+      (who reviewers)
+      (what "uncertainty signal")
+      (when unknown)
+      (where design)
+      (why "orient fence")
+      (how typed)
+      (extent "no inference")
+      (examples OutcomeUnknown)))
+
+  (signal complete-proposed
+    (rosetta
+      (intent "announce Complete proposal")
+      (values owner-truth)
+      (outcomes "proposal visible")
+      (who reviewers)
+      (what "settlement signal")
+      (when proposed)
+      (where design)
+      (why "orient review")
+      (how typed)
+      (extent "ReadyForReview only")
+      (examples Complete)))
+
+  (signal fail-settled
+    (rosetta
+      (intent "announce Fail design")
+      (values owner-truth)
+      (outcomes "settlement visible")
+      (who reviewers)
+      (what "settlement signal")
+      (when settled)
+      (where design)
+      (why "orient review")
+      (how typed)
+      (extent "no retry")
+      (examples Fail)))
+
+  (signal fence-settled
+    (rosetta
+      (intent "announce fence design")
+      (values owner-truth)
+      (outcomes "fence visible")
+      (who reviewers)
+      (what "settlement signal")
+      (when fenced)
+      (where design)
+      (why "orient reconciliation")
+      (how typed)
+      (extent "no retry")
+      (examples FenceUncertain)))
+
+  (signal settlement-outcome-unknown
+    (rosetta
+      (intent "announce lost settlement reply")
+      (values no-resend honesty)
+      (outcomes "OutcomeUnknown visible")
+      (who reviewers)
+      (what "settlement uncertainty signal")
+      (when "reply is not definitive")
+      (where design)
+      (why "orient owner reconciliation")
+      (how typed)
+      (extent "no ReadyForReview")
+      (examples "lost Complete reply")))
+
+  (signal candidate-packet-ready
+    (rosetta
+      (intent "announce candidate packet")
+      (values accountability)
+      (outcomes "review may begin")
+      (who reviewers)
+      (what "candidate signal")
+      (when complete)
+      (where design)
+      (why "independent admission")
+      (how hash-bound)
+      (extent "not admitted")
+      (examples candidate)))
+
+  (signal full-owner-route-blocked
+    (rosetta
+      (intent "announce retained blocker")
+      (values honesty)
+      (outcomes "Blocked visible")
+      (who "projection owner")
+      (what "blocker signal")
+      (when unresolved)
+      (where projection)
+      (why "prevent weak executable")
+      (how "exact receipt")
+      (extent "full owner route")
+      (examples abc1c335)))
+
+  (signal design-refused
+    (rosetta
+      (intent "announce refusal")
+      (values fail-closed)
+      (outcomes "refusal visible")
+      (who reviewers)
+      (what "refusal signal")
+      (when invalid)
+      (where design)
+      (why "orient repair")
+      (how typed)
+      (extent "no waiver")
+      (examples refused)))
+
+  (signal design-inconclusive
+    (rosetta
+      (intent "announce incomplete evidence")
+      (values honesty)
+      (outcomes "hold visible")
+      (who reviewers)
+      (what "hold signal")
+      (when incomplete)
+      (where design)
+      (why "orient resolution")
+      (how typed)
+      (extent "no admission")
+      (examples inconclusive))))

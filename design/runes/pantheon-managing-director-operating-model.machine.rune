@@ -1,0 +1,2992 @@
+(machine pantheon-managing-director-operating-model
+  (rosetta
+    (intent "govern Pantheon as a sponsor-led Managing Director and accountable component-director organization whose teams perform bounded work while every material change remains FSM-first authority-bound economically routed observable and human-gated where reasonable")
+    (values human-agency accountable-delegation role-integrity equity least-authority epistemic-honesty economical-inference semantic-preservation recoverability)
+    (outcomes "the human sponsor owns governing intent capital and risk posture and final go-no-go or rollout while the Managing Director owns portfolio decomposition economics cross-component arbitration escalation and evidence acceptance without default IC execution" "each component director owns one semantic boundary selects and supervises an equitable team retains dissent and returns owner receipts without silently widening scope" "the first ensemble question is do we have the right ensemble and no persona model room membership context possession or title grants authority" "every state retains an exact accountable owner delegation chain role work mode task incarnation attempt provider and model profile context tool budget workspace authority decision expiry idempotency recovery scope risk and evidence-correlation tuple" "the common governance checkpoint requires the right ensemble current accountable owner exact admitted delegation live lease scope and risk within envelope current Aegis evidence and a decision class eligible for machine progression" "Chronos is authoritative for intent status dependencies discoveries priority resolution links and blocked-to-resolution linkage; Vellum supplies exact context; Rune and Scry gate design; Smith projects only proven designs" "routing is deterministic mechanism first then a qualified small or local Daimon worker for unresolved bounded mechanical inference then frontier only for residual semantic or architectural judgment with a typed escalation reason and cheaper-stage evidence" "Hermes retains durable work and transition events while Oculus observes RED USE golden cost token model-fit refusal and acceptance evidence without authority; missing measurements are unavailable instrumentation debt rather than zero" "Aegis is a continuous authority and risk presence rather than a serial pit stop; Moira preserves equity dissent and human gates; Dendrite supplies advisory expertise on demand" "every material state can self-loop to durably spawn a linked independent Andon saga keyed by signal identity and affected tuple while retaining its exact operating-state token; only a committed material containment receipt disables affected transitions and unrelated proven work continues" "Managing Director or director mechanical work role conflict ambiguous delegation owner-boundary crossing stale authority or missing evidence fences the branch and requires inspection and re-delegation" "manual qualification is eligible only as an explicitly admitted Gray experiment with hypothesis bounded tools data time cost isolation stop conditions telemetry reversibility accountable owner and predeclared interpretation" "holofractal recursion means one structurally uniform invariant-preserving discipline at each scale and does not claim literal fractal thermodynamic or categorical proof without measured or machine-checked evidence" "no code or effect projection precedes canonical Rune and Scry proof; no human acceptance go-no-go or rollout is inferred from technical evidence")
+    (who "the human sponsor Managing Director accountable component directors bounded teams Aegis Chronos Vellum Rune Scry Smith Hermes Oculus Moira Dendrite and independent verification owners")
+    (what "one recursive operating and delivery governance machine")
+    (when "for every material Pantheon work item experiment delegation cross-component decision acceptance and rollout")
+    (where "the full Pantheon component graph at every altitude breadth depth and navigation path")
+    (why "Pantheon must build itself through the same proven process it offers while keeping frontier judgment out of mechanical work and directors out of IC execution")
+    (how "bind sponsor intent; prove ensemble and authority; admit work in Chronos; assemble Vellum context; prove Rune with Scry; review and route by cost and capability; delegate to bounded teams; observe and arbitrate; fence drift; recover explicitly; and present human gates")
+    (extent "canonical operating design only; no title-based authority ambient tools automatic model trust code projection production acceptance go-no-go or rollout")
+    (examples "a component director delegates test execution to a local model" "the Managing Director is fenced after repeated fixture operation" "a sponsor decides final rollout after dissent is retained"))
+  (initial sponsor-intent-bound)
+
+  (state sponsor-intent-bound
+    (rosetta
+      (intent "bind exact sponsor intent constraints risk posture and human-gate policy")
+      (values human-agency governing-intent)
+      (outcomes "one revisioned intent names outcomes invariants non-goals decision rights and accountable sponsor")
+      (who "human sponsor")
+      (what "governing intent")
+      (when "before portfolio work")
+      (where "Chronos and Vellum")
+      (why "execution must serve declared value")
+      (how "retain exact revision and dissent")
+      (extent "not implementation authority")
+      (examples "deliver the deterministic core without weakening Rune")))
+
+  (state ensemble-checked
+    (rosetta
+      (intent "prove the right equitable accountable ensemble for the current decision")
+      (values equity pluralism accountability)
+      (outcomes "stakeholders owners SMEs independence limits and dissent are explicit")
+      (who "sponsor Managing Director Moira and component directors")
+      (what "ensemble evidence")
+      (when "before decomposition")
+      (where "Moira Dendrite Chronos")
+      (why "a swarm of ill-fit models is not wisdom")
+      (how "ask do we have the right ensemble and retain the answer")
+      (extent "no majority authority")
+      (examples "Aegis Daimon Rune and Chronos own the lease seam")))
+
+  (state portfolio-decomposed
+    (rosetta
+      (intent "decompose sponsor intent into the smallest honest linked tranches without becoming an IC")
+      (values alignment focus economics)
+      (outcomes "critical path dependencies resolution owners discoveries and decision gates are explicit")
+      (who "Managing Director and Chronos director")
+      (what "portfolio and tranche graph")
+      (when "ensemble fit proven")
+      (where Chronos)
+      (why "prevent drift and rediscovery")
+      (how "center-out decomposition and explicit noncritical backlog")
+      (extent "no mechanical execution")
+      (examples "lease FSM precedes provider qualification")))
+
+  (state chronos-work-admitted
+    (rosetta
+      (intent "make Chronos authoritative for one executable work unit and its resolution linkage")
+      (values owner-truth no-invented-priority)
+      (outcomes "task identity status dependencies parent resolution links and acceptance obligations are owner-receipted")
+      (who "Chronos owner and accountable director")
+      (what "admitted work")
+      (when "portfolio selects a unit")
+      (where Chronos)
+      (why "documents are not the task authority")
+      (how "owner mutation and readback")
+      (extent "presentation lanes do not redefine status")
+      (examples "blocked status requires a linked resolution")))
+
+  (state design-context-assembled
+    (rosetta
+      (intent "assemble exact revision-bound work context and on-demand advisory expertise")
+      (values provenance context-economy)
+      (outcomes "Vellum manifests source revisions and Dendrite SME evidence are exact with overlap disclosed")
+      (who "Vellum Dendrite and component director")
+      (what "design context")
+      (when "work admitted")
+      (where "Vellum and Dendrite")
+      (why "context must help without becoming authority")
+      (how "bounded manifest and advisory retrieval")
+      (extent "no ambient workspace access")
+      (examples "action law owner source and decision record")))
+
+  (state rune-designed
+    (rosetta
+      (intent "encode the work and its tests instrumentation threats refusals and gates as canonical Rune")
+      (values FSM-first semantic-preservation)
+      (outcomes "one total design preserves governing intent Mu uncertainty owner boundaries and human gates")
+      (who "Rune director and accountable component council")
+      (what "canonical machine source")
+      (when "context exact")
+      (where "Rune corpus")
+      (why "design churn is cheaper than code churn")
+      (how "Rosetta to legal FSM")
+      (extent "no projection")
+      (examples "authority lease rebind machine")))
+
+  (state scry-proven
+    (rosetta
+      (intent "prove the canonical Rune is legal closed and semantically reviewable")
+      (values compiler-integrity no-weak-executable)
+      (outcomes "exact source typed IR identity holes unsupported semantics and evidence are retained")
+      (who "Scry owner and independent reviewers")
+      (what "design proof")
+      (when "Rune complete")
+      (where Scry)
+      (why "invalid designs must not reach code")
+      (how "compile and inspect without weakening")
+      (extent "not production correctness")
+      (examples "typed IR exact match")))
+
+  (state design-arbitrated
+    (rosetta
+      (intent "obtain accountable component review equitable cross-owner arbitration and explicit dissent")
+      (values ownership epistemic-honesty)
+      (outcomes "READY or bounded dissent is attributable and unresolved stakeholder cases remain gated")
+      (who "component directors Moira Managing Director and IV&V")
+      (what "design disposition")
+      (when "Scry proof exists")
+      (where "Agora Moira Chronos")
+      (why "compiler proof does not settle domain judgment")
+      (how "owner review and productively adversarial council")
+      (extent "not sponsor acceptance")
+      (examples "Aegis and Daimon concur on session-local grants")))
+
+  (state routing-blocked
+    (rosetta
+      (intent "hold bounded mechanical work when neither deterministic machinery nor a qualified local worker is available")
+      (values economical-inference honest-capability)
+      (outcomes "the missing capability runtime owner resolution link and acceptance evidence are authoritative in Chronos")
+      (who "accountable component director Chronos and Daimon")
+      (what "capability-resolution hold")
+      (when "mechanical residual work cannot be safely routed")
+      (where "Chronos and Daimon")
+      (why "frontier models must not push buttons merely because a local route is unavailable")
+      (how "link exact capability resolution and retain cheaper-stage evidence")
+      (extent "no execution or prestige fallback")
+      (examples "no qualified local test runner exists")))
+
+  (state deterministic-route-selected
+    (rosetta
+      (intent "route work to a deterministic component-owned mechanism")
+      (values cost-efficiency reproducibility)
+      (outcomes "the tool action inputs outputs limits and owner are exact")
+      (who "accountable director and deterministic owner")
+      (what "deterministic work route")
+      (when "a proven mechanism can complete the unit")
+      (where "component tools")
+      (why "models should not push buttons")
+      (how "select the narrowest admitted tool")
+      (extent "no ambient shell")
+      (examples "Scry compile or Smith projection")))
+
+  (state local-worker-route-selected
+    (rosetta
+      (intent "route bounded mechanical inference to a qualified small or local model")
+      (values economical-inference fit-for-purpose)
+      (outcomes "model profile context tools budget and acceptance test are exact")
+      (who "component director and Daimon")
+      (what "local worker route")
+      (when "deterministic work is insufficient and residual work is mechanical bounded and qualified")
+      (where "Daimon Hestia and Vellum")
+      (why "save frontier judgment for ambiguity")
+      (how "select from measured model-fit evidence")
+      (extent "no promotion by analogy")
+      (examples "local test runner classifies failures")))
+
+  (state frontier-route-selected
+    (rosetta
+      (intent "escalate only residual semantic architectural security or adversarial judgment")
+      (values judgment-economy accountable-escalation)
+      (outcomes "typed reason cheaper-stage evidence context budget and expected decision are retained")
+      (who "Managing Director accountable director and Daimon")
+      (what "frontier escalation")
+      (when "lower-cost routes are proven insufficient")
+      (where "bounded frontier harness")
+      (why "frontier tokens are scarce")
+      (how "carry unresolved questions rather than repeat mechanical work")
+      (extent "no unconstrained tool authority")
+      (examples "arbitrate cross-owner invariant conflict")))
+
+  (state team-executing
+    (rosetta
+      (intent "execute one admitted work unit through a bounded accountable team")
+      (values least-authority supervisor-accountability)
+      (outcomes "one immutable worker tuple and live delegation lease govern the work")
+      (who "component director supervisor and IC worker")
+      (what "bounded execution")
+      (when "route selected")
+      (where "Daimon and component tools")
+      (why "directors direct and teams execute")
+      (how "issue expiring delegation with exact context tools budget and recovery identity")
+      (extent "no authority by model persona or prompt")
+      (examples "Smith projects a proven Rune")))
+
+  (state worker-recovery-required
+    (rosetta
+      (intent "fence ordinary worker interruption without misclassifying it as role drift")
+      (values durable-supervision no-duplicate-effect)
+      (outcomes "stale authority and context are fenced while session child receipt and effect truth await inspection")
+      (who "Daimon supervisor Aegis and accountable director")
+      (what "worker recovery hold")
+      (when "worker crashes detaches expires loses provider session or returns outcome unknown")
+      (where "Daimon and component owner boundaries")
+      (why "interruption is not refusal or absence")
+      (how "retain exact immutable tuple and stop redispatch")
+      (extent "no role-blame inference")
+      (examples "local worker session detaches")))
+
+  (state worker-recovery-inspection
+    (rosetta
+      (intent "reconcile interrupted worker session child authority receipt and effect truth")
+      (values owner-truth explicit-recovery)
+      (outcomes "reattach fresh-delegation exact-receipt or unresolved-hold disposition is proven")
+      (who "Daimon Aegis provider and accountable component owners")
+      (what "worker recovery inspection")
+      (when "ordinary recovery is required")
+      (where "owner-native read paths")
+      (why "no silent redispatch")
+      (how "inspect exact identities and receipts")
+      (extent "observation only until readmitted")
+      (examples "inspect child before reattach")))
+
+  (state experiment-admitted
+    (rosetta
+      (intent "admit a Gray or Maybe experiment without weakening production controls")
+      (values learning reversibility bounded-risk)
+      (outcomes "hypothesis tools data time cost isolation stop conditions telemetry reversibility owner and interpretation are predeclared")
+      (who "sponsor or admitted experiment owner Aegis and component director")
+      (what "bounded experiment")
+      (when "learning value justifies controlled uncertainty")
+      (where "isolated Pantheon environment")
+      (why "dogmatism must not block advancement")
+      (how "explicit experimental envelope")
+      (extent "never ambient or retroactive")
+      (examples "manual dry fit of a new owner route")))
+
+  (state experiment-settled
+    (rosetta
+      (intent "close an experiment with evidence and no production overclaim")
+      (values epistemic-honesty learning)
+      (outcomes "hypothesis outcome surprises costs failures and applicability limits are retained")
+      (who "experiment owner component director and IV&V")
+      (what "experiment receipt")
+      (when "stop condition or completion reached")
+      (where "Chronos Hermes Oculus")
+      (why "experiments must teach")
+      (how "fold evidence and restore isolation")
+      (extent "not production qualification")
+      (examples "lease hypothesis confirmed without provider launch")))
+
+  (state evidence-observed
+    (rosetta
+      (intent "collect independent operational semantic security and economic evidence")
+      (values observability noninterference)
+      (outcomes "RED USE golden cost token model-fit refusal retry elapsed and acceptance yield are correlated")
+      (who "Oculus Hermes owner observers and IV&V")
+      (what "evidence packet")
+      (when "work or experiment settles")
+      (where "Oculus and owner receipts")
+      (why "outputs alone are insufficient")
+      (how "correlate without advancing authority")
+      (extent "missing is unavailable debt not zero")
+      (examples "provider tokens zero because launch never occurred")))
+
+  (state component-review-complete
+    (rosetta
+      (intent "have the accountable component director accept refuse or return work with bounded dissent")
+      (values accountability quality)
+      (outcomes "owner recommendation evidence nonclaims rework and boundary effects are explicit")
+      (who "component director and team")
+      (what "component disposition")
+      (when "evidence current")
+      (where "Chronos Agora Moira")
+      (why "workers do not self-accept")
+      (how "compare against Rune obligations")
+      (extent "not cross-component or sponsor acceptance")
+      (examples "Daimon holds at authority seam")))
+
+  (state cross-director-arbitrated
+    (rosetta
+      (intent "arbitrate cross-component contracts economics dissent and acceptance without diffusing accountability")
+      (values coherence dissent-accountability)
+      (outcomes "one Managing Director recommendation retains each owner position unresolved dissent and human-gate applicability")
+      (who "Managing Director equitable component council and Moira")
+      (what "portfolio disposition")
+      (when "component review complete")
+      (where "Agora Moira Chronos")
+      (why "local success may violate system law")
+      (how "adversarial council and exact owner receipts")
+      (extent "not final human gate")
+      (examples "hold provider execution pending lease FSM")))
+
+  (state sponsor-gate-required
+    (rosetta
+      (intent "present any reasonable human-gated decision with precedents options pros cons recommendation evidence and dissent")
+      (values human-agency executive-accountability)
+      (outcomes "one exact challenge awaits the named human sponsor or gate owner")
+      (who "human sponsor")
+      (what "executive decision packet")
+      (when "go-no-go rollout risk acceptance scope widening or reasonable stakeholder advocacy applies")
+      (where "Moira agenda and business review")
+      (why "machines do not own human risk")
+      (how "challenge-bound disposition")
+      (extent "silence is not approval")
+      (examples "final rollout decision")))
+
+  (state outcome-accepted
+    (rosetta
+      (intent "retain a technically accepted tranche outcome and remaining obligations")
+      (values honest-completion traceability)
+      (outcomes "accepted value evidence nonclaims backlog and next frontier are exact")
+      (who "Managing Director and accountable owners")
+      (what "internal acceptance")
+      (when "all nonhuman obligations hold and no human gate applies")
+      (where Chronos)
+      (why "enable center-out recursion")
+      (how "owner receipt fold")
+      (extent "not rollout")
+      (examples "design qualified runtime pending")))
+
+  (state sponsor-go
+    (rosetta
+      (intent "retain explicit human approval for the exact gated decision")
+      (values human-agency)
+      (outcomes "approved scope conditions expiry and dissent are attributable")
+      (who "human sponsor")
+      (what "go disposition")
+      (when "challenge answered go")
+      (where "Moira Chronos")
+      (why "final authority is human")
+      (how "bind exact response")
+      (extent "not reusable blanket authority")
+      (examples "approve next tranche only")))
+
+  (state sponsor-no-go
+    (rosetta
+      (intent "retain explicit human hold deny or redirect disposition")
+      (values human-agency)
+      (outcomes "no advancing action occurs and resolution path is explicit")
+      (who "human sponsor")
+      (what "no-go disposition")
+      (when "challenge answered no-go")
+      (where "Moira Chronos")
+      (why "honor accountable decision")
+      (how "bind response")
+      (extent "no implied failure of prior evidence")
+      (examples "pause rollout")))
+
+  (state andon-raised
+    (rosetta
+      (intent "accept a typed stop or escalation directly from any participant to any necessary accountable level")
+      (values speak-up-safety direct-access equity)
+      (outcomes "an immutable signal identity attributed or policy-protected reporter observed time work tuple claimed scope dependency closure class confidence uncertainty evidence requested level privacy obligations durable receipt acknowledgement deadline and resume authority are retained; exactly one containment disposition proves either minimum-safe scoped-fence committed for credible or unresolved material risk or proven-nonmaterial-unfenced; acknowledgement is not yet inferred")
+      (who "any human worker model component observer SME stakeholder director supervisor or executive")
+      (what "universal Andon signal")
+      (when "risk concern dissent friction or necessary escalation is observed")
+      (where "Agora Hermes Chronos Aegis Moira and Oculus")
+      (why "hierarchy must not suppress material truth")
+      (how "direct typed signal durable owner commit bounded acknowledgement and minimum-safe containment")
+      (extent "voice and evidence access only; no decision authority ambient tools priority task mutation or automatic correctness")
+      (examples "worker raises outcome-truth uncertainty directly to sponsor and Aegis")))
+
+  (state andon-ack-escalated
+    (rosetta
+      (intent "bypass an unresponsive chain and escalate an unacknowledged Andon to the next necessary level")
+      (values direct-access responsiveness)
+      (outcomes "the original durable receipt missed acknowledgement deadline escalation route emergency-human availability and containment disposition remain exact")
+      (who "Hermes supervisor Moira and emergency human path")
+      (what "Andon acknowledgement escalation")
+      (when "bounded acknowledgement deadline expires")
+      (where "bypass path")
+      (why "silence must not suppress a stop signal")
+      (how "escalate without mutating signal or authority")
+      (extent "no decision authority")
+      (examples "implicated director does not acknowledge")))
+
+  (state andon-acknowledged
+    (rosetta
+      (intent "retain durable orientation that the Andon is received contained as required and assigned for independent triage")
+      (values responsiveness nonretaliation)
+      (outcomes "acknowledgement identity time route triage owner independence reporter-safe status and containment disposition are exact")
+      (who "independent triage owner Moira and necessary accountable levels")
+      (what "Andon acknowledgement")
+      (when "a qualified recipient accepts triage duty")
+      (where "Agora Hermes Chronos")
+      (why "reporters should not need to spam for visibility")
+      (how "durable acknowledgement and orientation")
+      (extent "acknowledgement is not agreement or resume authority")
+      (examples "emergency sponsor path acknowledges")))
+
+  (state andon-triaged
+    (rosetta
+      (intent "equitably classify an acknowledged Andon without chilling legitimate use")
+      (values due-process proportionality epistemic-honesty nonretaliation)
+      (outcomes "confirmed disproven-with-evidence unresolved-fenced duplicate-linked out-of-scope-rerouted and malicious-abuse-confirmed-under-separate-due-process outcomes are exact and disjoint with dissent reporter-safe status and retaliation risk visible")
+      (who "Moira independent adjudicator accountable owner and emergency human when needed")
+      (what "Andon triage")
+      (when "signal is durably acknowledged")
+      (where "Agora Moira Chronos")
+      (why "signals require action without presuming guilt truth or abuse")
+      (how "separate content risk from reporter treatment and implicated chain")
+      (extent "classification does not erase signal or grant authority")
+      (examples "duplicate warning links evidence to the existing incident")))
+
+  (state andon-scope-fenced
+    (rosetta
+      (intent "keep the minimum safe affected scope and proven dependency closure fenced while material risk is resolved")
+      (values containment human-safety semantic-preservation)
+      (outcomes "affected authority effects workers grants processes and transitions are contained or explicitly unknown while unrelated proven work remains eligible")
+      (who "Aegis accountable semantic owners independent adjudicator and emergency human authority")
+      (what "scoped Andon fence")
+      (when "credible evidence or unresolved safety semantic authority security human-harm retaliation or outcome-truth uncertainty exists")
+      (where "affected Pantheon owner boundaries")
+      (why "uncertainty at altitude increases risk")
+      (how "bind exact scope dependency closure stop conditions and resolution owner")
+      (extent "global only when isolation or blast radius cannot be proven")
+      (examples "fence one provider attempt with unknown receipt")))
+
+  (state andon-disposed
+    (rosetta
+      (intent "retain an accountable evidence-based Andon disposition and explicit resume hold reroute or termination decision")
+      (values accountability nonretaliation recoverability)
+      (outcomes "owner evidence classification action dissent human-gate applicability reporter protection recurrence work exact pre-fence state and resume frontier are retained")
+      (who "accountable semantic owners independent adjudicator Moira Managing Director sponsor where gated and IV&V")
+      (what "Andon disposition")
+      (when "triage and required reconciliation are complete")
+      (where "Agora Hermes Chronos Oculus")
+      (why "stop signals must close the loop")
+      (how "owner receipts linked resolution and fresh authority where resuming")
+      (extent "no retroactive punishment veto ambient authority or factual closure by approval")
+      (examples "good-faith mistaken signal closes with learning and no adverse action")))
+
+  (state role-authority-fenced
+    (rosetta
+      (intent "halt a branch when a director becomes an IC or authority delegation evidence becomes invalid")
+      (values role-integrity containment)
+      (outcomes "mechanical work stops owner effects are not normalized and the violation is linked in Chronos")
+      (who "Aegis supervisor Managing Director and accountable owner")
+      (what "role and authority fence")
+      (when "role drift owner crossing ambiguity stale lease missing evidence or unadmitted tool use occurs")
+      (where "execution boundary")
+      (why "success cannot justify unauthorized process")
+      (how "fence and retain exact trace")
+      (extent "does not retroactively admit an experiment")
+      (examples "Managing Director repeatedly restarts fixtures")))
+
+  (state recovery-inspection
+    (rosetta
+      (intent "classify fenced work as incident boundary gap or previously admitted experiment and recover exact owner truth")
+      (values accountability no-retroactive-authority)
+      (outcomes "last proven state effects receipts stale delegations and remediation owner are exact")
+      (who "proper component owner Aegis IV&V and sponsor where needed")
+      (what "role recovery inspection")
+      (when "branch fenced")
+      (where "owner read paths")
+      (why "fence alone does not settle effects")
+      (how "inspect without redispatch")
+      (extent "cannot relabel unauthorized work as experiment")
+      (examples "orphan process is found and stopped")))
+
+  (state recovery-held
+    (rosetta
+      (intent "retain an unresolved recovery without forcing re-delegation")
+      (values epistemic-honesty containment)
+      (outcomes "unknown authority effect or owner truth remains fenced with a Chronos resolution link")
+      (who "proper owner Managing Director and sponsor where applicable")
+      (what "recovery hold")
+      (when "exact truth or safe compensation is unavailable")
+      (where "Chronos Hermes and Aegis")
+      (why "approval cannot cure factual uncertainty")
+      (how "retain workset owner and next evidence")
+      (extent "no execution or redispatch")
+      (examples "provider receipt remains unknown")))
+
+  (state recovery-terminated
+    (rosetta
+      (intent "terminate a fenced branch after exact disposal without resuming work")
+      (values accountable-closure)
+      (outcomes "workers authority endpoints effects and resolution receipts are settled")
+      (who "proper owners and Managing Director")
+      (what "recovery termination")
+      (when "the branch should not continue")
+      (where "Chronos and owner stores")
+      (why "recovery need not force continuation")
+      (how "settle then close")
+      (extent "no acceptance of unauthorized output")
+      (examples "obsolete attempt closed")))
+
+  (state re-delegated
+    (rosetta
+      (intent "resume from the last proven state under a fresh proper owner team and delegation")
+      (values explicit-recovery least-authority)
+      (outcomes "new director worker lease context tools budget and recovery identity are exact")
+      (who "accountable component director and Aegis")
+      (what "fresh delegation")
+      (when "old effects reconciled")
+      (where "Chronos Daimon")
+      (why "correct role boundary")
+      (how "re-admit rather than normalize")
+      (extent "no silent replay")
+      (examples "operations worker receives fixture task")))
+
+  (edge
+    (from sponsor-intent-bound)
+    (to ensemble-checked)
+    (emit ensemble-checked)
+
+    (rosetta
+      (intent "establish equitable governance")
+      (values human-agency equity)
+      (outcomes "right ensemble proven")
+      (who "sponsor and Managing Director")
+      (what "ensemble admission")
+      (when "intent current")
+      (where Moira)
+      (why "fit before work")
+      (how "role check")
+      (extent "no execution")
+      (examples "component owners named"))
+    (precondition "the sponsor intent revision is current; the sponsor Managing Director affected component owners and reasonable human advocates are represented; the question do we have the right ensemble is answered yes for this decision; Dendrite expertise overlap and independence limits are disclosed; Moira preserves dissent; Aegis binds accountable roles and no title persona model or room grants authority"))
+
+  (edge
+    (from sponsor-intent-bound)
+    (to andon-raised)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "initialize the independent Andon child incarnation emitted by an operating-state self-loop")
+      (values holofractal-recursion state-preservation)
+      (outcomes "the child saga begins without consuming its parent's operating-state token")
+      (who "Hermes Andon owner and Aegis")
+      (what "Andon child initialization")
+      (when "a parent ingress receipt exists")
+      (where "linked machine incarnation")
+      (why "Rune has no parallel-region syntax and voice must not replace work state")
+      (how "bind parent state token and signal identity")
+      (extent "child has no parent decision authority")
+      (examples "team-executing self-loop spawns signal child"))
+    (precondition "this machine incarnation is explicitly typed as an Andon child rather than a primary operating incarnation; one durable parent self-loop receipt names the parent machine identity exact retained source-state token signal and incident identity affected tuple containment disposition acknowledgement deadline route and privacy duties; no primary sponsor-intent transition is consumed; and the child inherits no ambient tools delegation decision rights or resume authority"))
+
+  (edge
+    (from ensemble-checked)
+    (to portfolio-decomposed)
+    (emit portfolio-decomposed)
+
+    (rosetta
+      (intent "decompose without executing")
+      (values focus)
+      (outcomes "portfolio graph exact")
+      (who "Managing Director")
+      (what decomposition)
+      (when "ensemble fit")
+      (where Chronos)
+      (why "direct value")
+      (how center-out)
+      (extent "no IC work")
+      (examples "critical chain"))
+    (precondition "the common governance checkpoint holds; the Managing Director names the smallest honest critical-path tranche dependencies resolution owners noncritical discoveries economics acceptance gates and remaining intent without operating fixtures editing code running routine tests or performing other component IC work"))
+
+  (edge
+    (from ensemble-checked)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated ensemble governance")
+      (values continuous-authority equity)
+      (outcomes "decomposition cannot advance under stale roles")
+      (who "Aegis Moira sponsor and accountable owners")
+      (what "ensemble governance interrupt")
+      (when "a previously proven ensemble checkpoint becomes invalid")
+      (where "Moira and owner boundaries")
+      (why "Aegis is present before decomposition")
+      (how "fence exact branch and retain dissent")
+      (extent "not merely not-yet-eligible")
+      (examples "accountable owner authority expires"))
+    (precondition "ensemble-checked's roles stakeholder standing accountable owners delegation authority equity evidence or independence limits were previously proven and then become invalid uncertain expired contradicted or materially incomplete; or an implicated director suppresses the recheck; a candidate ensemble that has never yet satisfied the checkpoint is merely ineligible and does not enter this fence"))
+
+  (edge
+    (from portfolio-decomposed)
+    (to chronos-work-admitted)
+    (emit chronos-work-admitted)
+
+    (rosetta
+      (intent "admit owner-truth work")
+      (values traceability)
+      (outcomes "Chronos receipt exact")
+      (who "Chronos owner")
+      (what "work admission")
+      (when "unit selected")
+      (where Chronos)
+      (why "authoritative ledger")
+      (how "mutate once and read back")
+      (extent "no inferred priority")
+      (examples "revision advances"))
+    (precondition "the common governance checkpoint holds; Chronos accepts the exact work identity parent dependencies resolution links status and acceptance obligations with owner receipt; priority is sponsor or product-owner determined rather than inferred; blocked is an actual status only with explicit resolution linkage; and presentation does not redefine owner state"))
+
+  (edge
+    (from portfolio-decomposed)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence Managing Director IC drift")
+      (values role-integrity)
+      (outcomes "mechanical branch halted")
+      (who "Aegis and sponsor")
+      (what "MD fence")
+      (when "drift occurs")
+      (where operations)
+      (why "preserve leverage")
+      (how "detect repeated operation")
+      (extent "no retroactive experiment")
+      (examples "manual socket debugging"))
+    (precondition "the Managing Director begins repeated lever-pulling routine diagnosis fixture operation direct editing coding or testing without an explicitly admitted bounded experiment; or performs an owner effect assigned to a component team"))
+
+  (edge
+    (from chronos-work-admitted)
+    (to design-context-assembled)
+    (emit design-context-assembled)
+
+    (rosetta
+      (intent "assemble exact design inputs")
+      (values provenance)
+      (outcomes "context manifest exact")
+      (who "Vellum Dendrite")
+      (what context)
+      (when "work admitted")
+      (where Vellum)
+      (why "ground design")
+      (how "bounded read")
+      (extent "no ambient access")
+      (examples "workspace manifest"))
+    (precondition "the common governance checkpoint holds; Vellum supplies exact workspace document revision digest and byte manifests; Dendrite supplies only relevant advisory SMEs with overlap disclosed; context size is bounded and sensibly decomposed without treating an arbitrary document limit as canon; and no context possession grants tools or authority"))
+
+  (edge
+    (from chronos-work-admitted)
+    (to experiment-admitted)
+    (emit experiment-admitted)
+
+    (rosetta
+      (intent "admit explicit Gray experiment")
+      (values learning bounded-risk)
+      (outcomes "experiment envelope exact")
+      (who "experiment owner Aegis and sponsor where applicable")
+      (what "experiment admission")
+      (when "learning needed")
+      (where "isolated environment")
+      (why "advance honestly")
+      (how "predeclare bounds")
+      (extent "not production")
+      (examples "manual dry fit"))
+    (precondition "the common governance checkpoint holds; an experiment is explicitly classified before action with hypothesis accountable owner bounded authority tools data time tokens cost isolation reversibility stop conditions telemetry and predeclared interpretation; Aegis admits the envelope; reasonable human gating is satisfied; and experiment success cannot qualify production by itself"))
+
+  (edge
+    (from design-context-assembled)
+    (to rune-designed)
+    (emit rune-designed)
+
+    (rosetta
+      (intent "author canonical FSM")
+      (values semantic-preservation)
+      (outcomes "machine source exact")
+      (who "Rune director and council")
+      (what "Rune design")
+      (when "context exact")
+      (where Rune)
+      (why "FSM first")
+      (how "Rosetta and closed transitions")
+      (extent "no code")
+      (examples "lease machine"))
+    (precondition "the common governance checkpoint holds; the machine preserves sponsor intent owner boundaries uncertainty Mu human gates tests instrumentation threats and refusal semantics; existing stronger machines remain unchanged and are composed rather than weakened; and code tests or Smith projection have not begun"))
+
+  (edge
+    (from rune-designed)
+    (to scry-proven)
+    (emit scry-proven)
+
+    (rosetta
+      (intent "compile design law")
+      (values compiler-integrity)
+      (outcomes "typed IR exact")
+      (who Scry)
+      (what "design proof")
+      (when "Rune complete")
+      (where Scry)
+      (why "reject invalid machines")
+      (how "exact compile")
+      (extent "not runtime proof")
+      (examples "no holes"))
+    (precondition "the common governance checkpoint holds; Scry accepts the exact canonical source under the pinned dialect and returns typed IR identity holes and unsupported semantics; any hole unsupported construct or semantic loss refuses progression; and compiler rules are not weakened to admit the design"))
+
+  (edge
+    (from scry-proven)
+    (to design-arbitrated)
+    (emit design-arbitrated)
+
+    (rosetta
+      (intent "arbitrate proven design")
+      (values ownership dissent)
+      (outcomes "review disposition exact")
+      (who "component directors Moira IV&V")
+      (what "design review")
+      (when "Scry proof")
+      (where "Agora Moira")
+      (why "domain truth")
+      (how "equitable council")
+      (extent "no projection yet")
+      (examples "READY after corrections"))
+    (precondition "the common governance checkpoint holds; every affected component director independently reviews its semantic boundary; Moira preserves equity dissent and conflicts; independent verification challenges totality disjointness leakage recovery and threats; bounded nonhuman dissent may be resolved by accountable owners and council with exact rationale; sponsor disposition is required only for scope risk authority go-no-go rollout or a case where a reasonable human advocate calls for gating; and no majority vote erases owner accountability"))
+
+  (edge
+    (from design-arbitrated)
+    (to deterministic-route-selected)
+    (emit work-routed)
+
+    (rosetta
+      (intent "select deterministic route first")
+      (values economics reproducibility)
+      (outcomes "tool route exact")
+      (who "component director")
+      (what "deterministic selection")
+      (when "mechanism fits")
+      (where "component tools")
+      (why "avoid inference")
+      (how "capability match")
+      (extent "no ambient shell")
+      (examples "Smith projection"))
+    (precondition "the common governance checkpoint holds; all accountable design owners return READY or bounded nonhuman dissent is resolved by the accountable owner council and any human-gated dissent is sponsor-disposed; one admitted deterministic component-owned mechanism can complete the work without inference; exact capability inputs limits outputs recovery and owner are known; and no model is selected merely for convenience"))
+
+  (edge
+    (from design-arbitrated)
+    (to local-worker-route-selected)
+    (emit work-routed)
+
+    (rosetta
+      (intent "select local bounded inference")
+      (values economical-inference)
+      (outcomes "local route exact")
+      (who "component director Daimon")
+      (what "local selection")
+      (when "mechanical inference remains")
+      (where "Daimon Hestia")
+      (why "save frontier")
+      (how "fit evidence")
+      (extent "no analogy")
+      (examples "test triage"))
+    (precondition "the common governance checkpoint holds; deterministic mechanisms are proven insufficient for the residual unit; the residual work is bounded mechanical and fits within one context and qualified capabilities; a local or small provider has direct model-fit evidence for that task class; context tools budget sandbox and acceptance tests are exact; and no unresolved semantic architectural security or human judgment remains"))
+
+  (edge
+    (from design-arbitrated)
+    (to frontier-route-selected)
+    (emit work-routed)
+
+    (rosetta
+      (intent "escalate residual judgment")
+      (values judgment-economy)
+      (outcomes "frontier reason exact")
+      (who "Managing Director and component director")
+      (what "frontier selection")
+      (when "judgment remains")
+      (where Daimon)
+      (why "use talent well")
+      (how "typed escalation")
+      (extent "bounded tools")
+      (examples "architecture arbitration"))
+    (precondition "the common governance checkpoint holds; deterministic and qualified local routes are proven insufficient or unavailable for the residual semantic architectural security adversarial or cross-owner judgment; a typed escalation reason and all cheaper-stage evidence are retained; frontier context tools budget expected decision and accountable acceptance owner are exact; and mechanical work is not repeated by the frontier worker"))
+
+  (edge
+    (from design-arbitrated)
+    (to routing-blocked)
+    (emit work-routed)
+
+    (rosetta
+      (intent "block mechanical work lacking a qualified economical route")
+      (values honest-capability economical-inference)
+      (outcomes "capability resolution becomes explicit work")
+      (who "accountable component director Chronos and Daimon")
+      (what "routing hold")
+      (when "deterministic and local routes cannot safely serve mechanical residual work")
+      (where Chronos)
+      (why "frontier is not a mechanical fallback")
+      (how "link exact missing capability")
+      (extent "no execution")
+      (examples "local runtime unavailable"))
+    (precondition "the common governance checkpoint holds; design arbitration is otherwise complete; the residual unit is mechanical and bounded; deterministic machinery is proven insufficient; no task-qualified local model runtime or admissible worker profile is currently available; frontier judgment is unnecessary and therefore ineligible; and Chronos retains the missing capability owner dependency resolution link acceptance evidence and cheaper-stage results"))
+
+  (edge
+    (from routing-blocked)
+    (to local-worker-route-selected)
+    (emit work-routed)
+
+    (rosetta
+      (intent "resume after local capability resolution")
+      (values fit-for-purpose)
+      (outcomes "qualified local route becomes exact")
+      (who "component director Daimon and Chronos")
+      (what "capability resolution")
+      (when "linked dependency is satisfied")
+      (where "Daimon Hestia Chronos")
+      (why "use measured economical capacity")
+      (how "verify direct model-fit evidence")
+      (extent "no analogy")
+      (examples "test worker profile qualified"))
+    (precondition "routing-blocked's outcomes hold; Chronos owner truth proves the linked resolution complete; Daimon and Hestia prove one available local worker profile directly qualified for the exact mechanical task class context size capabilities tools budget refusal and recovery obligations; and no semantic or human judgment has emerged"))
+
+  (edge
+    (from deterministic-route-selected)
+    (to team-executing)
+    (emit delegation-issued)
+
+    (rosetta
+      (intent "delegate deterministic work")
+      (values least-authority)
+      (outcomes "worker tuple exact")
+      (who "component director and tool owner")
+      (what "tool delegation")
+      (when "route exact")
+      (where component)
+      (why "teams execute")
+      (how "expiring lease")
+      (extent "one unit")
+      (examples "Scry run"))
+    (precondition "the common governance checkpoint holds; the immutable worker tuple names the accountable director task incarnation attempt deterministic capability exact inputs context tools budget workspace authority decision expiry idempotency recovery identity and expected receipt; no ambient shell filesystem network or process authority is granted; the component owner atomically retains the delegation receipt and durable outbox intent; and later Hermes or Oculus delivery failure is typed instrumentation debt rather than authority or semantic refusal"))
+
+  (edge
+    (from local-worker-route-selected)
+    (to team-executing)
+    (emit delegation-issued)
+
+    (rosetta
+      (intent "delegate local worker")
+      (values fit-for-purpose)
+      (outcomes "local worker exact")
+      (who "component director Daimon")
+      (what "model delegation")
+      (when "profile qualified")
+      (where Daimon)
+      (why "economical work")
+      (how "bounded session")
+      (extent "no prestige tier")
+      (examples "Qwen mechanical task"))
+    (precondition "the common governance checkpoint holds; the immutable worker tuple includes provider and model profile digest exact Vellum context zero-or-bounded tools budget workspace binding authority decision expiry and recovery identity; Hestia runtime and Daimon profile are qualified; model-fit evidence is task-specific; and zero tools creates no permission path"))
+
+  (edge
+    (from frontier-route-selected)
+    (to team-executing)
+    (emit delegation-issued)
+
+    (rosetta
+      (intent "delegate bounded frontier judgment")
+      (values accountable-judgment)
+      (outcomes "frontier worker exact")
+      (who "Managing Director component director Daimon")
+      (what "frontier delegation")
+      (when "escalation admitted")
+      (where "bounded harness")
+      (why "resolve residual ambiguity")
+      (how "exact question and tools")
+      (extent "no ambient authority")
+      (examples "Claude reviews invariant"))
+    (precondition "the common governance checkpoint holds; the frontier worker receives only the unresolved question cheaper-stage evidence exact context and component-owned tools; provider model tokens cost elapsed and refusal measurement are required or explicitly unavailable; no shell or direct workspace authority is inferred; and the accountable component director retains acceptance"))
+
+  (edge
+    (from team-executing)
+    (to evidence-observed)
+    (emit work-settled)
+
+    (rosetta
+      (intent "observe settled worker result")
+      (values evidence)
+      (outcomes "result and economics packet exact")
+      (who "worker owner Hermes Oculus")
+      (what "settlement observation")
+      (when "worker settles")
+      (where owners)
+      (why "evaluate work")
+      (how "receipt correlation")
+      (extent "observation no authority")
+      (examples "Smith artifact receipt"))
+    (precondition "the common governance checkpoint holds; the worker owner atomically retains a receipt or exact refusal outcome-unknown or recovery state plus durable outbox intent; the closed evidence names task class provider model profile qualified capability context size refusal overreach or failure category acceptance or rework disposition tokens cost elapsed retries or typed unavailable values; later Hermes delivery and Oculus RED USE golden-signal correlation are nonauthoritative noninterfering and failures are typed instrumentation debt; and no worker self-accepts"))
+
+  (edge
+    (from team-executing)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence delegation violation")
+      (values containment)
+      (outcomes "work halted")
+      (who "Aegis supervisor")
+      (what "worker fence")
+      (when "boundary violated")
+      (where harness)
+      (why "least authority")
+      (how "revoke delegation")
+      (extent "no success inference")
+      (examples "unadmitted shell attempt"))
+    (precondition "the worker director or supervisor crosses an owner boundary uses an unadmitted tool receives ambiguous delegation acts after lease expiry substitutes context profile model or workspace exceeds budget or continues through authority uncertainty; any output remains evidence only and cannot retroactively authorize the process"))
+
+  (edge
+    (from team-executing)
+    (to worker-recovery-required)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "fence ordinary interrupted work")
+      (values durable-supervision no-duplicate-effect)
+      (outcomes "worker branch awaits exact recovery")
+      (who "Daimon Aegis and accountable component director")
+      (what "worker interruption")
+      (when "session or worker continuity fails without proven role violation")
+      (where "worker harness")
+      (why "crash is not drift or absence")
+      (how "fence tuple and effects")
+      (extent "no redispatch")
+      (examples "provider session lost"))
+    (precondition "team-executing's outcomes hold and the worker crashes detaches restarts loses its provider or authority session reaches delegation lease expiry or request exhaustion or returns outcome-unknown without a proven owner-boundary violation; stale authority context and advancing effects are immediately fenced; the immutable worker tuple and recovery identity are retained; and no invocation is redispatched"))
+
+  (edge
+    (from worker-recovery-required)
+    (to worker-recovery-inspection)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "inspect interrupted worker truth")
+      (values owner-truth)
+      (outcomes "session child receipt authority and effect facts sought")
+      (who "Daimon Aegis provider and component owners")
+      (what "worker inspection")
+      (when "recovery required")
+      (where "owner-native reads")
+      (why "recovery requires more than an Aegis receipt")
+      (how "correlate exact identities")
+      (extent read-only)
+      (examples "inspect detached child"))
+    (precondition "worker-recovery-required's outcomes hold; authoritative Aegis inspection establishes only session grant epoch lease and recorded-decision facts; separate provider and effect inspection establishes child and receipt truth; all observations bind the immutable worker tuple; and unknown remains fenced"))
+
+  (edge
+    (from worker-recovery-inspection)
+    (to evidence-observed)
+    (emit work-settled)
+
+    (rosetta
+      (intent "recover exact settled worker receipt")
+      (values no-duplicate-effect)
+      (outcomes "prior worker result proceeds to review")
+      (who "Daimon and component owner")
+      (what "receipt recovery")
+      (when "exact prior result is proven")
+      (where "owner stores")
+      (why "avoid duplicate work")
+      (how "persist owner truth")
+      (extent "no redispatch")
+      (examples "completed receipt recovered"))
+    (precondition "worker-recovery-inspection's outcomes hold; separate authoritative authority and provider-effect evidence proves one exact settled receipt matching the immutable tuple; no child conflicting receipt or duplicate-effect possibility remains; the component owner retains the receipt and outbox intent; and no worker is relaunched"))
+
+  (edge
+    (from worker-recovery-inspection)
+    (to team-executing)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "reattach or freshly delegate only after exact recovery")
+      (values explicit-recovery least-authority)
+      (outcomes "worker continues under current authority")
+      (who "Daimon Aegis and component director")
+      (what "worker rebound")
+      (when "prior effect truth is reconciled")
+      (where "bounded harness")
+      (why "continue without duplicate effect")
+      (how "reattach exact child or issue fresh tuple")
+      (extent "no silent replay")
+      (examples "reattach live child" "fresh tuple after proven no-effect"))
+    (precondition "worker-recovery-inspection's outcomes hold; either the exact original child remains live and reattachable under current nonportable authority or every prior worker is conclusively terminated and provider-effect truth proves no accepted effect; stale authority and context are fenced; a reattach receipt or fresh immutable tuple and lease is explicitly issued; and no idempotency or invocation is silently reused"))
+
+  (edge
+    (from worker-recovery-inspection)
+    (to recovery-held)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "hold unresolved worker recovery")
+      (values epistemic-honesty)
+      (outcomes "branch stays fenced")
+      (who "accountable owners")
+      (what "worker recovery hold")
+      (when "effect or authority truth remains unknown")
+      (where "Chronos Aegis")
+      (why "unknown is not absence")
+      (how "link resolution")
+      (extent "no redispatch")
+      (examples "provider owner unavailable"))
+    (precondition "worker-recovery-inspection's outcomes hold and any prior worker termination authority disposition provider acceptance child effect or receipt truth remains unavailable ambiguous contradictory or outcome-unknown; the resolution owner and dependency are linked in Chronos; and sponsor direction cannot convert uncertainty into safety"))
+
+  (edge
+    (from experiment-admitted)
+    (to team-executing)
+    (emit delegation-issued)
+
+    (rosetta
+      (intent "execute bounded experiment through a team")
+      (values learning role-integrity)
+      (outcomes "experiment worker exact")
+      (who "experiment owner and team")
+      (what "experiment execution")
+      (when "envelope admitted")
+      (where "isolated harness")
+      (why "directors do not self-operate")
+      (how "delegate bounds")
+      (extent reversible)
+      (examples "operations worker runs dry fit"))
+    (precondition "experiment-admitted's outcomes hold; the common governance checkpoint holds for the experimental envelope; an accountable team rather than the Managing Director performs the mechanics; stop conditions telemetry isolation and reversibility are active; and no production authority is inferred"))
+
+  (edge
+    (from experiment-admitted)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence experiment escape")
+      (values containment)
+      (outcomes "experiment stops")
+      (who "Aegis and experiment owner")
+      (what "experiment fence")
+      (when "bounds crossed")
+      (where isolation)
+      (why "Gray is not ambient")
+      (how "stop conditions")
+      (extent "no retroactive approval")
+      (examples "cost limit exceeded"))
+    (precondition "experiment tools data time cost scope isolation reversibility stop conditions telemetry owner or interpretation bounds are exceeded changed missing or ambiguous"))
+
+  (edge
+    (from evidence-observed)
+    (to experiment-settled)
+    (emit experiment-settled)
+
+    (rosetta
+      (intent "settle experimental learning")
+      (values epistemic-honesty)
+      (outcomes "experiment evidence classified")
+      (who "experiment owner IV&V")
+      (what "experiment settlement")
+      (when "work was experimental")
+      (where Chronos)
+      (why "avoid production overclaim")
+      (how "compare hypothesis")
+      (extent "not production")
+      (examples "hypothesis confirmed"))
+    (precondition "evidence-observed's outcomes hold; the work identity is an explicitly admitted experiment; stop conditions and isolation settled; hypothesis result surprises failures costs and interpretation limits are retained; and no success is promoted to production qualification"))
+
+  (edge
+    (from evidence-observed)
+    (to component-review-complete)
+    (emit component-review-complete)
+
+    (rosetta
+      (intent "component owner reviews work")
+      (values accountability)
+      (outcomes "owner recommendation exact")
+      (who "component director")
+      (what "component review")
+      (when "nonexperimental evidence current")
+      (where "Chronos Agora")
+      (why "workers do not accept")
+      (how "Rune comparison")
+      (extent "local boundary")
+      (examples "READY or NOT READY"))
+    (precondition "evidence-observed's outcomes hold; the work is not an unsettled experiment; the accountable component director compares every Rune obligation test threat metric refusal and nonclaim; accepted rejected and rework evidence remains attributable; and no cross-owner or sponsor decision is inferred"))
+
+  (edge
+    (from experiment-settled)
+    (to component-review-complete)
+    (emit component-review-complete)
+
+    (rosetta
+      (intent "review experiment applicability")
+      (values honest-learning)
+      (outcomes "owner recommendation bounded")
+      (who "component director")
+      (what "experiment review")
+      (when settled)
+      (where Chronos)
+      (why "decide next design")
+      (how "retain limits")
+      (extent "no production qualification")
+      (examples "revise lease FSM"))
+    (precondition "experiment-settled's outcomes hold; the accountable component director reviews the learning against its predeclared interpretation and governing intent; any production claim remains separately ineligible; and useful discoveries are linked in Chronos"))
+
+  (edge
+    (from component-review-complete)
+    (to cross-director-arbitrated)
+    (emit cross-director-arbitrated)
+
+    (rosetta
+      (intent "arbitrate system outcome")
+      (values coherence dissent)
+      (outcomes "Managing Director recommendation exact")
+      (who "Managing Director and council")
+      (what "cross-owner arbitration")
+      (when "component review")
+      (where "Moira Agora")
+      (why "system effects")
+      (how "equitable review")
+      (extent "no final gate")
+      (examples "hold provider"))
+    (precondition "the common governance checkpoint holds; every affected component director provides owner evidence recommendation nonclaims and dissent; Moira preserves equity and disagreement; the Managing Director evaluates portfolio alignment economics architecture security operations and user advocacy without performing rework; and unresolved reasonable human advocacy remains gated"))
+
+  (edge
+    (from component-review-complete)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence director boundary crossing")
+      (values role-integrity)
+      (outcomes "acceptance halted")
+      (who "Aegis Managing Director")
+      (what "director fence")
+      (when "owner crossed")
+      (where review)
+      (why accountability)
+      (how "detect substitution")
+      (extent "no retroactive acceptance")
+      (examples "director edits another owner output"))
+    (precondition "a component director silently widens scope substitutes another owner's decision performs missing IC work changes evidence or accepts work outside its semantic boundary without the accountable owner and admitted arbitration"))
+
+  (edge
+    (from cross-director-arbitrated)
+    (to outcome-accepted)
+    (emit outcome-accepted)
+
+    (rosetta
+      (intent "accept internal nonhuman outcome")
+      (values honest-completion)
+      (outcomes "tranche receipt exact")
+      (who "Managing Director")
+      (what "internal acceptance")
+      (when "no human gate applies")
+      (where Chronos)
+      (why "continue recursion")
+      (how "owner fold")
+      (extent "not rollout")
+      (examples "design proof accepted"))
+    (precondition "cross-director-arbitrated's outcomes hold; every required owner obligation is satisfied; no reasonable human advocate could make a case for gating this internal non-rollout disposition; no scope widening risk acceptance go-no-go or final rollout applies; nonclaims and remaining work are retained; and Chronos accepts the exact status transition"))
+
+  (edge
+    (from cross-director-arbitrated)
+    (to sponsor-gate-required)
+    (emit human-gate-requested)
+
+    (rosetta
+      (intent "escalate human decision")
+      (values human-agency)
+      (outcomes "executive packet presented")
+      (who "Managing Director sponsor")
+      (what "sponsor gate")
+      (when "gate applies")
+      (where "Moira agenda")
+      (why "human owns risk")
+      (how "options and recommendation")
+      (extent "no implied answer")
+      (examples go-no-go))
+    (precondition "cross-director-arbitrated's outcomes hold and the decision concerns scope widening risk acceptance authority or epoch change unresolved stakeholder dissent final go-no-go rollout or any case where a reasonable human advocate could argue for gating; precedents options pros cons recommendation metrics nonclaims and dissent are included"))
+
+  (edge
+    (from sponsor-gate-required)
+    (to sponsor-go)
+    (emit human-gate-decided)
+
+    (rosetta
+      (intent "retain exact sponsor go")
+      (values human-agency)
+      (outcomes "approval attributable")
+      (who sponsor)
+      (what "go decision")
+      (when approved)
+      (where "Moira Chronos")
+      (why "final authority")
+      (how "bind response")
+      (extent "exact scope only")
+      (examples "proceed tranche"))
+    (precondition "the named human sponsor explicitly approves the exact challenge scope conditions risk expiry and remaining dissent; Aegis separately admits any required authority; and approval is not generalized beyond the decision"))
+
+  (edge
+    (from sponsor-gate-required)
+    (to sponsor-no-go)
+    (emit human-gate-decided)
+
+    (rosetta
+      (intent "retain sponsor no-go")
+      (values human-agency)
+      (outcomes "advance stops")
+      (who sponsor)
+      (what "no-go decision")
+      (when "denied held or redirected")
+      (where "Moira Chronos")
+      (why "honor decision")
+      (how "bind response")
+      (extent "no implied technical invalidity")
+      (examples pause))
+    (precondition "the named human sponsor denies holds redirects or requests clarification on the exact challenge; Chronos retains the resolution owner and no gated advancing effect occurs"))
+
+  (edge
+    (from role-authority-fenced)
+    (to recovery-inspection)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "inspect role violation")
+      (values accountability)
+      (outcomes "prior truth exact")
+      (who "proper owner IV&V")
+      (what "fence recovery")
+      (when fenced)
+      (where owners)
+      (why "classify effects")
+      (how "read-only inspection")
+      (extent "no redispatch")
+      (examples "orphan process check"))
+    (precondition "role-authority-fenced's outcomes hold; the proper accountable owner inspects exact process endpoint task authority delegation context tools budget effect receipt and evidence state; classifies incident experiment or boundary gap without retroactive normalization; records friction and resolution linkage in Chronos; and unknown remains fenced"))
+
+  (edge
+    (from recovery-inspection)
+    (to re-delegated)
+    (emit delegation-issued)
+
+    (rosetta
+      (intent "issue correct fresh delegation")
+      (values explicit-recovery)
+      (outcomes "proper team resumes")
+      (who "accountable director Aegis")
+      (what re-delegation)
+      (when "old truth settled")
+      (where "Chronos Daimon")
+      (why "restore roles")
+      (how "new lease")
+      (extent "no silent replay")
+      (examples "operations worker assigned"))
+    (precondition "recovery-inspection's outcomes hold; every prior worker is conclusively terminated or fenced; prior provider and owner effect truth is fully reconciled or an independently proven idempotent or compensating recovery makes continuation safe; no unresolved duplicate-authority or duplicate-effect possibility remains; old nonportable authority is revoked expired and unusable; the sponsor or proper owner re-admits the branch where required; a fresh accountable director team delegation lease context tool budget and recovery identity are issued; and no stale authority context receipt retention alone or reused idempotency is treated as settlement"))
+
+  (edge
+    (from recovery-inspection)
+    (to recovery-held)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "hold unresolved role or authority recovery")
+      (values containment epistemic-honesty)
+      (outcomes "branch remains fenced with exact resolution work")
+      (who "proper owner Managing Director and sponsor where applicable")
+      (what "recovery hold")
+      (when "truth or safe recovery is incomplete")
+      (where Chronos)
+      (why "re-delegation cannot cure unknown effects")
+      (how "retain workset and resolution link")
+      (extent "no execution")
+      (examples "duplicate-effect possibility unresolved"))
+    (precondition "recovery-inspection's outcomes hold and any prior worker termination authority provider effect receipt or independently safe compensation fact remains unavailable ambiguous contradictory or outcome-unknown; Chronos retains the blocker resolution owner and evidence needed; and neither sponsor approval nor prior output permits progression"))
+
+  (edge
+    (from recovery-inspection)
+    (to recovery-terminated)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "close recovered branch without continuation")
+      (values accountable-closure)
+      (outcomes "work is safely terminated")
+      (who "proper owners and Managing Director")
+      (what "recovery termination")
+      (when "continuation is refused or obsolete")
+      (where "Chronos owner stores")
+      (why "recovery need not resume")
+      (how "settle and close")
+      (extent "no output acceptance")
+      (examples "attempt superseded"))
+    (precondition "recovery-inspection's outcomes hold; every worker authority endpoint and effect is conclusively settled; the proper owner definitively refuses continuation or Chronos proves the attempt obsolete; exact receipts and nonclaims are retained; and unauthorized output is not accepted"))
+
+  (edge
+    (from re-delegated)
+    (to design-context-assembled)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "resume design from last proven frontier")
+      (values semantic-preservation)
+      (outcomes "design work re-enters exact context")
+      (who "component team")
+      (what "design rebound")
+      (when "design incomplete")
+      (where Vellum)
+      (why "avoid restart")
+      (how "retain lineage")
+      (extent "no code")
+      (examples "FSM revision resumes"))
+    (precondition "re-delegated's outcomes hold; the common governance checkpoint holds; the fresh accountable owner delegation lease context tool budget recovery identity and Aegis decision remain live current exact and unexpired; the last proven state precedes Scry proof; exact sponsor intent Chronos work and retained evidence are current; and the proper team resumes design without repeating settled owner effects"))
+
+  (edge
+    (from re-delegated)
+    (to portfolio-decomposed)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "resume pre-Chronos portfolio work from exact last proof")
+      (values semantic-preservation)
+      (outcomes "decomposition resumes under correct roles")
+      (who "Managing Director and proper team")
+      (what "portfolio rebound")
+      (when "drift occurred before work admission")
+      (where Chronos)
+      (why "avoid assuming an admitted task")
+      (how "retain sponsor intent and ensemble proof")
+      (extent "no IC execution")
+      (examples "decomposition re-assigned"))
+    (precondition "re-delegated's outcomes hold; the common governance checkpoint holds; the fresh accountable owner delegation lease scope risk evidence correlation and Aegis decision remain live current exact and unexpired; the exact last proven state is ensemble-checked and no Chronos work unit was admitted; sponsor intent ensemble evidence and owner roles remain current; and the Managing Director resumes decomposition without performing mechanics"))
+
+  (edge
+    (from re-delegated)
+    (to chronos-work-admitted)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "resume after authoritative Chronos admission")
+      (values owner-truth)
+      (outcomes "admitted work re-enters its exact frontier")
+      (who "Chronos and accountable director")
+      (what "work rebound")
+      (when "Chronos receipt is last proven state")
+      (where Chronos)
+      (why "preserve authoritative admission")
+      (how "read back exact receipt")
+      (extent "no duplicate mutation")
+      (examples "resume context assembly"))
+    (precondition "re-delegated's outcomes hold; the common governance checkpoint holds; the fresh accountable owner delegation lease context recovery identity and Aegis decision remain live current exact and unexpired; exact owner readback proves the Chronos work identity revision dependencies status resolution links and attempt remain current; no admission mutation is replayed; and the proper team resumes from that owner receipt"))
+
+  (edge
+    (from re-delegated)
+    (to team-executing)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "resume proven execution under correct team")
+      (values no-redispatch)
+      (outcomes "worker continues safely")
+      (who "component director team")
+      (what "execution rebound")
+      (when "design already proven")
+      (where Daimon)
+      (why "continue value")
+      (how "fresh tuple")
+      (extent "same work meaning")
+      (examples "test runner resumes"))
+    (precondition "re-delegated's outcomes hold; the common governance checkpoint holds; the fresh accountable owner delegation lease context tools budget recovery identity immutable worker tuple and Aegis decision remain live current exact and unexpired; exact Rune Scry and design-arbitration evidence remains current; prior effect and worker truth is reconciled; and continuation cannot duplicate a prior unknown effect"))
+
+  (edge
+    (from re-delegated)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated fresh delegation before rebound")
+      (values continuous-authority explicit-recovery)
+      (outcomes "no recovered branch advances under stale authority")
+      (who "Aegis accountable owner and recovery supervisor")
+      (what "re-delegation governance interrupt")
+      (when "a previously proven fresh recovery checkpoint becomes invalid")
+      (where "Chronos Daimon Vellum and owner boundaries")
+      (why "re-delegation is not durable authority")
+      (how "fence exact recovery branch")
+      (extent "not merely not-yet-eligible")
+      (examples "fresh lease expires before rebound"))
+    (precondition "re-delegated's fresh accountable owner delegation lease Aegis decision scope risk context tools budget workspace recovery identity worker tuple or evidence correlation was previously proven and then becomes invalid uncertain expired revoked substituted or contradicted before rebound; or a director supervisor or worker crosses the newly admitted owner or role boundary; every advancing rebound is ineligible; stale authority context and effects remain fenced; and a candidate rebound that has never yet satisfied the fresh checkpoint is merely ineligible rather than retroactively classified as drift"))
+
+  (edge
+    (from chronos-work-admitted)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance during work admission")
+      (values continuous-authority role-integrity)
+      (outcomes "branch halted with typed cause")
+      (who "Aegis and accountable owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Chronos)
+      (why "Aegis is continuously present")
+      (how "fence exact branch")
+      (extent "not merely pending eligibility")
+      (examples "director performs admission mechanics"))
+    (precondition "chronos-work-admitted's common governance checkpoint was previously proven and then its accountable owner delegation lease scope risk decision class or evidence correlation becomes invalid uncertain expired or contradicted; or the Managing Director or director begins mechanical owner work; ordinary not-yet-eligible input with no prior valid checkpoint is not a fence"))
+
+  (edge
+    (from design-context-assembled)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance during context work")
+      (values continuous-authority role-integrity)
+      (outcomes "branch halted with typed cause")
+      (who "Aegis and accountable owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Vellum)
+      (why "context possession is not authority")
+      (how "fence exact branch")
+      (extent "not merely pending eligibility")
+      (examples "director edits context directly"))
+    (precondition "design-context-assembled's common governance checkpoint was previously proven and then its owner delegation lease scope risk decision class context authority or evidence correlation becomes invalid uncertain expired or contradicted; or a director performs team context mechanics; ordinary not-yet-eligible input is not a fence"))
+
+  (edge
+    (from rune-designed)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance during Rune design")
+      (values continuous-authority role-integrity)
+      (outcomes "design branch halted")
+      (who "Aegis and Rune owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Rune)
+      (why "director judgment is not IC authorship")
+      (how "fence exact branch")
+      (extent "not syntax refusal")
+      (examples "MD authors mechanics"))
+    (precondition "rune-designed's common governance checkpoint was previously proven and then its owner delegation lease scope risk decision class or evidence becomes invalid uncertain expired or contradicted; or the Managing Director or a director performs delegated mechanical authorship; a normal Scry refusal is not role drift"))
+
+  (edge
+    (from scry-proven)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance after proof")
+      (values continuous-authority compiler-integrity)
+      (outcomes "proof cannot advance")
+      (who "Aegis and Scry owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Scry)
+      (why "proof identity requires current authority")
+      (how "fence exact branch")
+      (extent "not compiler refusal")
+      (examples "source changed after proof"))
+    (precondition "scry-proven's common governance checkpoint was previously proven and then its owner delegation lease scope risk source identity decision class or evidence becomes invalid uncertain expired or contradicted; or a director substitutes proof mechanically; ordinary compiler rejection is not role drift"))
+
+  (edge
+    (from design-arbitrated)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance during arbitration")
+      (values continuous-authority equity)
+      (outcomes "routing halted")
+      (who "Aegis Moira and owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Moira)
+      (why "arbitration cannot erase boundaries")
+      (how "fence exact branch")
+      (extent "not bounded dissent")
+      (examples "director substitutes owner decision"))
+    (precondition "design-arbitrated's common governance checkpoint was previously proven and then owner delegation lease scope risk decision class equity or evidence becomes invalid uncertain expired or contradicted; or a director performs delegated rework; ordinary retained dissent is not role drift"))
+
+  (edge
+    (from deterministic-route-selected)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated deterministic route")
+      (values continuous-authority least-authority)
+      (outcomes "delegation halted")
+      (who "Aegis and tool owner")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where component)
+      (why "route selection grants no execution authority")
+      (how "fence exact branch")
+      (extent "not tool unavailability")
+      (examples "director runs tool directly"))
+    (precondition "deterministic-route-selected's common governance checkpoint was previously proven and then owner delegation lease scope risk capability or evidence becomes invalid uncertain expired or contradicted; or a director performs the selected mechanical operation; ordinary capability unavailability is routed or blocked rather than called drift"))
+
+  (edge
+    (from local-worker-route-selected)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated local route")
+      (values continuous-authority least-authority)
+      (outcomes "delegation halted")
+      (who "Aegis Daimon and owner")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Daimon)
+      (why "model selection is not ambient authority")
+      (how "fence exact branch")
+      (extent "not worker recovery")
+      (examples "profile or tool scope substituted"))
+    (precondition "local-worker-route-selected's common governance checkpoint was previously proven and then owner delegation lease scope risk model profile context tools budget or evidence becomes invalid uncertain expired or contradicted; or a director performs worker mechanics; ordinary post-delegation crash uses worker recovery instead"))
+
+  (edge
+    (from frontier-route-selected)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated frontier route")
+      (values continuous-authority judgment-economy)
+      (outcomes "delegation halted")
+      (who "Aegis Daimon and owner")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where "bounded harness")
+      (why "frontier prestige grants no authority")
+      (how "fence exact branch")
+      (extent "not model refusal")
+      (examples "mechanical scope added"))
+    (precondition "frontier-route-selected's common governance checkpoint was previously proven and then owner delegation lease scope risk residual question tools budget or evidence becomes invalid uncertain expired or contradicted; or mechanical work is silently added; ordinary model refusal is not role drift"))
+
+  (edge
+    (from routing-blocked)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated blocked-route governance")
+      (values continuous-authority honest-capability)
+      (outcomes "hold cannot be bypassed")
+      (who "Aegis Chronos and owner")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Chronos)
+      (why "blocked work must not leak to frontier")
+      (how "fence exact branch")
+      (extent "not continued capability wait")
+      (examples "director bypasses hold"))
+    (precondition "routing-blocked's common governance checkpoint was previously proven and then owner delegation lease scope risk resolution link or evidence becomes invalid uncertain expired or contradicted; or anyone bypasses the hold through unadmitted frontier or manual execution; continuing to await the linked capability is not drift"))
+
+  (edge
+    (from evidence-observed)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance during evidence handling")
+      (values continuous-authority evidence-integrity)
+      (outcomes "review halted")
+      (who "Aegis Oculus and owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Oculus)
+      (why "observation cannot grant authority")
+      (how "fence exact branch")
+      (extent "not telemetry debt")
+      (examples "director changes receipt"))
+    (precondition "evidence-observed's common governance checkpoint was previously proven and then owner delegation lease scope risk receipt identity or evidence becomes invalid uncertain expired or contradicted; or a director edits substitutes or self-accepts worker evidence; ordinary Hermes or Oculus delivery failure is instrumentation debt not role drift"))
+
+  (edge
+    (from experiment-settled)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated experiment settlement")
+      (values continuous-authority epistemic-honesty)
+      (outcomes "production promotion halted")
+      (who "Aegis experiment owner and IV&V")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Chronos)
+      (why "experiment cannot become ambient authority")
+      (how "fence exact branch")
+      (extent "not negative finding")
+      (examples "result promoted beyond envelope"))
+    (precondition "experiment-settled's governance checkpoint was previously proven and then owner scope risk interpretation isolation or evidence becomes invalid uncertain or contradicted; or experimental output is promoted to production authority without separate qualification; an unfavorable result is not drift"))
+
+  (edge
+    (from cross-director-arbitrated)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated cross-director arbitration")
+      (values continuous-authority accountability)
+      (outcomes "acceptance and gate halted")
+      (who "Aegis Managing Director and owners")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where Moira)
+      (why "arbitration cannot substitute authority")
+      (how "fence exact branch")
+      (extent "not retained dissent")
+      (examples "MD performs rework"))
+    (precondition "cross-director-arbitrated's common governance checkpoint was previously proven and then owner delegation lease scope risk decision class or evidence becomes invalid uncertain expired or contradicted; or the Managing Director performs missing component work or erases dissent; retained disagreement alone is not drift"))
+
+  (edge
+    (from sponsor-gate-required)
+    (to role-authority-fenced)
+    (emit role-drift-detected)
+
+    (rosetta
+      (intent "fence invalidated governance while awaiting sponsor")
+      (values continuous-authority human-agency)
+      (outcomes "stale challenge cannot advance")
+      (who "Aegis Moira and sponsor")
+      (what "governance interrupt")
+      (when "a previously proven checkpoint becomes invalid")
+      (where "Moira agenda")
+      (why "human approval cannot cure changed facts")
+      (how "fence exact branch")
+      (extent "silence is not drift")
+      (examples "authority epoch changes while queued"))
+    (precondition "sponsor-gate-required's common governance checkpoint was previously proven and then owner delegation authority epoch scope risk challenge identity or evidence becomes invalid uncertain expired or contradicted; stale approval is attempted; or a director acts before the sponsor response; continued waiting or sponsor silence is not role drift"))
+
+  (edge
+    (from sponsor-intent-bound)
+    (to sponsor-intent-bound)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from sponsor intent")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "intent risk"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from ensemble-checked)
+    (to ensemble-checked)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from ensemble review")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "missing stakeholder"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from portfolio-decomposed)
+    (to portfolio-decomposed)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from portfolio decomposition")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "critical risk omitted"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from chronos-work-admitted)
+    (to chronos-work-admitted)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from admitted work")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "resolution link wrong"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from design-context-assembled)
+    (to design-context-assembled)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from context assembly")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "context privacy risk"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from rune-designed)
+    (to rune-designed)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from Rune design")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "semantic loss"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from scry-proven)
+    (to scry-proven)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from Scry proof")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "proof-source mismatch"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from design-arbitrated)
+    (to design-arbitrated)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from design arbitration")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "dissent suppressed"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from routing-blocked)
+    (to routing-blocked)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from routing hold")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "hold bypass attempted"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from deterministic-route-selected)
+    (to deterministic-route-selected)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from deterministic routing")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "tool semantics mismatch"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from local-worker-route-selected)
+    (to local-worker-route-selected)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from local routing")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "model unfit"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from frontier-route-selected)
+    (to frontier-route-selected)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from frontier routing")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "scope overreach"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from team-executing)
+    (to team-executing)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from execution")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant or synthesized supervisor")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "workers need an Andon cord")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "unknown effect"))
+    (precondition "any participant or Daimon supervisor raises or synthesizes a typed signal for crash detach timeout lease loss context or tool mismatch refusal collapse or unknown effect with immutable identity source observed time worker tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; and no model cooperation is required"))
+
+  (edge
+    (from experiment-admitted)
+    (to experiment-admitted)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from experiment")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "experiment bounds do not suppress risk")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "stop condition breached"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from evidence-observed)
+    (to evidence-observed)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from evidence observation")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "observers must surface truth")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "metric contradicts receipt"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from experiment-settled)
+    (to experiment-settled)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from experiment settlement")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "settlement can be challenged")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "overclaim detected"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from component-review-complete)
+    (to component-review-complete)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from component review")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "review gap"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from cross-director-arbitrated)
+    (to cross-director-arbitrated)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from cross-director arbitration")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "hierarchy cannot suppress")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "owner dissent erased"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from sponsor-gate-required)
+    (to sponsor-gate-required)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon while sponsor gate waits")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "gate queue cannot suppress")
+      (how "owner commit and emergency path")
+      (extent "voice not approval")
+      (examples "challenge evidence stale"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from worker-recovery-required)
+    (to worker-recovery-required)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from worker recovery hold")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant or supervisor")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "recovery can reveal broader risk")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "crash pattern recurring"))
+    (precondition "any participant or supervisor raises a typed signal with immutable identity source observed time worker tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; and no model cooperation is required"))
+
+  (edge
+    (from worker-recovery-inspection)
+    (to worker-recovery-inspection)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from worker inspection")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant or owner")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "inspection can reveal systemic risk")
+      (how "owner commit and bypass route")
+      (extent "voice not authority")
+      (examples "receipt contradiction"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from role-authority-fenced)
+    (to role-authority-fenced)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from role-authority fence")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "implicated hierarchy cannot suppress")
+      (how "bypass route")
+      (extent "voice not authority")
+      (examples "retaliation concern"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from recovery-inspection)
+    (to recovery-inspection)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from governance recovery")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "recovery evidence can challenge scope")
+      (how "bypass route")
+      (extent "voice not authority")
+      (examples "effect truth uncertain"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from recovery-held)
+    (to recovery-held)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from recovery hold")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "new evidence or retaliation concern exists")
+      (where "necessary accountable level")
+      (why "holds must remain challengeable")
+      (how "bypass route")
+      (extent "voice not authority")
+      (examples "new owner evidence"))
+    (precondition "any participant raises a newly identified typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; any existing fence remains; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from re-delegated)
+    (to re-delegated)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise universal Andon from re-delegation")
+      (values direct-access)
+      (outcomes "typed signal durably received")
+      (who "any participant")
+      (what "direct stop or escalation")
+      (when "concern exists")
+      (where "necessary accountable level")
+      (why "fresh delegation remains challengeable")
+      (how "bypass route")
+      (extent "voice not authority")
+      (examples "stale scope discovered"))
+    (precondition "any participant raises a typed signal with immutable identity source or protected identity observed time work tuple claimed scope class uncertainty evidence requested level and privacy duties; an owner or Aegis durably commits receipt before acknowledgement; potential material risk atomically fences the minimum-safe affected scope; direct emergency human and implicated-chain bypass paths remain available; and signal access grants no tools decision rights or task mutation"))
+
+  (edge
+    (from outcome-accepted)
+    (to outcome-accepted)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise retrospective Andon without erasing accepted history")
+      (values direct-access epistemic-honesty)
+      (outcomes "linked independent review saga starts")
+      (who "any participant")
+      (what "post-acceptance challenge")
+      (when "new concern exists")
+      (where "necessary accountable level")
+      (why "acceptance is not immunity")
+      (how "retain state and spawn signal")
+      (extent "no automatic reversal")
+      (examples "new semantic evidence"))
+    (precondition "a newly identified typed signal challenges accepted evidence scope or downstream safety; owner or Aegis durably commits a linked independent Andon receipt and any necessary prospective containment; historical acceptance remains attributable; and correction requires explicit owner disposition"))
+
+  (edge
+    (from sponsor-go)
+    (to sponsor-go)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise retrospective Andon after sponsor go")
+      (values direct-access human-agency)
+      (outcomes "new challenge is visible")
+      (who "any participant")
+      (what "post-go challenge")
+      (when "new concern exists")
+      (where "sponsor and necessary owners")
+      (why "approval cannot suppress facts")
+      (how "retain decision and spawn signal")
+      (extent "no automatic revocation")
+      (examples "new risk evidence"))
+    (precondition "a newly identified typed signal challenges facts underlying the exact sponsor decision; owner or Aegis durably commits a linked independent Andon receipt and minimum-safe prospective containment where material; prior decision remains historical evidence; and fresh human disposition is required where gating applies"))
+
+  (edge
+    (from sponsor-no-go)
+    (to sponsor-no-go)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise retrospective Andon after sponsor no-go")
+      (values direct-access human-agency)
+      (outcomes "new concern is visible without bypassing no-go")
+      (who "any participant")
+      (what "post-no-go challenge")
+      (when "new concern exists")
+      (where "sponsor and necessary owners")
+      (why "holds remain challengeable")
+      (how "retain decision and spawn signal")
+      (extent "no automatic go")
+      (examples "retaliation concern"))
+    (precondition "a newly identified typed signal concerns the no-go facts process retaliation or downstream risk; owner or Aegis durably commits a linked independent Andon receipt; no-go remains effective; and only explicit sponsor disposition may change the gated decision"))
+
+  (edge
+    (from recovery-terminated)
+    (to recovery-terminated)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "raise retrospective Andon after recovery termination")
+      (values direct-access accountability)
+      (outcomes "closure can be challenged without reopening effects")
+      (who "any participant")
+      (what "post-termination challenge")
+      (when "new concern exists")
+      (where "necessary accountable level")
+      (why "termination is not suppression")
+      (how "retain closure and spawn signal")
+      (extent "no automatic restart")
+      (examples "new orphan evidence"))
+    (precondition "a newly identified typed signal challenges termination evidence process or downstream risk; owner or Aegis durably commits a linked independent Andon receipt and prospective containment where needed; terminated effects are not restarted; and any recovery requires fresh explicit admission"))
+
+  (edge
+    (from andon-raised)
+    (to andon-scope-fenced)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "immediately fence potential material Andon risk")
+      (values containment speak-up-safety)
+      (outcomes "minimum safe scope is stopped")
+      (who "Aegis and accountable owners")
+      (what "Andon fence")
+      (when "credible evidence or unresolved material uncertainty exists")
+      (where "affected scope")
+      (why "truth must precede continuation")
+      (how "fence exact tuple and dependency closure")
+      (extent "unrelated isolated work continues")
+      (examples "outcome unknown"))
+    (precondition "andon-raised's outcomes hold; its exact containment disposition is minimum-safe scoped-fence committed because the claimed or observed class is safety semantic-preservation authority security human-harm ethics retaliation or execution-outcome-unknown with credible evidence or unresolved uncertainty; proven dependency closure is included; blast radius becomes global only when isolation shared control-plane integrity or global invariants cannot be proven; and Hermes export delay is telemetry debt"))
+
+  (edge
+    (from andon-raised)
+    (to andon-acknowledged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "acknowledge a received nonmaterial signal")
+      (values due-process direct-access)
+      (outcomes "independent triage duty is accepted")
+      (who "Moira and independent adjudicator")
+      (what "Andon acknowledgement")
+      (when "before deadline")
+      (where "Agora Moira")
+      (why "respond without suppressing")
+      (how "bypass implicated chain")
+      (extent "no authority")
+      (examples "operational improvement"))
+    (precondition "andon-raised's outcomes hold; its exact containment disposition is proven-nonmaterial-unfenced; a qualified independent triage owner durably acknowledges before the bounded deadline and supplies orientation; the signal bypasses any implicated chain; and acknowledgement grants no decision authority"))
+
+  (edge
+    (from andon-raised)
+    (to andon-ack-escalated)
+    (emit andon-raised)
+
+    (rosetta
+      (intent "escalate missed Andon acknowledgement")
+      (values responsiveness direct-access)
+      (outcomes "silence is bypassed")
+      (who "Hermes supervisor Moira and emergency human path")
+      (what "ack timeout")
+      (when "bounded deadline expires")
+      (where "next necessary level")
+      (why "silence cannot suppress")
+      (how "durable direct escalation")
+      (extent "no semantic disposition")
+      (examples "owner does not acknowledge"))
+    (precondition "andon-raised's outcomes hold; no qualified acknowledgement is durably committed by the exact bounded deadline; the original signal receipt and any scoped fence remain unchanged; escalation bypasses the unresponsive or implicated chain to the next necessary accountable level including emergency human access; and timeout never means safe or closed"))
+
+  (edge
+    (from andon-ack-escalated)
+    (to andon-acknowledged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "acknowledge through escalated path")
+      (values responsiveness)
+      (outcomes "independent triage owner is exact")
+      (who "next accountable level or emergency human path")
+      (what "escalated acknowledgement")
+      (when "qualified recipient accepts duty")
+      (where "bypass path")
+      (why "orient reporter")
+      (how "durable acknowledgement")
+      (extent "not agreement")
+      (examples "sponsor path acknowledges"))
+    (precondition "andon-ack-escalated's outcomes hold; a qualified independent triage owner durably accepts duty and records acknowledgement time orientation and reporter-safe status; all prior containment remains active; and escalation grants no additional authority to the reporter"))
+
+  (edge
+    (from andon-acknowledged)
+    (to andon-triaged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "triage acknowledged material containment")
+      (values containment responsiveness)
+      (outcomes "fence remains exact through triage")
+      (who "Aegis and independent triage owner")
+      (what "acknowledged fenced triage")
+      (when "material containment disposition exists")
+      (where "affected scope and Agora")
+      (why "acknowledgement cannot weaken fence")
+      (how "retain fence receipt and inspect")
+      (extent "no resume")
+      (examples "authority signal acknowledged"))
+    (precondition "andon-acknowledged's outcomes hold and the retained containment disposition is minimum-safe scoped-fence committed; the fence receipt scope dependencies authority tuple and contained-or-unknown resources remain exact; independent triage starts; and no affected effect resumes"))
+
+  (edge
+    (from andon-acknowledged)
+    (to andon-triaged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "begin independent triage after acknowledgement")
+      (values due-process equity)
+      (outcomes "classification begins")
+      (who "independent adjudicator and Moira")
+      (what "Andon triage start")
+      (when acknowledged)
+      (where "Agora Moira")
+      (why "close the loop")
+      (how "review evidence and reporter safety")
+      (extent "no authority")
+      (examples "operational signal triaged"))
+    (precondition "andon-acknowledged's outcomes hold and its exact containment disposition is proven-nonmaterial-unfenced; independent triage ownership privacy duties reporter-safe status and implicated-chain bypass remain current; and no material risk has emerged"))
+
+  (edge
+    (from andon-scope-fenced)
+    (to andon-acknowledged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "acknowledge a fenced Andon before independent triage")
+      (values equity responsiveness)
+      (outcomes "fence and triage duty are both exact")
+      (who "independent adjudicator Moira and semantic owners")
+      (what "fenced acknowledgement")
+      (when "containment receipt is durable")
+      (where "Agora Moira")
+      (why "implicated owner cannot adjudicate alone")
+      (how "durable orientation and bypass")
+      (extent "no resume")
+      (examples "authority signal acknowledged"))
+    (precondition "andon-scope-fenced's outcomes hold; the signal fence authority tuple pre-fence state affected dependencies contained-or-unknown workers grants processes evidence privacy duties and triage independence are exact; a qualified recipient durably acknowledges and orients the reporter; the implicated owner is not sole adjudicator; every signal and dedup linkage is retained; and all affected effects remain fenced"))
+
+  (edge
+    (from andon-scope-fenced)
+    (to andon-ack-escalated)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "escalate missed acknowledgement while preserving fence")
+      (values responsiveness containment)
+      (outcomes "fenced signal bypasses silence")
+      (who "Hermes supervisor Moira and emergency human path")
+      (what "fenced ack timeout")
+      (when "bounded deadline expires")
+      (where "next necessary level")
+      (why "fence cannot become invisible")
+      (how "direct escalation")
+      (extent "fence unchanged")
+      (examples "implicated owner silent"))
+    (precondition "andon-scope-fenced's outcomes hold; no qualified acknowledgement is durably committed by the bounded deadline; the exact signal and fence receipts scope dependencies and contained-or-unknown resources remain unchanged; escalation bypasses the implicated chain to the next necessary level including emergency human access; and silence never narrows containment"))
+
+  (edge
+    (from andon-ack-escalated)
+    (to andon-ack-escalated)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "continue bounded acknowledgement escalation")
+      (values direct-access)
+      (outcomes "next level is attempted without losing evidence")
+      (who "Hermes supervisor Moira and emergency human path")
+      (what "iterative escalation")
+      (when "current level misses deadline and another qualified level exists")
+      (where "next accountable level")
+      (why "one silent level cannot suppress")
+      (how "retain signal and advance route")
+      (extent "no authority change")
+      (examples "escalate owner to MD to sponsor"))
+    (precondition "andon-ack-escalated's outcomes hold; the current qualified level misses its exact acknowledgement deadline; another necessary accountable or emergency human level remains available and has not yet been attempted; signal evidence privacy and any fence remain unchanged; and escalation history is durably appended"))
+
+  (edge
+    (from andon-ack-escalated)
+    (to recovery-held)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "retain terminal-unavailable acknowledgement hold")
+      (values containment epistemic-honesty)
+      (outcomes "signal remains visible and affected scope stays fenced where required")
+      (who "Moira Aegis and emergency governance owner")
+      (what "acknowledgement unavailable hold")
+      (when "all admitted levels are unavailable")
+      (where "Chronos and emergency record")
+      (why "silence cannot mean safe")
+      (how "retain exact unresolved state")
+      (extent "no resume")
+      (examples "all configured owners unreachable"))
+    (precondition "andon-ack-escalated's outcomes hold; every admitted accountable and emergency acknowledgement level has been attempted and is provably unavailable or timed out; no further route is configured; all signal and fence evidence remains durable; affected material scope stays fenced; Chronos links the governance resolution owner; and unavailable never becomes closed"))
+
+  (edge
+    (from andon-triaged)
+    (to andon-scope-fenced)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "fence material risk discovered during triage")
+      (values containment)
+      (outcomes "affected scope stops immediately")
+      (who "Aegis and independent adjudicator")
+      (what "triage escalation")
+      (when "material risk emerges")
+      (where "affected scope")
+      (why "initial classification may be wrong")
+      (how "expand only proven dependency closure")
+      (extent "no reporter authority")
+      (examples "operational signal reveals semantic risk"))
+    (precondition "andon-triaged's outcomes hold and evidence reveals credible or unresolved safety semantic authority security human-harm retaliation or outcome-truth risk not already fenced; Aegis atomically commits the minimum-safe fence before further affected effects; inability to prove isolation requires broader containment; and the reporter gains no decision authority"))
+
+  (edge
+    (from andon-triaged)
+    (to andon-disposed)
+    (emit andon-disposed)
+
+    (rosetta
+      (intent "dispose a nonmaterial or exactly resolved Andon class")
+      (values due-process nonretaliation)
+      (outcomes "typed disposition and follow-up are exact")
+      (who "independent adjudicator and accountable owner")
+      (what "Andon disposition")
+      (when "no material uncertainty remains")
+      (where "Chronos Agora")
+      (why "close the loop without chilling reports")
+      (how "owner receipt and linked work")
+      (extent "no automatic resume authority")
+      (examples "duplicate linked" "mistaken with evidence"))
+    (precondition "andon-triaged's outcomes hold; the exact outcome is one of confirmed ordinary improvement disproven-with-evidence duplicate-linked out-of-scope-rerouted or malicious-abuse-confirmed through separate due process; no unresolved material risk or affected fence remains; good-faith mistake is never abuse; deduplication batching and rate shaping change presentation only and preserve every receipt; suspected flooding is isolated without erasing underlying reports; retaliation or concealment is a separate governance violation; and Chronos links any resolution or recurrence work"))
+
+  (edge
+    (from andon-scope-fenced)
+    (to andon-disposed)
+    (emit andon-disposed)
+
+    (rosetta
+      (intent "dispose a material Andon only after exact reconciliation")
+      (values semantic-preservation accountable-resume)
+      (outcomes "resume hold or termination facts are proven")
+      (who "semantic owners IV&V Aegis Moira and sponsor where gated")
+      (what "fenced Andon resolution")
+      (when "hazard and effect truth are exact")
+      (where "owner boundaries")
+      (why "approval cannot cure uncertainty")
+      (how "fold independent receipts")
+      (extent "no silent resume")
+      (examples "authority corrected and fresh lease issued"))
+    (precondition "andon-scope-fenced's outcomes hold; exact hazard effect authority and outcome truth is reconciled or an independently proven idempotent or compensating recovery is safe; affected workers grants processes and receipts are settled; semantic owners and IV&V receipt closure; dissent residual risk retaliation status and recurrence work remain visible; sponsor disposition exists where scope risk authority go-no-go rollout or reasonable advocacy requires it; and Aegis records any fresh nonportable authority epoch lease delegation and expiry"))
+
+  (edge
+    (from andon-scope-fenced)
+    (to recovery-held)
+    (emit andon-disposed)
+
+    (rosetta
+      (intent "retain unresolved fenced Andon without false reconciliation")
+      (values containment epistemic-honesty)
+      (outcomes "unknown remains durable and no resume is possible")
+      (who "accountable owners Moira and sponsor where gated")
+      (what "unresolved Andon hold")
+      (when "bounded investigation cannot establish truth")
+      (where "Chronos Aegis")
+      (why "unknown cannot be approved away")
+      (how "link evidence and resolution owner")
+      (extent "no execution")
+      (examples "provider effect truth unavailable"))
+    (precondition "andon-scope-fenced's outcomes hold; bounded independent investigation cannot reconcile exact hazard effect authority or outcome truth and no independently proven idempotent or compensating recovery exists; every known affected resource remains fenced and unknown containment is explicit; dissent reporter-safe status and evidence are retained; Chronos links the resolution owner; and neither sponsor direction nor silence authorizes resume"))
+
+  (edge
+    (from andon-disposed)
+    (to re-delegated)
+    (emit recovery-rebound)
+
+    (rosetta
+      (intent "resume affected work under explicit fresh disposition")
+      (values explicit-recovery least-authority)
+      (outcomes "last proven frontier resumes without duplicate effect")
+      (who "accountable owner and Aegis")
+      (what "Andon resume")
+      (when "disposition authorizes continuation")
+      (where "Chronos Daimon")
+      (why "reporter voice is not resume authority")
+      (how "fresh tuple and exact frontier")
+      (extent "no stale authority")
+      (examples "resume after corrected lease"))
+    (precondition "andon-disposed's outcomes hold; the accountable owner explicitly selects resume and exact pre-fence state scope dependencies signal and dedup identities reconciliation or compensation proof residual risk dissent human-gate receipt fresh authority delegation epoch expiry and resume time are retained; no duplicate-effect possibility remains; and reporter status alone neither grants nor denies resume"))
+
+  (edge
+    (from andon-disposed)
+    (to recovery-held)
+    (emit recovery-inspection)
+
+    (rosetta
+      (intent "retain terminal or unresolved Andon hold")
+      (values containment human-agency)
+      (outcomes "affected scope stays fenced")
+      (who "accountable owner and sponsor where gated")
+      (what "Andon hold")
+      (when "resume is unsafe or declined")
+      (where Chronos)
+      (why "disposition need not resume")
+      (how "retain resolution link")
+      (extent "no execution")
+      (examples "residual effect truth unknown"))
+    (precondition "andon-disposed's outcomes hold and the exact disposition is unresolved-fenced terminal-hold or sponsor no-go; affected scope authority and effects remain fenced; resolution owner and required evidence are linked in Chronos; and silence timeout or hierarchy pressure cannot imply safety"))
+
+  (edge
+    (from andon-disposed)
+    (to recovery-terminated)
+    (emit andon-disposed)
+
+    (rosetta
+      (intent "terminate an Andon-affected branch after exact settlement")
+      (values accountable-closure nonretaliation)
+      (outcomes "no affected work authority or effect remains active")
+      (who "accountable semantic owners Aegis Moira and IV&V")
+      (what "Andon termination")
+      (when "disposition selects terminal closure")
+      (where "Chronos and owner stores")
+      (why "confirmed risk need not be forced into hold or resume")
+      (how "settle exact workset and retain history")
+      (extent "no output acceptance or restart")
+      (examples "unsafe attempt retired"))
+    (precondition "andon-disposed's outcomes hold; its exact disposition selects termination; every affected worker process endpoint session grant delegation child effect and receipt is conclusively settled or explicitly compensated by independently proven semantics; no duplicate-effect possibility remains; evidence dissent reporter-safe status nonretaliation review recurrence work and any human-gate receipt are retained; and termination does not accept unauthorized output"))
+
+  (edge
+    (from andon-disposed)
+    (to andon-disposed)
+    (emit andon-disposed)
+
+    (rosetta
+      (intent "spawn a separate primary work incarnation for rerouted Andon work while the child remains disposed")
+      (values owner-truth least-authority)
+      (outcomes "new primary incarnation and owner path are distinct from the disposed Andon child and affected branch")
+      (who "Chronos new accountable director Aegis and Moira")
+      (what "Andon reroute spawn")
+      (when "disposition selects a different owner or semantic boundary")
+      (where Chronos)
+      (why "reroute must not reuse stale work authority")
+      (how "fresh primary incarnation through sponsor intent ensemble and portfolio admission")
+      (extent "no silent continuation")
+      (examples "security concern rerouted to Aegis work"))
+    (precondition "andon-disposed's outcomes hold; its exact disposition selects out-of-scope reroute; the original affected branch is settled held or independently fenced and the Andon child remains disposed; one separately typed primary machine incarnation is durably spawned at sponsor-intent-bound with explicit signal linkage and must pass current ensemble and portfolio governance before any Chronos admission; that primary incarnation later obtains a fresh task incarnation attempt owner dependency resolution identity acceptance obligations and nonportable Aegis authority where needed; and no stale context idempotency delegation priority or effect identity is reused"))
+
+  (edge
+    (from andon-raised)
+    (to andon-raised)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle duplicate or unrelated signal while receipt awaits acknowledgement")
+      (values nonchilling pluralism)
+      (outcomes "existing and new evidence remain correctly correlated")
+      (who "Andon owner")
+      (what "active signal update")
+      (when "another signal arrives")
+      (where "durable signal store")
+      (why "signals must neither conflict nor overwrite")
+      (how "deduplicate or spawn independent instance")
+      (extent "no deadline reset")
+      (examples duplicate "unrelated concern"))
+    (precondition "exactly one disjoint case holds: an exact duplicate with no wider scope or new material fact is durably linked to the existing incident without resetting acknowledgement or containment; or an unrelated signal receives a fresh incident identity containment disposition acknowledgement deadline route and owner while the current instance remains unchanged; related materially wider evidence is ineligible here and must expand containment"))
+
+  (edge
+    (from andon-ack-escalated)
+    (to andon-ack-escalated)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle duplicate or unrelated signal during acknowledgement escalation")
+      (values nonchilling pluralism)
+      (outcomes "escalation remains exact")
+      (who "Andon owner")
+      (what "active signal update")
+      (when "another signal arrives")
+      (where "durable signal store")
+      (why "silence cannot merge incidents")
+      (how "deduplicate or spawn independent instance")
+      (extent "no escalation reset")
+      (examples "repeat while waiting"))
+    (precondition "exactly one disjoint case holds: an exact duplicate is linked without resetting current escalation or fence; or an unrelated signal starts a fresh independent Andon instance while this escalation remains unchanged; related materially wider evidence is ineligible and must expand containment"))
+
+  (edge
+    (from andon-acknowledged)
+    (to andon-acknowledged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle duplicate or unrelated signal after acknowledgement")
+      (values nonchilling pluralism)
+      (outcomes "triage ownership remains exact")
+      (who "Andon owner")
+      (what "active signal update")
+      (when "another signal arrives")
+      (where "durable signal store")
+      (why "acknowledgement is incident-local")
+      (how "deduplicate or spawn independent instance")
+      (extent "no authority")
+      (examples "second reporter"))
+    (precondition "exactly one disjoint case holds: an exact duplicate is linked with distinct reporter protection and no scope change; or an unrelated signal starts a fresh independent Andon instance; related materially wider evidence is ineligible and must expand containment"))
+
+  (edge
+    (from andon-triaged)
+    (to andon-triaged)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle duplicate or unrelated signal during triage")
+      (values nonchilling pluralism)
+      (outcomes "classification remains incident-local")
+      (who "independent adjudicator")
+      (what "active signal update")
+      (when "another signal arrives")
+      (where "durable signal store")
+      (why "new evidence must be correlated honestly")
+      (how "deduplicate or spawn independent instance")
+      (extent "no disposition change")
+      (examples "duplicate observation"))
+    (precondition "exactly one disjoint case holds: an exact duplicate is linked without changing classification; or an unrelated signal starts a fresh independent Andon instance while current triage remains unchanged; related materially wider evidence is ineligible and must expand containment"))
+
+  (edge
+    (from andon-scope-fenced)
+    (to andon-scope-fenced)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle duplicate wider or unrelated signal while fenced")
+      (values containment nonchilling pluralism)
+      (outcomes "fence and incident identities remain exact")
+      (who "Aegis and independent adjudicator")
+      (what "fenced signal update")
+      (when "another signal arrives")
+      (where "affected scope and signal store")
+      (why "fences must not conflict or erase evidence")
+      (how "link expand or spawn")
+      (extent "never narrow")
+      (examples duplicate "wider dependency" "unrelated incident"))
+    (precondition "exactly one disjoint case holds: exact duplicate links without changing scope; related materially wider evidence atomically expands the minimum-safe fence and proven dependency closure before effects; or unrelated evidence starts a fresh independent Andon instance while this fence remains unchanged; every receipt is retained and no local owner narrows unproven isolation"))
+
+  (edge
+    (from andon-disposed)
+    (to andon-disposed)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "handle post-disposition signal without treating closure as immunity")
+      (values epistemic-honesty nonchilling)
+      (outcomes "history and new evidence remain exact")
+      (who "Andon owner")
+      (what "post-disposition update")
+      (when "another signal arrives")
+      (where "durable signal store")
+      (why "closure can be challenged")
+      (how "link duplicate or spawn new instance")
+      (extent "no automatic reopen")
+      (examples repeat "new material fact"))
+    (precondition "exactly one disjoint case holds: an exact evidence-free duplicate is linked without reopening; or any new material fact wider related claim or unrelated concern receives a fresh signal identity and related-or-independent Andon instance with exact containment; prior disposition remains historical evidence and cannot suppress the new instance"))
+
+  (edge
+    (from andon-ack-escalated)
+    (to andon-scope-fenced)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "expand containment during acknowledgement escalation")
+      (values containment)
+      (outcomes "wider fence committed")
+      (who Aegis)
+      (what "scope expansion")
+      (when "related material evidence widens risk")
+      (where "dependency closure")
+      (why "silence cannot block containment")
+      (how "atomic expansion")
+      (extent "escalation history retained")
+      (examples "control plane implicated"))
+    (precondition "related evidence is not an exact duplicate and credibly widens affected scope dependency closure or material class; Aegis commits expansion before effects; acknowledgement escalation history remains linked; and no reporter gains authority"))
+
+  (edge
+    (from andon-acknowledged)
+    (to andon-scope-fenced)
+    (emit andon-progress)
+
+    (rosetta
+      (intent "expand containment after acknowledgement")
+      (values containment)
+      (outcomes "wider fence committed")
+      (who "Aegis and triage owner")
+      (what "scope expansion")
+      (when "related material evidence widens risk")
+      (where "dependency closure")
+      (why "acknowledgement is not final scope")
+      (how "atomic expansion")
+      (extent "no resume")
+      (examples "new dependent worker"))
+    (precondition "related evidence is not an exact duplicate and credibly widens affected scope dependency closure or material class; Aegis commits expansion before effects; acknowledgement and reporter-safe status remain; and independent triage continues"))
+
+  (signal andon-raised
+    (rosetta
+      (intent "persist universal direct stop or escalation and spawn a linked independent Andon saga without consuming the caller's operating state")
+      (values speak-up-safety)
+      (outcomes "signal and incident identity affected tuple containment disposition acknowledgement deadline routing and privacy status observable while the source state token is retained")
+      (who "any participant and owner outbox")
+      (what "Andon event and linked saga")
+      (when "signal raised")
+      (where "Hermes Agora Chronos Oculus")
+      (why "prevent suppression without making voice authoritative")
+      (how "immutable minimized correlation and source-state self-loop")
+      (extent "no authority task mutation or sensitive evidence leakage")
+      (examples "outcome-unknown signal")))
+
+  (signal andon-progress
+    (rosetta
+      (intent "persist Andon containment acknowledgement escalation triage and investigation progress without claiming disposition")
+      (values responsiveness semantic-precision)
+      (outcomes "stage latency fence scope routing independence and telemetry debt observable")
+      (who "Aegis Moira adjudicator and owner outbox")
+      (what "Andon progress event")
+      (when "stage advances")
+      (where "Hermes Agora Chronos Oculus")
+      (why "orient reporters and owners")
+      (how "typed stage and linked IDs")
+      (extent "not disposition resume or authority")
+      (examples fenced acknowledged triaged)))
+
+  (signal andon-disposed
+    (rosetta
+      (intent "persist accountable Andon triage and disposition")
+      (values nonretaliation accountability)
+      (outcomes "response latency class recurrence dissent reporter-safe status and resume evidence observable")
+      (who "independent adjudicator and owners")
+      (what "Andon disposition event")
+      (when "triaged fenced resolved held or resumed")
+      (where "Hermes Agora Chronos Oculus")
+      (why "measure response and learning")
+      (how "typed outcome and linked IDs")
+      (extent "Oculus is nonauthoritative")
+      (examples duplicate-linked "confirmed and resumed")))
+
+  (signal ensemble-checked
+    (rosetta
+      (intent "record ensemble fit")
+      (values equity)
+      (outcomes "roles overlap dissent visible")
+      (who Moira)
+      (what "ensemble event")
+      (when checked)
+      (where "Hermes Oculus")
+      (why "govern teams")
+      (how "role facts")
+      (extent advisory)
+      (examples "all_orthogonal false")))
+
+  (signal portfolio-decomposed
+    (rosetta
+      (intent "record tranche plan")
+      (values alignment)
+      (outcomes "critical path visible")
+      (who "Managing Director")
+      (what "portfolio event")
+      (when decomposed)
+      (where "Hermes Chronos")
+      (why "track drift")
+      (how "task links")
+      (extent "no execution")
+      (examples "owner kernel dependencies")))
+
+  (signal chronos-work-admitted
+    (rosetta
+      (intent "record authoritative work admission")
+      (values traceability)
+      (outcomes "revision and receipt visible")
+      (who Chronos)
+      (what "task event")
+      (when admitted)
+      (where "Hermes Oculus")
+      (why "correlate work")
+      (how "task identity")
+      (extent "no priority inference")
+      (examples "revision six")))
+
+  (signal design-context-assembled
+    (rosetta
+      (intent "record context manifest")
+      (values provenance)
+      (outcomes "source digests and SME roles visible")
+      (who "Vellum Dendrite")
+      (what "context event")
+      (when assembled)
+      (where "Hermes Oculus")
+      (why "measure context")
+      (how "digests and counts")
+      (extent "no content")
+      (examples "three documents")))
+
+  (signal rune-designed
+    (rosetta
+      (intent "record canonical design identity")
+      (values semantic-preservation)
+      (outcomes "Rune digest visible")
+      (who Rune)
+      (what "design event")
+      (when authored)
+      (where Hermes)
+      (why lineage)
+      (how "source digest")
+      (extent "no projection")
+      (examples "lease Rune")))
+
+  (signal scry-proven
+    (rosetta
+      (intent "record design proof")
+      (values compiler-integrity)
+      (outcomes "IR holes unsupported visible")
+      (who Scry)
+      (what "proof event")
+      (when compiled)
+      (where "Hermes Oculus")
+      (why "gate projection")
+      (how digests)
+      (extent "not runtime proof")
+      (examples "zero holes")))
+
+  (signal design-arbitrated
+    (rosetta
+      (intent "record director concurrence and dissent")
+      (values accountability)
+      (outcomes "owner positions visible")
+      (who "Moira directors")
+      (what "review event")
+      (when arbitrated)
+      (where "Hermes Chronos")
+      (why "preserve disagreement")
+      (how "signed recommendations")
+      (extent "no human decision")
+      (examples "Aegis READY")))
+
+  (signal work-routed
+    (rosetta
+      (intent "record deterministic local or frontier selection")
+      (values economics)
+      (outcomes "typed reason and cheaper-stage evidence visible")
+      (who "component director")
+      (what "routing event")
+      (when selected)
+      (where "Hermes Oculus")
+      (why "control token spend")
+      (how "route class and reason")
+      (extent "no execution")
+      (examples "deterministic first")))
+
+  (signal delegation-issued
+    (rosetta
+      (intent "record immutable worker tuple")
+      (values least-authority)
+      (outcomes "owner lease scope profile context tools budget visible")
+      (who "Aegis Daimon director")
+      (what "delegation event")
+      (when issued)
+      (where "Hermes Oculus")
+      (why "audit work")
+      (how "digests and expiry")
+      (extent "no secrets")
+      (examples "local test worker")))
+
+  (signal work-settled
+    (rosetta
+      (intent "record worker outcome and economics")
+      (values evidence)
+      (outcomes "tokens cost elapsed refusals yield visible")
+      (who "worker owner Hermes Oculus")
+      (what "settlement event")
+      (when settled)
+      (where Oculus)
+      (why "measure value")
+      (how "typed unavailable")
+      (extent "no acceptance")
+      (examples "tokens zero only when proven no launch")))
+
+  (signal experiment-admitted
+    (rosetta
+      (intent "record experiment envelope")
+      (values bounded-learning)
+      (outcomes "hypothesis budgets stop conditions visible")
+      (who "experiment owner")
+      (what "experiment event")
+      (when admitted)
+      (where "Hermes Oculus Chronos")
+      (why "prevent escape hatch")
+      (how "bound facts")
+      (extent "not production")
+      (examples "dry fit")))
+
+  (signal experiment-settled
+    (rosetta
+      (intent "record experimental learning")
+      (values epistemic-honesty)
+      (outcomes "result limits surprises visible")
+      (who "experiment owner")
+      (what "experiment result")
+      (when settled)
+      (where "Hermes Oculus")
+      (why learn)
+      (how "hypothesis comparison")
+      (extent "not qualification")
+      (examples "lease failure proven")))
+
+  (signal component-review-complete
+    (rosetta
+      (intent "record owner recommendation")
+      (values accountability)
+      (outcomes "READY dissent nonclaims visible")
+      (who "component director")
+      (what "component review")
+      (when complete)
+      (where "Hermes Chronos")
+      (why "owner acceptance")
+      (how "signed packet")
+      (extent "local boundary")
+      (examples "NOT READY")))
+
+  (signal cross-director-arbitrated
+    (rosetta
+      (intent "record Managing Director decision")
+      (values coherence)
+      (outcomes "portfolio recommendation and dissent visible")
+      (who "Managing Director Moira")
+      (what "arbitration event")
+      (when complete)
+      (where "Hermes Chronos")
+      (why "system alignment")
+      (how "owner packet fold")
+      (extent "not sponsor gate")
+      (examples "hold execution")))
+
+  (signal human-gate-requested
+    (rosetta
+      (intent "record exact sponsor question")
+      (values human-agency)
+      (outcomes "queue latency rationale visible")
+      (who "Managing Director Moira")
+      (what "gate request")
+      (when required)
+      (where "Hermes agenda Oculus")
+      (why "orient sponsor")
+      (how "challenge digest")
+      (extent "no answer")
+      (examples go-no-go)))
+
+  (signal human-gate-decided
+    (rosetta
+      (intent "record sponsor disposition")
+      (values human-agency)
+      (outcomes "outcome latency conditions visible")
+      (who sponsor)
+      (what "gate decision")
+      (when decided)
+      (where "Hermes Moira Chronos")
+      (why accountability)
+      (how "bound response")
+      (extent "not blanket authority")
+      (examples no-go)))
+
+  (signal outcome-accepted
+    (rosetta
+      (intent "record internal accepted outcome")
+      (values honest-completion)
+      (outcomes "value nonclaims next work visible")
+      (who "Managing Director")
+      (what "acceptance event")
+      (when accepted)
+      (where "Hermes Chronos Oculus")
+      (why "continue recursion")
+      (how "owner receipt fold")
+      (extent "not rollout")
+      (examples "projection qualified")))
+
+  (signal role-drift-detected
+    (rosetta
+      (intent "record director or delegation boundary violation")
+      (values role-integrity)
+      (outcomes "fence reason and affected work visible")
+      (who "Aegis supervisor")
+      (what "role drift event")
+      (when detected)
+      (where "Hermes Oculus Chronos")
+      (why "correct operating model")
+      (how "typed violation")
+      (extent "no retroactive experiment")
+      (examples "MD fixture operation")))
+
+  (signal recovery-inspection
+    (rosetta
+      (intent "record exact role recovery obligation")
+      (values accountability)
+      (outcomes "incident boundary gap or experiment class visible")
+      (who "proper owner")
+      (what "recovery event")
+      (when "inspection starts")
+      (where "Hermes Chronos")
+      (why "avoid normalization")
+      (how "owner facts")
+      (extent "no retry")
+      (examples "orphan inspection")))
+
+  (signal recovery-rebound
+    (rosetta
+      (intent "record fresh proper delegation")
+      (values recoverability)
+      (outcomes "new lease and last proven state visible")
+      (who "component director")
+      (what "rebound event")
+      (when re-delegated)
+      (where "Hermes Oculus")
+      (why "resume safely")
+      (how "new tuple digest")
+      (extent "no stale context")
+      (examples "team resumes"))))

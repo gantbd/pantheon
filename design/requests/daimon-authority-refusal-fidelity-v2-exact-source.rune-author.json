@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "No publication, sibling mutation, implementation acceptance, or rollout authority is requested; this is a private exact-existing-source controller projection probe.",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:c7a6fb381e16ef287d1e78750a6fc946c78dd9a71e441850de5341c290fc4330",
+      "sha256:87c4053c2ed8301e1f3465f9cc1367ee4948413e6b0a67d0e1f298f6a0ffa1c9",
+      "independent-review:admit-design-progression-only"
+    ],
+    "dissent": [
+      "A reconstructed request-dialect candidate would be weaker than the admitted canonical Rune because the current dialect cannot express exact existing source, structural refs, or epistemic tier.",
+      "A successful direct Smith controller projection is not an effectful Daimon owner integration or runtime qualification.",
+      "Withhold unless an exact target manifest maps every generated transition, refusal, correlation, provider-call-zero oracle, and observation to qualified Daimon owner seams."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "exact_sources": [
+    {
+      "path": "design/runes/daimon-authority-refusal-fidelity-v2-target.machine.rune",
+      "sha256": "sha256:c7a6fb381e16ef287d1e78750a6fc946c78dd9a71e441850de5341c290fc4330"
+    },
+    {
+      "path": "design/runes/daimon-authority-refusal-fidelity-v2-target-tests.machine.rune",
+      "sha256": "sha256:87c4053c2ed8301e1f3465f9cc1367ee4948413e6b0a67d0e1f298f6a0ffa1c9"
+    }
+  ]
+}

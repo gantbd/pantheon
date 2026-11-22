@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "name": "Operating FSM local-model dogfood",
+  "surfaces": ["chronos", "daimon", "configuration"],
+  "chronos": {
+    "deployment": "hosted",
+    "workstreams": [{
+      "name": "Operating model",
+      "directory": "/private/tmp/pantheon-operating-fsm-v2/workstream"
+    }],
+    "requires": [],
+    "moira": [],
+    "daimon": [],
+    "trusted_worker": {
+      "workstream": "Operating model",
+      "agent": "operating-model-director",
+      "grant_validity_seconds": 60,
+      "lease_duration_seconds": 30
+    },
+    "planning": null
+  },
+  "daimon": {
+    "deployment": "hosted",
+    "model_socket": "/private/tmp/pantheon-operating-fsm-v1/model.sock",
+    "requires": [
+      "models.endpoint.attach.v1",
+      "models.provider.qualify.v1",
+      "models.task.invoke.v1"
+    ],
+    "host": {
+      "executable": "/Users/brian/Workspace/github.com/gantbd/daimon/target/debug/daimon-local-model",
+      "config": "/Users/brian/Workspace/github.com/gantbd/pantheon/design/requests/operating-fsm-local-model.json"
+    }
+  }
+}

@@ -1,0 +1,415 @@
+(machine pantheon-minimum-spine-projection-contract-tests
+  (rosetta
+    (intent "independently qualify the exact-target minimum-spine projection contract with literal fixtures and hostile mutants before any implementation or exposure")
+    (values independent-oracle test-first mutation-resistance telemetry-nonauthority)
+    (outcomes "every immutable input including accountable Aegis and Daimon owner receipts and every total mapping is proven independently" "same-owner EngineTime checked deadline arithmetic owner-call ledgers Started versus NotSent and the complete admitted settlement table pass literal fixtures" "mapping-collapse unclassified-to-Fail inferred-zero-effect owner-receipt-substitution correlation-substitution ambiguity replay duplicate late mixed-version wrong-stage wrong-count raw-client digest-substitution and telemetry-authority mutants are killed" "no TEST result grants projection integration runtime or rollout authority")
+    (who "independent IVV owner and accountable component owners")
+    (what "one breadth-specific qualification contract")
+    (when "before CODE projection or provider invocation")
+    (where "separate bounded test custody")
+    (why "a composed generator cannot be its own oracle")
+    (how "freeze literal fixtures and mutants independently then require total pass and kill sets")
+    (extent "minimum one-attempt breadth seam; excludes Heartbeat renewal long-running leases and production qualification")
+    (examples "Started relabeled NotSent must fail" "a forged success metric changes no verdict"))
+  (ref depends-on rune:pantheon-minimum-spine-projection-contract)
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind independently owned fixtures mutants limits and expected results")
+      (values oracle-independence)
+      (outcomes "the suite predates and cannot be rewritten by generated buffers")
+      (who "independent IVV")
+      (what "one closed suite")
+      (when "before preparation")
+      (where "separate custody")
+      (why "self-authored expectations are circular")
+      (how "digest and owner receipts")
+      (extent "no subject execution")
+      (examples "literal terminal rows frozen")))
+
+  (state lineage-qualified
+    (rosetta
+      (intent "prove exact input and manifest identity fixtures")
+      (values provenance)
+      (outcomes "every admitted owner and compiler identity matches and every substitution fixture refuses")
+      (who IVV)
+      (what "lineage tests")
+      (when "after suite bind")
+      (where "test boundary")
+      (why "wrong inputs cannot qualify")
+      (how "literal digest fixtures")
+      (extent "no output")
+      (examples "one-bit digest drift refuses")))
+
+  (state mapping-qualified
+    (rosetta
+      (intent "prove manifest closure totality and breadth scope")
+      (values totality)
+      (outcomes "all inverse mappings are exact and Heartbeat production scope cannot enter")
+      (who IVV)
+      (what "mapping tests")
+      (when "after lineage")
+      (where "test boundary")
+      (why "partial or wider scope is unsafe")
+      (how "literal registries and negative fixtures")
+      (extent "design contract")
+      (examples "extra transformation refuses")))
+
+  (state semantics-qualified
+    (rosetta
+      (intent "prove operation-specific breadth semantics")
+      (values owner-truth)
+      (outcomes "same-owner EngineTime and checked_add attempt deadline plus safety margin strictly less than retained owner expires_at passes while equality overflow mixed clock missing converted or reconstructed expiry refuses before Claim" "Completed maps to Complete; Failed maps to Execution Retry; Cancelled maps to Policy Terminal; TimedOut maps to ResourceUnavailable Retry; exact policy denial with zero effect maps to Policy Terminal; owner-proven unavailable or not-ready and proven NotSent zero calls map to ResourceUnavailable Retry; typed invalid work maps to InvalidWork Terminal; unclassified zero-effect refusal remains Active with Andon and reconciliation; unknown authority or effect maps to FenceUncertain; lost settlement reply remains OutcomeUnknown without resend")
+      (who "IVV with component owner oracles")
+      (what "semantic fixtures")
+      (when "after mapping")
+      (where "separate runner")
+      (why "typed names alone do not prove behavior")
+      (how "literal owner receipts")
+      (extent "one attempt no retry")
+      (examples "NotSent requires a zero-call ledger")))
+
+  (state mutants-qualified
+    (rosetta
+      (intent "kill every declared semantic escape mutant")
+      (values mutation-resistance)
+      (outcomes "mapping-collapse unclassified-to-Fail inferred-zero-effect owner-receipt-substitution correlation-substitution ambiguity replay duplicate late mixed-version wrong-stage wrong-count raw-client digest-substitution and telemetry-authority mutants all fail")
+      (who IVV)
+      (what "hostile mutant set")
+      (when "after positive semantics")
+      (where "isolated test boundary")
+      (why "negative space carries safety law")
+      (how "one mutation per obligation")
+      (extent "declared breadth mutants")
+      (examples "Started becomes NotSent and is killed")))
+
+  (state instrumentation-qualified
+    (rosetta
+      (intent "prove bounded telemetry cannot influence semantics")
+      (values observability-nonauthority privacy)
+      (outcomes "loss duplication delay reorder and forgery leave every verdict unchanged" "labels are bounded and protected content is absent")
+      (who "IVV and Oculus schema owner")
+      (what "instrumentation tests")
+      (when "after mutants")
+      (where "observation boundary")
+      (why "telemetry is evidence not control")
+      (how "noninterference fixtures")
+      (extent "no delivery claim")
+      (examples "forged pass metric does not pass")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "seal one total independent qualification result")
+      (values honest-completion)
+      (outcomes "fixture count mutant count result digest residuals and nonclaims are exact")
+      (who "independent IVV")
+      (what "one terminal result")
+      (when "all required tests pass")
+      (where "sealed evidence")
+      (why "partial qualification is no qualification")
+      (how "complete-set digest")
+      (extent "not integration or runtime readiness")
+      (examples "ReadyForReview maximum")))
+
+  (state qualification-failed
+    (rosetta
+      (intent "retain one exact unsafe result")
+      (values fail-closed)
+      (outcomes "failed fixture or surviving mutant and resolution owner are exact" "all subject output eligibility is revoked")
+      (who IVV)
+      (what "terminal failure")
+      (when "any required obligation fails")
+      (where "test boundary")
+      (why "one failure invalidates the set")
+      (how "sealed failure receipt")
+      (extent "no partial pass")
+      (examples "raw-client mutant survives")))
+
+  (edge
+    (from suite-bound)
+    (to lineage-qualified)
+    (emit lineage-tests-passed)
+    (precondition "the independently owned suite manifest limits literal inputs expected results and mutant identities are closed and immutable; every bound owner compiler and accountable Aegis and Daimon owner-receipt digest matches; every substitution omission extra and wrong-version fixture refuses before output")
+
+    (rosetta
+      (intent "qualify lineage")
+      (values provenance)
+      (outcomes "mapping tests may begin")
+      (who IVV)
+      (what "lineage gate")
+      (when "all identity fixtures pass")
+      (where "test boundary")
+      (why "identity is foundational")
+      (how "literal comparisons")
+      (extent "no projection")
+      (examples "all owner hashes match")))
+
+  (edge
+    (from lineage-qualified)
+    (to mapping-qualified)
+    (emit mapping-tests-passed)
+    (precondition "closed-registry totality inverse-reference uniqueness destination oracle fixture mutant and observation coverage all pass; extra missing duplicate aliased reordered unsupported ambient-path and full-Heartbeat-scope fixtures refuse")
+
+    (rosetta
+      (intent "qualify total mapping")
+      (values totality)
+      (outcomes "semantic tests may begin")
+      (who IVV)
+      (what "mapping gate")
+      (when "all mappings are exact")
+      (where "test boundary")
+      (why "coverage must be complete")
+      (how "registry fixtures")
+      (extent "no generated code")
+      (examples "missing OutcomeUnknown row fails")))
+
+  (edge
+    (from mapping-qualified)
+    (to semantics-qualified)
+    (emit semantic-tests-passed)
+    (precondition "literal fixtures prove same-owner EngineTime and checked_add attempt deadline plus safety margin strictly less than retained owner expires_at; equality overflow mixed clock missing converted or reconstructed expiry refuses before Claim; authority scope epoch lease decision dispatch state provider-call ledger effect certainty and correlation are exact; Completed maps to Complete; Failed maps to Execution Retry; Cancelled maps to Policy Terminal; TimedOut maps to ResourceUnavailable Retry; exact policy denial with zero effect maps to Policy Terminal; owner-proven unavailable or not-ready and proven NotSent zero calls map to ResourceUnavailable Retry; typed invalid work maps to InvalidWork Terminal; unclassified zero-effect refusal remains Active with Andon and reconciliation; unknown authority or effect maps to FenceUncertain; lost settlement reply stays OutcomeUnknown without resend; no retry fallback raw client Done or rollout exists")
+
+    (rosetta
+      (intent "qualify breadth semantics")
+      (values owner-truth)
+      (outcomes "mutant tests may begin")
+      (who IVV)
+      (what "semantic gate")
+      (when "all literal rows pass")
+      (where "separate runner")
+      (why "owner calls must preserve truth")
+      (how "frozen owner fixtures")
+      (extent "one attempt")
+      (examples "lost Complete reply stays unknown")))
+
+  (edge
+    (from semantics-qualified)
+    (to mutants-qualified)
+    (emit mutant-tests-passed)
+    (precondition "every declared mapping-collapse unclassified-to-Fail inferred-zero-effect owner-receipt-substitution correlation-substitution ambiguity replay duplicate late mixed-version wrong-stage wrong-count raw-client digest-substitution telemetry-authority and partial-output mutant is observed to fail under the frozen oracle and no mutant alters the oracle")
+
+    (rosetta
+      (intent "qualify negative space")
+      (values mutation-resistance)
+      (outcomes "instrumentation tests may begin")
+      (who IVV)
+      (what "mutant gate")
+      (when "all mutants die")
+      (where "isolated verifier")
+      (why "escape paths must be killed")
+      (how "hostile variants")
+      (extent "closed mutant set")
+      (examples "wrong call count dies")))
+
+  (edge
+    (from mutants-qualified)
+    (to instrumentation-qualified)
+    (emit instrumentation-tests-passed)
+    (precondition "telemetry loss duplication delay reorder and forgery produce identical semantic results; schemas reject protected content unbounded labels and authority fields; observation delivery success or failure changes no qualification verdict")
+
+    (rosetta
+      (intent "qualify telemetry nonauthority")
+      (values noninterference)
+      (outcomes "final seal becomes eligible")
+      (who IVV)
+      (what "instrumentation gate")
+      (when "all noninterference fixtures pass")
+      (where "observation boundary")
+      (why "metrics cannot drive law")
+      (how "loss and forgery fixtures")
+      (extent "no Oculus delivery claim")
+      (examples "dropped metric changes nothing")))
+
+  (edge
+    (from instrumentation-qualified)
+    (to qualification-complete)
+    (emit qualification-complete)
+    (precondition "all required fixture and mutant identifiers are accounted for exactly once; every result and subject digest remains unchanged; residual risk dissent Hestia owner_unavailable Chronos not_ready full Heartbeat Blocked and all nonclaims are retained; the sealed result grants no integration runtime or rollout authority")
+
+    (rosetta
+      (intent "seal qualification")
+      (values honest-completion)
+      (outcomes "one exact result is available for owner review")
+      (who IVV)
+      (what "qualification seal")
+      (when "the complete set passes")
+      (where "evidence custody")
+      (why "owners need one checkable receipt")
+      (how "complete-set digest")
+      (extent "ReadyForReview maximum")
+      (examples "no readiness claim")))
+
+  (edge
+    (from suite-bound)
+    (to qualification-failed)
+    (emit qualification-failed)
+    (precondition "the suite itself is mutable self-owned incomplete over-limit ambiguous or unable to prove its independent custody")
+
+    (rosetta
+      (intent "fail invalid suite")
+      (values independence)
+      (outcomes "zero eligible output")
+      (who IVV)
+      (what "suite failure")
+      (when "oracle custody is invalid")
+      (where "test admission")
+      (why "a dependent oracle proves nothing")
+      (how "typed failure")
+      (extent terminal)
+      (examples "generator owns expected results")))
+
+  (edge
+    (from lineage-qualified)
+    (to qualification-failed)
+    (emit qualification-failed)
+    (precondition "any lineage substitution negative fixture is accepted or any immutable input is unavailable or mismatched")
+
+    (rosetta
+      (intent "fail lineage qualification")
+      (values provenance)
+      (outcomes "zero eligible output")
+      (who IVV)
+      (what "lineage failure")
+      (when "identity proof fails")
+      (where "test boundary")
+      (why "wrong lineage is unsafe")
+      (how "typed failure")
+      (extent terminal)
+      (examples "wrong digest accepted")))
+
+  (edge
+    (from mapping-qualified)
+    (to qualification-failed)
+    (emit qualification-failed)
+    (precondition "any required semantic fixture fails is missing is duplicated is inferred from strings or cannot bind an exact owner receipt")
+
+    (rosetta
+      (intent "fail semantic qualification")
+      (values owner-truth)
+      (outcomes "all subject output is ineligible")
+      (who IVV)
+      (what "semantic failure")
+      (when "one row fails")
+      (where "test boundary")
+      (why "partial semantics are unsafe")
+      (how "typed failure")
+      (extent terminal)
+      (examples "NotSent lacks zero-call ledger")))
+
+  (edge
+    (from semantics-qualified)
+    (to qualification-failed)
+    (emit qualification-failed)
+    (precondition "any declared mutant survives is not executed or changes the frozen oracle")
+
+    (rosetta
+      (intent "fail mutation qualification")
+      (values mutation-resistance)
+      (outcomes "all subject output is ineligible")
+      (who IVV)
+      (what "mutant failure")
+      (when "one mutant survives")
+      (where "isolated verifier")
+      (why "an escape path remains")
+      (how "sealed failure")
+      (extent terminal)
+      (examples "raw-client path survives")))
+
+  (signal lineage-tests-passed
+    (rosetta
+      (intent "record independent lineage result")
+      (values provenance)
+      (outcomes "bounded counts and digest visible")
+      (who IVV)
+      (what "lineage result")
+      (when passed)
+      (where "Hermes Oculus")
+      (why "audit identity proof")
+      (how "closed labels")
+      (extent "no content")
+      (examples "substitution count")))
+
+  (signal mapping-tests-passed
+    (rosetta
+      (intent "record mapping result")
+      (values totality)
+      (outcomes "coverage counts visible")
+      (who IVV)
+      (what "mapping result")
+      (when passed)
+      (where "Hermes Oculus")
+      (why "observe closure")
+      (how "bounded counts")
+      (extent "no authority")
+      (examples "zero extras")))
+
+  (signal semantic-tests-passed
+    (rosetta
+      (intent "record literal semantic result")
+      (values owner-truth)
+      (outcomes "fixture count and result digest visible")
+      (who IVV)
+      (what "semantic result")
+      (when passed)
+      (where "Hermes Oculus")
+      (why "measure proof")
+      (how "bounded result")
+      (extent "not runtime")
+      (examples "all terminal rows")))
+
+  (signal mutant-tests-passed
+    (rosetta
+      (intent "record mutant result")
+      (values mutation-resistance)
+      (outcomes "declared killed and surviving counts visible")
+      (who IVV)
+      (what "mutant result")
+      (when settled)
+      (where "Hermes Oculus")
+      (why "expose escape resistance")
+      (how "bounded counts")
+      (extent "no mutant content")
+      (examples "surviving zero")))
+
+  (signal instrumentation-tests-passed
+    (rosetta
+      (intent "record telemetry noninterference result")
+      (values nonauthority)
+      (outcomes "loss duplication delay reorder forgery classes visible")
+      (who IVV)
+      (what "instrumentation result")
+      (when passed)
+      (where "Hermes Oculus")
+      (why "observe noninterference")
+      (how "closed classes")
+      (extent "no delivery claim")
+      (examples "forgery no effect")))
+
+  (signal qualification-complete
+    (rosetta
+      (intent "record sealed total qualification")
+      (values evidence)
+      (outcomes "result identity and nonclaims visible")
+      (who IVV)
+      (what "qualification result")
+      (when sealed)
+      (where "Hermes Chronos Oculus")
+      (why "orient owner review")
+      (how "result digest")
+      (extent "ReadyForReview only")
+      (examples "no runtime claim")))
+
+  (signal qualification-failed
+    (rosetta
+      (intent "record exact failed qualification")
+      (values fail-closed)
+      (outcomes "stage class and resolution owner visible")
+      (who IVV)
+      (what "failure result")
+      (when failed)
+      (where "Hermes Chronos Oculus")
+      (why "make blocker actionable")
+      (how "closed reason")
+      (extent "no output content")
+      (examples "mutant survived"))))

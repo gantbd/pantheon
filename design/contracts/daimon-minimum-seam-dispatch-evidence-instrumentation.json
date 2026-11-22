@@ -1,0 +1,119 @@
+{
+  "schema": "pantheon.daimon.minimum-seam-dispatch-evidence.instrumentation.v1",
+  "authority": "none",
+  "source_of_truth": "daimon_owner_receipt_and_direct_provider_ledger",
+  "attributes": {
+    "allow": [
+      "contract_version",
+      "stage",
+      "disposition_class",
+      "provider_call_disposition",
+      "effect_certainty",
+      "latency_bucket",
+      "result_class",
+      "receipt_digest"
+    ],
+    "closed_values": {
+      "stage": [
+        "aegis",
+        "hestia_readiness",
+        "provider_transport",
+        "provider_execution",
+        "daimon_settlement",
+        "client_observation"
+      ],
+      "disposition_class": [
+        "policy_denied_before_send",
+        "unavailable_before_send",
+        "invalid_work_before_send",
+        "not_sent_before_provider",
+        "unclassified_zero_effect",
+        "started",
+        "completed",
+        "failed",
+        "cancelled",
+        "timed_out",
+        "outcome_unknown"
+      ],
+      "provider_call_disposition": [
+        "zero_owner_proven",
+        "one_started",
+        "unknown"
+      ],
+      "effect_certainty": [
+        "absent",
+        "definitive",
+        "unknown"
+      ],
+      "result_class": [
+        "none",
+        "completed",
+        "failed",
+        "cancelled",
+        "timed_out",
+        "outcome_unknown"
+      ],
+      "latency_bucket": [
+        "lt_10ms",
+        "lt_100ms",
+        "lt_1s",
+        "lt_10s",
+        "gte_10s",
+        "unavailable"
+      ]
+    },
+    "forbid": [
+      "credential",
+      "grant",
+      "raw_identifier",
+      "endpoint",
+      "path",
+      "prompt",
+      "output",
+      "policy_text",
+      "refusal_text",
+      "provider_payload",
+      "stack_trace"
+    ],
+    "metric_label_forbid": [
+      "receipt_digest",
+      "operation_digest",
+      "execution_digest",
+      "task_digest",
+      "provider_digest"
+    ]
+  },
+  "signals": {
+    "red": [
+      "request_count",
+      "error_count_by_closed_disposition",
+      "duration_bucket"
+    ],
+    "use": [
+      "owner_queue_utilization_bucket",
+      "owner_queue_saturation_bucket"
+    ],
+    "golden": [
+      "traffic_count",
+      "latency_bucket",
+      "closed_error_class",
+      "saturation_bucket"
+    ],
+    "cost": [
+      "provider_call_zero_count",
+      "provider_call_one_count",
+      "provider_call_unknown_count",
+      "input_tokens_when_owner_proven",
+      "output_tokens_when_owner_proven"
+    ]
+  },
+  "noninterference": [
+    "observation_drop_does_not_change_owner_state",
+    "observation_duplicate_does_not_change_owner_state",
+    "observation_delay_does_not_change_owner_state",
+    "observation_reorder_does_not_change_owner_state",
+    "observation_forgery_does_not_change_owner_state",
+    "telemetry_never_proves_provider_call_count_or_effect_certainty"
+  ],
+  "delivery_failure": "typed_instrumentation_debt_only"
+}

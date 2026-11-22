@@ -1,0 +1,341 @@
+(machine vellum-revision-bound-change-set-owner-tests
+  (rosetta
+    (intent "independently qualify the Vellum revision-bound change-set owner against coherent capture atomic visibility candidate immutability exact reconciliation path ambiguity observer noninterference and honest persistence semantics")
+    (values independent-oracle adversarial-testing crash-completeness semantic-preservation no-false-durability)
+    (outcomes "safe requires every deterministic trace proposal and publication crash cut NotSent alias mutant stale dependency replay conflict lookup authority freshness cleanup and observation check to pass" "unsafe retains an exact counterexample and forbids projection" "inconclusive retains the missing owner evidence and forbids projection")
+    (who "independent Vellum architecture storage security filesystem test and operations reviewers")
+    (what "one closed qualification machine for the Vellum change-set owner contract")
+    (when "after design admission and before implementation projection publication or agent exposure")
+    (where "pure model traces plus separately qualified real owner journal workspace and storage harnesses")
+    (why "self-consistent proposal code can still mix snapshots partially publish or misclassify uncertain effects")
+    (how "bind exact lineage, enumerate hostile traces and crash cuts, use an independent oracle, kill weakened mutants, and compare observer modes")
+    (extent "design qualification only; no runtime correctness filesystem guarantee performance production or rollout claim")
+    (examples "one stale unchanged schema dependency blocks all publication" "a post-commit lost reply resolves by lookup with no second commit"))
+  (ref depends-on rune:vellum-revision-bound-change-set-owner)
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind a closed independent challenge manifest")
+      (values reproducibility)
+      (outcomes "all traces cuts mutants fixtures profiles and source identities are fixed before execution")
+      (who "qualification owner")
+      (what "closed suite")
+      (when "before tests")
+      (where "qualification boundary")
+      (why "selective evidence hides weakness")
+      (how "digest-bind inputs and oracle")
+      (extent "no readiness claim")
+      (examples "crash matrix bound")))
+
+  (state proposal-certainty-qualified
+    (rosetta
+      (intent "independently qualify proposal operation provenance send certainty authority freshness crash truth and reconciliation before evaluating later freeze and publication law")
+      (values exact-operation no-blind-retry fresh-authority cleanup-honesty)
+      (outcomes "caller-reserved operation provenance NotSent OutcomeUnknown Complete DefinitivelyAbsent RequestConflict incomplete lookup restart and crash-cut families settle" "each actual send or qualified-absent retry has a distinct fresh Aegis decision while read-only lookup has no effect authority" "logical eligibility revocation and physical cleanup evidence remain distinct")
+      (who "independent identity authority transport journal storage and security reviewers")
+      (what "proposal certainty qualification family")
+      (when "after the closed suite is bound and before candidate freeze or publication qualification")
+      (where "pure traces plus separately qualified proposal journal transport and Aegis fixtures")
+      (why "publication lookup cannot substitute for missing proposal custody truth")
+      (how "exercise exact identities transport cuts owner crash cuts lookup algebra authority expiry budget and cleanup mutants")
+      (extent "proposal custody only; no candidate freeze or publication claim")
+      (examples "post-retain lost reply recovers Complete without a second send")))
+
+  (state publication-certainty-qualified
+    (rosetta
+      (intent "independently qualify the complete logical publication operation as distinct from proposal custody")
+      (values distinct-operation exact-send-algebra fresh-authority atomic-visibility)
+      (outcomes "publication operation provenance input approval candidate and every initial resend lookup and absent-retry disposition settle with independent counters" "every actual publication send has a fresh exact Aegis decision" "proposal and publication identities and input digests cannot substitute for each other")
+      (who "independent identity authority transport journal workspace and security reviewers")
+      (what "publication certainty qualification family")
+      (when "after proposal certainty and before remaining freeze persistence and observation qualification")
+      (where "pure traces plus separately qualified publication journal transport Aegis and workspace fixtures")
+      (why "publication is a separate higher-authority effect and cannot inherit proposal idempotency")
+      (how "exercise every initial retry lookup crash refusal and counter branch independently")
+      (extent "logical Vellum publication only; filesystem persistence remains separate")
+      (examples "publication Complete recovers under a different identity than proposal custody")))
+
+  (state qualification-safe
+    (rosetta
+      (intent "retain complete evidence that owner law is preserved")
+      (values complete-evidence)
+      (outcomes "the design is eligible for Scry and Smith compatibility inspection only")
+      (who "qualification owner")
+      (what "safe result")
+      (when "every check passes")
+      (where "qualification record")
+      (why "admit the next bounded step")
+      (how "conjoin independent results")
+      (extent "not implementation readiness")
+      (examples "all mutants killed")))
+
+  (state qualification-unsafe
+    (rosetta
+      (intent "retain a definitive semantic violation")
+      (values fail-closed)
+      (outcomes "projection remains withheld with exact counterexample")
+      (who "qualification and repair owners")
+      (what "unsafe result")
+      (when "any mandatory check fails")
+      (where "qualification record")
+      (why "law cannot be waived")
+      (how "retain trace and owner")
+      (extent "no projection")
+      (examples "one file becomes visible alone")))
+
+  (state qualification-inconclusive
+    (rosetta
+      (intent "retain incomplete evidence without advancement")
+      (values epistemic-honesty)
+      (outcomes "projection remains withheld with missing evidence owner and bounded rerun")
+      (who "qualification and evidence owners")
+      (what "inconclusive result")
+      (when "required evidence cannot settle")
+      (where "qualification record")
+      (why "unknown is not safe")
+      (how "name exact gap")
+      (extent "no readiness claim")
+      (examples "real journal crash harness unavailable")))
+
+  (edge
+    (from suite-bound)
+    (to proposal-certainty-qualified)
+    (emit proposal-certainty-qualified)
+    (precondition "the independently frozen certainty oracle design/evidence/vellum-change-set-operation-certainty-review-matrix.md at SHA-256 bd28bd030bf19b029fb2e09c789b16bf85835748c0e5cf66ca5ba88924bc933c is reproduced byte-exact before execution; proposal reservation refusal independently drives missing malformed bearer unstable wrong-phase wrong-owner and unpersisted cases and asserts reserve=0 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; proposal reservation conflict independently drives duplicate reuse and collision cases while preserving the original allocation and asserts reserve=1 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; proposal initial Aegis refusal independently drives denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget and wrong-decision-revision cases and asserts reserve=1 decision=1 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; after initial NotSent each same refusal class is independently driven for fresh resend authority and asserts reserve=1 decision=2 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; after proposal OutcomeUnknown plus qualified DefinitivelyAbsent each same refusal class is independently driven for fresh absent-retry authority and asserts reserve=1 decision=2 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0; the operation identity provider profile incarnation and allocation receipt are exact; each operation identity is caller-reserved durably persisted before send owner-scoped nonzero stable non-bearer collision-resistant and nonauthoritative; first Vellum use atomically binds the canonical proposal input digest and the same identity with different input conflicts; proposal crash injection before retention exposes no proposal or receipt while crash after atomic retention before reply exposes the complete proposal and exact receipt; NotSent is admitted only with proof zero proposal request bytes crossed and never becomes Accepted Present owner absence or decision refund; OutcomeUnknown retains the original operation input and sealed buffers and permits only read-only lookup; Complete exact recovers without redispatch; qualified complete-history DefinitivelyAbsent permits exactly one same-identity same-input retransmission; RequestConflict refuses; Pending OutcomeUnknown Unavailable HistoryGap malformed contradictory and unauthenticated evidence remain fenced; restart under a changed transport identity retains exact lookup and never repeats a retained proposal; every actual initial send and qualified-absent retransmission has a separately current Aegis V2 decision binding proposal action resource operation canonical input authority identity owner incarnation session principal epoch deadline remaining budget and decision revision while lookup obtains no effect authority and cached expired closed wrong-resource wrong-input or exhausted decisions refuse; all proposal traces assert the complete reserve decision allow send crossed record lookup retry revoke cleanup vector from direct owner or qualified boundary evidence and never telemetry; logical result-set eligibility is revoked in one owner transition on conflict while physical cleanup completion partial failure and unknown dispositions are separately evidenced; and mutants for owner-chosen-without-reservation caller-operation-as-authority collision-erases-original-reservation NotSent-as-accepted Aegis-decision-reuse Aegis-refusal-as-owner-refusal decision-as-allow refusal-increments-send refusal-increments-retry refund-on-NotSent retry-on-unknown new-identity-retry absence-from-history-gap mismatched-Complete atomic-physical-cleanup and telemetry-as-reconciliation are all killed")
+
+    (rosetta
+      (intent "qualify proposal certainty")
+      (values owner-truth)
+      (outcomes "proposal custody law is independently proven")
+      (who "independent qualification owner")
+      (what "proposal certainty gate")
+      (when "all proposal families settle")
+      (where "qualification suite")
+      (why "the adapter depends on this exact owner law")
+      (how "conjoin independent traces and mutants")
+      (extent "proposal only")
+      (examples "NotSent and OutcomeUnknown remain disjoint")))
+
+  (edge
+    (from proposal-certainty-qualified)
+    (to publication-certainty-qualified)
+    (emit publication-certainty-qualified)
+    (precondition "proposal counters independently prove exactly one initial attempt and at most one authorized resend, with Accepted NotSent OutcomeUnknown and definite-refusal results disjoint; initial proposal NotSent followed by a fresh-Aegis resend independently covers Accepted NotSent OutcomeUnknown and definite refusal; proposal OutcomeUnknown retains caller-reserved allocation and unknown admission until Complete exact, and qualified DefinitivelyAbsent followed by a fresh-Aegis identical retry independently covers Accepted NotSent OutcomeUnknown and definite refusal; no branch folds counters or refunds reuses or infers Aegis decisions; the publication operation allocation identity namespace receipt and canonical input digest are distinct from and non-substitutable with proposal identity and input and bind proposal receipt candidate human approval snapshot read and write sets and requested disposition; publication reservation refusal independently drives missing malformed bearer unstable wrong-phase wrong-owner and unpersisted cases and asserts reserve=0 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; publication reservation conflict independently drives duplicate reuse collision and proposal-identity-substitution cases while preserving the original allocation and asserts reserve=1 decision=0 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; publication initial Aegis refusal independently drives denied stale expired closed unavailable wrong-action wrong-resource wrong-operation wrong-input wrong-approval wrong-candidate wrong-authority wrong-owner-incarnation wrong-session wrong-principal wrong-epoch wrong-deadline exhausted-budget and wrong-decision-revision cases and asserts reserve=1 decision=1 allow=0 send=0 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; after publication NotSent each same refusal class is independently driven for fresh resend authority and asserts reserve=1 decision=2 allow=1 send=1 crossed=0 record=0 lookup=0 retry=0 revoke=0 cleanup=0; after publication OutcomeUnknown plus qualified DefinitivelyAbsent each same refusal class is independently driven for fresh absent-retry authority and asserts reserve=1 decision=2 allow=1 send=1 crossed=1 record=0 lookup=1 retry=0 revoke=0 cleanup=0; initial publication send under a fresh exact Aegis decision independently covers Accepted NotSent OutcomeUnknown and definite refusal; publication NotSent followed by one fresh-Aegis identical resend independently covers Accepted NotSent OutcomeUnknown and definite refusal; publication OutcomeUnknown lookup independently covers Complete exact qualified DefinitivelyAbsent RequestConflict Pending OutcomeUnknown Unavailable HistoryGap malformed contradictory and unauthenticated evidence; qualified publication Absent followed by one fresh-Aegis identical retry independently covers Accepted NotSent OutcomeUnknown and definite refusal; every branch asserts the complete reserve decision allow send crossed record lookup retry revoke cleanup vector plus separate accepted not_sent outcome_unknown refused lookup_complete lookup_absent lookup_conflict lookup_incomplete owner_mutation logical_successor and receipt counters from direct owner or qualified boundary evidence and never telemetry; each accepted publication proves all logical successors and receipt atomically while every other branch proves zero logical successors; and mutants for proposal-publication identity reuse collision-erases-original-reservation input-digest reuse approval omission candidate substitution cached Aegis authority decision-as-allow Aegis-refusal-as-owner-refusal refusal-increments-send refusal-increments-retry counter folding refusal-as-unknown NotSent-as-absent partial logical commit and telemetry-as-owner-truth are all killed")
+
+    (rosetta
+      (intent "qualify publication certainty")
+      (values distinct-operation complete-algebra)
+      (outcomes "proposal and publication send laws are independently complete")
+      (who "independent qualification owner")
+      (what "publication certainty gate")
+      (when "every disposition and counter settles")
+      (where "qualification suite")
+      (why "no effect branch may be inferred or folded")
+      (how "conjoin literal traces crash cuts and mutants")
+      (extent "logical publication only")
+      (examples "Absent retry NotSent is distinct from Absent retry refusal")))
+
+  (edge
+    (from publication-certainty-qualified)
+    (to qualification-safe)
+    (emit qualification-safe)
+    (precondition "the exact CODE and TEST Rune source digests prior Vellum protocol workspace service daemon release-gate and capability-gap source digests owner profile and independent oracle reproduce; model enumeration proves one coherent workspace identity incarnation generation and closed ordered duplicate-free read set for every snapshot and rejects mixed-generation separately captured bases; changed and unchanged dependency drift each refuse the entire candidate; write sets cover replace create and delete exactly once with owner-admissible destinations; path separator dot segment case fold Unicode normalization symlink hardlink mount workspace-root and document-identity alias attacks never create two names for one destination or escape authority; duplicate overlapping contradictory missing extra and reordered entries are refused deterministically; proposal retention is private atomic and idempotent under exact operation and input while same operation different input conflicts; proposal receipts grant no edit save approval execution deployment or rollout authority; independent diff reconstruction from exact base and proposed buffers yields every output byte and rejects truncated reordered substituted or extra buffers; independent test oracles do not call generator or CODE-machine implementations; candidate freeze destroys designer generator and verifier mutation authority and any later byte lineage read-set write-set approval-question or evidence change creates a new candidate rather than mutating the old one; publication requires authenticated purpose-bound human approval of the exact frozen digest and never infers approval from an agent event telemetry or prior proposal; exhaustive document counts one two and maximum and byte counts zero boundary and maximum prove all-or-none logical visibility under one successor owner generation; stale owner incarnation workspace generation read dependency destination admission or candidate digest before commit leaves every logical document unchanged; crash injection before owner commit exposes the complete prior workspace and no receipt while crash after commit before reply exposes every successor and the exact durable operation receipt; no cut exposes only some logical destinations a successor without its receipt a receipt without its successors or a candidate without freeze evidence; NotSent is possible only when no request bytes cross the owner boundary and permits a policy-valid first send; OutcomeUnknown follows any possibly sent publication without trustworthy result and prohibits a new identity replacement proposal or blind replay; exact lookup tests Complete DefinitivelyAbsent RequestConflict Pending OutcomeUnknown Unavailable HistoryGap malformed unauthenticated and contradictory results, with Complete observed without redispatch, qualified complete-history DefinitivelyAbsent permitting exactly one same-input same-identity retransmission, RequestConflict refusing, and every other class remaining fenced; restart with changed transport identity retains operation lookup and never repeats a completed publication; exact replay returns byte-identical prior truth without a new generation; filesystem persistence tests deliberately produce all persisted all pending partial failed and unknown per-document dispositions after logical publication without changing the accepted logical receipt or calling filesystem effects atomic; external file drift cannot erase or roll back accepted logical truth and is surfaced as a persistence conflict; required mutants for separate snapshots omitted unchanged dependency ambient path alias acceptance proposal partial retain receipt-authorizes-write mutable candidate agent-implied-approval partial logical commit receipt-split commit retry-on-unknown new-identity-retry lookup-absence-from-gap same-operation-different-input acceptance telemetry-authority persistence-equals-publication and atomic-filesystem-claim are all killed; RED request refusal and duration, USE live snapshots proposals candidates retained bytes operation-history capacity and saturation, and golden availability latency errors saturation unknown-age reconciliation-age and persistence-debt observers in disabled enabled delayed backpressured saturated forged and failed modes produce identical snapshot proposal candidate publication lookup and persistence owner truth; every observation is bounded and omits source proposed bytes paths prompts credentials principals approval content and host error content; STRIDE covers authority spoofing snapshot tampering proposal substitution replay path escape approval forgery journal rollback operation collision and denial of service; LINDDUN covers document and candidate linkability path disclosure content inference telemetry leakage and retention; exact nonclaims remain present; and the independently authored oracle alone determines expected outcomes")
+
+    (rosetta
+      (intent "qualify the owner design")
+      (values complete-evidence)
+      (outcomes "all law is preserved")
+      (who "independent qualification owner")
+      (what "safe fold")
+      (when "all checks settle")
+      (where "qualification suite")
+      (why "permit structural validation")
+      (how "logical conjunction")
+      (extent "design only")
+      (examples "crash and alias matrices pass")))
+
+  (edge
+    (from proposal-certainty-qualified)
+    (to qualification-unsafe)
+    (emit qualification-unsafe)
+    (precondition "any mandatory post-proposal lineage independence coherent-capture closed-set alias stale-dependency privacy freeze human-gate atomic-visibility publication-crash-cut persistence-honesty observer threat privacy mutant or nonclaim check definitively contradicts the canonical owner contract")
+
+    (rosetta
+      (intent "refuse later weakened owner law")
+      (values fail-closed)
+      (outcomes "the post-proposal counterexample is retained")
+      (who "qualification owner")
+      (what "later unsafe fold")
+      (when "one later check fails")
+      (where "qualification suite")
+      (why "proposal safety does not waive publication law")
+      (how "closed contradiction")
+      (extent terminal)
+      (examples "partial publication")))
+
+  (edge
+    (from proposal-certainty-qualified)
+    (to qualification-inconclusive)
+    (emit qualification-inconclusive)
+    (precondition "no mandatory post-proposal check is definitively unsafe but at least one required lineage independence coherent-capture closed-set alias stale-dependency privacy freeze human-gate atomic-visibility publication-crash-cut persistence-honesty observer threat privacy mutant or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence accountable owner and bounded rerun are retained")
+
+    (rosetta
+      (intent "hold later incomplete evidence")
+      (values epistemic-honesty)
+      (outcomes "no safety claim is made")
+      (who "qualification owner")
+      (what "later inconclusive fold")
+      (when "later evidence is incomplete")
+      (where "qualification suite")
+      (why "proposal qualification is not complete owner proof")
+      (how "bounded named rerun")
+      (extent terminal)
+      (examples "publication crash harness unavailable")))
+
+  (edge
+    (from publication-certainty-qualified)
+    (to qualification-unsafe)
+    (emit qualification-unsafe)
+    (precondition "any mandatory post-publication lineage independence coherent-capture closed-set alias stale-dependency privacy freeze human-gate persistence-honesty observer threat privacy mutant or nonclaim check definitively contradicts the canonical owner contract")
+
+    (rosetta
+      (intent "refuse remaining weakened owner law")
+      (values fail-closed)
+      (outcomes "the exact counterexample is retained")
+      (who "qualification owner")
+      (what "remaining unsafe fold")
+      (when "one remaining check fails")
+      (where "qualification suite")
+      (why "effect algebra does not waive other owner law")
+      (how "closed contradiction")
+      (extent terminal)
+      (examples "observer changes result")))
+
+  (edge
+    (from publication-certainty-qualified)
+    (to qualification-inconclusive)
+    (emit qualification-inconclusive)
+    (precondition "no mandatory post-publication check is definitively unsafe but at least one required lineage independence coherent-capture closed-set alias stale-dependency privacy freeze human-gate persistence-honesty observer threat privacy mutant or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence accountable owner and bounded rerun are retained")
+
+    (rosetta
+      (intent "hold remaining incomplete evidence")
+      (values epistemic-honesty)
+      (outcomes "no safety claim is made")
+      (who "qualification owner")
+      (what "remaining inconclusive fold")
+      (when "evidence is incomplete")
+      (where "qualification suite")
+      (why "effect algebra is not complete owner proof")
+      (how "bounded named rerun")
+      (extent terminal)
+      (examples "observer noninterference fixture missing")))
+
+  (edge
+    (from suite-bound)
+    (to qualification-unsafe)
+    (emit qualification-unsafe)
+    (precondition "any mandatory lineage independence coherent-capture closed-set alias stale-dependency privacy freeze authority human-gate atomic-visibility crash-cut uncertainty lookup replay persistence-honesty observer threat privacy mutant or nonclaim check definitively contradicts the canonical owner contract")
+
+    (rosetta
+      (intent "refuse weakened owner law")
+      (values fail-closed)
+      (outcomes "counterexample is retained")
+      (who "qualification owner")
+      (what "unsafe fold")
+      (when "one check fails")
+      (where "qualification suite")
+      (why "prevent false proof")
+      (how "closed contradiction")
+      (extent terminal)
+      (examples "partial publication")))
+
+  (edge
+    (from suite-bound)
+    (to qualification-inconclusive)
+    (emit qualification-inconclusive)
+    (precondition "no mandatory check is definitively unsafe but at least one required lineage independence coherent-capture closed-set alias stale-dependency privacy freeze authority human-gate atomic-visibility crash-cut uncertainty lookup replay persistence-honesty observer threat privacy mutant or nonclaim result is unavailable ambiguous disputed or incomplete; the exact missing evidence accountable owner and bounded rerun are retained")
+
+    (rosetta
+      (intent "hold incomplete evidence")
+      (values epistemic-honesty)
+      (outcomes "no safety claim is made")
+      (who "qualification owner")
+      (what "inconclusive fold")
+      (when "evidence is incomplete")
+      (where "qualification suite")
+      (why "absence of failure is not proof")
+      (how "bounded named rerun")
+      (extent terminal)
+      (examples "crash harness missing")))
+
+  (signal proposal-certainty-qualified
+    (rosetta
+      (intent "observe complete proposal certainty qualification")
+      (values evidence)
+      (outcomes "operation reservation initial-authority NotSent-resend-authority Absent-retry-authority transport crash lookup and cleanup result digests are visible" "reserve decision allow send crossed record lookup retry revoke and cleanup direct-counter vectors are visible without telemetry inference")
+      (who reviewers)
+      (what "proposal certainty signal")
+      (when "the dedicated family passes")
+      (where "qualification evidence")
+      (why "the adapter must bind exact owner law")
+      (how "content-free identities and counts")
+      (extent "not runtime readiness")
+      (examples "proposal certainty safe")))
+
+  (signal publication-certainty-qualified
+    (rosetta
+      (intent "observe complete publication certainty qualification")
+      (values evidence)
+      (outcomes "distinct identity reservation initial-authority NotSent-resend-authority Absent-retry-authority send lookup crash and counter result digests are visible" "reserve decision allow send crossed record lookup retry revoke and cleanup direct-counter vectors remain phase-separated")
+      (who reviewers)
+      (what "publication certainty signal")
+      (when "the dedicated family passes")
+      (where "qualification evidence")
+      (why "publication law must be independently reviewable")
+      (how "content-free identities and counts")
+      (extent "not runtime readiness")
+      (examples "publication certainty safe")))
+
+  (signal qualification-safe
+    (rosetta
+      (intent "observe complete qualification")
+      (values evidence)
+      (outcomes "status lineage suite and result digests are visible")
+      (who reviewers)
+      (what "safe signal")
+      (when "all checks pass")
+      (where "qualification evidence")
+      (why "orient next gate")
+      (how "content-free digest")
+      (extent "not runtime readiness")
+      (examples safe)))
+
+  (signal qualification-unsafe
+    (rosetta
+      (intent "observe definitive failure")
+      (values actionable-failure)
+      (outcomes "failed class counterexample and repair owner are visible")
+      (who reviewers)
+      (what "unsafe signal")
+      (when "a check fails")
+      (where "qualification evidence")
+      (why "orient repair")
+      (how "bounded class")
+      (extent "no waiver")
+      (examples unsafe)))
+
+  (signal qualification-inconclusive
+    (rosetta
+      (intent "observe incomplete evidence")
+      (values epistemic-honesty)
+      (outcomes "missing class owner and rerun are visible")
+      (who reviewers)
+      (what "inconclusive signal")
+      (when "evidence is incomplete")
+      (where "qualification evidence")
+      (why "orient completion")
+      (how "bounded class")
+      (extent "no safety claim")
+      (examples inconclusive)))
+  (epistemic-tier bool))

@@ -1,0 +1,139 @@
+{
+  "schema": "MoiraTrustedWorkerHeartbeatFailPublicInterfaceV2_1",
+  "version": "2.1",
+  "disposition": "candidate_for_accountable_owner_admission",
+  "runtime_status": "design_only_not_implemented",
+  "supersedes_private_design_sha256": "d145d2fd43a1f55a8f9e5184e803eae01d11ace0b706dff2d560e8392072e2bf",
+  "basis": [
+    {"path":"moira/adapters/moira-chronos-worker/src/lib.rs","sha256":"be776c7f1d84e8b25d0e831ca40177db13d274675f8e7ba4545e66c8e2f59dc1"},
+    {"path":"chronos/service/chronos-service/src/worker.rs","sha256":"c85dcd5cebdd8d01f877b6a13cc241663d43a7bd0699121481f5dae0ae3d2847"},
+    {"path":"chronos/host/chronos-host/src/worker.rs","sha256":"8191a161b952be022cb477b5cba41725e4841a6335fb100ea4b7a1d7c32d31f6"},
+    {"path":"chronos/engine/chronos-engine/src/command_v2.rs","sha256":"8ce87accd5125ff7ec10e92849ba2246505e98c6cbc7807658fa9a86fb4f9eab"},
+    {"path":"chronos/engine/chronos-engine/src/engine.rs","sha256":"519a3295d210cdf9cfb8c91815e553dd20ab0218bca192d120f6a87b28f5fe73"},
+    {"path":"chronos/engine/chronos-engine/src/model.rs","sha256":"589512fe4ae16413ebda35be1b8794663b82efb1b680f8611ab430c1ec019163"}
+  ],
+  "api_versioning": {
+    "new_type": "TrustedWorkerV2<C>",
+    "coexistence": "TrustedWorkerV1 remains source-compatible but is not qualified for the composer path",
+    "migration": [
+      "callers opt into TrustedWorkerV2 explicitly",
+      "V1 AttemptReceiptV1.chronos_revision is never reinterpreted",
+      "V2 ClaimReceiptV2 exposes claim_expected_revision only",
+      "migration requires owner qualification of claim, bind, complete, fence, heartbeat, fail, and extraction before V1 retirement"
+    ],
+    "forbidden": ["silent V1 semantic change", "type alias from V1 to V2", "automatic migration", "mixed V1/V2 active attempt"]
+  },
+  "public_methods": [
+    "pub fn heartbeat(&mut self, intent: HeartbeatIntentV2) -> Result<HeartbeatReceiptV2, ExtensionErrorV2<C::TransportError>>",
+    "pub fn fail(&mut self, intent: FailedSettlementIntentV2) -> Result<FailedSettlementReceiptV2, ExtensionErrorV2<C::TransportError>>",
+    "pub fn try_into_client(self) -> Result<C, (Self, ClientExtractionRefusalV1)>"
+  ],
+  "revision_truth": {
+    "claim_input": "ClaimIntentV2.claim_expected_revision is the exact pre-command StateRevision supplied to ClaimTask",
+    "receipt": "ClaimReceiptV2.claim_expected_revision repeats only that pre-command input",
+    "prohibited_claims": ["admission revision", "successor revision", "current revision", "expected_revision plus one"],
+    "reason": "WorkerRequestV1::ClaimTask returns a Task rather than an authoritative StateRevision and Chronos revision is engine-global"
+  },
+  "private_active_custody": [
+    "TaskId",
+    "TaskRefV1",
+    "attempt_number",
+    "claim_expected_revision",
+    "LeaseToken",
+    "exact owner-returned Running Claim.expires_at",
+    "optional ResultBindingV1"
+  ],
+  "operation_specific_dispatch": {
+    "law": "V2 does not change or reuse TrustedWorkerV1.call or TrustedWorkerV1.advance_time",
+    "functions": [
+      "advance_time_for_heartbeat",
+      "advance_time_for_fail",
+      "dispatch_heartbeat",
+      "dispatch_fail"
+    ],
+    "scope": "each function accepts only its one request variant and matches only its one CommandOutcomeV2 variant",
+    "blast_radius": "Claim, Revoke, Complete, FenceUncertain, V1 bind, and V1 settle remain byte-for-byte outside the V2.1 implementation boundary"
+  },
+  "two_call_sagas": {
+    "heartbeat": ["preflight", "AdvanceTime(exact intent.now)", "Heartbeat(retained task and lease, returned EngineTime, configured lease duration)", "private expiry commit", "authority-free receipt"],
+    "fail": ["preflight and exact result binding", "AdvanceTime(exact intent.now)", "Fail(retained task and lease, returned EngineTime, closed mapping)", "private custody release", "authority-free receipt"],
+    "preflight_failure": "no owner call; Active remains unchanged",
+    "post_dispatch_non_success": "Fenced; no replay; no effect claim",
+    "only_success": ["CommandOutcomeV2::Heartbeat(Ok(()))", "CommandOutcomeV2::Fail(Ok(()))"]
+  },
+  "result_withheld_mapping": {
+    "source": "WorkerRefusalV1::ResultWithheld",
+    "stage_type": "ResultWithheldStageV2_1",
+    "closed_stages": ["Heartbeat.AdvanceTime", "Heartbeat.Effect", "Fail.AdvanceTime", "Fail.Effect"],
+    "paths": [
+      {"stage":"Heartbeat.AdvanceTime","extension_error":"ExtensionErrorV2::ResultWithheld { stage: Heartbeat.AdvanceTime }","state":"Fenced","replay":"forbidden"},
+      {"stage":"Heartbeat.Effect","extension_error":"ExtensionErrorV2::ResultWithheld { stage: Heartbeat.Effect }","state":"Fenced","replay":"forbidden"},
+      {"stage":"Fail.AdvanceTime","extension_error":"ExtensionErrorV2::ResultWithheld { stage: Fail.AdvanceTime }","state":"Fenced","replay":"forbidden"},
+      {"stage":"Fail.Effect","extension_error":"ExtensionErrorV2::ResultWithheld { stage: Fail.Effect }","state":"Fenced","replay":"forbidden"}
+    ],
+    "totality": "the four closed stages are exactly every ResultWithheld-capable owner call in the admitted Heartbeat and Fail sagas; no default or other stage exists",
+    "certainty": "owner execution and durable commit may have occurred; result disclosure was denied",
+    "state": "Fenced",
+    "replay": "forbidden",
+    "not_equivalent_to": ["Unauthorized", "Limit", "DomainRefused", "TransportOutcomeUnknown"]
+  },
+  "closed_failure_mapping": [
+    {"result":"Failed","class":"Execution","disposition":"Retry","reason":"execution"},
+    {"result":"Cancelled","class":"Policy","disposition":"Terminal","reason":"policy"},
+    {"result":"TimedOut","class":"ResourceUnavailable","disposition":"Retry","reason":"resource-unavailable"}
+  ],
+  "extension_errors": [
+    "InvalidIntent",
+    "NoActiveAttempt",
+    "ExecutionNotBound",
+    "EvidenceMismatch",
+    "UnsupportedDisposition",
+    "ExpiryOverflow",
+    "OwnerRefusedUnauthorized",
+    "OwnerRefusedLimit",
+    "ResultWithheld { stage: ResultWithheldStageV2_1 }",
+    "DomainRefused { operation }",
+    "WrongCommandOutcome { operation }",
+    "TransportOutcomeUnknown { operation }",
+    "Fenced"
+  ],
+  "client_extraction": {
+    "V1": "unconditional into_client remains a known unqualified V1 escape and is never used by the V2 composer path",
+    "V2": "no into_client method exists; try_into_client consumes self and returns C only when state is Idle",
+    "active": "returns (self, ActiveAuthorityRetained)",
+    "fenced": "returns (self, FencedAuthorityUnreconciled)",
+    "proof_obligations": [
+      "compile-fail proof that TrustedWorkerV2 has no public into_client",
+      "semantic cases that Active and Fenced return the same owned worker and no client",
+      "public API inventory contains no client, lease, grant, EngineTime, or TaskId accessor",
+      "migration callers cannot downcast or convert an active V2 worker into V1"
+    ]
+  },
+  "instrumentation_contract": {
+    "service_dispatch_truth": "compose snapshots/deltas from Chronos WorkerSignalsV1; do not duplicate calls, operation, refusal, domain outcome, residence, execution, or saturation counters",
+    "adapter_truth": "bounded Moira AdapterSignalsV2_1 records only preflight/private-state/receipt outcomes not present in WorkerSignalsV1",
+    "correlation": "the two sources are lossy and noncausal; they may be linked only within one retained in-process operation receipt without claiming atomic attribution; unavailable snapshots remain unavailable",
+    "semantic_dependency": "no semantic verdict state transition fence replay decision or owner-effect claim depends on telemetry",
+    "nonauthority": true
+  },
+  "forbidden": [
+    "StateRevision arithmetic",
+    "current-revision or admission-revision claim",
+    "shared V1 call or advance_time modification",
+    "ResultWithheld classified as definitive refusal",
+    "raw active/fenced client extraction",
+    "lease/grant/time/task authority export",
+    "caller-selected failure mapping",
+    "single-call saga",
+    "retry after possible dispatch"
+  ],
+  "nonclaims": [
+    "not owner admitted",
+    "not implementation",
+    "not adapter or runner",
+    "not semantic proof",
+    "not runtime available",
+    "not integration or readiness",
+    "not proof of persistence or any post-command revision"
+  ]
+}

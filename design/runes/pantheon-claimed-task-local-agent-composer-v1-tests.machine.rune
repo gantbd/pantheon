@@ -1,0 +1,501 @@
+(machine pantheon-claimed-task-local-agent-composer-v1-tests
+  (rosetta
+    (intent "independently qualify one actual-owner claimed-task local-model execution publication and settlement seam before composer CODE authoring")
+    (values independent-oracle actual-owner-types least-authority single-execute uncertainty-honesty privacy telemetry-nonauthority human-agency)
+    (outcomes "one exact Open dependency-ready Chronos task enters retained-worker claim_and_bind and becomes one replay-aware Running owner-issued attempt" "current absence of typed retained-worker heartbeat and failed-settlement extensions makes runtime ineligible with zero effects" "one exact 25-field ExecutionPacketV1 directs one qualified Hestia observation and one empty tool set into one typed Daimon ExecuteRequestV1" "one ModelExecutionResultV1 is obtained by Execute or exact Inspect with at most one provider call and no Resume tools subprocess CLI TUI caller executable configuration environment path raw JSON stdout or direct endpoint" "separate Aegis evidence joins DecisionSummaryV1 only with retained submitted resource and authorize input evidence without inventing absent fields" "one fixed 31-byte content-free ActorPublicationRequestV1 becomes accepted only through matching ActorPublicationAcceptedV1 and ActorPublicationObservationV1 Accepted evidence" "Absent unavailable conflict or transport uncertainty after possible send fences and never republishes" "known success completes ReadyForReview known failure requires the typed future Moira Fail extension and uncertainty fences" "case receipts terminate pass fail or inconclusive" "a qualified private sink may observe while Hermes remains optional and Oculus remains unavailable and nonauthoritative" "human acceptance Done go-no-go and rollout remain outside")
+    (who "independent TEST author using Chronos Moira Hestia Aegis Daimon Agora and Hermes owner fixtures plus the named human acceptance owner")
+    (what "one finite actual-owner TEST machine for one task one model execution one evidence publication and one settlement")
+    (when "after admitted settlement design and before composer CODE")
+    (where "typed owner clients private fixtures and content-free test observations")
+    (why "a plausible lifecycle or interactive agent path would conceal missing owner seams and test the wrong execution algebra")
+    (how "gate current owner-seam eligibility then execute exact typed cases against direct owner observations and a fixed complete counter vector")
+    (extent "TEST design only; no lifecycle framework interface expansion multi-model execution tool continuation subprocess helper production CODE human acceptance or rollout")
+    (examples "current missing heartbeat and Fail owner seams return runtime_ineligible before claim" "after eligible seams exist one Executed Completed result and one accepted publication settle ReadyForReview"))
+  (ref depends-on rune:pantheon-claimed-task-local-agent-settlement)
+  (ref depends-on rune:pantheon-claimed-task-local-agent-settlement-tests)
+  (initial fixture-bound)
+
+  (state fixture-bound
+    (rosetta
+      (intent "freeze independent owner facts corpus counters tools and lineage")
+      (values independence reproducibility)
+      (outcomes "fixtures use typed owner requests replies observations and private state" "each corpus case has one identity expected owner class terminal and complete counter vector" "candidate output telemetry raw JSON stdout and prior CODE are not oracles")
+      (who "independent TEST author")
+      (what "one immutable fixture protocol")
+      (when "before eligibility")
+      (where "private owner fixtures")
+      (why "implementation cannot define truth")
+      (how "bind exact identities and zero counters")
+      (extent "no effect")
+      (examples "all counters begin at zero")))
+
+  (state owner-seams-qualified
+    (rosetta
+      (intent "prove the exact Chronos and Moira owner seams exist")
+      (values capability-honesty owner-sovereignty)
+      (outcomes "ClaimTask begins from exact Open dependency-ready state and retained-worker claim_and_bind returns one ReadyTaskAttemptV1 whose replayed flag is preserved" "Running observation binds task incarnation attempt worker private lease claim revision and journey namespace without exposing a raw handle" "typed heartbeat returns an owner-issued same-attempt successor receipt under its stable caller operation ID" "typed failed-settlement accepts exact failure class disposition and live claim under the settlement operation ID" "Complete FenceUncertain heartbeat and failed-settlement expose exact owner observation or reconciliation evidence" "any absent required future seam yields runtime_ineligible and zero effects")
+      (who "Chronos Moira retained worker and verifier")
+      (what "owner-seam eligibility")
+      (when "before ClaimTask")
+      (where "trusted-worker boundary")
+      (why "tests cannot invent owner operations")
+      (how "exercise typed public seams")
+      (extent "eligibility only")
+      (examples "missing Fail is ineligible")))
+
+  (state claim-packet-qualified
+    (rosetta
+      (intent "qualify exact claim reconciliation heartbeat chain and full ExecutionPacketV1")
+      (values exact-attempt private-custody directed-input)
+      (outcomes "claim_and_bind preserves ReadyTaskAttemptV1 replay evidence and never exposes lease authority" "only Open dependency-ready advances to one Running attempt" "heartbeat receipts are contiguous owner-issued same-task same-incarnation same-attempt same-worker successors" "ExecutionPacketV1 contains exactly schema version owner-issued tenant and run correlation journey identity revision and storage revision claim replay flag task key incarnation attempt Chronos revision effect and execution IDs principal harness profile idempotency key context references empty tool capabilities six-field budget qualified Hestia observation two separate Aegis decision-evidence joins eight caller operation IDs exact Agora intent and its self-excluding packet digest" "lease grant raw handle and bearer authority are absent")
+      (who "Chronos Moira Vellum and verifier")
+      (what "claim packet heartbeat family")
+      (when "after eligibility")
+      (where "private composition evidence")
+      (why "partial packet changes work")
+      (how "mutate every inventory and predecessor field")
+      (extent "no model effect")
+      (examples "skipped heartbeat fences")))
+
+  (state execution-qualified
+    (rosetta
+      (intent "qualify selection Aegis join empty ToolAdmissionSet and typed Daimon model execution")
+      (values directed-lineage empty-tools one-execute)
+      (outcomes "qualified Hestia evidence binds authority runtime revision incarnation lifecycle hosting profile model-artifact digest readiness time optional endpoint-reference digest fencing and observation digest without granting authority" "the directed packet-to-selection-to-Daimon admission law requires exact empty tools and max_tool_calls zero" "each Aegis evidence record contains only DecisionSummaryV1 handle epoch expiry engine action plus separately retained submitted resource authorize-input digest and decision-observation digest; no absent decision field is claimed" "ExecuteRequestV1 binds execution task attempt principal profile idempotency context empty tools and six budgets" "only ModelCommandV1 Execute then optional exact Inspect is allowed" "DaimonResultEvidenceV1 matches closed reply kind execution disposition evidence invocation evidence bounded counts output and proposal digests and refusal without output bytes" "Resume subprocess Command process CLI TUI caller executable config env path raw JSON stdout direct endpoint and caller control are prohibited" "provider_call is at most one and uncertainty uses Inspect without another Execute")
+      (who "Hestia Aegis Daimon and verifier")
+      (what "typed model execution family")
+      (when "after packet")
+      (where "typed owner ports")
+      (why "interactive agent turns and process launch are the wrong algebra")
+      (how "mutate directed joins and count calls")
+      (extent "one model Execute no tools")
+      (examples "OutcomeUnknown permits Inspect only")))
+
+  (state publication-qualified
+    (rosetta
+      (intent "qualify separately authorized actor-bound fixed evidence publication")
+      (values attribution command-separation bounded-disclosure)
+      (outcomes "Agora Aegis evidence uses its own DecisionSummaryV1 and separately retained submitted-resource evidence" "ActorPublicationRequestV1 has one nonzero publication ID exact room revision logical time exact UTF-8 body pantheon:composer-settlement:v1 and canonical recipients" "body is exactly 31 bytes with SHA-256 fe1dcb5d2133aa4ef3c45d26912a3eed321b550d5dd43917c9a8f9f2af384f37" "transport outcome remains distinct from ActorPublicationAcceptedV1 and semantic refusal" "only an ActorPublicationObservationV1 Accepted tuple matching the publish receipt and exact request digest advances" "Absent Conflict Unavailable or post-send ambiguity fences with publication_call one and no republish")
+      (who "Aegis Agora and verifier")
+      (what "actor publication family")
+      (when "after definitive result")
+      (where "actor publication ports")
+      (why "publication is separate")
+      (how "exercise typed publish observe outcomes")
+      (extent "one fixed message")
+      (examples "Accepted recovers while Absent fences")))
+
+  (state settlement-qualified
+    (rosetta
+      (intent "qualify exact Complete Fail and FenceUncertain mappings")
+      (values honest-settlement typed-failure no-orphan-claim)
+      (outcomes "Completed result accepted publication and current heartbeat use Complete once and observe ReadyForReview" "every known selection authority execution or publication failure uses typed Fail once with exact class disposition and owner observation" "all uncertainty uses FenceUncertain once" "lost settlement replies use exact observation or reconciliation without reissuing" "expiry release cleanup remain owner-only" "no raw lease or handle crosses" "ReadyForReview never implies Done or acceptance")
+      (who "Chronos Moira verifier and human owner")
+      (what "terminal mapping family")
+      (when "after publication classification")
+      (where "trusted-worker settlement")
+      (why "known failure differs from unknown")
+      (how "compare typed receipts and counters")
+      (extent "one terminal mutation")
+      (examples "known model failure invokes Fail")))
+
+  (state instrumentation-qualified
+    (rosetta
+      (intent "qualify tenant-safe correlation digest framing and telemetry nonauthority")
+      (values privacy exact-framing observability)
+      (outcomes "authenticated owners issue separate opaque high-entropy tenant and tenant-bound run correlations and applicable operation correlations" "InstrumentationEnvelopeV1 uses ComposerCanonicalFramingV1 domain PANTHEON_COMPOSER_INSTRUMENTATION_V1 NUL fields 1 through 7 and a self-excluding record digest at field 8" "without current owner-authorized tenant retention access deletion and legal-hold facts observations remain bounded in process and are discarded at run end" "Hermes is optional and nonauthoritative" "Oculus is unavailable and no emission query dashboard alert SLO or runtime qualification is claimed" "telemetry mutations change no owner result counter or terminal" "protected content and prohibited dimensions are absent")
+      (who "telemetry owner or private sink and verifier")
+      (what "instrumentation family")
+      (when "after semantics")
+      (where "observation boundary")
+      (why "task hashes correlate and Oculus cannot be assumed")
+      (how "validate preimages schemas and delivery mutants")
+      (extent "content-free only")
+      (examples "forged telemetry is inert")))
+
+  (state cases-evaluated
+    (rosetta
+      (intent "evaluate every functional and single-mutant threat case into one receipt")
+      (values finite-oracle complete-counters)
+      (outcomes "each receipt names case corpus TEST fixture expected and actual owner class complete counter vector evidence identities and pass fail or inconclusive" "each threat case has one mutant expected class severity owner disposition expiry review trigger and evidence" "bundled threats and partial vectors refuse")
+      (who "independent evaluator")
+      (what "finite receipt set")
+      (when "families execute")
+      (where "private test evidence")
+      (why "bundles hide defects")
+      (how "compare rows to owner evidence")
+      (extent "verdicts only")
+      (examples "one mutant one receipt")))
+
+  (state test-pass
+    (rosetta
+      (intent "retain conclusive bounded pass")
+      (values honest-completion)
+      (outcomes "all required cases pass and residuals are dispositioned")
+      (who "independent verifier")
+      (what "terminal pass")
+      (when "all receipts match")
+      (where "test evidence")
+      (why "CODE comparison needs stable oracle")
+      (how "bind lineage receipts")
+      (extent "no CODE runtime rollout claim")
+      (examples "TEST may hand off")))
+
+  (state test-fail
+    (rosetta
+      (intent "retain conclusive bounded failure")
+      (values defect-visibility)
+      (outcomes "an executed case contradicts expected owner class or counters")
+      (who "verifier and owner")
+      (what "terminal fail")
+      (when "contradiction exists")
+      (where "test evidence")
+      (why "failure is not uncertainty")
+      (how "retain failing receipt")
+      (extent "no remediation")
+      (examples "second provider call fails")))
+
+  (state test-inconclusive
+    (rosetta
+      (intent "retain honest inconclusive result")
+      (values epistemic-honesty)
+      (outcomes "missing owner seam fixture evidence or executable controller prevents pass or fail")
+      (who "verifier and owner")
+      (what "terminal inconclusive")
+      (when "evidence unavailable")
+      (where "test evidence")
+      (why "absence is not success")
+      (how "name missing capability")
+      (extent "no CODE admission")
+      (examples "missing typed Fail is ineligible")))
+
+  (edge
+    (from fixture-bound)
+    (to owner-seams-qualified)
+    (emit owner-seams-qualified)
+    (precondition "typed ClaimTask claim_and_bind replay evidence Running attempt retained-worker heartbeat successor Complete typed failed-settlement FenceUncertain and observations exist without raw handle export; otherwise record runtime_ineligible with complete zero counters")
+
+    (rosetta
+      (intent "gate actual owner seams")
+      (values capability-honesty)
+      (outcomes "missing seams cause zero effects")
+      (who verifier)
+      (what "eligibility gate")
+      (when "fixtures frozen")
+      (where "Chronos Moira")
+      (why "no invented interface")
+      (how "inspect typed behavior")
+      (extent "no effect")
+      (examples "missing Fail refuses")))
+
+  (edge
+    (from owner-seams-qualified)
+    (to claim-packet-qualified)
+    (emit claim-packet-qualified)
+    (precondition "one exact Open dependency-ready task becomes one replay-aware Running attempt; heartbeats are exact successors; the exact 25-field packet matches the frozen public interface and excludes authority")
+
+    (rosetta
+      (intent "qualify claim packet")
+      (values exact-attempt)
+      (outcomes "one Running packet advances")
+      (who verifier)
+      (what "packet gate")
+      (when "seams qualify")
+      (where "private composition")
+      (why "packet defines work")
+      (how "compare owner facts")
+      (extent "no model")
+      (examples "claim once")))
+
+  (edge
+    (from claim-packet-qualified)
+    (to execution-qualified)
+    (emit execution-qualified)
+    (precondition "packet directs selection then empty ToolAdmissionSet; Aegis joins only actual DecisionSummary fields with submitted request and retained facts; one ExecuteRequest produces one result or OutcomeUnknown followed only by Inspect; proposals tools and prohibited process CLI config path endpoint JSON stdout continuation inputs are absent; model_execute at most one and retry fallback unauthorized zero")
+
+    (rosetta
+      (intent "qualify model execution")
+      (values one-execute)
+      (outcomes "one result class exact")
+      (who verifier)
+      (what "execution gate")
+      (when "packet qualifies")
+      (where "Hestia Aegis Daimon")
+      (why "wrong algebra leaks control")
+      (how "mutate joins")
+      (extent "one model")
+      (examples "Inspect never executes")))
+
+  (edge
+    (from execution-qualified)
+    (to publication-qualified)
+    (emit publication-qualified)
+    (precondition "separate Agora Aegis join uses actual decision request and retained actor room facts; one fixed bounded request publishes at most once; direct Accepted or exact Accepted observation advances; Absent Conflict Unavailable history loss malformed or post-send uncertainty fences with no republish")
+
+    (rosetta
+      (intent "qualify publication")
+      (values attribution)
+      (outcomes "only accepted evidence advances")
+      (who verifier)
+      (what "publication gate")
+      (when "result definitive")
+      (where "Aegis Agora")
+      (why "effect separate")
+      (how "exercise outcomes")
+      (extent "one message")
+      (examples "Absent fences")))
+
+  (edge
+    (from publication-qualified)
+    (to settlement-qualified)
+    (emit settlement-qualified)
+    (precondition "known success plus accepted publication and heartbeat uses Complete once; known failure uses typed Fail once; uncertainty uses FenceUncertain once; exact observation reconciles lost reply; raw authority stays private and human decisions remain unreachable")
+
+    (rosetta
+      (intent "qualify terminal mapping")
+      (values typed-failure)
+      (outcomes "three outcomes distinct")
+      (who verifier)
+      (what "settlement gate")
+      (when "publication classified")
+      (where Chronos)
+      (why "failure differs unknown")
+      (how "compare owner evidence")
+      (extent "one settlement")
+      (examples "failure invokes Fail")))
+
+  (edge
+    (from settlement-qualified)
+    (to instrumentation-qualified)
+    (emit instrumentation-qualified)
+    (precondition "owner-issued tenant run and operation correlations exact canonical envelope digest preimage closed observations retention ceiling and prohibited-content rules satisfy the public instrumentation schema; absent telemetry owner uses only bounded in-process observations discarded at run end; Oculus unavailable; delivery mutants leave owner state and private oracle counters unchanged")
+
+    (rosetta
+      (intent "qualify observation")
+      (values privacy)
+      (outcomes "telemetry inert")
+      (who verifier)
+      (what "instrumentation gate")
+      (when "semantics qualify")
+      (where "telemetry boundary")
+      (why "observation not control")
+      (how "mutate framing delivery")
+      (extent content-free)
+      (examples "no task hash")))
+
+  (edge
+    (from instrumentation-qualified)
+    (to cases-evaluated)
+    (emit cases-evaluated)
+    (precondition "every corpus row runs independently with one mutant at most and emits one closed receipt with expected actual class complete vector evidence and terminal; every threat row has severity owner disposition expiry review and evidence")
+
+    (rosetta
+      (intent "evaluate cases")
+      (values complete-counters)
+      (outcomes "one receipt per case")
+      (who evaluator)
+      (what "case gate")
+      (when "families qualify")
+      (where "private evidence")
+      (why "bundles hide defects")
+      (how "compare corpus owners")
+      (extent "verdict only")
+      (examples "one mutant")))
+
+  (edge
+    (from cases-evaluated)
+    (to test-pass)
+    (emit test-pass)
+    (precondition "all required cases match and residuals are dispositioned and permitted Smith controller execution evidence exists")
+
+    (rosetta
+      (intent "record pass")
+      (values honest-completion)
+      (outcomes "pass conclusive")
+      (who verifier)
+      (what "pass gate")
+      (when "all match")
+      (where evidence)
+      (why "pass needs proof")
+      (how "bind receipts")
+      (extent "no CODE claim")
+      (examples pass)))
+
+  (edge
+    (from cases-evaluated)
+    (to test-fail)
+    (emit test-fail)
+    (precondition "one executed required case contradicts expected owner class vector privacy authority or human-gate law")
+
+    (rosetta
+      (intent "record failure")
+      (values defect-visibility)
+      (outcomes "contradiction retained")
+      (who verifier)
+      (what "fail gate")
+      (when contradiction)
+      (where evidence)
+      (why "failure not uncertainty")
+      (how "bind receipt")
+      (extent "no remediation")
+      (examples "retry detected")))
+
+  (edge
+    (from cases-evaluated)
+    (to test-inconclusive)
+    (emit test-inconclusive)
+    (precondition "a required owner seam fixture receipt or executable Smith controller is unavailable without contradictory evidence")
+
+    (rosetta
+      (intent "record inconclusive")
+      (values epistemic-honesty)
+      (outcomes "missing proof named")
+      (who verifier)
+      (what "inconclusive gate")
+      (when "proof unavailable")
+      (where evidence)
+      (why "absence not pass")
+      (how "bind missing capability")
+      (extent "no admission")
+      (examples "no Fail seam")))
+
+  (signal owner-seams-qualified
+    (rosetta
+      (intent "announce owner eligibility")
+      (values capability-honesty)
+      (outcomes "eligibility attributable")
+      (who observers)
+      (what signal)
+      (when checked)
+      (where evidence)
+      (why "seams matter")
+      (how "emit case")
+      (extent "no effect")
+      (examples checked)))
+
+  (signal claim-packet-qualified
+    (rosetta
+      (intent "announce packet qualification")
+      (values exact-attempt)
+      (outcomes "packet attributable")
+      (who observers)
+      (what signal)
+      (when qualified)
+      (where evidence)
+      (why "packet defines work")
+      (how "emit case")
+      (extent "no authority")
+      (examples qualified)))
+
+  (signal execution-qualified
+    (rosetta
+      (intent "announce execution qualification")
+      (values one-execute)
+      (outcomes "result attributable")
+      (who observers)
+      (what signal)
+      (when qualified)
+      (where evidence)
+      (why "calls counted")
+      (how "emit case")
+      (extent "no output")
+      (examples qualified)))
+
+  (signal publication-qualified
+    (rosetta
+      (intent "announce publication qualification")
+      (values attribution)
+      (outcomes "acceptance attributable")
+      (who observers)
+      (what signal)
+      (when qualified)
+      (where evidence)
+      (why "effect separate")
+      (how "emit case")
+      (extent "no body")
+      (examples qualified)))
+
+  (signal settlement-qualified
+    (rosetta
+      (intent "announce settlement qualification")
+      (values honest-settlement)
+      (outcomes "mapping attributable")
+      (who observers)
+      (what signal)
+      (when qualified)
+      (where evidence)
+      (why "outcomes differ")
+      (how "emit case")
+      (extent "no human decision")
+      (examples qualified)))
+
+  (signal instrumentation-qualified
+    (rosetta
+      (intent "announce instrumentation qualification")
+      (values privacy)
+      (outcomes "nonauthority attributable")
+      (who observers)
+      (what signal)
+      (when qualified)
+      (where evidence)
+      (why "telemetry inert")
+      (how "emit case")
+      (extent content-free)
+      (examples qualified)))
+
+  (signal cases-evaluated
+    (rosetta
+      (intent "announce case evaluation")
+      (values finite-oracle)
+      (outcomes "receipts attributable")
+      (who observers)
+      (what signal)
+      (when evaluated)
+      (where evidence)
+      (why "identity matters")
+      (how "emit corpus")
+      (extent "no authority")
+      (examples evaluated)))
+
+  (signal test-pass
+    (rosetta
+      (intent "announce pass")
+      (values honest-completion)
+      (outcomes "pass bounded")
+      (who "owners sponsor")
+      (what signal)
+      (when passed)
+      (where evidence)
+      (why "handoff verdict")
+      (how "emit lineage")
+      (extent "no CODE claim")
+      (examples pass)))
+
+  (signal test-fail
+    (rosetta
+      (intent "announce fail")
+      (values defect-visibility)
+      (outcomes "failure bounded")
+      (who "owners sponsor")
+      (what signal)
+      (when failed)
+      (where evidence)
+      (why "contradiction visible")
+      (how "emit receipt")
+      (extent "no remediation")
+      (examples fail)))
+
+  (signal test-inconclusive
+    (rosetta
+      (intent "announce inconclusive")
+      (values epistemic-honesty)
+      (outcomes "missing proof bounded")
+      (who "owners sponsor")
+      (what signal)
+      (when inconclusive)
+      (where evidence)
+      (why "absence not pass")
+      (how "emit gap")
+      (extent "no admission")
+      (examples inconclusive)))
+  (epistemic-tier bool))

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "No publication or implementation authority is requested; this is a capability probe for private exact-existing-source projection only.",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:e11ab4abc6481a0ce29f7c3e649a3c8bd6acd27fe32dcf2051fd900d4679e859",
+      "sha256:bf71b5328d88a47a2ba86ae3052d806188c2394b98df3905ca65d4b8b1e8c81c"
+    ],
+    "dissent": [
+      "The existing Rune-author request dialect cannot represent exact existing source, epistemic-tier, or structural refs; a reconstructed candidate would be weaker and noncanonical.",
+      "A successful direct Scry and Smith projection is a private controller buffer, not a Daimon implementation patch or runtime qualification."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "exact_sources": [
+    {
+      "path": "design/runes/daimon-authority-refusal-fidelity.machine.rune",
+      "sha256": "sha256:e11ab4abc6481a0ce29f7c3e649a3c8bd6acd27fe32dcf2051fd900d4679e859"
+    },
+    {
+      "path": "design/runes/daimon-authority-refusal-fidelity-tests.machine.rune",
+      "sha256": "sha256:bf71b5328d88a47a2ba86ae3052d806188c2394b98df3905ca65d4b8b1e8c81c"
+    }
+  ]
+}

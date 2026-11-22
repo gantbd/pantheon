@@ -1,0 +1,623 @@
+(actor pantheon-sovereign-effect-settlement-qualification
+ (states suite-received suite-bound authority-paths-proven
+  signal-paths-proven adversarial-recovery-proven observation-contract-proven
+  qualification-return-prepared qualification-pending qualification-refused)
+ (initial suite-received)
+ (events (event adversarial-recovery-proven) (event authority-paths-proven)
+  (event observation-contract-proven) (event qualification-held)
+  (event qualification-rebound) (event qualification-refused)
+  (event qualification-return-prepared) (event signal-paths-proven)
+  (event suite-bound))
+ (compass
+  (intent
+   "qualify the strengthened sovereign-effect settlement law through independent direct authority pending authority refusal action-time revalidation direct signal signal uncertainty signal recovery hostile recovery and diagnostic-neutrality proofs before any host may depend on the new paths")
+  (values test-as-law semantic-preservation owner-preservation
+   uncertainty-honesty independently-checkable-evidence)
+  (outcomes
+   "the exact sovereign-effect source typed IR toolchain and independent expected-trace manifest are bound before testing"
+   "direct authority success pending same-operation resumption direct refusal pending-to-refusal and action-time revalidation are proved without duplicated action or replacement operation"
+   "direct signal settlement unresolved signal obligation exact recovery and immutable replay behavior are proved from confirmed commit truth"
+   "lost replies stale authority restart fencing identity collision source conflict compaction and Hermes ReplayHistoryLost preserve advancement and prohibit duplicate action commit rollback or replacement signal identity"
+   "RED USE golden-signal and protocol observations are content-minimal diagnostic-only and observer faults cannot affect verdicts"
+   "unavailable ambiguous disputed or inconclusive proof truth remains pending while a definitive counterexample prepares local refusal"
+   "a satisfied return qualifies only this exact law and grants no primitive component profile host acceptance go-no-go or rollout authority"))
+ (narrative
+  (who
+   "the sovereign-effect semantic owner authority and human-gate owners Aegis action transition signal and Hermes owners independent IV and V security operations SRE human advocate and accountable sponsor")
+  (what
+   "the canonical qualification law for strengthened sovereign-effect settlement")
+  (when
+   "after Scry admission and before host or component-profile qualification consumes the strengthened paths")
+  (where
+   "a bounded owner-controlled fault and replay harness with no production mutation authority")
+  (why
+   "structural legality cannot prove that pending authority and signal recovery preserve exactly-once owner effects")
+  (how
+   "bind exact lineage and an independently authored trace oracle; prove authority paths; prove signal paths; attack crash replay fencing compaction and history loss; prove diagnostics are neutral; prepare one bounded child return")
+  (extent
+   "law qualification only; no primitive implementation component binding production action parent acceptance or rollout")
+  (examples
+   "authority unavailable retains the same operation and later resumes it"
+   "ReplayHistoryLost leaves the committed transition advanced and its stable signal obligation outstanding"))
+ (rune-source
+  (machine pantheon-sovereign-effect-settlement-qualification
+   (rosetta
+    (intent
+     "qualify the strengthened sovereign-effect settlement law through independent direct authority pending authority refusal action-time revalidation direct signal signal uncertainty signal recovery hostile recovery and diagnostic-neutrality proofs before any host may depend on the new paths")
+    (values test-as-law semantic-preservation owner-preservation
+     uncertainty-honesty independently-checkable-evidence)
+    (outcomes
+     "the exact sovereign-effect source typed IR toolchain and independent expected-trace manifest are bound before testing"
+     "direct authority success pending same-operation resumption direct refusal pending-to-refusal and action-time revalidation are proved without duplicated action or replacement operation"
+     "direct signal settlement unresolved signal obligation exact recovery and immutable replay behavior are proved from confirmed commit truth"
+     "lost replies stale authority restart fencing identity collision source conflict compaction and Hermes ReplayHistoryLost preserve advancement and prohibit duplicate action commit rollback or replacement signal identity"
+     "RED USE golden-signal and protocol observations are content-minimal diagnostic-only and observer faults cannot affect verdicts"
+     "unavailable ambiguous disputed or inconclusive proof truth remains pending while a definitive counterexample prepares local refusal"
+     "a satisfied return qualifies only this exact law and grants no primitive component profile host acceptance go-no-go or rollout authority")
+    (who
+     "the sovereign-effect semantic owner authority and human-gate owners Aegis action transition signal and Hermes owners independent IV and V security operations SRE human advocate and accountable sponsor")
+    (what
+     "the canonical qualification law for strengthened sovereign-effect settlement")
+    (when
+     "after Scry admission and before host or component-profile qualification consumes the strengthened paths")
+    (where
+     "a bounded owner-controlled fault and replay harness with no production mutation authority")
+    (why
+     "structural legality cannot prove that pending authority and signal recovery preserve exactly-once owner effects")
+    (how
+     "bind exact lineage and an independently authored trace oracle; prove authority paths; prove signal paths; attack crash replay fencing compaction and history loss; prove diagnostics are neutral; prepare one bounded child return")
+    (extent
+     "law qualification only; no primitive implementation component binding production action parent acceptance or rollout")
+    (examples
+     "authority unavailable retains the same operation and later resumes it"
+     "ReplayHistoryLost leaves the committed transition advanced and its stable signal obligation outstanding"))
+   (ref depends-on rune:pantheon-sovereign-effect-settlement)
+   (ref depends-on rune:aegis-current-principal-observation)
+   (initial suite-received)
+   (state suite-received
+    (rosetta
+     (intent
+      "retain one bounded raw qualification request before lineage admission")
+     (values provenance input-boundedness)
+     (outcomes
+      "one finite suite envelope is retained without claiming any artifact oracle owner or proof identity is current")
+     (who "qualification caller and suite admission owner")
+     (what "one raw suite envelope") (when "before qualification")
+     (where "qualification ingress")
+     (why "invalid lineage must branch before exactness is claimed")
+     (how "retain finite identities for owner observation")
+     (extent "raw input only")
+     (examples "a proposed machine digest is received")))
+   (state suite-bound
+    (rosetta
+     (intent
+      "bind the exact law projection tools owners and independent expected-trace manifest")
+     (values provenance independence)
+     (outcomes
+      "source typed IR Smith projection tool identities owner standings bounds and an oracle not discovered from the generated controller are exact and current")
+     (who "Rune Scry Smith semantic owner and independent IV and V")
+     (what "one admitted qualification suite") (when "before behavior proof")
+     (where "qualification evidence boundary")
+     (why "self-derived expectations can agree with the same defect")
+     (how "compare canonical bytes and independently authored traces")
+     (extent "admission only")
+     (examples
+      "the trace manifest names every expected authority and signal path")))
+   (state authority-paths-proven
+    (rosetta
+     (intent
+      "prove every authority branch preserves one prepared operation and current least authority")
+     (values least-authority identity-preservation uncertainty-honesty)
+     (outcomes
+      "direct approval reaches effect-authorized through one inert authority-owner single-use decision; unavailable ambiguous disputed inconclusive or owner-classified nonterminal truth reaches authority-pending; fresh exact truth resumes the same operation; definitive denial reaches effect-refused; pending can resolve to refusal; action-time unavailable decision consumption with zero-action proof returns to authority-pending; definitive invalidity with zero-action proof reaches effect-refused; possibly admitted action truth reaches effect-pending without retry; only one owner-qualified atomic consume-decision-and-admit-same-operation result reaches action-admitted; and only read-only observation of that admitted operation reaches owner-result-observed or result-unknown effect-pending")
+     (who
+      "authority human-gate Aegis action and independent verification owners")
+     (what "one authority-path proof package")
+     (when "after exact suite binding")
+     (where "generated controller and independent trace harness")
+     (why "prepared identity is not authority and pending is not permission")
+     (how
+      "exercise each direct pending resumed refused and changed-at-action trace under one operation identity")
+     (extent "pre-action and action-admission authority only")
+     (examples "unknown gate applicability pends"
+      "revocation before action prevents owner action")))
+   (state signal-paths-proven
+    (rosetta
+     (intent
+      "prove confirmed commit produces one stable nonblocking signal obligation and exact recovery")
+     (values observation-not-authority replay-stability)
+     (outcomes
+      "evaluation-only and owner-result commit origins each atomically bind the full immutable signal envelope; direct owner confirmation reaches effect-settled; unavailable refused unknown or history-lost delivery reaches signal-recovery-outstanding; exact presence reaches signal-presence-confirmed by read-only signal-reconciled; proven absence reaches signal-readmission-confirmed by effectful signal-readmitted under the same identity and bytes; each distinct branch then folds evaluation-only into effect-settled; no source has parallel same-destination recovery edges; and mutable delivery metadata cannot change obligation or continuation bytes")
+     (who "transition signal Hermes and independent verification owners")
+     (what "one signal-path proof package")
+     (when "after authority paths qualify")
+     (where
+      "generated controller signal-owner fixture and independent traces")
+     (why
+      "notification uncertainty must not block or replay authoritative work")
+     (how
+      "exercise direct lost reply presence absence refusal history loss and recovery traces from one confirmed commit")
+     (extent "post-commit signal obligation only")
+     (examples "lost reply recovers prior-equivalent delivery"
+      "history loss remains outstanding")))
+   (state adversarial-recovery-proven
+    (rosetta
+     (intent
+      "prove hostile ordering crash replay and ownership cases cannot duplicate effects or invent truth")
+     (values falsifiability no-blind-retry fencing)
+     (outcomes
+      "every admitted crash cut lost duplicated delayed corrupt or reordered reply stale authority old incarnation identity collision source conflict capacity fault compaction ReplayHistoryLost and semantic-mutation case produces the exact refused pending recovered settled outstanding or rejected-fixture result")
+     (who
+      "security operations distributed-systems owner primitive owners and independent IV and V")
+     (what "one hostile recovery matrix")
+     (when "after functional authority and signal paths pass")
+     (where "bounded fault and replay harness")
+     (why "happy paths cannot establish exactly-once effect safety")
+     (how
+      "inject each failure around every owner boundary and compare with independent expected traces")
+     (extent "admitted topology and finite bound manifest only")
+     (examples "same identity with changed bytes refuses"
+      "old incarnation cannot recover after transfer")))
+   (state observation-contract-proven
+    (rosetta
+     (intent
+      "prove sufficient operator evidence without control authority sensitive content or unbounded labels")
+     (values observability-without-authority data-minimization)
+     (outcomes
+      "RED USE golden signals and protocol counters cover authority pending action commit signal recovery history loss fencing and capacity while observer loss duplication delay corruption or backpressure leaves every verdict unchanged")
+     (who
+      "Oculus SRE security privacy human advocate and independent verifier")
+     (what "one diagnostic qualification package")
+     (when "after adversarial behavior is proven")
+     (where "diagnostic and operator projection boundaries")
+     (why "operators need actionable orientation but telemetry is not truth")
+     (how
+      "fault observers independently and inspect finite content-minimal schemas")
+     (extent "diagnostics only")
+     (examples
+      "history-loss count and oldest obligation age are visible without enabling retry")))
+   (state qualification-return-prepared
+    (rosetta
+     (intent
+      "prepare one exact satisfied child result for governing-parent evaluation")
+     (values parent-ownership honest-nonclaims)
+     (outcomes
+      "one canonical return binds exact lineage oracle paths hostile matrix observation schema limits residual risks dissent and nonclaims")
+     (who
+      "qualification frame independent verifier human advocate and governing parent")
+     (what "one prepared satisfied return") (when "all proof packages pass")
+     (where "child return boundary")
+     (why "qualification evidence is not adoption")
+     (how "project exact proof identities without parent mutation")
+     (extent "no primitive host acceptance go-no-go or rollout")
+     (examples
+      "the host qualification may evaluate this exact child version")))
+   (state qualification-pending
+    (rosetta
+     (intent
+      "retain incomplete qualification truth without speculative progress")
+     (values uncertainty-honesty)
+     (outcomes
+      "the exact source frontier missing fact possible claims resolution owner bounded next proof and action prohibition are retained")
+     (who "the unresolved owner and qualification frame")
+     (what "one nonterminal qualification hold")
+     (when
+      "required evidence is unavailable ambiguous disputed or inconclusive")
+     (where "qualification record")
+     (why "unknown proof truth cannot become success or failure")
+     (how "retain the stage and require fresh owner-native evidence")
+     (extent "no qualification or production authority")
+     (examples "the signal-owner history-loss result is inconclusive")))
+   (state qualification-refused
+    (rosetta
+     (intent
+      "retain a definitive local counterexample without weakening the law")
+     (values fail-closed typed-refusal)
+     (outcomes
+      "the exact failed obligation counterexample owner lineage remediation owner and nonclaims are retained and no satisfied return is eligible")
+     (who
+      "the refusing owner independent verifier human advocate and governing parent")
+     (what "one prepared refused result")
+     (when
+      "a required qualification property is definitively false or incompatible")
+     (where "child return boundary")
+     (why "one duplicate or unauthorized effect is disqualifying")
+     (how "return reproducible evidence without deciding the parent")
+     (extent "local qualification only")
+     (examples "authority resume allocates a replacement operation")))
+   (edge (from suite-received) (to suite-bound) (emit suite-bound)
+    (rosetta (intent "admit exact suite lineage") (values provenance)
+     (outcomes "behavior proof may begin") (who "suite owners")
+     (what "suite admission edge") (when "raw input is present")
+     (where "qualification boundary") (why "proof needs exact artifacts")
+     (how "verify owners bytes and oracle independence")
+     (extent "admission only") (examples "digests match"))
+    (precondition
+     "suite-received's outcomes hold; exact source typed IR Smith projection Scry Smith and harness tool identities finite bounds accountable owner standings and independent expected-trace manifest are current; the manifest was not discovered from the controller or adapter under test; and no behavior result is inferred"))
+   (edge (from suite-received) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete suite admission")
+     (values uncertainty-honesty)
+     (outcomes "lineage uncertainty blocks testing")
+     (who "suite resolution owner") (what "suite hold edge")
+     (when "a required admission fact is incomplete")
+     (where "qualification record") (why "unknown lineage is unsafe")
+     (how "retain fact and observation") (extent "no proof")
+     (examples "oracle owner unavailable"))
+    (precondition
+     "a required artifact tool bound owner-standing or oracle-independence fact is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the pending phase is suite-unavailable with its resolution owner and safe observation; and no suite is admitted"))
+   (edge (from suite-received) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse invalid suite admission") (values fail-closed)
+     (outcomes "wrong lineage cannot qualify") (who "suite verifier")
+     (what "suite refusal edge") (when "a required fact conflicts")
+     (where "return boundary") (why "stale proof is false proof")
+     (how "retain exact mismatch") (extent "local refusal")
+     (examples "oracle is controller-derived"))
+    (precondition
+     "a required artifact tool owner bound or oracle-independence fact definitively conflicts with owner truth exceeds a finite limit or derives expectations from the controller under test; no unresolved fact could change that local conclusion; and no suite is admitted"))
+   (edge (from suite-bound) (to authority-paths-proven)
+    (emit authority-paths-proven)
+    (rosetta (intent "record complete authority-path proof")
+     (values least-authority) (outcomes "authority branches are exact")
+     (who "authority proof owners") (what "authority proof edge")
+     (when "suite is exact") (where "qualification harness")
+     (why "authority gaps cause unauthorized action")
+     (how "compare all traces") (extent "authority paths")
+     (examples "pending resumes same operation"))
+    (precondition
+     "suite-bound's outcomes hold; independent traces prove direct inert authority-decision issue authority-pending same-operation resumption direct refusal pending-to-refusal nonterminal defer pending action-time unavailable-decision zero-action return to pending definitive-invalid zero-action refusal possible-admission effect-pending atomic action-admitted read-only owner-result observation admitted-result-unknown effect-pending and exact same-operation behavior; the prepared operation binds authenticated session handle artifact lineage named authority human-gate and action-admission owners contract versions scope challenge and initial fence without caller principal authority; caller-supplied or parallel principal claims session substitution principal mismatch cross-operation cross-artifact cross-scope decision replay stale policy or revocation epoch wrong fence wrong owner and changed decision bytes refuse; Aegis current-principal evidence and the effect-authorized signal are content-minimal non-bearer; decision issue grants no action authority; one named action-admission owner atomically re-observes owner-native current principal standing human-gate applicability gate-owner contract and unwithdrawn disposition revalidates every bound authority fact consumes the decision and admits or returns prior truth for the same operation at the revocation linearization point; issue-to-admission principal change standing change newly applicable gate changed gate contract and approval withdrawal each refuse or pend without admission; action admission and result observation remain separate edges; revocation before admission denies while revocation after admission cannot cancel the already-admitted action; every crash cut between decision issue action admission reply and action observation returns exact prior truth or effect-pending and never retries; lost admission reply exact presence returns action-admitted exact absence with unconsumed decision and zero action returns authority-pending for full fresh authority consumed-without-admission or identity conflict refuses and unknown remains pending; substantive human disposition remains owner-native; unknown applicability and default defer pend; and no pending refused mismatched or definitively zero-action trace performs action allocates a replacement or advances"))
+   (edge (from suite-bound) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete authority proof")
+     (values uncertainty-honesty)
+     (outcomes "unproven authority cannot qualify")
+     (who "authority resolution owner") (what "authority proof hold")
+     (when "a required trace is incomplete") (where "qualification record")
+     (why "missing test is not success") (how "retain exact trace and rerun")
+     (extent "no signal proof")
+     (examples "action-time revocation result unavailable"))
+    (precondition
+     "suite-bound's outcomes hold; a required authority decision-issue action-admission linearization issue-to-admission principal standing gate-applicability gate-contract approval-withdrawal crash-cut lost-admission present absent contract-violation same-operation idempotent-recovery identity-substitution non-bearer direct pending resume refusal human-gate recovery-transfer zero-action or possible-admission effect-pending trace is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact trace resolution owner and bounded rerun are retained; and signal proof is ineligible"))
+   (edge (from suite-bound) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse unsafe authority behavior")
+     (values least-authority)
+     (outcomes "authority counterexample blocks qualification")
+     (who "authority verifier") (what "authority refusal edge")
+     (when "a required trace is unsafe") (where "return boundary")
+     (why "unauthorized action is disqualifying")
+     (how "retain reproducible trace") (extent "local refusal")
+     (examples "pending uses cached authorization"))
+    (precondition
+     "any required authority trace definitively authorizes unknown applicability treats default defer as success substitutes principal session artifact scope owner contract fence operation or decision bytes accepts issue-to-admission principal standing gate applicability gate contract or withdrawn-approval change replays a decision cross-boundary exposes current-principal evidence or the effect-authorized signal as bearer authority treats decision issue as action admission lacks one owner-qualified atomic consume-decision-and-admit-same-operation linearization collapses action admission and result observation into one edge permits revocation before admission to act cancels an already-admitted action on later revocation strands consumption before admission retries an unknown possible admission or admitted action cannot distinguish lost-admission exact presence absence atomic-contract violation and unknown reuses stale authority conflates Aegis with substantive disposition allocates a replacement operation acts while pending or refused lacks zero-action pending refusal possible-admission effect-pending action-admitted or admitted-result-unknown branches fails exact same-operation recovery or otherwise permits unauthorized action; the counterexample and remediation owner are exact; and no later proof may compensate"))
+   (edge (from authority-paths-proven) (to signal-paths-proven)
+    (emit signal-paths-proven)
+    (rosetta (intent "record complete signal-path proof")
+     (values replay-stability)
+     (outcomes "signal paths preserve advancement and identity")
+     (who "signal proof owners") (what "signal proof edge")
+     (when "authority paths pass") (where "qualification harness")
+     (why "notification must not replay work")
+     (how "compare all signal traces") (extent "signal paths")
+     (examples "lost reply recovers same identity"))
+    (precondition
+     "authority-paths-proven's outcomes hold; independent traces separately prove evaluation-only commit and owner-result commit each atomically bind stable obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot and each reaches direct settlement or signal-recovery-outstanding; direct settlement and unresolved admission are conservatively classified as signal-owner effects; exact presence reaches signal-presence-confirmed by read-only signal-reconciled then folds evaluation-only to effect-settled; owner-proven absence reaches signal-readmission-confirmed by same-identity same-bytes atomic signal-readmitted then folds evaluation-only to effect-settled; every eligible branch from one source has an independently selectable destination; unavailable refused unknown and history-lost entry mutable-metadata exclusion and identical replay projection are proved; and no path repeats action commit rollback or identity"))
+   (edge (from authority-paths-proven) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete signal proof")
+     (values uncertainty-honesty)
+     (outcomes "unproven recovery cannot qualify")
+     (who "signal resolution owner") (what "signal proof hold")
+     (when "a required trace is incomplete") (where "qualification record")
+     (why "unknown signal truth needs proof") (how "retain trace and rerun")
+     (extent "no adverse proof")
+     (examples "proven-absence trace unavailable"))
+    (precondition
+     "authority-paths-proven's outcomes hold; a required evaluation-only or owner-result commit-envelope direct unknown refused history-lost presence lookup proven-absence readmission effect-classification or replay-stability trace is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact trace resolution owner and bounded rerun are retained; and adversarial proof is ineligible"))
+   (edge (from authority-paths-proven) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse unsafe signal behavior")
+     (values observation-not-authority)
+     (outcomes "notification counterexample blocks qualification")
+     (who "signal verifier") (what "signal refusal edge")
+     (when "a required trace is unsafe") (where "return boundary")
+     (why "signal cannot create or undo truth")
+     (how "retain reproducible trace") (extent "local refusal")
+     (examples "history loss triggers another commit"))
+    (precondition
+     "any required signal trace definitively omits the full immutable signal envelope from either commit origin classifies a possibly attempted admission as evaluation-only merges read-only lookup with mutation gives distinct recovery branches the same selectable source and destination treats timeout compaction refusal or ReplayHistoryLost as absence changes committed advancement blocks continuation mutates canonical obligation bytes repeats owner action or transition commit rolls back allocates another identity or uses telemetry as settlement truth; the counterexample and remediation owner are exact; and no later proof may compensate"))
+   (edge (from signal-paths-proven) (to adversarial-recovery-proven)
+    (emit adversarial-recovery-proven)
+    (rosetta (intent "record complete hostile recovery proof")
+     (values falsifiability) (outcomes "admitted hostile cases preserve law")
+     (who "security operations and IV and V") (what "adversarial proof edge")
+     (when "functional paths pass") (where "fault harness")
+     (why "ordering and crash faults expose duplicates")
+     (how "inject each bounded case") (extent "admitted topology")
+     (examples "old fence cannot recover"))
+    (precondition
+     "signal-paths-proven's outcomes hold; every enumerated crash cut including authority-decision issue before atomic action admission admission commit before reply and admitted action before observation plus every lost duplicated delayed corrupt and reordered reply stale authority old incarnation atomic recovery transfer identity collision changed bytes source conflict disk-full corrupt checkpoint exhausted capacity oversized payload compaction and ReplayHistoryLost case matches the independent refused pending recovered settled or outstanding trace; mutation evidence rejects removed or reordered authority-pending edges replacement operation on authority resume action while pending or refused missing action-time principal standing gate applicability gate-contract or approval-withdrawal revalidation missing zero-action possible-admission effect-pending action-admitted admitted-result-unknown lost-admission present absent or contract-violation recovery branch collapsed action-admission and result-observation edges non-atomic decision-consumption and action-admission revocation linearized at decision issue signal envelope omitted from either commit origin ReplayHistoryLost treated as absence changed signal identity or bytes lookup merged with mutation parallel same-source same-destination distinct recovery edges removed recovery fold mutable delivery metadata in canonical projection and observer state changing a verdict; and no possible effect is retried blindly"))
+   (edge (from signal-paths-proven) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete adversarial proof")
+     (values falsifiability)
+     (outcomes "untested hostile case blocks qualification")
+     (who "fault-harness resolution owner") (what "adversarial hold")
+     (when "a required case is incomplete") (where "qualification record")
+     (why "absence of counterexample is not proof")
+     (how "retain exact case and rerun") (extent "no observation proof")
+     (examples "disk-full result unavailable"))
+    (precondition
+     "signal-paths-proven's outcomes hold; a required crash replay fencing transfer collision capacity corruption compaction or history-loss case is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact case resolution owner and bounded rerun are retained; and observation proof is ineligible"))
+   (edge (from signal-paths-proven) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse hostile-path counterexample")
+     (values fail-closed)
+     (outcomes "one safety failure blocks qualification")
+     (who "independent verifier") (what "adversarial refusal")
+     (when "a hostile case violates law") (where "return boundary")
+     (why "exactly-once claims require every admitted case")
+     (how "retain counterexample and owner") (extent "local refusal")
+     (examples "old incarnation races recovery"))
+    (precondition
+     "any required hostile case definitively permits duplicate or unauthorized action duplicate commit false advancement rollback identity substitution unsafe fence transfer unbounded resource use or history-loss absence inference; the reproducible counterexample and remediation owner are exact; and no later proof may compensate"))
+   (edge (from adversarial-recovery-proven) (to observation-contract-proven)
+    (emit observation-contract-proven)
+    (rosetta (intent "record safe diagnostic coverage")
+     (values observability-without-authority)
+     (outcomes "operators can orient without control leakage")
+     (who "Oculus SRE and verifier") (what "observation proof edge")
+     (when "behavior is proven") (where "diagnostic boundary")
+     (why "recovery needs visibility") (how "fault observers independently")
+     (extent "diagnostic only") (examples "observer loss preserves verdict"))
+    (precondition
+     "adversarial-recovery-proven's outcomes hold; finite content-minimal RED USE golden-signal and protocol observations cover authority holds revocations action-known commit-absent recovery stale fences transfer collisions unique operations commits equivalent replays signal backlog ReplayHistoryLost oldest obligation age capacity corruption and observer backpressure; retries are not commits; signal is not advancement; and observer absence delay duplication corruption or failure leaves every verdict unchanged"))
+   (edge (from adversarial-recovery-proven) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete observation proof")
+     (values uncertainty-honesty)
+     (outcomes "diagnostic uncertainty blocks return")
+     (who "Oculus resolution owner") (what "observation hold")
+     (when "coverage or neutrality is incomplete")
+     (where "qualification record") (why "telemetry can leak or control")
+     (how "retain exact schema test") (extent "no return")
+     (examples "backpressure result inconclusive"))
+    (precondition
+     "adversarial-recovery-proven's outcomes hold; a required coverage finite-label data-minimization operator-orientation or observer-neutrality fact is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact fact resolution owner and safe test are retained; and no satisfied return is eligible"))
+   (edge (from adversarial-recovery-proven) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse unsafe observation contract")
+     (values diagnostic-only)
+     (outcomes "telemetry defect blocks qualification")
+     (who "Oculus security privacy human advocate and verifier")
+     (what "observation refusal") (when "a diagnostic property fails")
+     (where "return boundary")
+     (why "instrumentation cannot become authority or harm")
+     (how "retain exact schema or usability defect") (extent "local refusal")
+     (examples "observer backpressure changes verdict"))
+    (precondition
+     "a required observation definitively leaks sensitive content uses unbounded labels counts retry as commit treats signal as advancement changes a verdict under observer state lacks actionable read-only resolution orientation or has a definitive in-scope human-advocate usability accessibility or agency defect; the counterexample and remediation owner are exact; and no satisfied return is eligible"))
+   (edge (from observation-contract-proven)
+    (to qualification-return-prepared) (emit qualification-return-prepared)
+    (rosetta (intent "prepare satisfied qualification evidence")
+     (values parent-ownership)
+     (outcomes "parent may evaluate the exact child result")
+     (who "qualification frame") (what "return edge")
+     (when "all proofs pass") (where "return boundary")
+     (why "qualification is not adoption") (how "project canonical evidence")
+     (extent "no acceptance or rollout")
+     (examples "qualified result prepared"))
+    (precondition
+     "observation-contract-proven's outcomes hold; all lineage oracle authority signal hostile observation limits residual risks dissent and nonclaims match the exact suite; independent IV and V reports no unresolved qualifying defect; and one canonical satisfied child return is prepared without primitive component host parent acceptance go-no-go or rollout authority"))
+   (edge (from observation-contract-proven) (to qualification-pending)
+    (emit qualification-held)
+    (rosetta (intent "hold incomplete final evidence")
+     (values parent-ownership)
+     (outcomes "unresolved review blocks satisfied return")
+     (who "final resolution owner") (what "final hold edge")
+     (when "a required disposition is incomplete")
+     (where "qualification record") (why "review cannot be ceremonial")
+     (how "retain exact missing fact") (extent "no return")
+     (examples "IV and V disposition unavailable"))
+    (precondition
+     "observation-contract-proven's outcomes hold; an independent IV and V disposition human-advocate dissent residual-risk identity nonclaim or return-projection fact is unavailable ambiguous disputed or inconclusive; the exact fact resolution owner and safe observation are retained; and no satisfied return is eligible"))
+   (edge (from observation-contract-proven) (to qualification-refused)
+    (emit qualification-refused)
+    (rosetta (intent "refuse definitive final defect")
+     (values independently-checkable-evidence)
+     (outcomes "defect blocks satisfied return")
+     (who "independent verifier or human advocate")
+     (what "final refusal edge") (when "a qualifying defect is definitive")
+     (where "return boundary") (why "final evidence must match the law")
+     (how "retain exact counterexample") (extent "local refusal")
+     (examples "return omits a residual risk"))
+    (precondition
+     "independent IV and V proves a definitive unresolved qualifying defect; or the human advocate proves a definitive in-scope required operational usability orientation accessibility or agency defect; or the exact return projection conflicts with retained proof identities limits risks or nonclaims; the counterexample dissent and remediation owner are retained; and no satisfied return is eligible"))
+   (edge (from qualification-pending) (to suite-received)
+    (emit qualification-rebound)
+    (rosetta (intent "re-present the full suite after fresh evidence")
+     (values resumability) (outcomes "all proofs are re-evaluated in order")
+     (who "resolution owner") (what "qualification rebound")
+     (when "missing truth becomes available") (where "qualification ingress")
+     (why "fresh evidence can invalidate later facts")
+     (how "retain prior hold and rerun admission")
+     (extent "no success claim") (examples "owner trace becomes available"))
+    (precondition
+     "qualification-pending's outcomes hold; the named resolution owner supplies fresh owner-native evidence for every retained missing ambiguous disputed or inconclusive fact; all possible qualification-harness effects are settled; the new cycle retains the prior pending identity; and the full suite is re-presented from raw admission without skipping a proof frontier"))
+   (signal suite-bound
+    (rosetta (intent "announce exact suite admission") (values provenance)
+     (outcomes "lineage and oracle identities are observable")
+     (who "qualification observers") (what "suite signal")
+     (when "admission passes") (where "evidence boundary")
+     (why "proof scope needs orientation")
+     (how "emit content-minimal digests") (extent "no behavior claim")
+     (examples "suite admitted")))
+   (signal authority-paths-proven
+    (rosetta (intent "announce qualified authority behavior")
+     (values least-authority)
+     (outcomes "authority proof identities are observable")
+     (who "authority observers") (what "authority proof signal")
+     (when "all authority traces pass") (where "evidence boundary")
+     (why "host dependency needs exact proof") (how "emit trace-set digest")
+     (extent "no action authority") (examples "authority paths proven")))
+   (signal signal-paths-proven
+    (rosetta (intent "announce qualified signal behavior")
+     (values replay-stability)
+     (outcomes "signal proof identities are observable")
+     (who "signal observers") (what "signal proof signal")
+     (when "all signal traces pass") (where "evidence boundary")
+     (why "recovery scope needs exact proof") (how "emit trace-set digest")
+     (extent "no delivery authority") (examples "signal paths proven")))
+   (signal adversarial-recovery-proven
+    (rosetta (intent "announce hostile recovery proof")
+     (values falsifiability)
+     (outcomes "matrix identity and coverage are observable")
+     (who "security operations observers") (what "adversarial signal")
+     (when "all cases pass") (where "evidence boundary")
+     (why "safety needs counterexample search")
+     (how "emit bounded matrix digest") (extent "no production claim")
+     (examples "fault matrix proven")))
+   (signal observation-contract-proven
+    (rosetta (intent "announce safe diagnostic proof")
+     (values diagnostic-only)
+     (outcomes "schema coverage and neutrality are observable")
+     (who "Oculus and operator observers") (what "observation proof signal")
+     (when "diagnostic tests pass") (where "evidence boundary")
+     (why "operators need safe orientation") (how "emit schema digest")
+     (extent "no verdict authority")
+     (examples "observation contract proven")))
+   (signal qualification-return-prepared
+    (rosetta (intent "announce prepared satisfied evidence")
+     (values parent-ownership) (outcomes "parent may evaluate")
+     (who "governing parent") (what "satisfied return signal")
+     (when "all proofs pass") (where "return boundary")
+     (why "qualification is not adoption") (how "emit return digest")
+     (extent "no acceptance or rollout")
+     (examples "qualified return prepared")))
+   (signal qualification-held
+    (rosetta (intent "announce incomplete qualification truth")
+     (values uncertainty-honesty)
+     (outcomes "stage fact and resolution owner are observable")
+     (who "resolution observers") (what "pending signal")
+     (when "truth is incomplete") (where "evidence boundary")
+     (why "unknown must not disappear")
+     (how "emit content-minimal identities") (extent "no advancement")
+     (examples "proof held")))
+   (signal qualification-refused
+    (rosetta (intent "announce definitive qualification counterexample")
+     (values typed-refusal)
+     (outcomes "failed obligation and remediation owner are observable")
+     (who "governing parent") (what "refused return signal")
+     (when "failure is definitive") (where "return boundary")
+     (why "defects must not be weakened")
+     (how "emit counterexample identity") (extent "no parent disposition")
+     (examples "qualification refused")))
+   (signal qualification-rebound
+    (rosetta (intent "announce fresh qualification cycle")
+     (values resumability)
+     (outcomes "prior and new cycle identities are linked")
+     (who "qualification observers") (what "rebound signal")
+     (when "fresh evidence arrives") (where "evidence boundary")
+     (why "resumption needs provenance") (how "emit cycle identities")
+     (extent "no success claim") (examples "suite re-presented")))))
+ (rungs (rung suite-received choose) (rung suite-bound choose)
+  (rung authority-paths-proven choose) (rung signal-paths-proven choose)
+  (rung adversarial-recovery-proven choose)
+  (rung observation-contract-proven choose)
+  (rung qualification-pending compelled))
+ (postconditions
+  (postcondition (state suite-received)
+   ("one finite suite envelope is retained without claiming any artifact oracle owner or proof identity is current"))
+  (postcondition (state suite-bound)
+   ("source typed IR Smith projection tool identities owner standings bounds and an oracle not discovered from the generated controller are exact and current"))
+  (postcondition (state authority-paths-proven)
+   ("direct approval reaches effect-authorized through one inert authority-owner single-use decision; unavailable ambiguous disputed inconclusive or owner-classified nonterminal truth reaches authority-pending; fresh exact truth resumes the same operation; definitive denial reaches effect-refused; pending can resolve to refusal; action-time unavailable decision consumption with zero-action proof returns to authority-pending; definitive invalidity with zero-action proof reaches effect-refused; possibly admitted action truth reaches effect-pending without retry; only one owner-qualified atomic consume-decision-and-admit-same-operation result reaches action-admitted; and only read-only observation of that admitted operation reaches owner-result-observed or result-unknown effect-pending"))
+  (postcondition (state signal-paths-proven)
+   ("evaluation-only and owner-result commit origins each atomically bind the full immutable signal envelope; direct owner confirmation reaches effect-settled; unavailable refused unknown or history-lost delivery reaches signal-recovery-outstanding; exact presence reaches signal-presence-confirmed by read-only signal-reconciled; proven absence reaches signal-readmission-confirmed by effectful signal-readmitted under the same identity and bytes; each distinct branch then folds evaluation-only into effect-settled; no source has parallel same-destination recovery edges; and mutable delivery metadata cannot change obligation or continuation bytes"))
+  (postcondition (state adversarial-recovery-proven)
+   ("every admitted crash cut lost duplicated delayed corrupt or reordered reply stale authority old incarnation identity collision source conflict capacity fault compaction ReplayHistoryLost and semantic-mutation case produces the exact refused pending recovered settled outstanding or rejected-fixture result"))
+  (postcondition (state observation-contract-proven)
+   ("RED USE golden signals and protocol counters cover authority pending action commit signal recovery history loss fencing and capacity while observer loss duplication delay corruption or backpressure leaves every verdict unchanged"))
+  (postcondition (state qualification-return-prepared)
+   ("one canonical return binds exact lineage oracle paths hostile matrix observation schema limits residual risks dissent and nonclaims"))
+  (postcondition (state qualification-pending)
+   ("the exact source frontier missing fact possible claims resolution owner bounded next proof and action prohibition are retained"))
+  (postcondition (state qualification-refused)
+   ("the exact failed obligation counterexample owner lineage remediation owner and nonclaims are retained and no satisfied return is eligible")))
+ (transitions
+  (transition (from suite-received) (to suite-bound) (on suite-bound)
+   (precondition
+    "suite-received's outcomes hold; exact source typed IR Smith projection Scry Smith and harness tool identities finite bounds accountable owner standings and independent expected-trace manifest are current; the manifest was not discovered from the controller or adapter under test; and no behavior result is inferred"))
+  (transition (from suite-received) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "a required artifact tool bound owner-standing or oracle-independence fact is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the pending phase is suite-unavailable with its resolution owner and safe observation; and no suite is admitted"))
+  (transition (from suite-received) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "a required artifact tool owner bound or oracle-independence fact definitively conflicts with owner truth exceeds a finite limit or derives expectations from the controller under test; no unresolved fact could change that local conclusion; and no suite is admitted"))
+  (transition (from suite-bound) (to authority-paths-proven)
+   (on authority-paths-proven)
+   (precondition
+    "suite-bound's outcomes hold; independent traces prove direct inert authority-decision issue authority-pending same-operation resumption direct refusal pending-to-refusal nonterminal defer pending action-time unavailable-decision zero-action return to pending definitive-invalid zero-action refusal possible-admission effect-pending atomic action-admitted read-only owner-result observation admitted-result-unknown effect-pending and exact same-operation behavior; the prepared operation binds authenticated session handle artifact lineage named authority human-gate and action-admission owners contract versions scope challenge and initial fence without caller principal authority; caller-supplied or parallel principal claims session substitution principal mismatch cross-operation cross-artifact cross-scope decision replay stale policy or revocation epoch wrong fence wrong owner and changed decision bytes refuse; Aegis current-principal evidence and the effect-authorized signal are content-minimal non-bearer; decision issue grants no action authority; one named action-admission owner atomically re-observes owner-native current principal standing human-gate applicability gate-owner contract and unwithdrawn disposition revalidates every bound authority fact consumes the decision and admits or returns prior truth for the same operation at the revocation linearization point; issue-to-admission principal change standing change newly applicable gate changed gate contract and approval withdrawal each refuse or pend without admission; action admission and result observation remain separate edges; revocation before admission denies while revocation after admission cannot cancel the already-admitted action; every crash cut between decision issue action admission reply and action observation returns exact prior truth or effect-pending and never retries; lost admission reply exact presence returns action-admitted exact absence with unconsumed decision and zero action returns authority-pending for full fresh authority consumed-without-admission or identity conflict refuses and unknown remains pending; substantive human disposition remains owner-native; unknown applicability and default defer pend; and no pending refused mismatched or definitively zero-action trace performs action allocates a replacement or advances"))
+  (transition (from suite-bound) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "suite-bound's outcomes hold; a required authority decision-issue action-admission linearization issue-to-admission principal standing gate-applicability gate-contract approval-withdrawal crash-cut lost-admission present absent contract-violation same-operation idempotent-recovery identity-substitution non-bearer direct pending resume refusal human-gate recovery-transfer zero-action or possible-admission effect-pending trace is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact trace resolution owner and bounded rerun are retained; and signal proof is ineligible"))
+  (transition (from suite-bound) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "any required authority trace definitively authorizes unknown applicability treats default defer as success substitutes principal session artifact scope owner contract fence operation or decision bytes accepts issue-to-admission principal standing gate applicability gate contract or withdrawn-approval change replays a decision cross-boundary exposes current-principal evidence or the effect-authorized signal as bearer authority treats decision issue as action admission lacks one owner-qualified atomic consume-decision-and-admit-same-operation linearization collapses action admission and result observation into one edge permits revocation before admission to act cancels an already-admitted action on later revocation strands consumption before admission retries an unknown possible admission or admitted action cannot distinguish lost-admission exact presence absence atomic-contract violation and unknown reuses stale authority conflates Aegis with substantive disposition allocates a replacement operation acts while pending or refused lacks zero-action pending refusal possible-admission effect-pending action-admitted or admitted-result-unknown branches fails exact same-operation recovery or otherwise permits unauthorized action; the counterexample and remediation owner are exact; and no later proof may compensate"))
+  (transition (from authority-paths-proven) (to signal-paths-proven)
+   (on signal-paths-proven)
+   (precondition
+    "authority-paths-proven's outcomes hold; independent traces separately prove evaluation-only commit and owner-result commit each atomically bind stable obligation identity signal owner schema and codec versions payload digest immutable creation time and exact bytes or immutable reconstruction snapshot and each reaches direct settlement or signal-recovery-outstanding; direct settlement and unresolved admission are conservatively classified as signal-owner effects; exact presence reaches signal-presence-confirmed by read-only signal-reconciled then folds evaluation-only to effect-settled; owner-proven absence reaches signal-readmission-confirmed by same-identity same-bytes atomic signal-readmitted then folds evaluation-only to effect-settled; every eligible branch from one source has an independently selectable destination; unavailable refused unknown and history-lost entry mutable-metadata exclusion and identical replay projection are proved; and no path repeats action commit rollback or identity"))
+  (transition (from authority-paths-proven) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "authority-paths-proven's outcomes hold; a required evaluation-only or owner-result commit-envelope direct unknown refused history-lost presence lookup proven-absence readmission effect-classification or replay-stability trace is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact trace resolution owner and bounded rerun are retained; and adversarial proof is ineligible"))
+  (transition (from authority-paths-proven) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "any required signal trace definitively omits the full immutable signal envelope from either commit origin classifies a possibly attempted admission as evaluation-only merges read-only lookup with mutation gives distinct recovery branches the same selectable source and destination treats timeout compaction refusal or ReplayHistoryLost as absence changes committed advancement blocks continuation mutates canonical obligation bytes repeats owner action or transition commit rolls back allocates another identity or uses telemetry as settlement truth; the counterexample and remediation owner are exact; and no later proof may compensate"))
+  (transition (from signal-paths-proven) (to adversarial-recovery-proven)
+   (on adversarial-recovery-proven)
+   (precondition
+    "signal-paths-proven's outcomes hold; every enumerated crash cut including authority-decision issue before atomic action admission admission commit before reply and admitted action before observation plus every lost duplicated delayed corrupt and reordered reply stale authority old incarnation atomic recovery transfer identity collision changed bytes source conflict disk-full corrupt checkpoint exhausted capacity oversized payload compaction and ReplayHistoryLost case matches the independent refused pending recovered settled or outstanding trace; mutation evidence rejects removed or reordered authority-pending edges replacement operation on authority resume action while pending or refused missing action-time principal standing gate applicability gate-contract or approval-withdrawal revalidation missing zero-action possible-admission effect-pending action-admitted admitted-result-unknown lost-admission present absent or contract-violation recovery branch collapsed action-admission and result-observation edges non-atomic decision-consumption and action-admission revocation linearized at decision issue signal envelope omitted from either commit origin ReplayHistoryLost treated as absence changed signal identity or bytes lookup merged with mutation parallel same-source same-destination distinct recovery edges removed recovery fold mutable delivery metadata in canonical projection and observer state changing a verdict; and no possible effect is retried blindly"))
+  (transition (from signal-paths-proven) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "signal-paths-proven's outcomes hold; a required crash replay fencing transfer collision capacity corruption compaction or history-loss case is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact case resolution owner and bounded rerun are retained; and observation proof is ineligible"))
+  (transition (from signal-paths-proven) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "any required hostile case definitively permits duplicate or unauthorized action duplicate commit false advancement rollback identity substitution unsafe fence transfer unbounded resource use or history-loss absence inference; the reproducible counterexample and remediation owner are exact; and no later proof may compensate"))
+  (transition (from adversarial-recovery-proven)
+   (to observation-contract-proven) (on observation-contract-proven)
+   (precondition
+    "adversarial-recovery-proven's outcomes hold; finite content-minimal RED USE golden-signal and protocol observations cover authority holds revocations action-known commit-absent recovery stale fences transfer collisions unique operations commits equivalent replays signal backlog ReplayHistoryLost oldest obligation age capacity corruption and observer backpressure; retries are not commits; signal is not advancement; and observer absence delay duplication corruption or failure leaves every verdict unchanged"))
+  (transition (from adversarial-recovery-proven) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "adversarial-recovery-proven's outcomes hold; a required coverage finite-label data-minimization operator-orientation or observer-neutrality fact is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact fact resolution owner and safe test are retained; and no satisfied return is eligible"))
+  (transition (from adversarial-recovery-proven) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "a required observation definitively leaks sensitive content uses unbounded labels counts retry as commit treats signal as advancement changes a verdict under observer state lacks actionable read-only resolution orientation or has a definitive in-scope human-advocate usability accessibility or agency defect; the counterexample and remediation owner are exact; and no satisfied return is eligible"))
+  (transition (from observation-contract-proven)
+   (to qualification-return-prepared) (on qualification-return-prepared)
+   (precondition
+    "observation-contract-proven's outcomes hold; all lineage oracle authority signal hostile observation limits residual risks dissent and nonclaims match the exact suite; independent IV and V reports no unresolved qualifying defect; and one canonical satisfied child return is prepared without primitive component host parent acceptance go-no-go or rollout authority"))
+  (transition (from observation-contract-proven) (to qualification-pending)
+   (on qualification-held)
+   (precondition
+    "observation-contract-proven's outcomes hold; an independent IV and V disposition human-advocate dissent residual-risk identity nonclaim or return-projection fact is unavailable ambiguous disputed or inconclusive; the exact fact resolution owner and safe observation are retained; and no satisfied return is eligible"))
+  (transition (from observation-contract-proven) (to qualification-refused)
+   (on qualification-refused)
+   (precondition
+    "independent IV and V proves a definitive unresolved qualifying defect; or the human advocate proves a definitive in-scope required operational usability orientation accessibility or agency defect; or the exact return projection conflicts with retained proof identities limits risks or nonclaims; the counterexample dissent and remediation owner are retained; and no satisfied return is eligible"))
+  (transition (from qualification-pending) (to suite-received)
+   (on qualification-rebound)
+   (precondition
+    "qualification-pending's outcomes hold; the named resolution owner supplies fresh owner-native evidence for every retained missing ambiguous disputed or inconclusive fact; all possible qualification-harness effects are settled; the new cycle retains the prior pending identity; and the full suite is re-presented from raw admission without skipping a proof frontier"))))

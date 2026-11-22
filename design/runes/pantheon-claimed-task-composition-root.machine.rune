@@ -1,0 +1,585 @@
+(machine pantheon-claimed-task-composition-root
+  (rosetta
+    (intent "map the claimed-task local-agent settlement machine onto the smallest sovereign Pantheon composition root that retains Chronos worker authority before startup, owns only typed component clients, invokes the parent controller, and drains without exporting authority or inventing owner truth")
+    (values composition-root authority-custody owner-clients refusal-honesty lifecycle-symmetry no-hand-code)
+    (outcomes "one pre-start root retains the sole Chronos trusted-worker handle and exact topology identities" "the root owns typed Aegis Daimon Agora Moira Hermes and Oculus clients but none of their semantics" "the claimed-task parent may activate only after exact child contract compatibility and current-owner readiness" "current Aegis V1 and current Daimon refusal mappings make runtime activation ineligible" "parent Succeeded Refused Unknown and Andon dispositions remain distinct" "drain fences new work reconciles active uncertainty and proves authority disposal before stop")
+    (who "Pantheon NativeHost owner, Chronos owner, the claimed-task parent controller, sovereign component owners, independent verifier, and human sponsor")
+    (what "one target mapping for the production composition root lifecycle")
+    (when "after parent design admission and before any runtime or Rust projection")
+    (where "Pantheon's in-process native host above owner clients and below presentation")
+    (why "the existing generic host can retain a worker but exposes only credential-free status and has no owner workflow that can drive the admitted parent")
+    (how "bind topology, retain worker before the loop, retain a private composer with typed clients and parent lineage, refuse incompatible child contracts, invoke one parent attempt at a time, preserve every terminal disposition, then drain symmetrically")
+    (extent "target mapping only; no implementation, generated Rust materialization, current-runtime activation, provider call, task mutation, production acceptance, go-no-go, or rollout")
+    (examples "a future compatible topology activates one parent controller without exposing the worker" "today's Aegis V1 topology enters runtime-ineligible with zero claims"))
+  (ref depends-on rune:pantheon-claimed-task-local-agent-settlement)
+  (ref depends-on rune:pantheon-managing-director-operating-model)
+  (ref depends-on rune:aegis-v2-owner-mapping)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target)
+  (initial topology-bound)
+
+  (state topology-bound
+    (rosetta
+      (intent "bind exact owner identities profiles endpoints protocol capabilities and shutdown contracts before starting any owner")
+      (values immutable-topology)
+      (outcomes "one closed topology digest names Chronos Aegis Daimon Agora Moira Hermes Oculus and the parent machine lineage" "caller-selected executables credentials or authority material are absent from the parent request")
+      (who "deployment owner and NativeHost")
+      (what "one inert composition profile")
+      (when "before owner startup")
+      (where "private host configuration")
+      (why "a moving topology cannot retain safe authority")
+      (how "validate a closed digest-pinned profile and component compatibility declarations")
+      (extent "configuration only")
+      (examples "all owner versions are exact")))
+
+  (state worker-retained
+    (rosetta
+      (intent "start the exact Chronos owner and retain its sole worker capability before the run loop")
+      (values nonexportability startup-order)
+      (outcomes "the owner is ready writable atomic owner-locked and the worker handle is held only in-process" "no socket UI status event prompt or component client contains the handle or lease")
+      (who "NativeHost and Chronos")
+      (what "one retained worker root")
+      (when "during owner construction")
+      (where "host-owned memory")
+      (why "late attachment cannot recover this authority safely")
+      (how "use the native owner construction callback and keep the handle private")
+      (extent "no task claim")
+      (examples "status projects idle but not authority")))
+
+  (state composer-retained
+    (rosetta
+      (intent "retain the minimal private controller dependencies without copying component semantics")
+      (values typed-composition information-hiding)
+      (outcomes "one composer owns the worker wrapper parent machine lineage namespace registry and typed owner clients" "presentation receives status and evidence projections only" "the composer has no shell direct filesystem arbitrary network frontier fallback or public worker accessor")
+      (who "NativeHost composition root")
+      (what "one private claimed-task composer")
+      (when "after all owners are bound and before task activation")
+      (where "host-owned memory")
+      (why "a set of separately hosted peers is not an executable workflow")
+      (how "construct one bounded dependency bundle and seal the host")
+      (extent "custody only; no parent attempt")
+      (examples "the root can call exact owner verbs but cannot rewrite their results")))
+
+  (state runtime-ineligible
+    (rosetta
+      (intent "refuse activation while required owner contracts are weaker than the admitted parent")
+      (values fail-closed honest-maturity)
+      (outcomes "zero Chronos claims Aegis decisions Daimon provider calls Agora publications and settlements occur" "the missing Aegis lease resource and close receipt and Daimon refusal fidelity are named" "the host may remain observable or drain, but cannot pretend to execute the parent")
+      (who "composition root and operator")
+      (what "one compatibility refusal")
+      (when "current Aegis V1 or current Daimon refusal mappings are present")
+      (where "pre-activation gate")
+      (why "host wiring cannot repair missing owner semantics")
+      (how "compare exact child contract identities and refuse")
+      (extent "no fallback or production projection")
+      (examples "current repository runtime is ineligible")))
+
+  (state parent-active
+    (rosetta
+      (intent "own one active parent-machine instance without importing its component law")
+      (values bounded-concurrency child-semantics)
+      (outcomes "one exact claimed-task parent instance is correlated to one worker active attempt" "Succeeded Refused Unknown and Andon child results remain distinct" "the root never redispatches an Unknown child effect")
+      (who "composition root and parent controller")
+      (what "one active parent invocation")
+      (when "only after future child compatibility qualifies")
+      (where "private host runtime")
+      (why "the root coordinates but does not replace the parent")
+      (how "invoke the exact parent machine with typed owner adapters and retain its result envelope")
+      (extent "one active attempt; no human acceptance")
+      (examples "one task reaches parent ReadyForReview settlement")))
+
+  (state parent-settled
+    (rosetta
+      (intent "retain the exact parent terminal disposition and return to idle custody")
+      (values refusal-absorption evidence-return)
+      (outcomes "Succeeded retains exact ReadyForReview receipt; Refused retains typed owner refusal; Unknown remains fenced; Andon retains its independent child saga" "no disposition becomes Done or acceptance")
+      (who "composition root")
+      (what "one parent settlement envelope")
+      (when "the child returns definitively or fences")
+      (where "private host evidence")
+      (why "dispatch is not completion and completion is not acceptance")
+      (how "bind the generated child result without semantic reconstruction")
+      (extent "technical disposition only")
+      (examples "parent success is review-ready only")))
+
+  (state draining
+    (rosetta
+      (intent "stop admitting work and reconcile or fence every active owner operation before disposal")
+      (values lifecycle-symmetry uncertainty-honesty)
+      (outcomes "new parent activation stops" "active parent and owner operations settle or remain explicitly uncertain" "worker authority is disposed only through Chronos owner drain")
+      (who "NativeHost and sovereign owners")
+      (what "one topology drain")
+      (when "shutdown or qualified topology replacement begins")
+      (where "host lifecycle boundary")
+      (why "process exit alone cannot prove authority disposal")
+      (how "drain child then owners in dependency order and retain each shutdown receipt")
+      (extent "no inferred cancellation")
+      (examples "an unknown Agora publication keeps drain nonclean")))
+
+  (state stopped
+    (rosetta
+      (intent "prove clean composition-root shutdown and authority disposal")
+      (values clean-stop)
+      (outcomes "all endpoints are retired owner receipts are clean and the worker handle is no longer usable" "uncertain or refused drain cannot enter stopped")
+      (who "NativeHost and operator")
+      (what "one terminal clean stop")
+      (when "drain is complete")
+      (where "topology lifecycle evidence")
+      (why "restart safety depends on exact disposal")
+      (how "validate every owner stop receipt and endpoint identity")
+      (extent "shutdown only")
+      (examples "fresh topology may now start")))
+
+  (state refused
+    (rosetta
+      (intent "retain one definite configuration startup composition or child refusal")
+      (values typed-refusal)
+      (outcomes "the responsible owner stage and next action remain exact" "partial topology is rolled back without activating the parent")
+      (who "composition root")
+      (what "one definitive refusal")
+      (when "a required check fails before uncertainty")
+      (where "host boundary")
+      (why "generic errors hide authority state")
+      (how "preserve owner result and rollback receipts")
+      (extent "no retry inference")
+      (examples "duplicate worker route refuses")))
+
+  (state outcome-unknown
+    (rosetta
+      (intent "fence uncertain composition or drain truth without redispatch")
+      (values maybe-preservation)
+      (outcomes "the original operation and owner are retained" "no parent or owner mutation is repeated" "clean shutdown and replacement remain unclaimed")
+      (who "composition root and operator")
+      (what "one uncertain lifecycle disposition")
+      (when "an effect may have occurred without exact owner evidence")
+      (where "host reconciliation boundary")
+      (why "process failure is not absence")
+      (how "observe using the original operation identity or remain fenced")
+      (extent "terminal in this machine")
+      (examples "lost settlement reply blocks clean restart")))
+
+  (edge
+    (from topology-bound)
+    (to worker-retained)
+    (emit worker-retained)
+    (precondition "the exact Chronos owner is not running, is configured ready writable atomic and owner-locked, all topology and namespace identities are exact, and its sole worker handle is retained inside the construction callback before the owner loop with no export path")
+
+    (rosetta
+      (intent "retain root worker authority")
+      (values startup-order)
+      (outcomes "one worker is private")
+      (who "NativeHost and Chronos")
+      (what "bootstrap transition")
+      (when "configuration qualifies")
+      (where "host construction")
+      (why "authority cannot attach later")
+      (how "construct and retain once")
+      (extent "no claim")
+      (examples "managed worker becomes idle")))
+
+  (edge
+    (from topology-bound)
+    (to refused)
+    (emit composition-refused)
+    (precondition "topology identity owner readiness atomicity write policy lock namespace registry or no-export invariant definitely fails before startup")
+
+    (rosetta
+      (intent "refuse unsafe topology")
+      (values fail-closed)
+      (outcomes "no parent is active")
+      (who NativeHost)
+      (what "startup refusal")
+      (when "configuration fails")
+      (where "host boundary")
+      (why "bootstrap cannot be repaired later")
+      (how "return exact failure")
+      (extent "no fallback")
+      (examples "already-running owner refuses")))
+
+  (edge
+    (from worker-retained)
+    (to composer-retained)
+    (emit composer-retained)
+    (precondition "the worker remains private; exact typed clients for Aegis Daimon Agora Moira Hermes and Oculus are constructed under deployment authority; the parent machine source and tool identities and namespace registry digest are exact; the private composer is retained before host seal and no public method returns its authority-bearing fields")
+
+    (rosetta
+      (intent "retain the minimal parent composer")
+      (values typed-composition)
+      (outcomes "one dependency bundle is private")
+      (who NativeHost)
+      (what "composer transition")
+      (when "owner clients are ready")
+      (where "host-owned memory")
+      (why "hosting alone does not run a workflow")
+      (how "construct and seal")
+      (extent "no activation")
+      (examples "status remains credential-free")))
+
+  (edge
+    (from worker-retained)
+    (to draining)
+    (emit drain-started)
+    (precondition "composer construction or a required owner-client startup definitely refuses after worker retention; the exact refusal and all started-owner identities are retained; no parent activation occurred; ordered rollback is required before the refusal may be considered clean")
+
+    (rosetta
+      (intent "roll back a post-retention startup refusal")
+      (values authority-custody lifecycle-symmetry)
+      (outcomes "retained worker and partial owners enter ordered drain with the original refusal preserved")
+      (who NativeHost)
+      (what "startup rollback transition")
+      (when "composer construction definitely refuses")
+      (where "host lifecycle")
+      (why "a retained worker cannot be abandoned in a terminal refusal")
+      (how "stop admission and drain every started owner")
+      (extent "no parent activation or retry")
+      (examples "Agora client startup refusal drains Chronos")))
+
+  (edge
+    (from worker-retained)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+    (precondition "composer construction or a required owner-client startup may have crossed an effect boundary and its exact owner outcome or started-owner set is unavailable ambiguous invalid or contradictory")
+
+    (rosetta
+      (intent "fence uncertain post-retention startup")
+      (values maybe-preservation no-redispatch)
+      (outcomes "the retained worker and original owner operations remain fenced")
+      (who NativeHost)
+      (what "startup uncertainty")
+      (when "partial startup truth is unresolved")
+      (where "host lifecycle")
+      (why "blind rollback or reconstruction could duplicate authority")
+      (how "retain original identities and reconcile without restarting")
+      (extent terminal)
+      (examples "lost owner-start reply fences the topology")))
+
+  (edge
+    (from composer-retained)
+    (to runtime-ineligible)
+    (emit runtime-ineligible)
+    (precondition "the exact deployed Aegis contract is current V1, lacks qualified lease close resource decision and budget evidence, or lacks the exact qualified aegis-v2-owner-mapping source IR profile and result lineage; or the deployed Daimon contract lacks the exact qualified daimon-authority-refusal-fidelity-v2-target source IR profile and result lineage; no compatibility override or host inference is permitted")
+
+    (rosetta
+      (intent "refuse today's weaker runtime")
+      (values honest-maturity)
+      (outcomes "zero task and provider effects")
+      (who "composition root")
+      (what "compatibility refusal")
+      (when "child gates are absent")
+      (where pre-activation)
+      (why "missing semantics cannot be wired around")
+      (how "name exact child blockers")
+      (extent "no projection")
+      (examples "current runtime is ineligible")))
+
+  (edge
+    (from composer-retained)
+    (to parent-active)
+    (invoke pantheon-claimed-task-local-agent-settlement)
+    (emit parent-activated)
+    (precondition "a future deployment supplies independently qualified exact Aegis lease and close, Aegis V2 owner-mapping source IR profile and result lineage, and Daimon refusal-fidelity V2 target source IR profile and result lineage; all sovereign owners are ready; no prior parent is active; the parent descriptor binds this root's worker namespace and exact typed clients; activation grants no human acceptance or rollout authority")
+
+    (rosetta
+      (intent "activate one exact parent controller")
+      (values bounded-concurrency)
+      (outcomes "one child is active")
+      (who "composition root")
+      (what "parent invocation")
+      (when "all future gates qualify")
+      (where "private runtime")
+      (why "the admitted machine must own workflow semantics")
+      (how "invoke through generated child settlement")
+      (extent "one parent")
+      (examples "one task attempt begins")))
+
+  (edge
+    (from composer-retained)
+    (to draining)
+    (emit drain-started)
+    (precondition "shutdown or qualified topology replacement is requested before a parent activates; the retained worker owner clients and topology identities remain exact and no owner effect is unresolved")
+
+    (rosetta
+      (intent "drain an idle eligible composition")
+      (values lifecycle-symmetry)
+      (outcomes "owners begin ordered stop without activating work")
+      (who NativeHost)
+      (what "idle drain transition")
+      (when "shutdown begins while idle")
+      (where "host lifecycle")
+      (why "eligibility does not require a task before clean shutdown")
+      (how "stop activation then drain owners")
+      (extent "no parent invocation")
+      (examples "an idle future topology drains cleanly")))
+
+  (edge
+    (from parent-active)
+    (to parent-settled)
+    (emit parent-settled)
+    (precondition "the invoked parent returns a generated exact Succeeded or definitive Refused settlement bound to its descriptor, or an exact Andon hold envelope; Unknown is excluded from this edge and no emitted signal or dispatch is treated as settlement")
+
+    (rosetta
+      (intent "retain definitive parent disposition")
+      (values refusal-absorption)
+      (outcomes "one exact result envelope exists")
+      (who "composition root")
+      (what "parent settlement")
+      (when "child is definitive")
+      (where "private runtime")
+      (why "parent truth must remain intact")
+      (how "bind generated result")
+      (extent "no acceptance")
+      (examples "ReadyForReview success returns")))
+
+  (edge
+    (from parent-active)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+    (precondition "the parent or any owner effect is OutcomeUnknown, its exact recovery remains unresolved, or the child result envelope is unavailable ambiguous invalid or contradictory")
+
+    (rosetta
+      (intent "fence uncertain parent truth")
+      (values no-redispatch)
+      (outcomes "no second child starts")
+      (who "composition root")
+      (what "child uncertainty")
+      (when "truth is unresolved")
+      (where "private runtime")
+      (why "unknown is absorbing nonpermission")
+      (how "retain original identities")
+      (extent terminal)
+      (examples "lost Agora reply fences")))
+
+  (edge
+    (from runtime-ineligible)
+    (to draining)
+    (emit drain-started)
+    (precondition "an operator or qualified reconfiguration requests shutdown; no parent was activated; owner endpoints and retained worker identity remain exact")
+
+    (rosetta
+      (intent "drain an inactive incompatible topology")
+      (values lifecycle-symmetry)
+      (outcomes "owners begin ordered stop")
+      (who NativeHost)
+      (what "drain transition")
+      (when "shutdown begins")
+      (where "host lifecycle")
+      (why "ineligible does not mean disposable without receipts")
+      (how "stop admission then drain owners")
+      (extent "no restart yet")
+      (examples "current topology drains cleanly")))
+
+  (edge
+    (from parent-settled)
+    (to draining)
+    (emit drain-started)
+    (precondition "shutdown or qualified replacement is requested, no unresolved parent or owner effect remains, and every final result envelope is retained")
+
+    (rosetta
+      (intent "drain after settled work")
+      (values lifecycle-symmetry)
+      (outcomes "owners begin ordered stop")
+      (who NativeHost)
+      (what "drain transition")
+      (when "shutdown begins")
+      (where "host lifecycle")
+      (why "authority must be disposed")
+      (how "stop activation then drain")
+      (extent "no result rewrite")
+      (examples "settled topology drains")))
+
+  (edge
+    (from parent-settled)
+    (to composer-retained)
+    (emit composer-rearmed)
+    (precondition "the prior parent Succeeded or definitively Refused result is durably retained and handed to its owner; no owner effect is unresolved; an Andon result additionally has an exact accountable release receipt from its independent child saga; worker and owner-client identities remain current; rearming cannot redispatch the prior operation")
+
+    (rosetta
+      (intent "return settled custody to bounded idle service")
+      (values bounded-concurrency no-redispatch)
+      (outcomes "the root may observe one later task without losing the prior settlement")
+      (who "composition root")
+      (what "idle rearm transition")
+      (when "one attempt is fully settled or explicitly released")
+      (where "private runtime")
+      (why "a long-running root must not require topology restart per task")
+      (how "archive the prior envelope and rearm the same private composer")
+      (extent "one later parent at a time")
+      (examples "ReadyForReview settlement returns the root to idle")))
+
+  (edge
+    (from draining)
+    (to stopped)
+    (emit composition-stopped)
+    (precondition "the parent is inactive; Chronos disposes the worker; every sovereign owner returns a clean exact shutdown receipt; all endpoints retire; no refused or unknown stop remains")
+
+    (rosetta
+      (intent "prove clean stop")
+      (values disposal-proof)
+      (outcomes "topology may be replaced")
+      (who NativeHost)
+      (what "stop transition")
+      (when "all drains settle")
+      (where "lifecycle evidence")
+      (why "exit is not enough")
+      (how "validate owner receipts and endpoint retirement")
+      (extent "shutdown only")
+      (examples "clean receipt set")))
+
+  (edge
+    (from draining)
+    (to outcome-unknown)
+    (emit outcome-unknown)
+    (precondition "any owner shutdown or endpoint retirement is outcome unknown, invalid, contradictory, or unavailable after possible effect")
+
+    (rosetta
+      (intent "retain uncertain drain")
+      (values honest-shutdown)
+      (outcomes "replacement is blocked")
+      (who NativeHost)
+      (what "drain uncertainty")
+      (when "clean stop cannot be proven")
+      (where "lifecycle evidence")
+      (why "two live owners would violate custody")
+      (how "fence and inspect")
+      (extent terminal)
+      (examples "socket remains with unknown owner")))
+
+  (signal worker-retained
+    (rosetta
+      (intent "announce private worker retention")
+      (values observability)
+      (outcomes "bootstrap is visible without authority")
+      (who "host observers")
+      (what "content-free signal")
+      (when "retention succeeds")
+      (where "host evidence")
+      (why "startup needs diagnosis")
+      (how "emit identity digest and outcome")
+      (extent "no handle or lease")
+      (examples "worker retained")))
+
+  (signal composer-retained
+    (rosetta
+      (intent "announce private composer readiness")
+      (values observability)
+      (outcomes "dependency readiness is visible")
+      (who "host observers")
+      (what "content-free signal")
+      (when "composer is retained")
+      (where "host evidence")
+      (why "hosting and workflow readiness differ")
+      (how "emit version and compatibility classes")
+      (extent "no credentials")
+      (examples "composer retained")))
+
+  (signal runtime-ineligible
+    (rosetta
+      (intent "announce exact child compatibility blockers")
+      (values orientation)
+      (outcomes "operators see zero-effect refusal")
+      (who "operators and Chronos")
+      (what "compatibility signal")
+      (when "activation is refused")
+      (where "host evidence")
+      (why "maturity debt must be explicit")
+      (how "emit closed blocker codes")
+      (extent "no override")
+      (examples "Aegis V1 ineligible")))
+
+  (signal parent-activated
+    (rosetta
+      (intent "announce one parent activation")
+      (values observability)
+      (outcomes "active count and saturation are measurable")
+      (who "Hermes and Oculus consumers")
+      (what "content-free signal")
+      (when "child begins")
+      (where "composer evidence")
+      (why "root utilization matters")
+      (how "emit opaque correlation")
+      (extent "no task content")
+      (examples "parent active")))
+
+  (signal parent-settled
+    (rosetta
+      (intent "announce exact child settlement class")
+      (values observability)
+      (outcomes "Succeeded Refused and Andon remain distinct")
+      (who "Hermes and Oculus consumers")
+      (what "content-free signal")
+      (when "child settles")
+      (where "composer evidence")
+      (why "terminal classes matter")
+      (how "emit class and correlation")
+      (extent "no acceptance")
+      (examples "parent succeeded")))
+
+  (signal composer-rearmed
+    (rosetta
+      (intent "announce bounded return to idle custody")
+      (values observability no-redispatch)
+      (outcomes "one prior settlement is retained and one later attempt may be observed")
+      (who "Hermes and Oculus consumers")
+      (what "content-free rearm signal")
+      (when "settled custody is safely reusable")
+      (where "composer evidence")
+      (why "long-running service must distinguish rearm from retry")
+      (how "emit prior settlement class and root identity")
+      (extent "no task content or automatic dispatch")
+      (examples "composer idle after ReadyForReview")))
+
+  (signal drain-started
+    (rosetta
+      (intent "announce composition drain")
+      (values lifecycle-observation)
+      (outcomes "drain rate duration and saturation are measurable")
+      (who operators)
+      (what "content-free signal")
+      (when "admission stops")
+      (where "host evidence")
+      (why "shutdown needs orientation")
+      (how "emit topology digest and stage")
+      (extent "no authority")
+      (examples "drain started")))
+
+  (signal composition-stopped
+    (rosetta
+      (intent "announce proven clean stop")
+      (values disposal-proof)
+      (outcomes "replacement eligibility is observable")
+      (who operators)
+      (what "clean-stop signal")
+      (when "all owners stop")
+      (where "host evidence")
+      (why "restart needs proof")
+      (how "emit receipt-set digest")
+      (extent "no rollout")
+      (examples "composition stopped")))
+
+  (signal outcome-unknown
+    (rosetta
+      (intent "announce fenced lifecycle uncertainty")
+      (values maybe-preservation)
+      (outcomes "owner stage and reconciliation age are visible")
+      (who "operators Hermes and Oculus")
+      (what "uncertainty signal")
+      (when "truth is unresolved")
+      (where "host evidence")
+      (why "unknown blocks redispatch")
+      (how "emit opaque original correlation")
+      (extent "no retry")
+      (examples "drain unknown")))
+
+  (signal composition-refused
+    (rosetta
+      (intent "announce definite root refusal")
+      (values actionable-feedback)
+      (outcomes "responsible stage is visible")
+      (who operators)
+      (what "refusal signal")
+      (when "a check fails")
+      (where "host evidence")
+      (why "generic failure hides custody")
+      (how "emit closed class")
+      (extent "no content")
+      (examples "duplicate worker refused")))
+  (epistemic-tier bool))

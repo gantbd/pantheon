@@ -1,0 +1,1760 @@
+(machine pantheon-aegis-daimon-authority-lease-rebind
+  (rosetta
+    (intent "govern one Daimon execution admission across a session-local Aegis authority lease without portable grants stale authority contexts silent reissue or automatic redispatch")
+    (values owner-sovereignty least-authority typed-outcomes explicit-leases fail-closed-recovery no-duplicate-effect epistemic-honesty)
+    (outcomes "the stable action-admission reference kernel remains unchanged and this higher-altitude machine gates entry to it" "execution reaches the kernel only through one presently live authenticated Aegis session and one unexpired unexhausted grant owned by that exact session" "session close idle expiry request exhaustion epoch change transport uncertainty or owner disagreement fences execution and invalidates the bound authority context" "rebind authenticates a new session issues a new nonportable grant proves exact no-widening scope publishes a new authority context and reconsiders execution without silently reusing an effect identity" "unavailable denied expired stale-epoch unknown-grant wrong-owner capacity invalid and outcome-unknown remain distinct" "provider admission occurs only after authority Chronos attempt and Vellum context evidence and no unknown effect is redispatched" "Hermes carries durable stage facts while Oculus observes RED USE golden cost model-fit and refusal evidence without authority" "shutdown settles only after process exit endpoint retirement authority disposition and owner receipt")
+    (who "the accountable Aegis and Daimon owners Chronos work owner Rune verifier Hermes event owner Oculus observers consulted SMEs and human sponsor")
+    (what "one bounded authority-session lease admission and recovery saga")
+    (when "before each Daimon execution admission and whenever its Aegis session grant or authority context changes")
+    (where "the Aegis Daimon Chronos Vellum Hermes and Oculus owner boundaries")
+    (why "an Aegis grant is session-local while Daimon work may outlive the authority transport session")
+    (how "prove the ensemble and owner preconditions; bind explicit compatibility and lease facts; authorize exactly; fence on any liveness or certainty loss; reconcile prior effect truth; rebind only under exact policy; then admit the stable action kernel")
+    (extent "design contract only; no portable grant timeout-only fix provider launch code Smith projection production acceptance go-no-go or rollout")
+    (examples "a five-second idle close destroys the session-owned grant and fences Daimon" "a no-widening rebind issues a fresh grant before reconsideration" "an unknown provider reply is inspected rather than redispatched"))
+  (initial request-bound)
+
+  (state request-bound
+    (rosetta
+      (intent "bind one exact execution request and immutable recovery identity")
+      (values exact-input)
+      (outcomes "the execution envelope is closed and grants no authority")
+      (who "Chronos and Daimon")
+      (what "bound request")
+      (when "before ensemble review")
+      (where "Daimon boundary")
+      (why "caller data is not authority")
+      (how "bind task attempt principal profile context tools budgets workspace idempotency and recovery identity")
+      (extent "no owner effect")
+      (examples "zero-tool bounded design task")))
+
+  (state ensemble-checked
+    (rosetta
+      (intent "prove the right equitable accountable design and operating ensemble")
+      (values equity accountability dissent)
+      (outcomes "Aegis and Daimon owners are accountable and overlapping SMEs remain advisory with dissent retained")
+      (who "Aegis Daimon Chronos Rune Dendrite and sponsor")
+      (what "ensemble-fit evidence")
+      (when "before owner preparation")
+      (where "Moira and Chronos evidence")
+      (why "one owner cannot adjudicate the seam alone")
+      (how "ask whether the ensemble is right and retain roles overlap dissent and missing expertise")
+      (extent "no majority authority")
+      (examples "distributed systems and security jointly review lease identity")))
+
+  (state owner-preconditions-proven
+    (rosetta
+      (intent "prove every owner namespace endpoint durable store and process precondition")
+      (values explicit-ownership recoverability)
+      (outcomes "owner-created paths current process identities exact endpoints and recovery stores are proven without ambient fallback")
+      (who "Aegis Daimon Vellum Chronos and supervisor owners")
+      (what "owner precondition manifest")
+      (when "before compatibility")
+      (where "component owner observations")
+      (why "precreated or stale namespaces can corrupt admission")
+      (how "observe exact owner facts and capacity")
+      (extent "no execution")
+      (examples "the Daimon store is owner-created and its socket is absent before bind")))
+
+  (state compatibility-and-lease-proven
+    (rosetta
+      (intent "bind protocol semantics and authority lease limits before grant issue")
+      (values semantic-compatibility bounded-liveness)
+      (outcomes "version fingerprints idle deadline request cap close semantics grant destruction and typed refusal contracts are exact")
+      (who "Aegis and Daimon")
+      (what "compatibility and lease contract")
+      (when "before authority connection use")
+      (where "owner profiles")
+      (why "a successful connect does not prove semantic or lease compatibility")
+      (how "compare signed or digest-bound contracts and explicit limits")
+      (extent "no inferred portability")
+      (examples "five-second idle and thirty-two-request cap are published")))
+
+  (state authority-session-live
+    (rosetta
+      (intent "establish one presently live authenticated Aegis service session")
+      (values authenticated-ownership liveness)
+      (outcomes "session owner principal epoch lease deadline and request budget are current")
+      (who Aegis)
+      (what "live session evidence")
+      (when "before grant issue")
+      (where "Aegis service")
+      (why "grants belong to sessions")
+      (how "authenticate and observe the exact live session")
+      (extent "not a grant")
+      (examples "session S is live with request budget thirty-one")))
+
+  (state grant-issued-and-bound
+    (rosetta
+      (intent "issue one nonportable grant owned by the exact live Aegis session")
+      (values nonbearer-authority exact-scope)
+      (outcomes "principal epoch scope action expiry session owner and grant identity are mutually bound")
+      (who Aegis)
+      (what "session-owned grant")
+      (when "while the session is live")
+      (where "Aegis grant registry")
+      (why "a handle alone is not authority")
+      (how "issue or return exact prior truth and bind an opaque context")
+      (extent "no provider admission")
+      (examples "grant G belongs only to session S")))
+
+  (state authorization-accepted
+    (rosetta
+      (intent "retain one exact current Aegis authorization decision")
+      (values least-authority typed-evidence)
+      (outcomes "the decision is accepted under the live session grant and exact immutable execution envelope")
+      (who "Aegis and Daimon")
+      (what "authorization receipt")
+      (when "before attempt validation")
+      (where "Daimon admission")
+      (why "later stages require attributable current authority")
+      (how "authorize exact profile and tools and retain expiry and correlation")
+      (extent "not action admission")
+      (examples "zero-tool profile execution is authorized")))
+
+  (state authorization-refused
+    (rosetta
+      (intent "retain a definitive exact nonauthorization without mutation")
+      (values fail-closed attribution)
+      (outcomes "one typed reason remains distinct and no provider or kernel admission occurs")
+      (who "Aegis or validating owner")
+      (what "definitive refusal")
+      (when "a closed invariant fails")
+      (where "admission boundary")
+      (why "denial must not be confused with unavailability")
+      (how "publish the exact safe reason class")
+      (extent "terminal for this attempt unless separately readmitted")
+      (examples "scope mismatch" "capacity unavailable")))
+
+  (state attempt-validated
+    (rosetta
+      (intent "prove the exact Chronos task incarnation and attempt is currently eligible")
+      (values work-authority no-invented-status)
+      (outcomes "the current owner snapshot matches the immutable task attempt")
+      (who Chronos)
+      (what "attempt receipt")
+      (when "after authority and before context")
+      (where "Chronos owner")
+      (why "model authority does not create work authority")
+      (how "observe exact task incarnation attempt status and dependencies")
+      (extent "no task mutation")
+      (examples "attempt one is running")))
+
+  (state context-assembled
+    (rosetta
+      (intent "assemble one digest-bound Vellum context manifest and exact zero-or-bounded tool set")
+      (values exact-context least-authority)
+      (outcomes "workspace documents revisions digests tools and budgets match the execution envelope")
+      (who "Vellum and Daimon")
+      (what "context admission receipt")
+      (when "after attempt validation")
+      (where "Daimon context boundary")
+      (why "workspace possession is not authority")
+      (how "resolve exact Vellum members and reject drift")
+      (extent "no ambient shell filesystem network or process authority")
+      (examples "three revision-zero documents and zero tools")))
+
+  (state provider-admitted
+    (rosetta
+      (intent "admit one provider invocation only after every prior owner receipt")
+      (values ordered-admission at-most-once)
+      (outcomes "one exact child identity is active or prior-equivalent under the stable action-admission kernel")
+      (who "Daimon and named provider owner")
+      (what "provider admission")
+      (when "after current authority attempt and context")
+      (where "Daimon provider boundary")
+      (why "unknown work must not be duplicated")
+      (how "invoke once under the exact envelope and retain correlation")
+      (extent "no claim of useful output")
+      (examples "restricted zero-tool Claude session opens once")))
+
+  (state receipt-persisted
+    (rosetta
+      (intent "persist exact provider and context receipts without widening their meaning")
+      (values durable-evidence idempotency)
+      (outcomes "accepted refused or completed truth is owner-retained and replayable")
+      (who Daimon)
+      (what "durable session receipt")
+      (when "after provider owner response or exact recovery")
+      (where "Daimon store")
+      (why "transport loss requires owner truth")
+      (how "commit exact receipt before reporting success")
+      (extent "not Chronos completion or human acceptance")
+      (examples "session-open receipt revision one")))
+
+  (state authority-fenced
+    (rosetta
+      (intent "stop all new execution when the authority session grant or outcome is no longer certainly current")
+      (values fail-closed nonportable-authority)
+      (outcomes "old grant and authority context are unusable and affected child work is counted")
+      (who "Aegis Daimon and supervisor")
+      (what "authority fence")
+      (when "idle timeout request exhaustion close expiry revocation transport uncertainty or owner disagreement")
+      (where "Daimon execution boundary")
+      (why "stale context is not authority")
+      (how "atomically fence before any rebind")
+      (extent "does not prove old effect absence")
+      (examples "Aegis closes idle session and destroys its grants")))
+
+  (state inspection-required
+    (rosetta
+      (intent "reconcile exact prior owner truth before any retry rebind or redispatch")
+      (values uncertainty-honesty no-duplicate-effect)
+      (outcomes "old session grant provider and receipt facts are inspected without effect")
+      (who "Aegis Daimon and provider owner")
+      (what "reconciliation hold")
+      (when "prior outcome or child state is uncertain")
+      (where "owner read paths")
+      (why "timeout is not absence")
+      (how "perform exact read-only lookup")
+      (extent "no automatic retry")
+      (examples "provider admission reply was lost")))
+
+  (state reconciliation-unknown
+    (rosetta
+      (intent "retain unresolved prior truth as a durable nonpermission")
+      (values epistemic-honesty)
+      (outcomes "execution stays fenced and a resolution owner is named")
+      (who "accountable component directors and sponsor where required")
+      (what "unknown reconciliation")
+      (when "owner truth cannot be proven")
+      (where "Chronos and Hermes")
+      (why "unknown cannot be normalized")
+      (how "retain exact observations dissent and safe next lookup")
+      (extent "no redispatch")
+      (examples "owner endpoint remains unavailable")))
+
+  (state human-gate-required
+    (rosetta
+      (intent "present authority epoch scope risk or stakeholder widening to the accountable human")
+      (values human-agency risk-ownership)
+      (outcomes "one exact question options pros cons recommendation and dissent await disposition")
+      (who "human sponsor or named gate owner")
+      (what "challenge-bound gate")
+      (when "scope widens epoch changes risk is accepted dissent remains or recovery is ambiguous")
+      (where "Moira agenda and Chronos")
+      (why "machine progression cannot assume human risk acceptance")
+      (how "bind the exact challenge and retain response")
+      (extent "no implied approval")
+      (examples "new scope requests filesystem read")))
+
+  (state new-session-authenticated
+    (rosetta
+      (intent "authenticate a fresh Aegis session after the old authority is fenced")
+      (values explicit-recovery)
+      (outcomes "a new session identity is live and the old session remains nonportable")
+      (who Aegis)
+      (what "new session evidence")
+      (when "after exact old-state disposition")
+      (where Aegis)
+      (why "reconnect is not rebind")
+      (how "open and authenticate a distinct session")
+      (extent "no grant")
+      (examples "session S2 replaces closed S1")))
+
+  (state new-grant-issued
+    (rosetta
+      (intent "issue a fresh grant owned only by the new session")
+      (values nonportable-authority new-identity)
+      (outcomes "new grant identity expiry epoch principal and scope are exact")
+      (who Aegis)
+      (what "fresh grant")
+      (when "new session is live")
+      (where Aegis)
+      (why "old handles cannot be revived")
+      (how "issue under current policy")
+      (extent "no context reuse")
+      (examples "G2 belongs to S2")))
+
+  (state exact-scope-proven
+    (rosetta
+      (intent "prove fresh scope and action do not widen the admitted policy")
+      (values least-authority no-silent-widening)
+      (outcomes "scope digest equality or explicit human disposition is retained")
+      (who "Aegis Daimon and human gate where applicable")
+      (what "scope proof")
+      (when "before publishing a new context")
+      (where "authority boundary")
+      (why "renewal must not smuggle new authority")
+      (how "compare exact scope action principal epoch and risk envelope")
+      (extent "no provider effect")
+      (examples "zero-tool scope remains zero-tool")))
+
+  (state authority-context-rebound
+    (rosetta
+      (intent "publish a new opaque authority context bound to the fresh session and grant")
+      (values explicit-binding stale-context-rejection)
+      (outcomes "old context is fenced and new context identity is attributable")
+      (who "Daimon and Aegis adapter")
+      (what "rebound authority context")
+      (when "after exact scope proof")
+      (where "Daimon service session")
+      (why "context bytes must not outlive authority ownership")
+      (how "replace rather than mutate or reuse")
+      (extent "no execution yet")
+      (examples "DAIMGRN context changes with grant")))
+
+  (state execution-reconsidered
+    (rosetta
+      (intent "re-evaluate the original immutable work under fresh authority without duplicating an effect")
+      (values no-redispatch exact-recovery)
+      (outcomes "prior receipt or child truth is reconciled and any new attempt identity is explicit")
+      (who "Daimon Chronos and provider owner")
+      (what "fresh admission decision point")
+      (when "after rebind or proof the old authority remains live")
+      (where Daimon)
+      (why "fresh authority does not justify stale idempotency reuse")
+      (how "inspect prior operation then mint a distinct admitted authorization attempt only if absence is proven")
+      (extent "same immutable task meaning only")
+      (examples "old open absent then new open identity is admitted")))
+
+  (state shutdown-pending
+    (rosetta
+      (intent "drain the admitted child and dispose authority ownership explicitly")
+      (values settled-lifecycle)
+      (outcomes "process endpoint session grant and store disposition are all outstanding or observed")
+      (who "Daimon Aegis and supervisor")
+      (what "shutdown workset")
+      (when "after receipt or cancellation")
+      (where "owner lifecycle boundaries")
+      (why "terminal closure is not process exit")
+      (how "request drain and observe each owner")
+      (extent "no inferred completion")
+      (examples "stdin close alone is insufficient")))
+
+  (state shutdown-settled
+    (rosetta
+      (intent "prove the complete bounded worker lifecycle is closed")
+      (values exact-settlement auditability)
+      (outcomes "process exited endpoint retired session and grant disposed store receipt retained and Hermes event settled")
+      (who "component directors and supervisor")
+      (what "settled shutdown receipt")
+      (when "every owner fact is exact")
+      (where "Pantheon operations")
+      (why "orphaned workers leak authority and capacity")
+      (how "fold owner receipts without inference")
+      (extent "not sponsor go-no-go")
+      (examples "process absent socket absent grant destroyed receipt current")))
+
+  (edge
+    (from request-bound)
+    (to ensemble-checked)
+    (emit ensemble-checked)
+
+    (rosetta
+      (intent "admit the right ensemble")
+      (values equity)
+      (outcomes "accountable owners and advisory roles are exact")
+      (who "Chronos Moira and sponsor")
+      (what "ensemble check")
+      (when "request is closed")
+      (where "design boundary")
+      (why "avoid unilateral seam design")
+      (how "retain fit and dissent")
+      (extent "no execution")
+      (examples "Aegis and Daimon concur on owners"))
+    (precondition "the immutable request is valid and bounded; Aegis Daimon Chronos and Rune accountable owners are named; Dendrite-selected distributed-systems identity security network test-harness and live-verification expertise is available with overlap disclosed; the first question do we have the right ensemble is answered yes for design; dissent and human-gate ownership are retained; and no role label persona room or model identity grants authority"))
+
+  (edge
+    (from request-bound)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "refuse malformed work")
+      (values fail-closed)
+      (outcomes "no owner action occurs")
+      (who Daimon)
+      (what "input refusal")
+      (when "the request is invalid")
+      (where boundary)
+      (why "invalid work cannot enter")
+      (how "typed refusal")
+      (extent "this attempt")
+      (examples "task key has fifteen bytes"))
+    (precondition "the immutable request is malformed unbounded ambiguous or lacks an accountable owner recovery identity or exact task profile context tool budget and workspace binding"))
+
+  (edge
+    (from ensemble-checked)
+    (to owner-preconditions-proven)
+    (emit owner-preconditions-proven)
+
+    (rosetta
+      (intent "prove owner setup")
+      (values explicit-ownership)
+      (outcomes "namespaces and processes are exact")
+      (who "component owners")
+      (what "precondition proof")
+      (when "ensemble is fit")
+      (where owners)
+      (why "avoid stale state")
+      (how "owner observations")
+      (extent "no authority issue")
+      (examples "fresh private authority directory"))
+    (precondition "ensemble-checked's outcomes hold; each endpoint directory store socket credential process and capacity has one accountable owner; owner-created versus caller-created preconditions are satisfied; any stale state is fenced and archived or reconciled; process and endpoint observations agree; Vellum context capacity is sufficient; and no ambient shell filesystem network or process authority is inferred"))
+
+  (edge
+    (from owner-preconditions-proven)
+    (to compatibility-and-lease-proven)
+    (emit compatibility-and-lease-proven)
+
+    (rosetta
+      (intent "prove semantic and lease compatibility")
+      (values explicit-contracts)
+      (outcomes "limits and close law are bound")
+      (who "Aegis and Daimon")
+      (what "compatibility proof")
+      (when "owners are ready")
+      (where profiles)
+      (why "connect is insufficient")
+      (how "digest comparison")
+      (extent "no grant")
+      (examples "close destroys owned grants"))
+    (precondition "owner-preconditions-proven's outcomes hold; protocol wire service policy and refusal-taxonomy identities are compatible; Aegis publishes session-local grant ownership idle deadline request cap expiry close and grant-destruction semantics; Daimon admits those limits and a rebind policy; any unsupported semantic is refused rather than inferred; and successful connection alone is not compatibility"))
+
+  (edge
+    (from compatibility-and-lease-proven)
+    (to authority-session-live)
+    (emit authority-session-opened)
+
+    (rosetta
+      (intent "open live authority session")
+      (values liveness)
+      (outcomes "session evidence is current")
+      (who Aegis)
+      (what "session open")
+      (when "compatibility holds")
+      (where Aegis)
+      (why "grant owner needed")
+      (how authenticate)
+      (extent "no grant")
+      (examples "S1 live"))
+    (precondition "compatibility-and-lease-proven's outcomes hold; an authenticated Aegis service session is opened for the exact principal and policy epoch; its nonsecret fingerprint idle deadline request budget and owner are observed; and the Aegis owner atomically retains a durable session-opened outbox fact without bearer material; Hermes delivery and Oculus availability are nonauthoritative and any delivery failure is typed telemetry debt rather than an admission failure"))
+
+  (edge
+    (from authority-session-live)
+    (to grant-issued-and-bound)
+    (emit grant-issued)
+
+    (rosetta
+      (intent "bind grant to live session")
+      (values nonportable-authority)
+      (outcomes "grant ownership is exact")
+      (who Aegis)
+      (what "grant issue")
+      (when "session live")
+      (where Aegis)
+      (why "execute scope")
+      (how "issue exact scope")
+      (extent "no provider")
+      (examples "G1 owned by S1"))
+    (precondition "authority-session-live's outcomes hold; the session remains live and unexhausted; Aegis issues or returns exact prior truth for a grant owned by that session binding principal epoch profile tool scope action expiry and policy; the grant is nonbearer nonportable and cannot outlive session close; Daimon stores only the opaque bound context; and the Aegis owner atomically retains a durable grant-issued outbox fact; Hermes delivery and Oculus availability cannot change grant truth and failures become typed telemetry debt"))
+
+  (edge
+    (from authority-session-live)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence lost pregrant session")
+      (values fail-closed)
+      (outcomes "no grant is inferred")
+      (who "Aegis and Daimon")
+      (what "session fence")
+      (when "session lost")
+      (where boundary)
+      (why "liveness required")
+      (how "typed close")
+      (extent "no effect")
+      (examples "idle timeout before issue"))
+    (precondition "the authority session closes expires exhausts its request budget becomes unavailable or its owner process and endpoint disagree before a grant is proven"))
+
+  (edge
+    (from grant-issued-and-bound)
+    (to authorization-accepted)
+    (emit authorization-accepted)
+
+    (rosetta
+      (intent "authorize exact execution")
+      (values least-authority)
+      (outcomes "accepted decision retained")
+      (who "Aegis and Daimon")
+      (what authorize)
+      (when "grant current")
+      (where "authority seam")
+      (why "gate attempt")
+      (how "exact check")
+      (extent "no provider")
+      (examples "profile authorized"))
+    (precondition "grant-issued-and-bound's outcomes hold; the exact owner session remains live; grant principal epoch scope action expiry and request budget are current; request principal profile and tools exactly match; authorization returns an accepted owner decision; and no unavailable unknown denied expired stale wrong-owner capacity or malformed condition applies"))
+
+  (edge
+    (from grant-issued-and-bound)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain exact semantic refusal")
+      (values typed-outcomes)
+      (outcomes "denial remains distinct")
+      (who Aegis)
+      (what "authorization refusal")
+      (when "closed mismatch")
+      (where "authority seam")
+      (why "actionable truth")
+      (how "lossless mapping")
+      (extent "no rebind by default")
+      (examples "scope mismatch"))
+    (precondition "the exact current session and grant remain proven live owned unexpired unexhausted and on the admitted epoch; the authority owner returns one definitive scope-or-action-mismatch principal-or-context-mismatch invalid-request policy-denied or capacity-unavailable outcome; capacity is retained as its own typed resource disposition; the exact class and correlation are preserved end to end; and no expiry stale epoch revoked epoch unknown or foreign grant wrong owner transport unavailability ownership uncertainty or outcome uncertainty is eligible for this edge"))
+
+  (edge
+    (from grant-issued-and-bound)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence unavailable or lost grant")
+      (values epistemic-honesty)
+      (outcomes "old context unusable")
+      (who "Aegis and Daimon")
+      (what "grant fence")
+      (when "liveness uncertain")
+      (where seam)
+      (why "unknown is not denial")
+      (how "typed fence")
+      (extent "no retry")
+      (examples "connection closes after five seconds"))
+    (precondition "the session closes idles out exhausts requests becomes transport-unavailable or outcome-unknown; or the grant is expired stale-epoch revoked unknown foreign wrong-owner-session; or its ownership current session or authority validity cannot be proven; the old grant and authority context are immediately fenced; every exact cause including unavailable and outcome-unknown remains distinct evidence; and no provider admission occurs"))
+
+  (edge
+    (from authorization-accepted)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive Chronos attempt refusal")
+      (values owner-truth typed-outcomes)
+      (outcomes "ineligible attempt stops before context")
+      (who Chronos)
+      (what "attempt refusal")
+      (when "authority remains live")
+      (where Chronos)
+      (why "authority is not work eligibility")
+      (how "exact owner decision")
+      (extent "no resource workset")
+      (examples "task attempt not open"))
+    (precondition "authorization-accepted's outcomes hold; authority remains exactly live and current; Chronos definitively rejects the exact task incarnation attempt because its authoritative status dependency resolution or attempt identity is ineligible; the exact refusal is retained; no context provider child or resource workset exists; and no unknown fact is collapsed into refusal"))
+
+  (edge
+    (from authorization-accepted)
+    (to attempt-validated)
+    (emit attempt-validated)
+
+    (rosetta
+      (intent "validate current work attempt")
+      (values owner-truth)
+      (outcomes "Chronos attempt exact")
+      (who Chronos)
+      (what "attempt validation")
+      (when "authority accepted")
+      (where Chronos)
+      (why "authority is not work")
+      (how snapshot)
+      (extent "no mutation")
+      (examples "running attempt one"))
+    (precondition "authorization-accepted's outcomes hold; the Aegis session and grant remain current; Chronos owner truth proves the exact task incarnation attempt is eligible with required dependencies satisfied; and no status priority blocker or completion is inferred from presentation"))
+
+  (edge
+    (from authorization-accepted)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence postdecision lease loss")
+      (values fail-closed)
+      (outcomes "decision cannot advance")
+      (who "Aegis and Daimon")
+      (what "postdecision fence")
+      (when "lease lost")
+      (where seam)
+      (why "decision must be current")
+      (how "invalidate context")
+      (extent "no attempt")
+      (examples "session closes before Chronos check"))
+    (precondition "the authority session grant or context loses proven liveness after authorization but before attempt validation; no provider effect exists; and the accepted decision is retained only as stale evidence"))
+
+  (edge
+    (from attempt-validated)
+    (to context-assembled)
+    (emit context-assembled)
+
+    (rosetta
+      (intent "assemble exact context")
+      (values provenance)
+      (outcomes "manifest admitted")
+      (who "Vellum and Daimon")
+      (what "context assembly")
+      (when "attempt current")
+      (where Daimon)
+      (why "bound inputs")
+      (how "revision lookup")
+      (extent "no launch")
+      (examples "three exact docs"))
+    (precondition "attempt-validated's outcomes hold; authority remains current; every context reference resolves through Vellum to the expected workspace document revision digest and byte limit; tools and workspace exactly equal the envelope; zero tools exposes no permission path; and no repository authority follows from the empty scratch workspace"))
+
+  (edge
+    (from attempt-validated)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence precontext lease loss")
+      (values fail-closed)
+      (outcomes "no context or launch")
+      (who Daimon)
+      (what "lease fence")
+      (when "authority lost")
+      (where boundary)
+      (why "current authority required")
+      (how invalidate)
+      (extent "no effect")
+      (examples "request cap exhausted"))
+    (precondition "authority liveness is lost or uncertain after attempt validation and before context assembly"))
+
+  (edge
+    (from attempt-validated)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive context-envelope refusal")
+      (values exact-context typed-outcomes)
+      (outcomes "invalid context stops before provider")
+      (who "Vellum and Daimon")
+      (what "context refusal")
+      (when "authority remains live")
+      (where "context boundary")
+      (why "work eligibility is not context authority")
+      (how "exact mismatch class")
+      (extent "no provider resource")
+      (examples "revision digest mismatch"))
+    (precondition "attempt-validated's outcomes hold; authority remains exactly live and current; Vellum or Daimon definitively proves a workspace document revision digest byte-limit tool budget profile or workspace mismatch; the exact typed mismatch is retained; no provider child or resource workset exists; and unavailable or outcome-unknown context truth is not converted into refusal"))
+
+  (edge
+    (from context-assembled)
+    (to provider-admitted)
+    (emit provider-admitted)
+
+    (rosetta
+      (intent "admit provider exactly once")
+      (values ordered-admission)
+      (outcomes "one child admitted")
+      (who Daimon)
+      (what "provider open")
+      (when "all receipts current")
+      (where "provider boundary")
+      (why "perform bounded work")
+      (how "stable kernel admission")
+      (extent "no quality claim")
+      (examples "one restricted session"))
+    (precondition "context-assembled's outcomes hold; authority attempt and context receipts remain current; the unchanged action-admission reference kernel atomically admits this exact operation or returns prior truth; no prior unknown child or receipt exists; provider profile workspace tools budgets and isolation exactly match; and one invocation is dispatched"))
+
+  (edge
+    (from context-assembled)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence before provider")
+      (values no-action)
+      (outcomes "no provider launch")
+      (who Daimon)
+      (what "prelaunch fence")
+      (when "authority lost")
+      (where boundary)
+      (why "avoid stale launch")
+      (how invalidate)
+      (extent "no effect")
+      (examples "idle close"))
+    (precondition "authority liveness scope epoch or owner truth changes or becomes uncertain before stable kernel admission; no provider invocation is admitted"))
+
+  (edge
+    (from context-assembled)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive stable-kernel refusal")
+      (values semantic-preservation typed-outcomes)
+      (outcomes "kernel refusal stops provider launch")
+      (who "stable action-admission kernel")
+      (what "action-admission refusal")
+      (when "authority and context remain current")
+      (where "kernel boundary")
+      (why "kernel law remains authoritative")
+      (how "exact typed result")
+      (extent "no provider resource")
+      (examples "profile inadmissible"))
+    (precondition "context-assembled's outcomes hold; authority attempt and context remain exact; the unchanged stable action-admission kernel returns a definitive typed refusal with no accepted operation provider child or resource workset; and unknown or unavailable outcome is ineligible for this edge"))
+
+  (edge
+    (from context-assembled)
+    (to receipt-persisted)
+    (emit reconciliation-completed)
+
+    (rosetta
+      (intent "persist exact prior kernel truth")
+      (values idempotency no-duplicate-effect)
+      (outcomes "prior receipt returned without launch")
+      (who "stable action-admission kernel and Daimon")
+      (what "prior truth")
+      (when "matching prior receipt exists")
+      (where "durable store")
+      (why "avoid duplicate provider effect")
+      (how "exact receipt lookup")
+      (extent "no redispatch")
+      (examples "operation already settled"))
+    (precondition "context-assembled's outcomes hold; the unchanged stable action-admission kernel returns one exact prior receipt matching the immutable operation attempt profile context tools budget and recovery identity; no conflicting or unknown receipt exists; and Daimon persists and returns that truth without provider launch"))
+
+  (edge
+    (from provider-admitted)
+    (to receipt-persisted)
+    (emit receipt-persisted)
+
+    (rosetta
+      (intent "persist provider truth")
+      (values durable-evidence)
+      (outcomes "exact receipt retained")
+      (who Daimon)
+      (what "receipt commit")
+      (when "owner response exact")
+      (where store)
+      (why "recover transport")
+      (how commit)
+      (extent "no task completion")
+      (examples "ready revision one"))
+    (precondition "provider-admitted's outcomes hold; the provider returns an exact accepted refused completed or cancelled receipt matching session turn operation profile context and budget; Daimon persists it before external success and atomically retains a durable outcome outbox fact without content or authority leakage; Hermes delivery and Oculus availability cannot change the provider disposition and any failure is typed telemetry debt"))
+
+  (edge
+    (from provider-admitted)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence authority loss while provider child may be active")
+      (values continuous-authority containment)
+      (outcomes "child and all derived authority are contained pending exact inspection")
+      (who "Aegis Daimon and provider owner")
+      (what "active-child authority fence")
+      (when "authority is lost after provider admission")
+      (where "authority and provider boundaries")
+      (why "Aegis remains present after admission")
+      (how "atomically fence then inspect")
+      (extent "no inferred cancellation or absence")
+      (examples "session expires while child runs"))
+    (precondition "provider-admitted's outcomes hold and the authority session closes expires exhausts requests is revoked becomes unavailable or outcome-unknown while the provider child or receipt may exist; every derived grant context and advancing transition is atomically fenced; the affected child is contained from further admitted effects; its cancellation exit receipt and prior effects are not inferred; and exact owner inspection is mandatory before rebind shutdown or any new execution"))
+
+  (edge
+    (from provider-admitted)
+    (to inspection-required)
+    (emit inspection-required)
+
+    (rosetta
+      (intent "reconcile uncertain provider outcome")
+      (values no-duplicate-effect)
+      (outcomes "redispatch prohibited")
+      (who "Daimon and provider owner")
+      (what "provider inspection")
+      (when "reply uncertain")
+      (where "owner lookup")
+      (why "lost reply may hide acceptance")
+      (how "exact lookup")
+      (extent "no retry")
+      (examples "transport drops after open"))
+    (precondition "provider-admitted's outcomes hold; the exact authority session grant context epoch ownership lease and request budget remain proven live current and unexhausted; provider invocation may have been accepted but provider or action receipt or active-child truth alone is unavailable outcome-unknown contradictory or lost; no authority loss uncertainty or fencing cause applies; and no provider invocation rebind or idempotency reuse occurs. If authority and provider uncertainty coexist the authority-fenced edge has exclusive precedence and inspection follows from the fenced state"))
+
+  (edge
+    (from authority-fenced)
+    (to new-session-authenticated)
+    (emit rebind-requested)
+
+    (rosetta
+      (intent "begin exact no-widening rebind")
+      (values explicit-recovery)
+      (outcomes "fresh session may be opened")
+      (who "Aegis and Daimon")
+      (what "rebind start")
+      (when "old closed proven")
+      (where "authority boundary")
+      (why "recover liveness")
+      (how "new session")
+      (extent "no automatic effect retry")
+      (examples "idle-close recovery"))
+    (precondition "authority-fenced's outcomes hold; owner-native evidence proves the old session closed and its grants destroyed; no provider admission child effect or accepted receipt is unknown; no widening dissent or human gate applies; the pre-admitted rebind policy permits exact no-widening renewal under the same principal epoch scope action risk envelope and immutable work; and a new recovery and authorization-attempt identity is allocated without reusing stale context or effect idempotency"))
+
+  (edge
+    (from authority-fenced)
+    (to inspection-required)
+    (emit inspection-required)
+
+    (rosetta
+      (intent "inspect uncertain fenced state")
+      (values uncertainty-honesty)
+      (outcomes "old truth sought")
+      (who owners)
+      (what "recovery inspection")
+      (when "prior outcome unknown")
+      (where "owner reads")
+      (why "fence does not prove absence")
+      (how "exact lookup")
+      (extent "no rebind yet")
+      (examples "close cause unknown"))
+    (precondition "authority-fenced's outcomes hold and old session grant authorization provider admission child receipt or action-admission truth is unavailable ambiguous contradictory or outcome-unknown; this inspection edge takes precedence over rebind and human gating whenever factual uncertainty coexists with widening dissent or changed policy"))
+
+  (edge
+    (from authority-fenced)
+    (to human-gate-required)
+    (emit human-gate-requested)
+
+    (rosetta
+      (intent "gate widened or disputed rebind")
+      (values human-agency)
+      (outcomes "no machine assumption")
+      (who sponsor)
+      (what "rebind gate")
+      (when "risk changes")
+      (where agenda)
+      (why "human owns risk")
+      (how challenge)
+      (extent "no authority")
+      (examples "epoch changed"))
+    (precondition "authority-fenced's outcomes hold; exact owner inspection has discharged all factual uncertainty about the old authority provider child and receipt; and scope action principal authority epoch risk envelope policy or accountable owner would change or stakeholder dissent reasonably calls for gating; human deliberation may accept changed risk but never supplies missing old-effect truth"))
+
+  (edge
+    (from authority-fenced)
+    (to receipt-persisted)
+    (emit reconciliation-completed)
+
+    (rosetta
+      (intent "recover exact prior receipt directly from fenced state")
+      (values no-duplicate-effect owner-truth)
+      (outcomes "prior result retained without rebind")
+      (who "Daimon and provider owner")
+      (what "receipt recovery")
+      (when "exact receipt already exists")
+      (where "owner store")
+      (why "fencing does not erase truth")
+      (how "exact lookup")
+      (extent "no new effect")
+      (examples "receipt committed before lease loss"))
+    (precondition "authority-fenced's outcomes hold; owner-native evidence returns one exact complete prior action-admission or provider receipt matching the immutable operation identity; no active child conflicting receipt or unresolved effect remains; and the receipt is persisted without rebind authorization or redispatch"))
+
+  (edge
+    (from authority-fenced)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "settle definitive no-rebind disposition")
+      (values typed-outcomes)
+      (outcomes "attempt stops under exact policy refusal")
+      (who "Aegis and accountable owners")
+      (what "rebind refusal")
+      (when "old truth settled")
+      (where "authority boundary")
+      (why "not every fence is renewable")
+      (how "exact policy result")
+      (extent "resource workset disposed or absent")
+      (examples "renewal policy denies"))
+    (precondition "authority-fenced's outcomes hold; exact owner evidence settles the old session grant provider child effect and receipt truth; no resource workset remains or its disposition is complete; current policy definitively denies rebind without scope or risk adjudication; the exact refusal is retained; and neither uncertainty nor a required human gate applies"))
+
+  (edge
+    (from inspection-required)
+    (to new-session-authenticated)
+    (emit rebind-requested)
+
+    (rosetta
+      (intent "rebind after proven closure")
+      (values exact-recovery)
+      (outcomes "new session eligible")
+      (who owners)
+      (what "closed reconciliation")
+      (when "old closed no effect")
+      (where "owner truth")
+      (why "safe continuation")
+      (how "proof then open")
+      (extent "no provider")
+      (examples "no accepted child"))
+    (precondition "inspection-required's outcomes hold; exact owner observations prove the old authority session closed all owned grants destroyed no provider admission or active child exists and no action-admission or provider receipt was accepted; the same no-widening policy remains current; and uncertainty is fully discharged"))
+
+  (edge
+    (from inspection-required)
+    (to execution-reconsidered)
+    (emit reconciliation-completed)
+
+    (rosetta
+      (intent "resume under proven still-live old authority")
+      (values owner-truth)
+      (outcomes "execution reconsidered without rebind")
+      (who "Aegis and Daimon")
+      (what "old-live reconciliation")
+      (when "session and grant exact")
+      (where owners)
+      (why "avoid needless reissue")
+      (how "prove liveness")
+      (extent "no redispatch")
+      (examples "false timeout observation"))
+    (precondition "inspection-required's outcomes hold; owner-native evidence proves the original session and grant remain live current owned unexpired unexhausted and exactly bound; no effect outcome remains unknown; and the old authority context matches the current grant"))
+
+  (edge
+    (from inspection-required)
+    (to receipt-persisted)
+    (emit reconciliation-completed)
+
+    (rosetta
+      (intent "recover exact prior provider receipt")
+      (values idempotency)
+      (outcomes "prior truth persisted")
+      (who "Daimon and provider owner")
+      (what "receipt recovery")
+      (when "prior accepted")
+      (where store)
+      (why "avoid duplicate")
+      (how "exact lookup")
+      (extent "no redispatch")
+      (examples "lost reply recovered"))
+    (precondition "inspection-required's outcomes hold; owner-native lookup returns one exact prior provider or action-admission receipt matching the immutable operation profile context and child identity; no conflicting receipt exists; and the prior receipt is persisted without invoking again"))
+
+  (edge
+    (from inspection-required)
+    (to reconciliation-unknown)
+    (emit reconciliation-pending)
+
+    (rosetta
+      (intent "retain unresolved recovery")
+      (values epistemic-honesty)
+      (outcomes "work remains fenced")
+      (who directors)
+      (what "unknown hold")
+      (when "truth unavailable")
+      (where "Chronos Hermes")
+      (why "unknown is not absence")
+      (how "retain evidence")
+      (extent "no retry")
+      (examples "owner unavailable"))
+    (precondition "inspection-required's outcomes hold and exact old-session grant provider child admission or receipt truth remains unavailable ambiguous contradictory or outcome-unknown after bounded owner inspection"))
+
+  (edge
+    (from reconciliation-unknown)
+    (to inspection-required)
+    (emit inspection-required)
+
+    (rosetta
+      (intent "repeat bounded owner inspection when new evidence is available")
+      (values recoverability uncertainty-honesty)
+      (outcomes "unknown remains fenced while evidence is rechecked")
+      (who "accountable owners")
+      (what "bounded reinspection")
+      (when "new owner evidence appears")
+      (where "owner-native reads")
+      (why "unknown may later resolve")
+      (how "bounded correlated inspection")
+      (extent "no retry or redispatch")
+      (examples "provider owner returns"))
+    (precondition "reconciliation-unknown's outcomes hold; a bounded schedule trigger or newly available owner-native evidence justifies reinspection; all authority child and effect paths remain fenced; and no action issue authorize open or provider invocation is replayed"))
+
+  (edge
+    (from reconciliation-unknown)
+    (to human-gate-required)
+    (emit human-gate-requested)
+
+    (rosetta
+      (intent "escalate the exact unresolved disposition to a human")
+      (values human-agency epistemic-honesty)
+      (outcomes "human may choose containment or abandonment policy but not invent truth")
+      (who sponsor)
+      (what "unknown disposition gate")
+      (when "bounded inspection cannot resolve")
+      (where "Moira agenda")
+      (why "residual risk is human-owned")
+      (how "present facts options pros cons and recommendation")
+      (extent "old effect remains fenced and unknown")
+      (examples "owner permanently unavailable"))
+    (precondition "reconciliation-unknown's outcomes hold; bounded owner inspection is exhausted or cannot proceed; the exact unresolved facts containment state options risks dissent and nonclaims are presented; and no human response may relabel unknown as absent or authorize duplicate execution"))
+
+  (edge
+    (from reconciliation-unknown)
+    (to shutdown-pending)
+    (emit shutdown-requested)
+
+    (rosetta
+      (intent "attempt safe disposal while unresolved truth stays fenced")
+      (values containment lifecycle-accountability)
+      (outcomes "resources drain without claiming effect absence")
+      (who "supervisor and owners")
+      (what "fenced disposal")
+      (when "disposal is independently safe")
+      (where operations)
+      (why "unknown must not leak resources forever")
+      (how "drain exact workset")
+      (extent "no execution or truth conversion")
+      (examples "retire endpoint while receipt remains unknown"))
+    (precondition "reconciliation-unknown's outcomes hold; disposal cannot create duplicate effects or erase evidence; all execution remains fenced; the exact unresolved effect classification is retained through shutdown; and shutdown settlement still requires owner receipts or returns to inspection rather than claiming absence"))
+
+  (edge
+    (from human-gate-required)
+    (to new-session-authenticated)
+    (emit human-gate-decided)
+
+    (rosetta
+      (intent "apply exact approve disposition")
+      (values human-agency)
+      (outcomes "new session may open")
+      (who sponsor)
+      (what "gate approval")
+      (when "challenge answered")
+      (where Moira)
+      (why "authorize changed risk")
+      (how "bind response")
+      (extent "still requires fresh authority")
+      (examples "approved epoch migration"))
+    (precondition "the named accountable human approves the exact challenge with current options risks scope authority epoch and dissent; exact owner reconciliation has already discharged all old-session grant provider child and receipt uncertainty; Aegis separately admits the changed action; no unresolved prior-effect hold exists; and no broader authority or factual closure is inferred from approval"))
+
+  (edge
+    (from human-gate-required)
+    (to authorization-refused)
+    (emit human-gate-decided)
+
+    (rosetta
+      (intent "honor deny disposition")
+      (values human-agency)
+      (outcomes "attempt stops")
+      (who sponsor)
+      (what "gate denial")
+      (when denied)
+      (where Moira)
+      (why "human owns decision")
+      (how "retain refusal")
+      (extent "this attempt")
+      (examples "risk rejected"))
+    (precondition "the named accountable human denies or rejects the exact challenge or its admitted contract classifies the response as terminal for this attempt"))
+
+  (edge
+    (from new-session-authenticated)
+    (to new-grant-issued)
+    (emit grant-issued)
+
+    (rosetta
+      (intent "issue new session-owned grant")
+      (values nonportable-authority)
+      (outcomes "fresh grant exact")
+      (who Aegis)
+      (what regrant)
+      (when "session live")
+      (where Aegis)
+      (why "replace destroyed grant")
+      (how "fresh issue")
+      (extent "no context")
+      (examples "G2 on S2"))
+    (precondition "new-session-authenticated's outcomes hold; the new session remains live; Aegis issues a distinct grant under the current policy; no old handle context or decision is revived; and Hermes correlates the new identity without exposing bearer material"))
+
+  (edge
+    (from new-session-authenticated)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence failed new session")
+      (values fail-closed)
+      (outcomes "no grant")
+      (who Aegis)
+      (what "new-session loss")
+      (when lost)
+      (where boundary)
+      (why liveness)
+      (how fence)
+      (extent "no effect")
+      (examples "second idle timeout"))
+    (precondition "the new session closes expires exhausts requests becomes unavailable or outcome-unknown before a fresh grant is proven"))
+
+  (edge
+    (from new-session-authenticated)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive fresh-grant issue refusal")
+      (values typed-outcomes)
+      (outcomes "rebind stops without grant")
+      (who Aegis)
+      (what "grant issue refusal")
+      (when "new session stays live")
+      (where Aegis)
+      (why "issue policy may refuse")
+      (how "exact typed result")
+      (extent "new session disposed before terminal")
+      (examples "capacity unavailable"))
+    (precondition "new-session-authenticated's outcomes hold; the new session remains proven live; Aegis definitively refuses grant issue with an exact policy invalid-request denied or capacity-unavailable class; no grant or effect exists; session disposition is explicit; and unavailable or outcome-unknown issue truth is ineligible for this edge"))
+
+  (edge
+    (from new-grant-issued)
+    (to exact-scope-proven)
+    (emit exact-scope-proven)
+
+    (rosetta
+      (intent "prove no widening")
+      (values least-authority)
+      (outcomes "scope equality retained")
+      (who "Aegis and Daimon")
+      (what "scope proof")
+      (when "new grant issued")
+      (where "authority boundary")
+      (why "renewal risk")
+      (how "digest compare")
+      (extent "no context")
+      (examples "zero tools unchanged"))
+    (precondition "new-grant-issued's outcomes hold; new principal epoch scope action risk and tool digests exactly equal the admitted policy or carry the exact required human disposition; owner and contract versions are compatible; and no silent widening downgrade or substitution exists"))
+
+  (edge
+    (from new-grant-issued)
+    (to human-gate-required)
+    (emit human-gate-requested)
+
+    (rosetta
+      (intent "gate grant widening")
+      (values human-agency)
+      (outcomes "no context published")
+      (who sponsor)
+      (what "scope challenge")
+      (when "grant differs")
+      (where agenda)
+      (why "risk owner")
+      (how compare)
+      (extent "no execution")
+      (examples "new tool scope"))
+    (precondition "the fresh grant differs in principal epoch scope action tools owner contract or risk envelope and no exact current human disposition covers the change"))
+
+  (edge
+    (from new-grant-issued)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence lost fresh grant")
+      (values fail-closed)
+      (outcomes "no context")
+      (who owners)
+      (what "fresh grant loss")
+      (when uncertain)
+      (where seam)
+      (why "current proof")
+      (how fence)
+      (extent "no effect")
+      (examples "transport lost"))
+    (precondition "the new authority session grant or issue outcome becomes unavailable expired exhausted closed or outcome-unknown before exact scope proof"))
+
+  (edge
+    (from exact-scope-proven)
+    (to authority-context-rebound)
+    (emit authority-context-rebound)
+
+    (rosetta
+      (intent "publish fresh bound context")
+      (values explicit-binding)
+      (outcomes "new context active")
+      (who Daimon)
+      (what "context rebind")
+      (when "scope exact")
+      (where "service session")
+      (why "replace stale context")
+      (how "new opaque binding")
+      (extent "no execution")
+      (examples "new DAIMGRN identity"))
+    (precondition "exact-scope-proven's outcomes hold; the fresh session and grant remain live; Daimon publishes a new authority context cryptographically or deterministically bound to the exact session grant principal epoch scope and expiry; old context stays fenced; and the service session receives no portable grant"))
+
+  (edge
+    (from exact-scope-proven)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence authority loss before context publication")
+      (values fail-closed)
+      (outcomes "no rebound context becomes current")
+      (who "Aegis and Daimon")
+      (what "prepublication fence")
+      (when "fresh authority is lost or uncertain")
+      (where seam)
+      (why "scope proof cannot outlive authority")
+      (how "invalidate fresh grant")
+      (extent "no execution")
+      (examples "session closes after scope proof"))
+    (precondition "exact-scope-proven's outcomes hold and the fresh session grant epoch ownership lease or publication outcome becomes closed expired exhausted unavailable revoked or outcome-unknown before a new authority context is exactly published"))
+
+  (edge
+    (from exact-scope-proven)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive authority-context publication refusal")
+      (values typed-outcomes)
+      (outcomes "rebind stops without context")
+      (who Daimon)
+      (what "publication refusal")
+      (when "authority stays live")
+      (where "Daimon boundary")
+      (why "binding may reject exact input")
+      (how "exact typed result")
+      (extent "fresh resources explicitly disposed")
+      (examples "context binding invalid"))
+    (precondition "exact-scope-proven's outcomes hold; fresh authority remains proven live and current; Daimon definitively refuses publication because the exact binding input is invalid or unsupported; the session and grant are explicitly disposed before terminal refusal; and unavailable or unknown publication truth is ineligible"))
+
+  (edge
+    (from authority-context-rebound)
+    (to execution-reconsidered)
+    (emit rebind-completed)
+
+    (rosetta
+      (intent "reconsider work after complete rebind")
+      (values no-redispatch)
+      (outcomes "fresh admission point reached")
+      (who Daimon)
+      (what "rebind completion")
+      (when "context current")
+      (where Daimon)
+      (why "resume safely")
+      (how "reinspect prior truth")
+      (extent "no automatic launch")
+      (examples "same task new auth attempt"))
+    (precondition "authority-context-rebound's outcomes hold; prior session grant context and authorization are retained only as stale evidence; exact prior provider and action-admission truth is inspected; immutable task and context meaning is unchanged; and any new authorization attempt uses a fresh explicit identity"))
+
+  (edge
+    (from authority-context-rebound)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence rebound authority loss")
+      (values fail-closed)
+      (outcomes "new context becomes unusable")
+      (who "Aegis and Daimon")
+      (what "rebound context fence")
+      (when "authority is lost before reconsideration")
+      (where seam)
+      (why "published context is not durable authority")
+      (how "invalidate context")
+      (extent "no execution")
+      (examples "fresh request budget exhausts"))
+    (precondition "authority-context-rebound's outcomes hold and the fresh session grant context epoch ownership lease or prior-effect reconciliation becomes closed expired exhausted unavailable revoked ambiguous or outcome-unknown before execution reconsideration"))
+
+  (edge
+    (from authority-context-rebound)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "retain definitive rebound binding refusal")
+      (values typed-outcomes)
+      (outcomes "rebind stops after explicit disposal")
+      (who "Aegis and Daimon")
+      (what "binding refusal")
+      (when "authority remains live")
+      (where seam)
+      (why "current binding may be semantically ineligible")
+      (how "exact typed result")
+      (extent "resources disposed")
+      (examples "immutable task changed"))
+    (precondition "authority-context-rebound's outcomes hold; fresh authority remains proven live; exact owner evidence definitively proves the immutable task context or recovery binding is no longer eligible; the new context grant and session are explicitly disposed before terminal refusal; and no unresolved prior or current effect exists"))
+
+  (edge
+    (from execution-reconsidered)
+    (to authorization-accepted)
+    (emit authorization-accepted)
+
+    (rosetta
+      (intent "authorize under rebound authority")
+      (values exact-recovery)
+      (outcomes "fresh decision accepted")
+      (who "Aegis and Daimon")
+      (what reauthorize)
+      (when "no prior effect")
+      (where seam)
+      (why "continue work")
+      (how "exact check")
+      (extent "no duplicate")
+      (examples "fresh decision"))
+    (precondition "execution-reconsidered's outcomes hold; exact owner truth proves no accepted provider receipt active child or unresolved effect for the new attempt; fresh session grant context and scope are current; Aegis returns a new accepted decision; and no stale idempotency key is reused"))
+
+  (edge
+    (from execution-reconsidered)
+    (to receipt-persisted)
+    (emit reconciliation-completed)
+
+    (rosetta
+      (intent "retain prior-equivalent receipt")
+      (values idempotency)
+      (outcomes "no new authorization effect")
+      (who Daimon)
+      (what "prior receipt")
+      (when "prior exists")
+      (where store)
+      (why "avoid duplicate")
+      (how "exact lookup")
+      (extent read-only)
+      (examples "open already accepted"))
+    (precondition "execution-reconsidered's outcomes hold and exact owner truth returns the complete matching prior action-admission or provider receipt; that receipt is persisted and returned without new authorization or provider dispatch"))
+
+  (edge
+    (from execution-reconsidered)
+    (to authorization-refused)
+    (emit authorization-refused)
+
+    (rosetta
+      (intent "refuse reconsidered work")
+      (values typed-outcomes)
+      (outcomes "attempt stops")
+      (who owners)
+      (what "recovery refusal")
+      (when "closed mismatch")
+      (where boundary)
+      (why "changed facts")
+      (how "exact reason")
+      (extent "this attempt")
+      (examples "task no longer eligible"))
+    (precondition "execution-reconsidered's outcomes hold and a definitive current authority task context identity scope or recovery invariant fails with no unresolved fact that could make it valid"))
+
+  (edge
+    (from execution-reconsidered)
+    (to authority-fenced)
+    (emit authority-fenced)
+
+    (rosetta
+      (intent "fence rebound uncertainty")
+      (values fail-closed)
+      (outcomes "no new work")
+      (who owners)
+      (what "rebound fence")
+      (when "authority uncertain")
+      (where seam)
+      (why "current proof")
+      (how fence)
+      (extent "no effect")
+      (examples "S2 closes"))
+    (precondition "fresh authority liveness ownership scope or authorization outcome becomes unavailable or outcome-unknown during reconsideration"))
+
+  (edge
+    (from receipt-persisted)
+    (to shutdown-pending)
+    (emit shutdown-requested)
+
+    (rosetta
+      (intent "begin settled drain")
+      (values lifecycle-accountability)
+      (outcomes "all owner dispositions required")
+      (who supervisor)
+      (what shutdown)
+      (when "work settled")
+      (where operations)
+      (why "release capacity")
+      (how "drain owners")
+      (extent "no inferred exit")
+      (examples "close agent"))
+    (precondition "receipt-persisted's outcomes hold; no unresolved provider effect remains; shutdown binds the exact process endpoint session grant store and receipt identities; and an authority loss during drain cannot erase the retained work receipt"))
+
+  (edge
+    (from authorization-refused)
+    (to shutdown-pending)
+    (emit shutdown-requested)
+
+    (rosetta
+      (intent "dispose resources after a post-allocation refusal")
+      (values lifecycle-accountability)
+      (outcomes "allocated workset must settle before terminal closure")
+      (who "supervisor and owners")
+      (what "refusal cleanup")
+      (when "refusal follows allocation")
+      (where operations)
+      (why "refusal does not imply cleanup")
+      (how "bind resource workset")
+      (extent "pre-resource refusals remain terminal")
+      (examples "fresh session issue refused"))
+    (precondition "authorization-refused's outcomes hold and an exact nonempty resource workset exists from a session grant context child endpoint or store allocation; every resource identity and refusal cause is bound for disposal; pre-resource refusal with an empty proven workset is ineligible for this edge and remains terminal"))
+
+  (edge
+    (from shutdown-pending)
+    (to shutdown-settled)
+    (emit shutdown-settled)
+
+    (rosetta
+      (intent "prove lifecycle closure")
+      (values exact-settlement)
+      (outcomes "no orphan remains")
+      (who "component directors")
+      (what "shutdown settlement")
+      (when "all owner receipts current")
+      (where Pantheon)
+      (why "avoid leaks")
+      (how "fold evidence")
+      (extent "not rollout")
+      (examples "process and socket absent"))
+    (precondition "process exit is observed; the endpoint is retired; Aegis reports the authority session closed and its grants destroyed or otherwise explicitly disposed; Daimon store retains the final receipt or exact no-receipt disposition; the shutdown owner atomically retains a durable correlated outbox fact; Hermes delivery and Oculus availability are nonauthoritative and any failure is typed telemetry debt; and no terminal closure is inferred merely from a terminal or control-channel close"))
+
+  (edge
+    (from shutdown-pending)
+    (to inspection-required)
+    (emit inspection-required)
+
+    (rosetta
+      (intent "inspect unsettled shutdown")
+      (values uncertainty-honesty)
+      (outcomes "resources remain fenced pending owner truth")
+      (who "supervisor and component owners")
+      (what "shutdown inspection")
+      (when "settlement facts conflict or are unknown")
+      (where operations)
+      (why "drain request is not closure")
+      (how "exact owner reads")
+      (extent "no restart or redispatch")
+      (examples "process exit known endpoint ownership unknown"))
+    (precondition "shutdown-pending's outcomes hold and process exit endpoint retirement session grant child or receipt disposition is unavailable ambiguous contradictory outcome-unknown or disputed by an accountable owner; the exact resource workset remains fenced and inspection occurs without reopening execution"))
+
+  (edge
+    (from shutdown-pending)
+    (to reconciliation-unknown)
+    (emit reconciliation-pending)
+
+    (rosetta
+      (intent "retain unresolved shutdown or orphan")
+      (values containment epistemic-honesty)
+      (outcomes "orphan truth remains visible and fenced")
+      (who "component directors")
+      (what "shutdown unknown")
+      (when "bounded inspection cannot settle")
+      (where "Chronos Hermes")
+      (why "unknown is not shutdown")
+      (how "retain exact workset and owner")
+      (extent "no terminal settlement")
+      (examples "owner endpoint permanently unavailable"))
+    (precondition "shutdown-pending's outcomes hold; bounded exact owner inspection cannot settle an orphan process endpoint authority session grant child effect or receipt; the unresolved workset and resolution owner are retained; and shutdown-settled is ineligible"))
+
+  (signal ensemble-checked
+    (rosetta
+      (intent "record ensemble fit and dissent")
+      (values equity)
+      (outcomes "fit is observable")
+      (who "Chronos Moira")
+      (what "ensemble event")
+      (when checked)
+      (where Hermes)
+      (why "audit design")
+      (how "content-minimal correlation")
+      (extent advisory)
+      (examples "all_orthogonal false")))
+
+  (signal owner-preconditions-proven
+    (rosetta
+      (intent "record owner readiness")
+      (values traceability)
+      (outcomes "preconditions observable")
+      (who owners)
+      (what "readiness event")
+      (when proven)
+      (where Hermes)
+      (why "orient failures")
+      (how "digests and classes")
+      (extent "no secrets")
+      (examples "store owner-created")))
+
+  (signal compatibility-and-lease-proven
+    (rosetta
+      (intent "record compatibility and lease contract")
+      (values transparency)
+      (outcomes "limits observable")
+      (who owners)
+      (what "lease event")
+      (when proven)
+      (where "Hermes Oculus")
+      (why "prevent hidden expiry")
+      (how "fingerprint and limits")
+      (extent "no authority")
+      (examples "five-second idle")))
+
+  (signal authority-session-opened
+    (rosetta
+      (intent "record authority session liveness")
+      (values observability)
+      (outcomes "age deadline and budget measurable")
+      (who Aegis)
+      (what "session event")
+      (when opened)
+      (where "Hermes Oculus")
+      (why "RED USE")
+      (how "nonsecret fingerprint")
+      (extent "no bearer")
+      (examples "S1 opened")))
+
+  (signal grant-issued
+    (rosetta
+      (intent "record session-owned grant issue")
+      (values attribution)
+      (outcomes "active grant count measurable")
+      (who Aegis)
+      (what "grant event")
+      (when issued)
+      (where "Hermes Oculus")
+      (why "golden signal")
+      (how "correlation only")
+      (extent "no handle bytes")
+      (examples "G1 issued")))
+
+  (signal authorization-accepted
+    (rosetta
+      (intent "record accepted authorization")
+      (values traceability)
+      (outcomes "latency and yield measurable")
+      (who "Aegis Daimon")
+      (what "accept event")
+      (when accepted)
+      (where "Hermes Oculus")
+      (why "outcome evidence")
+      (how "typed result")
+      (extent "no action")
+      (examples "zero-tool accepted")))
+
+  (signal authorization-refused
+    (rosetta
+      (intent "record exact refusal")
+      (values typed-outcomes)
+      (outcomes "refusal class and recovery owner observable")
+      (who owners)
+      (what "refusal event")
+      (when refused)
+      (where "Hermes Oculus Chronos")
+      (why "actionable telemetry")
+      (how "lossless safe class")
+      (extent "no sensitive authority")
+      (examples "wrong owner session")))
+
+  (signal authority-fenced
+    (rosetta
+      (intent "record authority loss and affected work")
+      (values containment)
+      (outcomes "close cause grant destruction and fenced child count observable")
+      (who "Aegis Daimon")
+      (what "fence event")
+      (when fenced)
+      (where "Hermes Oculus")
+      (why "detect churn")
+      (how "correlated counts")
+      (extent "no absence inference")
+      (examples "idle timeout")))
+
+  (signal attempt-validated
+    (rosetta
+      (intent "record exact work eligibility")
+      (values provenance)
+      (outcomes "attempt correlation observable")
+      (who Chronos)
+      (what "attempt event")
+      (when validated)
+      (where Hermes)
+      (why "trace work")
+      (how "task identity only")
+      (extent "no status mutation")
+      (examples "attempt one")))
+
+  (signal context-assembled
+    (rosetta
+      (intent "record context manifest")
+      (values provenance)
+      (outcomes "bytes revisions and digest counts observable")
+      (who "Vellum Daimon")
+      (what "context event")
+      (when assembled)
+      (where "Hermes Oculus")
+      (why "measure context")
+      (how "manifest digest")
+      (extent "no content")
+      (examples "three docs")))
+
+  (signal provider-admitted
+    (rosetta
+      (intent "record provider admission")
+      (values cost-accountability)
+      (outcomes "launch rate error duration model profile tokens cost and explicit unavailable values observable")
+      (who Daimon)
+      (what "provider event")
+      (when admitted)
+      (where "Hermes Oculus")
+      (why "economics and fit")
+      (how "profile and receipt correlation")
+      (extent "observation grants no authority")
+      (examples "Claude not launched on refusal")))
+
+  (signal receipt-persisted
+    (rosetta
+      (intent "record durable provider truth")
+      (values auditability)
+      (outcomes "accepted work and rework yield measurable")
+      (who Daimon)
+      (what "receipt event")
+      (when persisted)
+      (where "Hermes Oculus")
+      (why recover)
+      (how "digest and disposition")
+      (extent "no task completion")
+      (examples "ready receipt")))
+
+  (signal inspection-required
+    (rosetta
+      (intent "record reconciliation obligation")
+      (values uncertainty-honesty)
+      (outcomes "pending age and owner observable")
+      (who owners)
+      (what "inspection event")
+      (when required)
+      (where "Hermes Chronos Oculus")
+      (why "prevent retry")
+      (how "reason class")
+      (extent "no absence")
+      (examples "lost reply")))
+
+  (signal reconciliation-completed
+    (rosetta
+      (intent "record exact recovery result")
+      (values owner-truth)
+      (outcomes "recovery latency measurable")
+      (who owners)
+      (what "reconciliation event")
+      (when resolved)
+      (where "Hermes Oculus")
+      (why "evaluate recovery")
+      (how "closed disposition")
+      (extent "no new effect")
+      (examples "old closed")))
+
+  (signal reconciliation-pending
+    (rosetta
+      (intent "record unresolved recovery")
+      (values epistemic-honesty)
+      (outcomes "unknown remains visible")
+      (who directors)
+      (what "pending event")
+      (when unknown)
+      (where "Hermes Chronos")
+      (why "orient resolution")
+      (how "safe class")
+      (extent "no retry")
+      (examples "owner down")))
+
+  (signal human-gate-requested
+    (rosetta
+      (intent "record exact human question")
+      (values human-agency)
+      (outcomes "queue age and rationale observable")
+      (who Moira)
+      (what "gate request")
+      (when required)
+      (where "Hermes agenda Oculus")
+      (why "timely decision")
+      (how "challenge digest")
+      (extent "no answer")
+      (examples "scope widening")))
+
+  (signal human-gate-decided
+    (rosetta
+      (intent "record accountable disposition")
+      (values accountability)
+      (outcomes "decision latency and outcome observable")
+      (who "human gate owner")
+      (what "gate result")
+      (when decided)
+      (where "Hermes Moira Oculus")
+      (why "trace risk ownership")
+      (how "bound disposition")
+      (extent "not reusable authority")
+      (examples denied)))
+
+  (signal rebind-requested
+    (rosetta
+      (intent "record rebind attempt")
+      (values recoverability)
+      (outcomes "attempt count and churn measurable")
+      (who "Aegis Daimon")
+      (what "rebind event")
+      (when requested)
+      (where "Hermes Oculus")
+      (why "detect storms")
+      (how "old and new correlation")
+      (extent "no automatic approval")
+      (examples "S2 requested")))
+
+  (signal exact-scope-proven
+    (rosetta
+      (intent "record no-widening proof")
+      (values least-authority)
+      (outcomes "scope digest equality observable")
+      (who owners)
+      (what "scope event")
+      (when proven)
+      (where Hermes)
+      (why "prevent drift")
+      (how digests)
+      (extent "no scope bytes")
+      (examples "zero tools")))
+
+  (signal authority-context-rebound
+    (rosetta
+      (intent "record fresh context publication")
+      (values explicit-binding)
+      (outcomes "stale context replacement observable")
+      (who Daimon)
+      (what "context rebind event")
+      (when published)
+      (where "Hermes Oculus")
+      (why "trace recovery")
+      (how "identity correlation")
+      (extent "no bearer")
+      (examples "context two")))
+
+  (signal rebind-completed
+    (rosetta
+      (intent "record complete rebind")
+      (values recoverability)
+      (outcomes "latency and success measurable")
+      (who "Aegis Daimon")
+      (what "rebind result")
+      (when complete)
+      (where "Hermes Oculus")
+      (why "golden signal")
+      (how "typed disposition")
+      (extent "no execution")
+      (examples "S2 G2 context two")))
+
+  (signal shutdown-requested
+    (rosetta
+      (intent "record lifecycle drain")
+      (values accountability)
+      (outcomes "outstanding dispositions observable")
+      (who supervisor)
+      (what "shutdown event")
+      (when requested)
+      (where "Hermes Oculus")
+      (why "avoid orphans")
+      (how "workset identity")
+      (extent "not settled")
+      (examples drain)))
+
+  (signal shutdown-settled
+    (rosetta
+      (intent "record exact lifecycle closure")
+      (values auditability)
+      (outcomes "process endpoint authority and receipt closure observable")
+      (who "component directors")
+      (what "settled event")
+      (when "all receipts exact")
+      (where "Hermes Oculus Chronos")
+      (why "prove closure")
+      (how "owner receipt fold")
+      (extent "not go-no-go")
+      (examples "no orphan"))))

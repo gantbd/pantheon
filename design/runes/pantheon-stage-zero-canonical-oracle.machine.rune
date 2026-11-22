@@ -1,0 +1,460 @@
+(machine pantheon-stage-zero-canonical-oracle
+  (rosetta
+    (intent "derive and qualify one independent canonical Stage 0 obligation oracle from Scry typed IR so shared Smith Rust controller defects cannot pass by agreement")
+    (values independent-proof exact-lineage semantic-preservation reproducibility fail-closed-evidence)
+    (outcomes "the exact recursive-frame and sovereign-effect Rune sources byte-exact Scry typed IR artifacts Scry tool identity shared-IR schema-contract version and digest-rule version are bound before oracle derivation" "a minimal closed-schema oracle parser independently consumes only normalized typed IR transitions destination postconditions rungs and machine identity and does not import Rune shared::ir parse Smith Rust call adapter internals or execute generated controller discovery to construct expectations" "obligation identities are independently derived from decoded normalized IR UTF-8 values rather than serialized S-expression lexemes with the published framed SHA-256 rule over machine source destination event kind and expression" "all 21 admitted edges bind exact source destination generated signal rung precondition and destination-postcondition identities and exact bidirectional set equality excludes extra edges terminal advancement and duplicate choice destinations" "oracle direct-controller discovery and adapter evaluation agree for every edge while obligation destination generated-signal rung missing-edge extra-edge and terminal-edge mutations are rejected" "the Rune source owner typed-IR schema steward oracle author and independent IV&V verifier are separately attributed; Smith controller and adapter owners supply evidence but may neither author nor adjudicate the oracle" "unknown stale mismatched missing duplicate extra partially consumed over-bound or noncanonical oracle artifacts refuse qualification" "oracle generation test execution and evidence publication remain owner effects outside this evaluation machine" "bounded content-minimal observations carry only tool fixture oracle case-count mutation-axis outcome duration resource saturation and error identities while host aggregation remains diagnostic and non-authoritative" "a satisfied result qualifies only the bounded candidate-evaluation child and grants no durable transition host adoption or rollout authority")
+    (who "the attributable Rune source owner Scry semantic owner Rune typed-IR and schema-contract steward independent oracle author independent IV&V verifier Smith controller owner in an advisory role Pantheon adapter owner in an evidence-supplier role semantic reviewer security and operations reviewer and accountable human sponsor for later adoption")
+    (what "one independently derived two-controller Stage 0 oracle and three-way qualification")
+    (when "after the non-authoritative candidate boundary passes and before sovereign-host settlement work")
+    (where "canonical Rune sources byte-exact Scry IR oracle fixtures and focused Rust verification")
+    (why "controller-derived expectations can preserve a shared lowering or digest defect")
+    (how "freeze sources project with Scry independently parse only normalized typed IR under the bound schema and resource contract derive the finite oracle compare exact sets bidirectionally against direct controller discovery and adapter results then retain exact mutations tool artifact reviewer observation and nonclaim evidence")
+    (extent "the exact two controllers and candidate evaluator only; no Smith modification runtime owner action durable advancement parent parity adoption or rollout")
+    (examples "a changed postcondition digest fails before candidate qualification" "a controller signal differing from the Scry transition event fails the three-way comparison"))
+  (ref depends-on pantheon-stage-zero-kernel-admission)
+  (ref depends-on pantheon-stage-zero-candidate-evaluation-tests)
+  (initial source-pair-bound)
+
+  (state source-pair-bound
+    (rosetta
+      (intent "bind the exact canonical source pair")
+      (values provenance)
+      (outcomes "both source identities and expected Scry identities are immutable")
+      (who "Rune and Scry semantic owners")
+      (what "one source pair")
+      (when "before oracle projection")
+      (where "oracle evidence")
+      (why "an oracle for substituted sources proves nothing")
+      (how "bind exact bytes and lineage")
+      (extent "identity only")
+      (examples "both source SHA-256 values match the candidate controller lineages")))
+
+  (state typed-ir-bound
+    (rosetta
+      (intent "admit byte-exact normalized Scry artifacts")
+      (values compiler-independence)
+      (outcomes "the oracle inputs are canonical typed IR rather than generated Rust")
+      (who "Scry owner and independent verifier")
+      (what "two Scry IR artifacts")
+      (when "after source binding")
+      (where "read-only oracle fixtures")
+      (why "Smith output cannot be its own oracle")
+      (how "project each source with Scry and compare exact typed-IR identity")
+      (extent "read-only artifacts")
+      (examples "fixture hash equals the controller's typed-IR lineage")))
+
+  (state oracle-derived
+    (rosetta
+      (intent "derive the complete finite obligation oracle independently")
+      (values exactness)
+      (outcomes "each typed-IR edge has one exact independently computed expectation")
+      (who "independent oracle author distinct from source schema controller adapter and IV&V owners")
+      (what "one bounded oracle table")
+      (when "typed IR is admitted")
+      (where "focused verification memory")
+      (why "edge topology without obligations is insufficient")
+      (how "parse transitions postconditions and rungs then apply framed digest law")
+      (extent "21 edges and their exact obligations")
+      (examples "one transition precondition plus every destination postcondition becomes its ordered obligation set")))
+
+  (state three-way-evidence-proven
+    (rosetta
+      (intent "prove oracle controller and adapter agreement while killing semantic mutations")
+      (values falsifiability)
+      (outcomes "the bounded candidate evaluator has independent semantic-preservation evidence")
+      (who "independent IV&V verifier distinct from oracle source schema controller and adapter owners plus semantic and security operations reviewers")
+      (what "one three-way evidence set")
+      (when "the oracle is frozen")
+      (where "focused Rust tests")
+      (why "agreement without mutation sensitivity remains weak")
+      (how "compare exact sets in both directions across every state edge obligation and rung then mutate one axis at a time")
+      (extent "bounded qualification only")
+      (examples "a one-byte obligation mutation fails")))
+
+  (state qualification-return-prepared
+    (rosetta
+      (intent "prepare the exact satisfied child return")
+      (values parent-ownership)
+      (outcomes "the Stage 0 admission parent may independently consume the evidence")
+      (who "independent IV&V verifier and parent evaluator")
+      (what "one prepared satisfied return")
+      (when "all oracle gates and reviewer dispositions pass")
+      (where "child-to-parent boundary")
+      (why "qualification evidence cannot commit its parent")
+      (how "bind exact tools sources IR controllers adapter oracle test executable results mutations observations reviewer identities dispositions and nonclaims")
+      (extent "prepared return only")
+      (examples "sovereign-host work remains a later child")))
+
+  (state qualification-refused
+    (rosetta
+      (intent "return a definitive oracle or comparison failure")
+      (values typed-refusal)
+      (outcomes "shared or divergent semantics remain visible")
+      (who "independent verifier")
+      (what "one refused return")
+      (when "a mandatory check definitively fails")
+      (where "child-to-parent boundary")
+      (why "failed equivalence cannot become pending success")
+      (how "bind exact artifact edge axis expected and observed facts")
+      (extent "refused evidence only")
+      (examples "controller obligation digest differs from the independent oracle")))
+
+  (state qualification-pending
+    (rosetta
+      (intent "retain unresolved oracle evidence")
+      (values uncertainty-honesty)
+      (outcomes "missing or inconclusive truth remains nonterminal and may rebind only after exact fresh resolution")
+      (who "oracle owner and resolution authority")
+      (what "one qualification hold")
+      (when "required evidence is unavailable ambiguous or stale")
+      (where "oracle cycle record")
+      (why "unknown is not refusal or permission")
+      (how "retain exact missing fact artifact resolution owner and frozen candidate identities")
+      (extent "no blind rerun candidate mutation or parent return")
+      (examples "Scry projection identity is unavailable")))
+
+  (edge
+    (from source-pair-bound)
+    (to typed-ir-bound)
+    (emit typed-ir-bound)
+
+    (rosetta
+      (intent "admit canonical Scry oracle inputs")
+      (values provenance)
+      (outcomes "oracle derivation may begin")
+      (who "Scry owner and verifier")
+      (what "IR admission edge")
+      (when "both sources are exact")
+      (where "oracle evidence")
+      (why "source substitution invalidates the oracle")
+      (how "compare source and IR identities")
+      (extent evaluation-only)
+      (examples "both IR hashes match"))
+    (precondition "both exact canonical source byte identities match the bound controller lineage; Scry independently accepts each source; each retained typed-IR fixture is byte-identical to fresh Scry output and its SHA-256 matches the controller typed-IR lineage; and missing mismatch or unavailable evidence cannot advance"))
+
+  (edge
+    (from typed-ir-bound)
+    (to oracle-derived)
+    (emit oracle-derived)
+
+    (rosetta
+      (intent "derive the finite canonical oracle")
+      (values independence)
+      (outcomes "one complete oracle exists")
+      (who "independent oracle author")
+      (what "derivation edge")
+      (when "IR is exact")
+      (where "verification memory")
+      (why "controller execution cannot define expected truth")
+      (how "consume normalized IR sections only")
+      (extent "21 edges")
+      (examples "preconditions and destination postconditions derive independently"))
+    (precondition "the exact checked-in schema artifact design/contracts/scry-typed-ir-oracle-v1.md has SHA-256 9bd17b4b0451ec43578f8e2685f5c36dd778c90086a61ab6749420c0f88531e4 and binds schema contract scry-typed-ir-oracle-v1 digest contract framed-obligation-sha256-v1 observation contract stage-zero-oracle-observation-v1 and their complete grammar; the oracle parser is independently implemented and frozen and imports no Rune shared IR parser lexpr Smith renderer generated controller adapter or controller discovery; it consumes decoded normalized typed IR with exactly one actor name and exactly one each of states initial events compass narrative rune-source rungs postconditions and transitions in the schema order while compass narrative and rune-source are fully bounded and consumed but do not contribute expectations; it reads the same immutable buffer whose fresh Scry bytes and digest were admitted; validates UTF-8 one complete top-level form and zero trailing non-whitespace bytes before semantic use; uses checked arithmetic; and refuses before unbounded parsing when either fixture exceeds 49152 bytes nesting exceeds 32 atoms plus strings exceed 4096 any decoded string exceeds 8192 bytes states exceed 16 events exceed 32 transitions exceed 32 postcondition states exceed 16 total obligations exceed 96 or candidate allocation exceeds 32; every transition has exactly one ordered from to on and precondition clause; every postcondition has exactly one state and one ordered nonempty outcome list; every outgoing state has exactly one choose or compelled rung and terminal states have none; state and event declarations are unique initial and all references are valid the declared and transition event sets are exactly equal and destination-outcome and transition order are preserved; each transition produces exact machine source destination event rung precondition and ordered destination-postcondition facts; each obligation digest independently applies unsigned 64-bit big-endian byte-length framing followed by exact decoded UTF-8 bytes for machine source destination event kind and expression under SHA-256; comments multiple forms malformed escapes unsupported atoms duplicate or unknown sections or clauses missing or extra fields invalid references unconsumed content partial parses noncanonical encodings and trailing bytes refuse"))
+
+  (edge
+    (from oracle-derived)
+    (to three-way-evidence-proven)
+    (emit three-way-evidence-proven)
+
+    (rosetta
+      (intent "qualify three-way semantic agreement")
+      (values independent-proof)
+      (outcomes "the pending differential gate is satisfied")
+      (who "independent verifier and reviewers")
+      (what "comparison edge")
+      (when "oracle is frozen")
+      (where "focused tests")
+      (why "shared defects require an independent rail")
+      (how "compare and mutate every edge")
+      (extent "bounded evidence")
+      (examples "oracle controller and adapter agree on all 21 edges"))
+    (precondition "the oracle and controller machine state rung edge and obligation sets are exactly equal in both directions across every state; the exact 21 oracle edges have no controller extra or missing edge; zero-outgoing terminal states return NoEligibleTransition and expose no candidate; every choose rung has unique destinations requires selection when multiple candidates are eligible and refuses an ineligible selection; every compelled rung rejects caller selection and exposes exactly one eligible candidate under its admitted facts; direct generated-controller discovery returns the exact oracle obligation keys and adapter evaluation under those satisfied obligations returns the exact non-authoritative oracle destination and generated signal; every expected refusal remains typed; isolated fixture hash parsed source destination signal rung obligation kind expression digest missing-edge extra-edge terminal-edge controller-divergence and adapter-mapping mutations fail their intended check without regenerating expected truth from the mutated value; the exact Rune Scry schema digest controller adapter oracle parser oracle fixture test executable Rust toolchain and dependency-source identities are frozen; one bounded observation records only tool fixture oracle case and mutation identities counts closed outcome duration resource saturation and error class without source IR expression path or arbitrary error prose; host aggregation and telemetry remain non-authoritative; and missing inconclusive or unexpected results cannot qualify"))
+
+  (edge
+    (from three-way-evidence-proven)
+    (to qualification-return-prepared)
+    (emit qualification-return-prepared)
+
+    (rosetta
+      (intent "prepare the satisfied qualification return")
+      (values compositional-proof)
+      (outcomes "parent evaluation may resume")
+      (who "verifier and parent evaluator")
+      (what "return edge")
+      (when "all gates pass")
+      (where "parent boundary")
+      (why "proof and parent commit differ")
+      (how "bind complete evidence")
+      (extent "no parent mutation")
+      (examples "Stage 0 admission consumes the oracle evidence"))
+    (precondition "the exact Rune source Scry binary and schema-contract typed-IR fixtures Smith controller projections Pantheon adapter oracle parser and build dependency graph oracle case inventory test executable Rust toolchain three-way results isolated mutation results bounded observations author steward verifier and reviewer identities reviewer dispositions known limitations and nonclaims are bound; dependency inspection proves the oracle parser imports no Rune shared IR parser lexpr Smith renderer generated controller adapter or controller discovery while the separate IV&V test alone invokes comparison surfaces; the semantic and security operations reviewers independently pass the exact bounded qualification; and no claim of Scry correctness against Rune meaning sovereign-host parent adoption or rollout authority is inferred"))
+
+  (edge
+    (from three-way-evidence-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "return definitive adverse independent review")
+      (values stakeholder-equity no-laundering)
+      (outcomes "review counterevidence remains attributable")
+      (who "semantic or security operations reviewer and IV&V verifier")
+      (what "review refusal edge")
+      (when "one mandatory reviewer definitively rejects the frozen evidence")
+      (where "qualification boundary")
+      (why "technical green checks cannot erase material review")
+      (how "bind reviewer standing scope evidence dissent and invalidation radius")
+      (extent "refused evidence only")
+      (examples "security finds an unbounded parser path"))
+    (precondition "one mandatory independently attributed semantic or security operations reviewer definitively rejects the exact frozen qualification evidence within standing; reviewer identity scope evidence dissent and invalidation radius are retained; and no satisfied return or parent disposition is claimed"))
+
+  (edge
+    (from three-way-evidence-proven)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unavailable or inconclusive independent review")
+      (values stakeholder-equity uncertainty-honesty)
+      (outcomes "missing disposition remains actionable")
+      (who "reviewer IV&V verifier and resolution authority")
+      (what "review hold edge")
+      (when "one mandatory disposition is unavailable or inconclusive")
+      (where "qualification boundary")
+      (why "silence is not approval")
+      (how "retain reviewer identity evidence requested disposition and owner")
+      (extent "nonterminal hold")
+      (examples "operations review is inconclusive"))
+    (precondition "one mandatory semantic or security operations reviewer identity standing evidence access or disposition is unavailable ambiguous stale disputed or inconclusive while no sufficient definitive rejection is known; exact reviewer scope obtained evidence missing fact and resolution authority are retained; and no satisfied or refused return is claimed"))
+
+  (edge
+    (from source-pair-bound)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "return definitive source or IR counterevidence")
+      (values fail-closed-provenance)
+      (outcomes "substituted or invalid source truth cannot enter the oracle")
+      (who "Scry owner and verifier")
+      (what "source refusal edge")
+      (when "a required identity definitively mismatches")
+      (where "oracle evidence")
+      (why "wrong bytes cannot prove the candidate")
+      (how "bind the exact mismatch")
+      (extent "refused evidence only")
+      (examples "fresh Scry IR hash differs from controller lineage"))
+    (precondition "one required source or fresh Scry typed-IR identity definitively mismatches the bound controller lineage or Scry definitively rejects one source; exact expected observed artifact and check identities are retained; and no oracle derivation is claimed"))
+
+  (edge
+    (from source-pair-bound)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unavailable source or Scry evidence")
+      (values uncertainty-honesty)
+      (outcomes "missing truth remains actionable")
+      (who "Scry owner and resolution authority")
+      (what "source hold edge")
+      (when "a required artifact or verdict is unavailable")
+      (where "oracle cycle")
+      (why "unavailable is not mismatch")
+      (how "retain exact missing fact and owner")
+      (extent "nonterminal hold")
+      (examples "fresh Scry projection cannot be obtained"))
+    (precondition "one required source artifact fresh Scry result or lineage fact is unavailable stale ambiguous or inconclusive while no sufficient definitive mismatch is known; obtained evidence missing fact and resolution authority are retained; and no refusal or derivation is claimed"))
+
+  (edge
+    (from typed-ir-bound)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "return definitive oracle derivation counterevidence")
+      (values closed-schema)
+      (outcomes "malformed or incomplete semantics cannot become an oracle")
+      (who "oracle author and verifier")
+      (what "derivation refusal edge")
+      (when "normalized IR definitively violates the admitted schema")
+      (where "oracle evidence")
+      (why "partial parsing weakens proof")
+      (how "bind exact section edge or digest failure")
+      (extent "refused evidence only")
+      (examples "an unknown normalized semantic section is present"))
+    (precondition "the admitted typed IR definitively contains an unrecognized missing duplicate or contradictory semantic section or independent framed-digest derivation fails for one exact edge; the complete artifact and failure location are retained; and no partial oracle is qualified"))
+
+  (edge
+    (from typed-ir-bound)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved oracle derivation")
+      (values uncertainty-honesty)
+      (outcomes "inconclusive parsing remains visible")
+      (who "oracle author and resolution authority")
+      (what "derivation hold edge")
+      (when "one required parse fact is unavailable or ambiguous")
+      (where "oracle cycle")
+      (why "inconclusive is not malformed")
+      (how "retain exact artifact fact and owner")
+      (extent "nonterminal hold")
+      (examples "typed-IR schema version evidence is unavailable"))
+    (precondition "one required derivation fact is unavailable ambiguous stale or inconclusive while no sufficient definitive derivation failure is known; obtained facts missing fact and resolution authority remain bound; and no oracle or refusal is claimed"))
+
+  (edge
+    (from oracle-derived)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "return definitive three-way divergence")
+      (values falsifiability)
+      (outcomes "semantic drift remains attributable")
+      (who "independent verifier")
+      (what "comparison refusal edge")
+      (when "one mandatory verdict definitively differs")
+      (where "qualification evidence")
+      (why "divergence cannot be averaged into success")
+      (how "bind edge axis expected and observed facts")
+      (extent "refused evidence only")
+      (examples "controller postcondition digest differs"))
+    (precondition "one oracle direct-controller or adapter edge obligation destination generated-signal rung refusal or mutation verdict definitively differs from the exact expected result; the frozen artifacts case axis expected and observed facts are retained; and no three-way equivalence is claimed"))
+
+  (edge
+    (from oracle-derived)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold incomplete three-way evidence")
+      (values uncertainty-honesty immutable-candidate)
+      (outcomes "the frozen candidate remains unqualified")
+      (who "independent verifier and resolution authority")
+      (what "comparison hold edge")
+      (when "one mandatory verdict is unavailable or inconclusive")
+      (where "qualification cycle")
+      (why "missing evidence is not equivalence or divergence")
+      (how "retain exact case and missing verdict")
+      (extent "nonterminal hold; no candidate mutation")
+      (examples "one mutation verdict is inconclusive"))
+    (precondition "one mandatory oracle controller adapter or mutation verdict is unavailable ambiguous stale or inconclusive while no sufficient definitive divergence is known; frozen identities obtained results missing verdict and resolution authority are retained; and no rerun mutation equivalence or refusal is claimed"))
+
+  (edge
+    (from qualification-pending)
+    (to source-pair-bound)
+    (emit qualification-rebound)
+
+    (rosetta
+      (intent "rebind a held qualification only after exact fresh resolution")
+      (values resumability immutable-candidate)
+      (outcomes "a bounded new evaluation cycle may begin")
+      (who "resolution authority oracle owner and IV&V verifier")
+      (what "pending rebound edge")
+      (when "the exact missing fact is freshly resolved")
+      (where "qualification cycle")
+      (why "nonterminal holds require an honest continuation without blind retry")
+      (how "retain prior cycle and frozen identities then bind fresh evidence")
+      (extent "evaluation re-entry only; no candidate mutation")
+      (examples "the missing reviewer disposition becomes available"))
+    (precondition "the exact retained missing fact is freshly and authoritatively resolved; the prior cycle evidence and resolution identity remain bound; source Scry schema controller adapter oracle parser fixture and test candidate identities are unchanged; no possibly delivered owner effect exists; and the new cycle re-evaluates from source binding without treating elapsed time or prior partial success as evidence"))
+
+  (signal typed-ir-bound
+    (rosetta
+      (intent "announce admitted IR")
+      (values orientation)
+      (outcomes "derivation is observable")
+      (who verifier)
+      (what "IR signal")
+      (when "IR binds")
+      (where "oracle evidence")
+      (why "provenance matters")
+      (how "emit hashes")
+      (extent "no authority")
+      (examples "IR bound")))
+
+  (signal oracle-derived
+    (rosetta
+      (intent "announce oracle derivation")
+      (values traceability)
+      (outcomes "comparison may begin")
+      (who verifier)
+      (what "oracle signal")
+      (when "table is complete")
+      (where "verification evidence")
+      (why "coverage must be exact")
+      (how "emit edge and obligation counts")
+      (extent "no authority")
+      (examples "oracle derived")))
+
+  (signal three-way-evidence-proven
+    (rosetta
+      (intent "announce independent equivalence")
+      (values falsifiability)
+      (outcomes "return preparation may begin")
+      (who reviewers)
+      (what "evidence signal")
+      (when "mutations are killed")
+      (where "qualification evidence")
+      (why "equivalence needs provenance")
+      (how "emit result identities")
+      (extent "no parent commit")
+      (examples "three-way evidence proven")))
+
+  (signal qualification-refused
+    (rosetta
+      (intent "announce definitive qualification counterevidence")
+      (values typed-refusal)
+      (outcomes "the failed axis and evidence are observable")
+      (who "parent evaluator and resolution owners")
+      (what "refusal signal")
+      (when "a mandatory gate definitively fails")
+      (where "qualification evidence")
+      (why "adverse truth must survive composition")
+      (how "emit artifact edge axis and failure identities")
+      (extent "no parent disposition")
+      (examples "qualification refused")))
+
+  (signal qualification-pending
+    (rosetta
+      (intent "announce unresolved qualification evidence")
+      (values uncertainty-honesty)
+      (outcomes "the missing fact and resolution path are observable")
+      (who "resolution owners")
+      (what "pending signal")
+      (when "required truth is unavailable")
+      (where "qualification evidence")
+      (why "unknown must orient")
+      (how "emit artifact missing fact and owner identities")
+      (extent "no retry or parent disposition")
+      (examples "qualification pending")))
+
+  (signal qualification-rebound
+    (rosetta
+      (intent "announce fresh qualification re-entry")
+      (values resumability)
+      (outcomes "the new bounded cycle is observable")
+      (who "IV&V verifier and resolution authority")
+      (what "rebound signal")
+      (when "fresh evidence binds")
+      (where "qualification evidence")
+      (why "re-entry must not be a blind retry")
+      (how "emit prior-cycle fresh-evidence and unchanged-candidate identities")
+      (extent "no qualification or parent authority")
+      (examples "qualification rebound")))
+
+  (signal qualification-return-prepared
+    (rosetta
+      (intent "announce prepared qualification return")
+      (values parent-ownership)
+      (outcomes "parent may independently evaluate")
+      (who "parent evaluator")
+      (what "return signal")
+      (when "evidence binds")
+      (where "parent boundary")
+      (why "prepared differs from committed")
+      (how "emit return identity")
+      (extent "no parent mutation")
+      (examples "return prepared")))
+  (epistemic-tier bool))

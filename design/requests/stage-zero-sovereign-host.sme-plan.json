@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "fold_load_id": "rune/sme/triggers",
+  "lattice_load_id": "pantheon/design/pantheon-concerns",
+  "tags": [
+    "formal-methods",
+    "external-calls",
+    "access-control-decision",
+    "operational-readiness",
+    "instrumenting-test-pathways",
+    "test-oracle-design"
+  ],
+  "depth": "ambient",
+  "max_roles": 8,
+  "max_surface_bytes": 131072
+}

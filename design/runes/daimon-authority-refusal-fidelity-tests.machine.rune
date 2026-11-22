@@ -1,0 +1,518 @@
+(machine daimon-authority-refusal-fidelity-tests
+  (rosetta
+    (intent "qualify the Daimon authority-refusal fidelity machine by proving every canonical class every public seam append-only compatibility provider non-invocation observer invariance and hostile mutant rejection")
+    (values adversarial-oracles exhaustive-matrix semantic-preservation zero-effect-proof reproducibility)
+    (outcomes "every canonical refusal class traverses host service protocol wire agent and client without changing discriminant" "legacy wire tags are byte-for-byte stable and new tags are unique and append-only" "collapse fallback retry and permissive-decode mutants are killed" "provider call count is zero for every refused attempt and remains unchanged after replay" "RED USE golden-signal cost refusal and recovery measurements are correct bounded and unable to alter semantic outcomes" "real-process qualification distinguishes unavailable-before-send from outcome-unknown-after-send")
+    (who "the Daimon test-harness owner independent security verifier Aegis seam reviewer and live-verification owner")
+    (what "one paired deterministic and live qualification machine for refusal fidelity")
+    (when "after the code machine is Scry-proven and before any Rust projection is accepted")
+    (where "Daimon host protocol wire agent client harness and real Aegis boundary")
+    (why "happy-path roundtrips do not prove distinct recovery classes or provider containment")
+    (how "pin the source taxonomy and legacy tag ledger; generate the full class-by-seam matrix; execute roundtrip boundary and mutant oracles; prove zero provider calls and observer invariance; then run bounded real-process transport cases")
+    (extent "test design only; no Rust tests production acceptance rollout or claim that Oculus sovereign publication exists")
+    (examples "a mutant mapping unavailable-before-send to policy-denied is killed" "a lost post-send reply yields outcome-unknown-after-send and no retry" "replaying a refusal receipt leaves provider calls at zero"))
+  (initial qualification-envelope-bound)
+
+  (state qualification-envelope-bound
+    (context designing-test-harness formal-methods)
+
+    (rosetta
+      (intent "bind exact code-machine source taxonomy protocol versions tag ledger and harness identities")
+      (values reproducibility closed-world-input)
+      (outcomes "source and IR digests are pinned" "the canonical class set and both protocol families are exact" "legacy tag fixtures precede any generated additions" "provider spy and owner receipt stores begin empty")
+      (who "test-harness owner")
+      (what "immutable qualification envelope")
+      (when "before any oracle runs")
+      (where "isolated deterministic harness")
+      (why "moving taxonomies and fixtures can hide drift")
+      (how "digest-bind source IR compatibility versions fixtures and harness configuration")
+      (extent "no qualification result")
+      (examples "legacy tag ledger hash L and source hash S are fixed")))
+
+  (state matrix-generated
+    (context test-oracle-design)
+
+    (rosetta
+      (intent "enumerate the complete class-by-projection matrix without handpicked omissions")
+      (values exhaustiveness mechanical-generation)
+      (outcomes "each canonical class has host model-protocol agent-protocol model-wire agent-wire and client expectations" "not-sent outcome-unknown impossible-reply and fenced postures remain explicit" "every case expects provider calls zero")
+      (who "deterministic test generator")
+      (what "closed qualification matrix")
+      (when "after envelope binding")
+      (where "test harness")
+      (why "manual examples tend to omit inconvenient classes")
+      (how "derive cases mechanically from the pinned closed taxonomy")
+      (extent "expected values only")
+      (examples "fifteen classes cross every public seam")))
+
+  (state deterministic-fidelity-proven
+    (context verifying-test-coverage)
+
+    (rosetta
+      (intent "prove exact mapping and roundtrip for every matrix cell")
+      (values total-coverage exact-equality)
+      (outcomes "host-to-client discriminant equality holds for every class in both protocol families" "bounded correlations remain equal" "unavailable-before-send is distinct from policy-denied and outcome-unknown-after-send" "provider call count remains zero")
+      (who "Daimon deterministic harness")
+      (what "full fidelity proof")
+      (when "after matrix generation")
+      (where "pure service protocol wire and client adapters")
+      (why "each layer can independently collapse meaning")
+      (how "execute every mapping and codec path with exact equality assertions")
+      (extent "no live transport claim")
+      (examples "revoked roundtrips as revoked through both codecs")))
+
+  (state compatibility-proven
+    (context migration-decision network-design-decision)
+
+    (rosetta
+      (intent "prove append-only wire evolution and explicit peer compatibility")
+      (values stable-history no-permissive-decode)
+      (outcomes "all legacy bytes decode to their prior classes" "all legacy numeric tags remain unchanged" "all new tags are greater than or otherwise appended after the pinned legacy allocation and unique" "unknown duplicate malformed and unsupported-version input fences")
+      (who "Daimon wire and compatibility harness owners")
+      (what "wire compatibility proof")
+      (when "after deterministic fidelity")
+      (where "both codecs and version negotiation")
+      (why "semantic compatibility includes historical bytes")
+      (how "compare the pinned ledger execute old fixtures and reject hostile frames")
+      (extent "supported versions only")
+      (examples "adding stale-epoch does not renumber policy-denied")))
+
+  (state mutants-killed
+    (context adversarial-security-validation security-test-design)
+
+    (rosetta
+      (intent "prove the tests detect every known semantic-collapse and duplicate-effect fault class")
+      (values adversarial-validation nonvacuity)
+      (outcomes "mutants for denied fallback not-sent collapse outcome-unknown collapse tag renumber tag collision permissive unknown decode correlation drift automatic retry observer-authority and provider invocation are each rejected" "each rejection names the exact violated invariant")
+      (who "independent security verifier")
+      (what "hostile mutant evidence")
+      (when "after baseline proofs pass")
+      (where "isolated qualification harness")
+      (why "green tests can be vacuous")
+      (how "inject one bounded fault per invariant and require a typed failure")
+      (extent "no production fault injection")
+      (examples "mapping Unavailable to AuthorityDenied fails the equality oracle")))
+
+  (state replay-and-observation-proven
+    (context instrumenting-test-pathways instrumentation-fortification privacy-impact-decision)
+
+    (rosetta
+      (intent "prove durable replay and instrumentation cannot change refusal or invoke a provider")
+      (values observer-invariance content-minimization)
+      (outcomes "lost client reply followed by replay returns the identical owner receipt" "provider call count remains zero before and after replay" "Hermes unavailable conflict replay and outcome-unknown become typed instrumentation debt" "Oculus absence remains an explicit nonclaim" "RED USE golden cost refusal and recovery fields are bounded and contain no credentials grants raw scopes prompts paths or content")
+      (who "Daimon Hermes Oculus security and harness owners")
+      (what "replay and instrumentation proof")
+      (when "after mutants are killed")
+      (where "owner store and auxiliary observation adapters")
+      (why "telemetry backpressure must not become semantic authority")
+      (how "vary every auxiliary outcome while holding owner facts fixed")
+      (extent "owner-native measurements only; no sovereign Oculus publication claim")
+      (examples "Hermes down leaves the same policy-denied receipt and records delivery debt")))
+
+  (state live-boundaries-proven
+    (context external-calls reproducing-failure operational-readiness)
+
+    (rosetta
+      (intent "prove transport-stage distinctions and provider containment with real bounded Aegis and Daimon processes")
+      (values production-reality process-isolation)
+      (outcomes "connect or handshake failure before send yields unavailable-before-send" "lost response after transmission yields outcome-unknown-after-send" "semantic Aegis refusals retain their exact safe class" "no case launches or replays a provider" "process exit endpoint retirement and receipt persistence are independently observed")
+      (who "Aegis Daimon and live-verification owners")
+      (what "real-process seam qualification")
+      (when "after deterministic and adversarial qualification")
+      (where "isolated local process harness")
+      (why "mock transport cannot prove send-stage classification")
+      (how "control connection command transmission reply loss shutdown and owner observation under bounded time")
+      (extent "local qualification only; no rollout")
+      (examples "drop the connection after command transmission and observe outcome unknown without retry")))
+
+  (state qualification-ready
+    (context claiming-completion)
+
+    (rosetta
+      (intent "issue a bounded review-ready qualification packet without claiming implementation or rollout")
+      (values evidence-linkage honest-nonclaims)
+      (outcomes "the packet binds source IR matrix compatibility mutant replay instrumentation and live-process receipts" "all required invariants pass and all nonclaims remain explicit" "human production go-no-go remains separate")
+      (who "independent verification owner")
+      (what "review-ready qualification packet")
+      (when "every prior state is proven")
+      (where "Chronos-linked evidence boundary")
+      (why "review needs attributable evidence rather than a green summary")
+      (how "join exact receipt digests without inferring missing evidence")
+      (extent "ready for review only; not done accepted deployed or rolled out")
+      (examples "packet names zero provider calls and the exact killed mutants")))
+
+  (state qualification-refused
+    (context diagnosing-failure)
+
+    (rosetta
+      (intent "retain any failed missing ambiguous or contradictory oracle as a typed nonqualification")
+      (values fail-closed actionable-failure)
+      (outcomes "the first failed invariant case seam and evidence digest are retained" "provider containment is re-observed independently" "a resolution owner and next bounded oracle are named")
+      (who "owner of the failed seam and independent verifier")
+      (what "terminal qualification refusal")
+      (when "any obligation cannot be proven")
+      (where "qualification harness and Chronos evidence")
+      (why "unknown or partial coverage is not success")
+      (how "stop qualification retain exact evidence and refuse completion")
+      (extent "no weakened pass rerun or rollout")
+      (examples "one tag collision refuses the packet")))
+
+  (edge
+    (from qualification-envelope-bound)
+    (to matrix-generated)
+    (emit matrix-ready)
+
+    (rosetta
+      (intent "advance only a complete mechanically derived matrix")
+      (values exhaustiveness)
+      (outcomes "all cases are present")
+      (who "test generator")
+      (what "matrix edge")
+      (when "inputs are pinned")
+      (where harness)
+      (why "omissions hide collapse")
+      (how "derive from taxonomy")
+      (extent "no execution")
+      (examples "every class crosses every seam"))
+    (precondition "qualification-envelope-bound's outcomes hold; the matrix is derived from exactly the code machine's canonical class set; every host, model protocol, agent protocol, model wire, agent wire and client projection is represented; and every case expects provider call count zero"))
+
+  (edge
+    (from matrix-generated)
+    (to deterministic-fidelity-proven)
+    (emit fidelity-suite-passed)
+
+    (rosetta
+      (intent "advance only exact full-matrix equality")
+      (values semantic-preservation)
+      (outcomes "all deterministic cases pass")
+      (who "Daimon harness")
+      (what "fidelity edge")
+      (when "matrix is complete")
+      (where "pure adapters")
+      (why "every seam must preserve meaning")
+      (how "assert exact discriminants and correlations")
+      (extent "no live claim")
+      (examples "outcome unknown remains outcome unknown"))
+    (precondition "matrix-generated's outcomes hold; every matrix case returns the expected exact discriminant and bounded correlation through both protocol families and codecs; unavailable-before-send, policy-denied and outcome-unknown-after-send are pairwise distinct; and provider call count is zero"))
+
+  (edge
+    (from deterministic-fidelity-proven)
+    (to compatibility-proven)
+    (emit compatibility-suite-passed)
+
+    (rosetta
+      (intent "advance only stable historical wire meaning")
+      (values append-only-evolution)
+      (outcomes "legacy and new tags are proven")
+      (who "wire harness")
+      (what "compatibility edge")
+      (when "roundtrips pass")
+      (where codecs)
+      (why "new support must not reinterpret history")
+      (how "compare ledger and hostile frames")
+      (extent "supported versions")
+      (examples "legacy bytes retain class"))
+    (precondition "deterministic-fidelity-proven's outcomes hold; every pinned legacy tag number and byte fixture retains its prior meaning; every new tag is unique and append-only; unknown malformed duplicate contradictory and unsupported-version frames fence; and no permissive fallback exists"))
+
+  (edge
+    (from compatibility-proven)
+    (to mutants-killed)
+    (emit mutant-suite-passed)
+
+    (rosetta
+      (intent "advance only nonvacuous adversarial oracles")
+      (values adversarial-proof)
+      (outcomes "all required mutants are killed")
+      (who "security verifier")
+      (what "mutant edge")
+      (when "baseline is stable")
+      (where "isolated harness")
+      (why "passing happy paths are insufficient")
+      (how "inject one fault per invariant")
+      (extent "bounded mutants")
+      (examples "generic denied fallback is killed"))
+    (precondition "compatibility-proven's outcomes hold; each named collapse, fallback, tag, correlation, retry, observer-authority and provider-call mutant is detected by at least one exact oracle; each failure identifies its violated invariant; and no mutant is accepted by changing an expectation"))
+
+  (edge
+    (from mutants-killed)
+    (to replay-and-observation-proven)
+    (emit observation-suite-passed)
+
+    (rosetta
+      (intent "advance only observer-invariant replay")
+      (values no-duplicate-effect)
+      (outcomes "replay and metrics preserve owner truth")
+      (who "Daimon and observability owners")
+      (what "observation edge")
+      (when "mutants prove oracle strength")
+      (where "owner and auxiliary stores")
+      (why "telemetry and replay can create hidden effects")
+      (how "vary auxiliary outcomes")
+      (extent content-free)
+      (examples "Hermes failure cannot change class"))
+    (precondition "mutants-killed's outcomes hold; receipt replay is byte-stable; provider call count remains zero with no new call; all Hermes outcomes preserve owner truth and create bounded delivery debt where needed; Oculus absence is explicit; and measurement fields pass cardinality and disclosure checks"))
+
+  (edge
+    (from replay-and-observation-proven)
+    (to live-boundaries-proven)
+    (emit live-suite-passed)
+
+    (rosetta
+      (intent "advance only real-process transport-stage proof")
+      (values production-reality)
+      (outcomes "live boundaries preserve distinctions")
+      (who "live-verification owner")
+      (what "live edge")
+      (when "deterministic proof is complete")
+      (where "isolated local processes")
+      (why "mocks cannot prove transmission stage")
+      (how "control failures and inspect owners")
+      (extent "local only")
+      (examples "post-send loss yields outcome unknown"))
+    (precondition "replay-and-observation-proven's outcomes hold; bounded real processes prove unavailable-before-send and outcome-unknown-after-send at their exact transport stages; semantic refusals remain exact; provider call count is independently observed as zero; and shutdown evidence proves process exit and endpoint retirement"))
+
+  (edge
+    (from live-boundaries-proven)
+    (to qualification-ready)
+    (emit qualification-packet-issued)
+
+    (rosetta
+      (intent "advance only a complete evidence-linked packet")
+      (values honest-completion)
+      (outcomes "review-ready evidence exists")
+      (who "independent verifier")
+      (what "qualification edge")
+      (when "all proofs pass")
+      (where "evidence boundary")
+      (why "review needs exact receipts")
+      (how "join pinned digests")
+      (extent "not rollout")
+      (examples "packet reports zero calls"))
+    (precondition "live-boundaries-proven's outcomes hold; source, IR, matrix, compatibility, mutant, replay, instrumentation and live-process receipt digests are present and mutually consistent; all nonclaims are explicit; and no human production decision is inferred"))
+
+  (edge
+    (from qualification-envelope-bound)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse an invalid qualification envelope")
+      (values fail-closed)
+      (outcomes "moving or incomplete inputs cannot run")
+      (who "harness owner")
+      (what "envelope refusal")
+      (when "pinning fails")
+      (where harness)
+      (why "unbound evidence is not reproducible")
+      (how "retain exact mismatch")
+      (extent terminal)
+      (examples "source digest mismatch"))
+    (precondition "a required source, IR, taxonomy, protocol version, legacy tag fixture, harness identity, provider spy, or owner store cannot be pinned exactly; the mismatch and owner are retained; and no suite is reported as run"))
+
+  (edge
+    (from matrix-generated)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse an incomplete or inconsistent matrix")
+      (values exhaustiveness)
+      (outcomes "omissions cannot pass")
+      (who "harness owner")
+      (what "matrix refusal")
+      (when "coverage is incomplete")
+      (where harness)
+      (why "missing cases hide loss")
+      (how "name missing cell")
+      (extent terminal)
+      (examples "agent wire lacks revoked"))
+    (precondition "any canonical class, public seam, recovery posture, correlation expectation, or zero-provider-call oracle is missing duplicated or inconsistent; the exact cell is retained; and deterministic qualification does not begin"))
+
+  (edge
+    (from deterministic-fidelity-proven)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse compatibility drift")
+      (values stable-meaning)
+      (outcomes "tag changes cannot pass")
+      (who "wire owner")
+      (what "compatibility refusal")
+      (when "ledger proof fails")
+      (where "codec harness")
+      (why "history must remain interpretable")
+      (how "name tag or frame")
+      (extent terminal)
+      (examples "legacy tag renumbered"))
+    (precondition "a legacy tag or byte fixture changes meaning, a new tag collides or is not append-only, or an unknown malformed contradictory or unsupported-version frame is permissively decoded; the exact frame is retained; and provider call count is zero"))
+
+  (edge
+    (from compatibility-proven)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse a surviving hostile mutant")
+      (values nonvacuity)
+      (outcomes "weak oracles cannot qualify")
+      (who "security verifier")
+      (what "mutant refusal")
+      (when "a mutant survives")
+      (where "adversarial harness")
+      (why "a surviving known fault disproves the suite")
+      (how "retain mutant and missed oracle")
+      (extent terminal)
+      (examples "automatic retry mutant survives"))
+    (precondition "any required semantic-collapse, fallback, tag, correlation, retry, observer-authority, or provider-invocation mutant is not detected; the mutant and missing oracle are retained; and expectations are not weakened"))
+
+  (edge
+    (from mutants-killed)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse replay or observer interference")
+      (values observer-invariance)
+      (outcomes "auxiliary systems cannot alter truth")
+      (who "Daimon or observability owner")
+      (what "observation refusal")
+      (when "replay or metrics change semantics")
+      (where "owner or auxiliary boundary")
+      (why "instrumentation is not authority")
+      (how "retain exact differing receipt")
+      (extent terminal)
+      (examples "replay increments provider calls"))
+    (precondition "replay changes receipt bytes or provider call count, auxiliary delivery changes the semantic class, instrumentation debt is silent, Oculus publication is falsely claimed, or sensitive or unbounded fields are emitted; the exact observation is retained; and owner truth remains fenced"))
+
+  (edge
+    (from replay-and-observation-proven)
+    (to qualification-refused)
+    (emit qualification-failed)
+
+    (rosetta
+      (intent "refuse an unproven live boundary")
+      (values production-honesty)
+      (outcomes "mock success cannot replace real evidence")
+      (who "live-verification owner")
+      (what "live refusal")
+      (when "process evidence fails")
+      (where "local harness")
+      (why "transport stage is operational")
+      (how "retain process and endpoint facts")
+      (extent terminal)
+      (examples "post-send loss is mislabeled unavailable"))
+    (precondition "a real-process case collapses send stages or semantic classes, launches or retries a provider, lacks definitive provider-call observation, or lacks independent process-exit and endpoint-retirement evidence; the exact case is retained; and qualification is refused"))
+
+  (signal matrix-ready
+    (rosetta
+      (intent "announce complete matrix generation")
+      (values observability)
+      (outcomes "coverage is inspectable")
+      (who "authorized reviewers")
+      (what "matrix signal")
+      (when "matrix is complete")
+      (where harness)
+      (why "coverage should be attributable")
+      (how "derive from pinned taxonomy")
+      (extent "no pass claim")
+      (examples "matrix ready")))
+
+  (signal fidelity-suite-passed
+    (rosetta
+      (intent "announce deterministic fidelity proof")
+      (values observability)
+      (outcomes "all matrix paths are exact")
+      (who "authorized reviewers")
+      (what "fidelity signal")
+      (when "suite passes")
+      (where harness)
+      (why "seams need evidence")
+      (how "derive from case receipts")
+      (extent "no compatibility claim")
+      (examples "fidelity passed")))
+
+  (signal compatibility-suite-passed
+    (rosetta
+      (intent "announce append-only compatibility proof")
+      (values observability)
+      (outcomes "tag history is stable")
+      (who "authorized reviewers")
+      (what "compatibility signal")
+      (when "ledger suite passes")
+      (where "wire harness")
+      (why "history needs proof")
+      (how "derive from fixtures")
+      (extent "supported versions")
+      (examples "compatibility passed")))
+
+  (signal mutant-suite-passed
+    (rosetta
+      (intent "announce hostile mutant rejection")
+      (values observability)
+      (outcomes "oracle nonvacuity is inspectable")
+      (who "authorized reviewers")
+      (what "mutant signal")
+      (when "all mutants die")
+      (where "security harness")
+      (why "green is insufficient")
+      (how "derive from mutant receipts")
+      (extent "bounded mutants")
+      (examples "mutants passed")))
+
+  (signal observation-suite-passed
+    (rosetta
+      (intent "announce replay and observer invariance")
+      (values observability)
+      (outcomes "zero-call replay is inspectable")
+      (who "authorized reviewers")
+      (what "observation signal")
+      (when "suite passes")
+      (where "owner and auxiliary boundaries")
+      (why "telemetry must not govern")
+      (how "derive from invariant receipts")
+      (extent "no Oculus publication claim")
+      (examples "observation passed")))
+
+  (signal live-suite-passed
+    (rosetta
+      (intent "announce real-process boundary proof")
+      (values observability)
+      (outcomes "transport stages are inspectable")
+      (who "authorized reviewers")
+      (what "live signal")
+      (when "live suite passes")
+      (where "isolated process harness")
+      (why "mocks are insufficient")
+      (how "derive from process receipts")
+      (extent "local only")
+      (examples "live passed")))
+
+  (signal qualification-packet-issued
+    (rosetta
+      (intent "announce review-ready qualification evidence")
+      (values observability)
+      (outcomes "packet is available")
+      (who "authorized reviewers")
+      (what "packet signal")
+      (when "all proofs pass")
+      (where "evidence boundary")
+      (why "review needs attribution")
+      (how "derive from joined digests")
+      (extent "not acceptance")
+      (examples "packet issued")))
+
+  (signal qualification-failed
+    (rosetta
+      (intent "announce exact qualification refusal")
+      (values observability)
+      (outcomes "failed invariant is actionable")
+      (who "authorized reviewers")
+      (what "failure signal")
+      (when "any proof fails")
+      (where "first failing seam")
+      (why "failure must not be silent")
+      (how "derive from refusal receipt")
+      (extent "no weakened rerun")
+      (examples "qualification failed")))
+  (epistemic-tier bool))

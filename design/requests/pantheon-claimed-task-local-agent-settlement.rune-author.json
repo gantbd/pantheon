@@ -1,0 +1,1364 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "Brian, declared human sponsor, authorized the FSM-first design tranche; this is design and private projection authority only, not production acceptance or rollout",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:6091fdb496b33ff62fe12f4d65678d51c460dcc1567c286944d5b9ab9a728805"
+    ],
+    "dissent": [
+      "The current rune-author request dialect cannot encode epistemic-tier or ref dependencies; its private candidate is a representable-subset cross-check only. The canonical source remains stronger and must not be replaced.",
+      "The first adversarial review held for bootstrap, lease, refusal-fidelity, heartbeat, Andon child-saga, identity, Agora visibility, and agenda corrections. Those are now encoded and independent re-review admitted design progression only, not runtime or projection acceptance.",
+      "Dendrite/Tellus SME planning returned typed invalid_reply for the exact request; no SME verdict or stakeholder approval is inferred.",
+      "Current Aegis V1 and current Daimon refusal mappings are runtime-ineligible. No production Rust projection, owner execution, human acceptance, Done, go-no-go, or rollout is authorized."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "machine": {
+    "name": "pantheon-claimed-task-local-agent-settlement",
+    "rosetta": {
+      "intent": "settle one exact Chronos task attempt through a retained trusted-worker claim, command-scoped Aegis admission, bounded Daimon local-model execution, attributable Agora publication, exact owner-receipt composition, and Chronos ReadyForReview settlement without redispatching an uncertain effect or confusing technical completion with human acceptance",
+      "values": [
+        "owner-sovereignty",
+        "least-authority",
+        "exact-attribution",
+        "no-blind-retry",
+        "visible-coordination",
+        "human-agency",
+        "observable-operation"
+      ],
+      "outcomes": [
+        "one ready writable atomic owner-locked Chronos process retains its sole nonexportable trusted-worker handle before the owner loop and before any task effect",
+        "one current Chronos task becomes one retained claimed attempt whose lease token remains private mutation authority while its projected attempt reference is correlation only",
+        "only a qualified Aegis lease and close receipt plus qualified Daimon refusal fidelity may admit execution; current Aegis V1 and current collapsed Daimon refusal mappings are explicitly ineligible",
+        "Aegis admits one exact command scope and Daimon performs at most one bounded local-model attempt under that authority",
+        "the completed Daimon result becomes a bounded Agora proposal and only durable Agora owner evidence establishes publication",
+        "Chronos reaches ReadyForReview only from exact settled evidence while human acceptance and Done remain separate",
+        "any mutation with OutcomeUnknown enters reconciliation and can never redispatch",
+        "Hermes and Oculus receive bounded content-free operational evidence without controlling semantic settlement",
+        "Andon halts new effects at every active stage while retaining already-dispatched effect truth for inspection"
+      ],
+      "who": "Chronos, the retained Pantheon trusted worker, Aegis, Daimon, Agora, Moira, Hermes, Oculus, the accountable component directors, independent verifier, and named human acceptance owner",
+      "what": "one production-composition control machine for a single task incarnation and attempt",
+      "when": "before Chronos owner startup retains its trusted-worker route and before a task is claimed, a local model is invoked, or task completion is claimed",
+      "where": "Pantheon's owner-client composition boundary over sovereign component protocols",
+      "why": "separately working components do not prove that the authorized model result, visible collaboration evidence, and settled task are the same work",
+      "how": "bind current owner identities, claim once, admit one command, dispatch once, reconcile every uncertain mutation from owner truth, compose exact receipts, publish visibly, settle ReadyForReview, and keep acceptance outside the machine",
+      "extent": "one exact local-model task attempt; design only while current Aegis V1 and current Daimon refusal mappings remain ineligible; no attach-later worker authority, portable grant, frontier fallback, arbitrary shell, direct filesystem or network access, priority change, human acceptance, Done transition, go-no-go, rollout, or production Rust projection",
+      "examples": [
+        "an Open task is claimed, authorized, executed by a qualified local model, published to its linked Agora room, and settled ReadyForReview",
+        "a lost Daimon reply enters reconciliation and never launches a second provider call"
+      ]
+    },
+    "initial": "bootstrap-bound",
+    "states": [
+      {
+        "name": "bootstrap-bound",
+        "rosetta": {
+          "intent": "bind the exact sovereign owners and deployment contracts before any owner loop or task observation",
+          "values": [
+            "bootstrap-integrity",
+            "nonexportable-authority"
+          ],
+          "outcomes": [
+            "the Chronos owner identity store atomicity owner lock writable policy namespace registry digest and component compatibility digests are exact",
+            "no already-running owner or socket client can stand in for retained worker authority"
+          ],
+          "who": "Pantheon host Chronos owner and deployment authority",
+          "what": "one pre-start composition bootstrap",
+          "when": "before Chronos enters its run loop",
+          "where": "the in-process sovereign host boundary",
+          "why": "trusted-worker authority cannot be safely attached reconstructed serialized or transferred later",
+          "how": "validate exact owner configuration and bind the prevalidated one-to-one Chronos-to-Daimon namespace registry digest",
+          "extent": "bootstrap facts only; no task observation or mutation",
+          "examples": [
+            "a running Chronos owner without a retained worker route is ineligible"
+          ]
+        }
+      },
+      {
+        "name": "trusted-worker-retained",
+        "rosetta": {
+          "intent": "retain the sole Chronos trusted-worker handle inside the host before starting the owner loop",
+          "values": [
+            "least-authority",
+            "in-process-custody"
+          ],
+          "outcomes": [
+            "one nonserializable nontransferable handle is retained by the host",
+            "the handle and all later lease tokens never cross a socket log event prompt model Agora or agent boundary"
+          ],
+          "who": "Chronos owner and Pantheon host",
+          "what": "one in-process worker capability",
+          "when": "only while the owner is ready writable atomic and owner-locked and before its run loop",
+          "where": "host-owned memory",
+          "why": "public or attach-later worker authority would collapse the owner boundary",
+          "how": "install the route once and retain the native handle without projecting it",
+          "extent": "worker custody only; no claim or execution",
+          "examples": [
+            "executors later receive authority-free attempt references, never the handle"
+          ]
+        }
+      },
+      {
+        "name": "task-observed",
+        "rosetta": {
+          "intent": "retain one current executable Chronos task without claiming it",
+          "values": [
+            "owner-truth",
+            "current-state"
+          ],
+          "outcomes": [
+            "task identity incarnation status intent acceptance dependencies and linked Agora room thread shared goal expected actors activation progress dissent Andon and review-link relationship are current owner facts",
+            "the task-agent identity chain names retained worker correlation Aegis principal admitted Agora actor Moira participation and qualified local-model profile without treating any role or model identity as authority",
+            "Backlog Blocked InProgress ReadyForReview and Done are not silently normalized to Open"
+          ],
+          "who": "Chronos",
+          "what": "one read-only task snapshot",
+          "when": "before claim",
+          "where": "Chronos owner boundary",
+          "why": "display state and stale task copies cannot authorize work",
+          "how": "observe one exact task and board revision through the owner client",
+          "extent": "observation only",
+          "examples": [
+            "task T incarnation two is Open and dependency-ready"
+          ]
+        }
+      },
+      {
+        "name": "attempt-claimed",
+        "rosetta": {
+          "intent": "retain one exact trusted-worker claim before downstream effects",
+          "values": [
+            "exclusive-ownership",
+            "attempt-identity"
+          ],
+          "outcomes": [
+            "Chronos owns a current InProgress attempt with nontransferable lease worker identity exact intent digest exact task-agent identity chain and prevalidated namespace registry digest",
+            "the claim receipt is durable and replayable without minting Aegis authority"
+          ],
+          "who": "Chronos and Pantheon's retained trusted worker",
+          "what": "one claimed task attempt",
+          "when": "only from current Open dependency-ready work",
+          "where": "Chronos trusted-worker boundary",
+          "why": "model work without an owner attempt cannot be settled safely",
+          "how": "claim once under owner optimistic concurrency and retain the owner receipt",
+          "extent": "claim only; no command or model authority",
+          "examples": [
+            "worker W claims incarnation two attempt three"
+          ]
+        }
+      },
+      {
+        "name": "command-admitted",
+        "rosetta": {
+          "intent": "admit one exact command scope only from the qualified Aegis lease and close child contract",
+          "values": [
+            "least-authority",
+            "nontransferability",
+            "fresh-authority"
+          ],
+          "outcomes": [
+            "the qualified child receipt binds contract digest authority incarnation authenticated session principal epoch idle deadline remaining request budget session-owned grant exact Daimon and Agora resources and actions resource-bound decisions no-widening scope expiry close disposition and single operation identity",
+            "current Aegis V1 is ineligible because it omits incarnation session deadline budget close and resource-bound decision evidence and reuses numeric handles",
+            "admission grants only the Pantheon component tools and context required by this task"
+          ],
+          "who": "Aegis",
+          "what": "one command-scoped admission",
+          "when": "after the current claim is re-observed",
+          "where": "Aegis action-admission owner",
+          "why": "a task lease is not a tool grant",
+          "how": "require the qualified aegis-authority-session-lease-owner receipt, then attenuate and atomically bind one resource-bound decision to one operation after fresh owner checks",
+          "extent": "no ambient shell direct filesystem arbitrary network frontier model or reusable grant",
+          "examples": [
+            "the operation may invoke one qualified Daimon local-model profile and bounded Vellum reads"
+          ]
+        }
+      },
+      {
+        "name": "model-attempt-dispatched",
+        "rosetta": {
+          "intent": "dispatch one bounded local-model attempt exactly once",
+          "values": [
+            "model-fit",
+            "bounded-cost",
+            "single-dispatch"
+          ],
+          "outcomes": [
+            "the qualified Daimon refusal-fidelity child preserves exact safe authority outcomes through host protocol wire and agent before execution admission",
+            "current Denied Expired Unavailable taxonomy and downstream refusal collapse are ineligible",
+            "Daimon durably retains the exact prepared Prompt execution envelope before provider dispatch and an indeterminate prepared snapshot forbids a later provider call",
+            "task attempt command admission model profile context tool token time output and cost bounds are immutable",
+            "the provider-call-zero pre-admission oracle holds and the provider-call counter can increase at most once"
+          ],
+          "who": "Daimon",
+          "what": "one retained local-model operation",
+          "when": "after fresh Aegis admission",
+          "where": "Daimon agent-session owner",
+          "why": "a swarm or frontier fallback would widen cost and semantics",
+          "how": "open or reuse the exact governed session and submit one idempotency-bound Prompt operation",
+          "extent": "one local model attempt; no automatic retry or fallback",
+          "examples": [
+            "Qwen receives one mechanical task packet through Daimon"
+          ]
+        }
+      },
+      {
+        "name": "result-bound",
+        "rosetta": {
+          "intent": "bind one definitive Daimon result to the exact claimed attempt",
+          "values": [
+            "durable-evidence",
+            "exact-correlation"
+          ],
+          "outcomes": [
+            "a Daimon-owned result receipt binds session turn execution task incarnation attempt terminal cursor disposition output digest byte count and provider evidence",
+            "failed refused and canceled outcomes remain distinct from Completed EndTurn"
+          ],
+          "who": "Daimon and an authorized read-only observer",
+          "what": "one owner-issued result binding",
+          "when": "after definitive attempt settlement",
+          "where": "Daimon result-binding boundary",
+          "why": "assistant prose or Ready session state is not a completion receipt",
+          "how": "apply daimon-agent-result-binding to retained owner facts",
+          "extent": "result evidence only; no Agora or Chronos mutation",
+          "examples": [
+            "attempt three output digest D is bound to turn nine"
+          ]
+        }
+      },
+      {
+        "name": "agora-evidence-published",
+        "rosetta": {
+          "intent": "make the exact result and attribution visible in the linked Agora conversation",
+          "values": [
+            "shared-context",
+            "attribution",
+            "visibility"
+          ],
+          "outcomes": [
+            "the exact room already exposes the task goal admitted actors attributable activation and progress retained dissent and Andon availability before final publication",
+            "Daimon output is first a bounded proposal and never an Agora effect by itself",
+            "the owner supplies a nonzero publication identity exact room expected revision logical time complete addressed set actor session subject provenance and proposal digest; the model supplies none of those authority-bearing facts",
+            "only Published Accepted with Committed or PreviouslyCommitted evidence, or exact matching read-only recovery after uncertainty, establishes publication",
+            "Agora returns an owner receipt naming room message sequence revision author content identity and exact review link",
+            "Agora does not gain Chronos Aegis or acceptance authority"
+          ],
+          "who": "Agora, Moira participation owner, and the admitted actor",
+          "what": "one attributable result publication",
+          "when": "after exact result binding",
+          "where": "the task-linked Agora room and thread",
+          "why": "operators and stakeholders need inspectable shared context",
+          "how": "bind the owner-selected proposal envelope, publish once through the actor-bound owner client, and accept only durable owner evidence or exact observation of the original operation",
+          "extent": "one result message; no task mutation authority",
+          "examples": [
+            "actor A publishes output D as message M in room R"
+          ]
+        }
+      },
+      {
+        "name": "evidence-composed",
+        "rosetta": {
+          "intent": "prove that claim authority execution and visible result are one work item",
+          "values": [
+            "cross-owner-proof",
+            "no-substitution"
+          ],
+          "outcomes": [
+            "current Chronos claim Aegis admission Daimon result Moira participation and Agora message agree on task incarnation attempt execution actor room content and digests",
+            "each source receipt remains independently observable and no display string supplies identity"
+          ],
+          "who": "Pantheon's evidence composer and independent verifier",
+          "what": "one exact cross-owner evidence envelope",
+          "when": "after publication is owner-confirmed",
+          "where": "read-only composition boundary",
+          "why": "matching labels or prose can launder unrelated work",
+          "how": "join typed owner fields exactly and refuse missing stale ambiguous evicted or conflicting evidence",
+          "extent": "evidence only; no settlement mutation",
+          "examples": [
+            "claim C admission G result D and message M all bind attempt three"
+          ]
+        }
+      },
+      {
+        "name": "ready-for-review-settled",
+        "rosetta": {
+          "intent": "settle technical delivery as ReadyForReview without self-acceptance",
+          "values": [
+            "exact-settlement",
+            "human-separation"
+          ],
+          "outcomes": [
+            "Chronos records the exact trusted-worker completion receipt and transitions the same current attempt to ReadyForReview",
+            "result and publication evidence identities plus verification disposition are retained",
+            "a Moira owner receipt, when available, projects this exact ReadyForReview item onto the human approval agenda; absence of that receipt is typed presentation debt and no agenda claim is made",
+            "Done and acceptance remain unchanged"
+          ],
+          "who": "Chronos and the retained trusted worker",
+          "what": "one technical work settlement",
+          "when": "after exact evidence composition and current lease revalidation",
+          "where": "Chronos settlement boundary",
+          "why": "technical completion must be reviewable but cannot impersonate sponsor acceptance",
+          "how": "settle once under exact attempt lease revision and evidence digest",
+          "extent": "ReadyForReview only",
+          "examples": [
+            "attempt three becomes ReadyForReview pending Brian's disposition"
+          ]
+        }
+      },
+      {
+        "name": "reconciliation-required",
+        "rosetta": {
+          "intent": "fence an uncertain mutation and recover only from its sovereign owner",
+          "values": [
+            "maybe-preservation",
+            "no-duplicate-effect"
+          ],
+          "outcomes": [
+            "the uncertain stage operation identity and last definitive facts are retained",
+            "no command model publication or settlement operation is redispatched",
+            "only authoritative present absent or still-unknown observation may advance a later recovery machine"
+          ],
+          "who": "the effect owner, component director, and operator",
+          "what": "one unresolved effect disposition",
+          "when": "any mutation may have been sent but lacks a definitive owner result",
+          "where": "the responsible owner recovery boundary",
+          "why": "timeout is not absence and retries can duplicate model calls messages or settlements",
+          "how": "stop new effects and request exact owner lookup using the original operation identity",
+          "extent": "terminal in this machine; recovery is separately governed",
+          "examples": [
+            "Daimon reply loss leaves provider_call count unknown and no second Prompt is sent"
+          ]
+        }
+      },
+      {
+        "name": "andon-held",
+        "rosetta": {
+          "intent": "honor an Andon signal from any level before another new effect",
+          "values": [
+            "universal-access",
+            "safety-accountability"
+          ],
+          "outcomes": [
+            "new dispatch publication and settlement effects stop",
+            "an independently identified child saga retains caller concern accountable owner current stage owner receipts room-visible Andon fact and any already-dispatched uncertain truth without rewriting the parent attempt",
+            "the child saga may escalate across levels and can close only by attributed disposition; the parent never auto-resumes",
+            "raising Andon grants no adjudication or mutation authority"
+          ],
+          "who": "any IC supervisor director stakeholder operator or sponsor",
+          "what": "one attributed operational hold",
+          "when": "a safety semantic authority quality or delivery concern is raised",
+          "where": "the composition supervisor",
+          "why": "delivery pressure must not trap a concern below hierarchy",
+          "how": "atomically fence future effects, open the independently observable Andon child saga, and route the concern to accountable owners and the linked Agora room",
+          "extent": "child-saga hold and orientation only; no inferred cancellation rollback acceptance refusal or automatic resume",
+          "examples": [
+            "an IC halts before Agora publication because output may disclose a secret"
+          ]
+        }
+      },
+      {
+        "name": "refused",
+        "rosetta": {
+          "intent": "preserve a definitive owner refusal without fallback or semantic collapse",
+          "values": [
+            "typed-refusal",
+            "owner-preservation"
+          ],
+          "outcomes": [
+            "the responsible component stage code and next safe action remain distinct",
+            "no downstream effect is attempted"
+          ],
+          "who": "the refusing owner and composition supervisor",
+          "what": "one terminal definite refusal",
+          "when": "a required invariant definitively fails before an uncertain dispatch",
+          "where": "the exact owner boundary",
+          "why": "denied expired stale invalid unavailable-before-send and failed are operationally different",
+          "how": "return the exact safe owner class and stop",
+          "extent": "no retry fallback priority change or acceptance",
+          "examples": [
+            "Aegis reports stale epoch and Daimon provider_call remains zero"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "bootstrap-bound",
+        "to": "trusted-worker-retained",
+        "signal": "trusted-worker-retained",
+        "rosetta": {
+          "intent": "retain native worker authority before owner startup",
+          "values": [
+            "bootstrap-integrity"
+          ],
+          "outcomes": [
+            "one nonexportable trusted-worker handle is in host custody"
+          ],
+          "who": "Chronos and Pantheon host",
+          "what": "bootstrap retention transition",
+          "when": "before the owner loop",
+          "where": "in-process host boundary",
+          "why": "authority cannot be attached later",
+          "how": "install once and retain natively",
+          "extent": "no task mutation",
+          "examples": [
+            "the handle never crosses a socket"
+          ]
+        },
+        "precondition": "the exact Chronos owner is not yet running, is ready writable atomic and owner-locked, the owner installation contract and one-to-one namespace registry digest are exact, and the sole native trusted-worker route is retained in-process before the run loop; no socket attachment reconstruction serialization transfer log event prompt or agent projection is permitted"
+      },
+      {
+        "from": "bootstrap-bound",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse an unsafe bootstrap",
+          "values": [
+            "fail-closed"
+          ],
+          "outcomes": [
+            "no owner loop is started by this composition"
+          ],
+          "who": "Pantheon host",
+          "what": "bootstrap refusal",
+          "when": "retention law fails",
+          "where": "host boundary",
+          "why": "late attachment is a boundary leak",
+          "how": "return the exact failed prerequisite",
+          "extent": "no fallback",
+          "examples": [
+            "an existing owner cannot be retrofitted"
+          ]
+        },
+        "precondition": "the Chronos owner is already running without the retained route, is not ready writable atomic or owner-locked, the registry is absent ambiguous or changed, or the worker handle would be reconstructed exported serialized transferred or exposed"
+      },
+      {
+        "from": "trusted-worker-retained",
+        "to": "task-observed",
+        "signal": "task-observed",
+        "rosetta": {
+          "intent": "enter task observation under retained owner custody",
+          "values": [
+            "authority-separation"
+          ],
+          "outcomes": [
+            "task facts may be observed without exporting worker authority"
+          ],
+          "who": "Pantheon host and Chronos",
+          "what": "bootstrap-to-observation transition",
+          "when": "the owner is running",
+          "where": "Chronos read boundary",
+          "why": "correlation and authority must remain distinct",
+          "how": "project only authority-free task facts",
+          "extent": "no claim yet",
+          "examples": [
+            "the TUI can observe but cannot claim"
+          ]
+        },
+        "precondition": "the same owner starts its run loop with the retained handle still private; task observation uses an authority-free read boundary; worker authority lease tokens and the registry remain absent from all public responses telemetry prompts agents and Agora messages"
+      },
+      {
+        "from": "task-observed",
+        "to": "attempt-claimed",
+        "signal": "attempt-claimed",
+        "rosetta": {
+          "intent": "claim one exact executable task",
+          "values": [
+            "owner-truth"
+          ],
+          "outcomes": [
+            "one attempt becomes accountable"
+          ],
+          "who": "Chronos and trusted worker",
+          "what": "claim transition",
+          "when": "all claim gates pass",
+          "where": "Chronos",
+          "why": "work needs an owner attempt",
+          "how": "claim once and validate receipt",
+          "extent": "no other authority",
+          "examples": [
+            "Open becomes InProgress"
+          ]
+        },
+        "precondition": "the exact current Chronos snapshot is Open dependency-ready executable and linked to one current task conversation; the retained trusted worker has matching scope and capacity; the prevalidated one-to-one Chronos task to Daimon opaque task-key registry digest remains exact; one exact ClaimTask operation is dispatched once and Chronos returns task ID incarnation attempt number lease token owner revision grant identity lease deadline and registry digest for the same task; the lease token stays private mutation authority and the projected attempt reference is correlation only"
+      },
+      {
+        "from": "task-observed",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse an ineligible task",
+          "values": [
+            "status-honesty"
+          ],
+          "outcomes": [
+            "no attempt is invented"
+          ],
+          "who": "Chronos",
+          "what": "preclaim refusal",
+          "when": "eligibility fails",
+          "where": "Chronos",
+          "why": "blocked and open are actual distinct statuses",
+          "how": "retain exact status and resolution linkage",
+          "extent": "no claim",
+          "examples": [
+            "Blocked cannot be claimed"
+          ]
+        },
+        "precondition": "the task is absent stale Backlog Blocked InProgress ReadyForReview Done dependency-waiting unlinked nonexecutable outside worker scope or definitely refused before claim dispatch"
+      },
+      {
+        "from": "task-observed",
+        "to": "reconciliation-required",
+        "signal": "outcome-unknown",
+        "rosetta": {
+          "intent": "fence uncertain claim",
+          "values": [
+            "no-blind-retry"
+          ],
+          "outcomes": [
+            "claim is not repeated"
+          ],
+          "who": "Chronos",
+          "what": "claim uncertainty",
+          "when": "delivery is uncertain",
+          "where": "Chronos",
+          "why": "duplicate attempts corrupt ownership",
+          "how": "retain operation identity for lookup",
+          "extent": "terminal",
+          "examples": [
+            "connection drops after claim send"
+          ]
+        },
+        "precondition": "the claim mutation may have been sent but no definitive Chronos owner result is available"
+      },
+      {
+        "from": "attempt-claimed",
+        "to": "command-admitted",
+        "signal": "command-admitted",
+        "rosetta": {
+          "intent": "admit the least command scope",
+          "values": [
+            "least-authority"
+          ],
+          "outcomes": [
+            "one nontransferable command admission exists"
+          ],
+          "who": "Aegis",
+          "what": "authority transition",
+          "when": "claim remains current",
+          "where": "Aegis",
+          "why": "task ownership is not execution authority",
+          "how": "bind decision and operation atomically",
+          "extent": "one attempt",
+          "examples": [
+            "local model and bounded Vellum reads only"
+          ]
+        },
+        "precondition": "the exact Chronos claim remains current InProgress under the retained worker; the qualified Aegis lease and close child proves exact contract digest authority incarnation authenticated session principal epoch idle deadline remaining request budget session-owned grant exact Daimon and Agora resources and actions decision resource binding no-widening scope expiry close disposition and operation identity; the admission owner returns one definitive command-scoped receipt; current Aegis V1 is categorically ineligible; the allowed tools are an explicit Pantheon component subset and exclude shell direct filesystem arbitrary network and frontier fallback"
+      },
+      {
+        "from": "attempt-claimed",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse missing claim or authority",
+          "values": [
+            "fresh-authority"
+          ],
+          "outcomes": [
+            "no model operation exists"
+          ],
+          "who": "Chronos or Aegis",
+          "what": "admission refusal",
+          "when": "current authority fails",
+          "where": "owner boundary",
+          "why": "stale work cannot execute",
+          "how": "preserve typed refusal",
+          "extent": "provider_call equals zero",
+          "examples": [
+            "stale epoch refuses"
+          ]
+        },
+        "precondition": "the claim is definitely stale lost expired wrong-owner or noncurrent, or Aegis definitely refuses before an admission mutation is sent"
+      },
+      {
+        "from": "attempt-claimed",
+        "to": "reconciliation-required",
+        "signal": "outcome-unknown",
+        "rosetta": {
+          "intent": "fence uncertain admission",
+          "values": [
+            "no-duplicate-authority"
+          ],
+          "outcomes": [
+            "Aegis admission is not repeated"
+          ],
+          "who": "Aegis",
+          "what": "authority uncertainty",
+          "when": "delivery is uncertain",
+          "where": "Aegis",
+          "why": "a decision may already be consumed",
+          "how": "lookup original operation",
+          "extent": "terminal",
+          "examples": [
+            "issue reply is lost"
+          ]
+        },
+        "precondition": "the Aegis admission mutation may have been sent but its authoritative outcome is unavailable"
+      },
+      {
+        "from": "command-admitted",
+        "to": "model-attempt-dispatched",
+        "signal": "model-attempt-dispatched",
+        "rosetta": {
+          "intent": "dispatch one local-model attempt",
+          "values": [
+            "bounded-cost",
+            "single-dispatch"
+          ],
+          "outcomes": [
+            "one attempt is in owner custody"
+          ],
+          "who": "Daimon",
+          "what": "model dispatch",
+          "when": "all envelopes are exact",
+          "where": "Daimon",
+          "why": "frontier tokens should not pull levers",
+          "how": "retain then dispatch once",
+          "extent": "one provider call",
+          "examples": [
+            "one mechanical review"
+          ]
+        },
+        "precondition": "the command admission and Chronos claim remain exact; the qualified daimon-authority-refusal-fidelity child preserves every safe authority outcome end to end and current collapsed mappings are ineligible; exact Chronos attempt validation passes against the digest-bound one-to-one namespace registry; one qualified local model profile fits the mechanical task; exact principal profile idempotency context tool token time output cost and execution bounds are immutable; provider_call equals zero before admission; Daimon returns a definitive durable prepared-state receipt before dispatch; an indeterminate preparation forbids launch; exactly one provider call is then issued under the bound idempotency identity"
+      },
+      {
+        "from": "command-admitted",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse an unfit attempt",
+          "values": [
+            "model-fit"
+          ],
+          "outcomes": [
+            "provider_call remains zero"
+          ],
+          "who": "Daimon",
+          "what": "predispatch refusal",
+          "when": "preparation fails",
+          "where": "Daimon",
+          "why": "an ill-fit swarm is not progress",
+          "how": "return exact safe class",
+          "extent": "no fallback",
+          "examples": [
+            "context exceeds bound"
+          ]
+        },
+        "precondition": "model fit context tools budgets session or preparation definitively refuse before provider dispatch"
+      },
+      {
+        "from": "command-admitted",
+        "to": "reconciliation-required",
+        "signal": "outcome-unknown",
+        "rosetta": {
+          "intent": "fence uncertain model dispatch",
+          "values": [
+            "no-duplicate-effect"
+          ],
+          "outcomes": [
+            "the Prompt is never resent"
+          ],
+          "who": "Daimon",
+          "what": "model uncertainty",
+          "when": "dispatch truth is unknown",
+          "where": "Daimon",
+          "why": "resend can duplicate provider work",
+          "how": "reattach or observe by original identity only",
+          "extent": "terminal",
+          "examples": [
+            "socket closes after Prompt send"
+          ]
+        },
+        "precondition": "the Daimon Prompt mutation may have crossed dispatch and no definitive owner outcome or provider-call fact is available"
+      },
+      {
+        "from": "model-attempt-dispatched",
+        "to": "model-attempt-dispatched",
+        "signal": "lease-heartbeat",
+        "rosetta": {
+          "intent": "maintain only the exact live Chronos lease without claiming downstream progress",
+          "values": [
+            "lease-freshness",
+            "noninference"
+          ],
+          "outcomes": [
+            "the original running attempt remains leased and no Daimon or Agora fact is inferred"
+          ],
+          "who": "Chronos and the retained trusted worker",
+          "what": "one exact lease heartbeat",
+          "when": "before deadline while all prior facts are current",
+          "where": "Chronos worker boundary",
+          "why": "long local-model work must not outlive task custody",
+          "how": "heartbeat once under exact lease and owner revision",
+          "extent": "lease maintenance only",
+          "examples": [
+            "heartbeat does not mean the provider progressed"
+          ]
+        },
+        "precondition": "the exact original attempt is still Running under the retained worker and original lease; the task owner revision namespace registry Aegis lease Daimon operation and all prior owner facts remain current and definitive; heartbeat occurs before the lease deadline and carries no result or progress claim; any authority effect owner or outcome uncertainty stops heartbeat immediately"
+      },
+      {
+        "from": "model-attempt-dispatched",
+        "to": "result-bound",
+        "signal": "result-bound",
+        "rosetta": {
+          "intent": "bind the definitive model result",
+          "values": [
+            "durable-evidence"
+          ],
+          "outcomes": [
+            "one exact result receipt exists"
+          ],
+          "who": "Daimon",
+          "what": "result transition",
+          "when": "owner completion is definitive",
+          "where": "Daimon",
+          "why": "prose is not a receipt",
+          "how": "apply the existing result-binding machine",
+          "extent": "no publication",
+          "examples": [
+            "output digest D is bound"
+          ]
+        },
+        "precondition": "Daimon definitively settles the exact Prompt operation; daimon-agent-result-binding returns one owner receipt for the same execution task incarnation attempt session and turn; Completed EndTurn output is bounded digest-matched and durable; no active pending uncertain or contradictory owner fact remains"
+      },
+      {
+        "from": "model-attempt-dispatched",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "retain noncompletion",
+          "values": [
+            "typed-outcomes"
+          ],
+          "outcomes": [
+            "failure cannot become review-ready"
+          ],
+          "who": "Daimon",
+          "what": "terminal attempt refusal",
+          "when": "attempt did not complete",
+          "where": "Daimon",
+          "why": "terminal does not mean successful",
+          "how": "retain exact disposition",
+          "extent": "no publication",
+          "examples": [
+            "budget exhausted"
+          ]
+        },
+        "precondition": "Daimon definitively reports failed refused canceled invalid or terminal non-completed disposition and no mutation outcome remains unknown"
+      },
+      {
+        "from": "result-bound",
+        "to": "agora-evidence-published",
+        "signal": "agora-evidence-published",
+        "rosetta": {
+          "intent": "publish the exact result visibly",
+          "values": [
+            "attribution",
+            "shared-context"
+          ],
+          "outcomes": [
+            "one owner-visible message exists"
+          ],
+          "who": "Agora and Moira",
+          "what": "publication transition",
+          "when": "result is exact",
+          "where": "Agora",
+          "why": "shared work needs inspectable evidence",
+          "how": "publish once and retain receipts",
+          "extent": "no task mutation",
+          "examples": [
+            "message M contains result D"
+          ]
+        },
+        "precondition": "the exact linked Agora room and actor participation remain current; Daimon supplies only a bounded output proposal attributable to the execution receipt; an owner selects one nonzero publication identity exact room expected revision logical time complete addressed set actor session subject provenance and proposal digest; the model selects none of them; body bytes exactly equal the qualified result or an explicitly versioned content-minimal projection bound to its digest; one publication operation is dispatched once; Agora returns Published Accepted with Committed or PreviouslyCommitted evidence, or exact matching read-only observation of the original operation after uncertainty; Agora and Moira receipts bind actor room message sequence revision task attempt and output digest"
+      },
+      {
+        "from": "result-bound",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse unsafe publication",
+          "values": [
+            "privacy",
+            "owner-preservation"
+          ],
+          "outcomes": [
+            "no message is invented"
+          ],
+          "who": "Agora or Aegis",
+          "what": "prepublication refusal",
+          "when": "publication is inadmissible",
+          "where": "Agora",
+          "why": "visibility cannot leak protected content",
+          "how": "retain typed refusal",
+          "extent": "result remains separately valid",
+          "examples": [
+            "secret scan refuses"
+          ]
+        },
+        "precondition": "the room link actor participation disclosure policy message size or publication admission definitely refuses before mutation dispatch"
+      },
+      {
+        "from": "result-bound",
+        "to": "reconciliation-required",
+        "signal": "outcome-unknown",
+        "rosetta": {
+          "intent": "fence uncertain publication",
+          "values": [
+            "no-duplicate-message"
+          ],
+          "outcomes": [
+            "the message is not republished"
+          ],
+          "who": "Agora",
+          "what": "publication uncertainty",
+          "when": "delivery is unknown",
+          "where": "Agora",
+          "why": "duplicate messages distort shared context",
+          "how": "observe original operation identity",
+          "extent": "terminal",
+          "examples": [
+            "reply lost after append"
+          ]
+        },
+        "precondition": "the Agora publication may have been sent but no Published Accepted durable receipt or exact matching read-only observation is available; Absent permits a new offer only when the original transport definitively proves NotSent, while conflict unavailable invalid reply and OutcomeUnknown remain nonpermission"
+      },
+      {
+        "from": "agora-evidence-published",
+        "to": "evidence-composed",
+        "signal": "evidence-composed",
+        "rosetta": {
+          "intent": "compose exact cross-owner evidence",
+          "values": [
+            "no-substitution"
+          ],
+          "outcomes": [
+            "one review evidence identity exists"
+          ],
+          "who": "Pantheon composer and verifier",
+          "what": "evidence transition",
+          "when": "all owner facts agree",
+          "where": "read-only composition",
+          "why": "labels cannot join owners",
+          "how": "compare typed receipts",
+          "extent": "no mutation",
+          "examples": [
+            "receipt E joins C G D M"
+          ]
+        },
+        "precondition": "the current claim command admission Daimon binding Moira participation publication and Agora identified message are independently observable and exactly agree on typed identities revisions actor room task incarnation attempt execution output bytes and digests; j1-strict-review-evidence or an equally strict owner-qualified composition issues one receipt; no retention gap substitution or stale owner state exists"
+      },
+      {
+        "from": "agora-evidence-published",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "refuse an invalid evidence join",
+          "values": [
+            "epistemic-honesty"
+          ],
+          "outcomes": [
+            "no composite or settlement exists"
+          ],
+          "who": "Pantheon composer",
+          "what": "composition refusal",
+          "when": "owner facts do not join",
+          "where": "read-only composition",
+          "why": "similarity is not identity",
+          "how": "name the smallest failed owner edge",
+          "extent": "no automatic repair",
+          "examples": [
+            "message author differs"
+          ]
+        },
+        "precondition": "required owner evidence is missing stale evicted ambiguous duplicated conflicting or mismatched, including any task attempt execution actor room message content or digest field"
+      },
+      {
+        "from": "evidence-composed",
+        "to": "ready-for-review-settled",
+        "signal": "ready-for-review-settled",
+        "rosetta": {
+          "intent": "settle technical work for review",
+          "values": [
+            "human-separation",
+            "exact-settlement"
+          ],
+          "outcomes": [
+            "ReadyForReview is owner truth"
+          ],
+          "who": "Chronos",
+          "what": "settlement transition",
+          "when": "evidence is exact",
+          "where": "Chronos",
+          "why": "review must precede acceptance",
+          "how": "settle once and validate receipt",
+          "extent": "no Done",
+          "examples": [
+            "attempt three awaits sponsor review"
+          ]
+        },
+        "precondition": "the exact Chronos task remains InProgress under the same original retained trusted worker and exact original lease; known durable Agora acceptance and the evidence receipt bind that attempt; no uncertain Daimon or Agora effect exists; one Complete settlement operation is dispatched once; any uncertain effect instead offers FenceUncertain; Chronos owner evidence, not a worker assertion, proves the same task incarnation attempt reached ReadyForReview; a withheld or lost reply is inspected rather than resent; ResolveUncertain requires independently qualified effect knowledge; Done and acceptance remain absent"
+      },
+      {
+        "from": "evidence-composed",
+        "to": "refused",
+        "signal": "composition-refused",
+        "rosetta": {
+          "intent": "retain settlement refusal",
+          "values": [
+            "current-truth"
+          ],
+          "outcomes": [
+            "ReadyForReview is not claimed"
+          ],
+          "who": "Chronos",
+          "what": "settlement refusal",
+          "when": "current attempt differs",
+          "where": "Chronos",
+          "why": "old evidence cannot settle new work",
+          "how": "return exact conflict",
+          "extent": "no status inference",
+          "examples": [
+            "lease expired"
+          ]
+        },
+        "precondition": "Chronos definitively refuses settlement because the task attempt lease revision status or evidence binding is stale conflicting wrong-owner or invalid before mutation uncertainty"
+      },
+      {
+        "from": "evidence-composed",
+        "to": "reconciliation-required",
+        "signal": "outcome-unknown",
+        "rosetta": {
+          "intent": "fence uncertain settlement",
+          "values": [
+            "no-duplicate-effect"
+          ],
+          "outcomes": [
+            "settlement is not repeated"
+          ],
+          "who": "Chronos",
+          "what": "settlement uncertainty",
+          "when": "reply is lost",
+          "where": "Chronos",
+          "why": "unknown is not refusal",
+          "how": "observe original operation identity",
+          "extent": "terminal",
+          "examples": [
+            "connection drops after settlement"
+          ]
+        },
+        "precondition": "the Chronos settlement may have been sent but no definitive ReadyForReview receipt or authoritative prior-state observation is available"
+      },
+      {
+        "from": "attempt-claimed",
+        "to": "andon-held",
+        "signal": "andon-held",
+        "rosetta": {
+          "intent": "hold before authority",
+          "values": [
+            "andon"
+          ],
+          "outcomes": [
+            "no admission occurs"
+          ],
+          "who": "any level",
+          "what": "hold",
+          "when": "concern is raised",
+          "where": "Pantheon",
+          "why": "concerns must travel upward",
+          "how": "fence new effects",
+          "extent": "terminal",
+          "examples": [
+            "scope concern"
+          ]
+        },
+        "precondition": "an attributed Andon concern is raised before command admission dispatch"
+      },
+      {
+        "from": "command-admitted",
+        "to": "andon-held",
+        "signal": "andon-held",
+        "rosetta": {
+          "intent": "hold before model work",
+          "values": [
+            "andon"
+          ],
+          "outcomes": [
+            "provider_call remains zero"
+          ],
+          "who": "any level",
+          "what": "hold",
+          "when": "concern is raised",
+          "where": "Pantheon",
+          "why": "authority need not be exercised",
+          "how": "fence new effects",
+          "extent": "terminal",
+          "examples": [
+            "model-fit concern"
+          ]
+        },
+        "precondition": "an attributed Andon concern is raised before Daimon Prompt dispatch"
+      },
+      {
+        "from": "result-bound",
+        "to": "andon-held",
+        "signal": "andon-held",
+        "rosetta": {
+          "intent": "hold before visibility effect",
+          "values": [
+            "andon"
+          ],
+          "outcomes": [
+            "result remains retained but unpublished"
+          ],
+          "who": "any level",
+          "what": "hold",
+          "when": "concern is raised",
+          "where": "Pantheon",
+          "why": "content may need review",
+          "how": "fence publication",
+          "extent": "terminal",
+          "examples": [
+            "disclosure concern"
+          ]
+        },
+        "precondition": "an attributed Andon concern is raised before Agora publication dispatch"
+      },
+      {
+        "from": "evidence-composed",
+        "to": "andon-held",
+        "signal": "andon-held",
+        "rosetta": {
+          "intent": "hold before settlement",
+          "values": [
+            "andon"
+          ],
+          "outcomes": [
+            "InProgress remains owner truth"
+          ],
+          "who": "any level",
+          "what": "hold",
+          "when": "concern is raised",
+          "where": "Pantheon",
+          "why": "evidence may be contested",
+          "how": "fence settlement",
+          "extent": "terminal",
+          "examples": [
+            "verifier dissent"
+          ]
+        },
+        "precondition": "an attributed Andon concern is raised before Chronos settlement dispatch"
+      }
+    ],
+    "signals": [
+      {
+        "name": "trusted-worker-retained",
+        "rosetta": {
+          "intent": "announce bootstrap retention without disclosing authority",
+          "values": [
+            "observability",
+            "secrecy"
+          ],
+          "outcomes": [
+            "owner readiness and retention success are visible while handle and lease bytes remain absent"
+          ],
+          "who": "authorized host observers",
+          "what": "content-free bootstrap signal",
+          "when": "the route is retained",
+          "where": "host observation",
+          "why": "bootstrap failure must be diagnosable",
+          "how": "emit owner identity digest and outcome only",
+          "extent": "no handle lease or registry content",
+          "examples": [
+            "trusted worker retained"
+          ]
+        }
+      },
+      {
+        "name": "task-observed",
+        "rosetta": {
+          "intent": "announce authority-free task observation readiness",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "read readiness is distinguishable from worker authority"
+          ],
+          "who": "authorized observers",
+          "what": "content-free task signal",
+          "when": "owner read boundary is ready",
+          "where": "Chronos observation",
+          "why": "read and mutation capability must not blur",
+          "how": "emit readiness class only",
+          "extent": "no task content or authority",
+          "examples": [
+            "task observation ready"
+          ]
+        }
+      },
+      {
+        "name": "lease-heartbeat",
+        "rosetta": {
+          "intent": "announce exact lease maintenance without claiming work progress",
+          "values": [
+            "observability",
+            "noninference"
+          ],
+          "outcomes": [
+            "heartbeat rate latency errors deadline headroom and saturation are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free lease signal",
+          "when": "an exact heartbeat settles",
+          "where": "Chronos owner outbox",
+          "why": "lease health is operationally material",
+          "how": "emit opaque attempt correlation outcome and deadline headroom only",
+          "extent": "no lease token or progress claim",
+          "examples": [
+            "heartbeat accepted"
+          ]
+        }
+      },
+      {
+        "name": "attempt-claimed",
+        "rosetta": {
+          "intent": "announce an owner-retained attempt",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "claim rate duration errors and saturation are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free claim signal",
+          "when": "claim settles",
+          "where": "owner outbox",
+          "why": "operators need work-flow RED",
+          "how": "emit component stage outcome correlation and duration only",
+          "extent": "no task content or authority",
+          "examples": [
+            "claim success"
+          ]
+        }
+      },
+      {
+        "name": "command-admitted",
+        "rosetta": {
+          "intent": "announce command admission",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "authority latency refusal class expiry headroom and utilization are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free authority signal",
+          "when": "admission settles",
+          "where": "owner outbox",
+          "why": "golden signals need authority health",
+          "how": "emit bounded labels and non-bearer correlations",
+          "extent": "no grant or scope content",
+          "examples": [
+            "admission success"
+          ]
+        }
+      },
+      {
+        "name": "model-attempt-dispatched",
+        "rosetta": {
+          "intent": "announce one bounded model dispatch",
+          "values": [
+            "cost-awareness"
+          ],
+          "outcomes": [
+            "launch rate queue utilization token budget cost availability and duration can be observed"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free dispatch signal",
+          "when": "Daimon retains operation",
+          "where": "owner outbox",
+          "why": "model-fit economics must be visible",
+          "how": "emit bounded provider profile class and budgets without prompt content",
+          "extent": "no credentials prompts or context",
+          "examples": [
+            "local attempt dispatched"
+          ]
+        }
+      },
+      {
+        "name": "result-bound",
+        "rosetta": {
+          "intent": "announce exact result binding",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "terminal disposition duration token use cost and rework class are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free result signal",
+          "when": "result is definitive",
+          "where": "owner outbox",
+          "why": "attempt success must be attributable",
+          "how": "emit identity digests and bounded metrics",
+          "extent": "no result bytes",
+          "examples": [
+            "Completed EndTurn"
+          ]
+        }
+      },
+      {
+        "name": "agora-evidence-published",
+        "rosetta": {
+          "intent": "announce visible result publication",
+          "values": [
+            "visibility"
+          ],
+          "outcomes": [
+            "publication rate latency errors retention debt and saturation are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free publication signal",
+          "when": "receipt is definitive",
+          "where": "owner outbox",
+          "why": "shared-context debt must be visible",
+          "how": "emit room and message opaque identities plus outcome",
+          "extent": "no message content",
+          "examples": [
+            "publication confirmed"
+          ]
+        }
+      },
+      {
+        "name": "evidence-composed",
+        "rosetta": {
+          "intent": "announce exact receipt composition",
+          "values": [
+            "provenance"
+          ],
+          "outcomes": [
+            "join latency mismatch classes and evidence debt are measurable"
+          ],
+          "who": "Hermes and Oculus consumers",
+          "what": "content-free composition signal",
+          "when": "strict evidence issues",
+          "where": "composer observation",
+          "why": "cross-owner gaps need diagnosis",
+          "how": "emit source classes and receipt digest",
+          "extent": "no source content",
+          "examples": [
+            "five-owner join qualified"
+          ]
+        }
+      },
+      {
+        "name": "ready-for-review-settled",
+        "rosetta": {
+          "intent": "announce technical settlement pending human review",
+          "values": [
+            "human-agency"
+          ],
+          "outcomes": [
+            "lead time settlement errors review queue and age are measurable without claiming acceptance"
+          ],
+          "who": "Hermes Oculus and human review surfaces",
+          "what": "ReadyForReview signal",
+          "when": "Chronos receipt is durable",
+          "where": "owner evidence",
+          "why": "operators need an approval agenda",
+          "how": "emit task opaque identity attempt and status",
+          "extent": "no Done or acceptance",
+          "examples": [
+            "review queued"
+          ]
+        }
+      },
+      {
+        "name": "outcome-unknown",
+        "rosetta": {
+          "intent": "announce a fenced uncertain mutation",
+          "values": [
+            "uncertainty-honesty"
+          ],
+          "outcomes": [
+            "reconciliation queue age stage and no-redispatch posture are observable"
+          ],
+          "who": "Hermes Oculus and operators",
+          "what": "uncertainty signal",
+          "when": "delivery may have occurred",
+          "where": "composition supervisor",
+          "why": "unknown effects need attention",
+          "how": "emit original operation correlation and responsible owner without content",
+          "extent": "no retry",
+          "examples": [
+            "Daimon Prompt unknown"
+          ]
+        }
+      },
+      {
+        "name": "andon-held",
+        "rosetta": {
+          "intent": "announce an attributed Andon hold",
+          "values": [
+            "safety",
+            "voice"
+          ],
+          "outcomes": [
+            "hold stage age accountable owner and orientation are visible"
+          ],
+          "who": "all levels and operators",
+          "what": "content-minimal Andon signal",
+          "when": "new effects are fenced",
+          "where": "composition supervisor",
+          "why": "the cord must be observable",
+          "how": "emit concern class and private reference not concern content",
+          "extent": "no adjudication",
+          "examples": [
+            "publication held"
+          ]
+        }
+      },
+      {
+        "name": "composition-refused",
+        "rosetta": {
+          "intent": "announce one typed definitive refusal",
+          "values": [
+            "actionable-feedback"
+          ],
+          "outcomes": [
+            "error rate stage safe class and next owner are observable"
+          ],
+          "who": "Hermes Oculus and operators",
+          "what": "content-free refusal signal",
+          "when": "an invariant fails",
+          "where": "responsible boundary",
+          "why": "failures need orientation",
+          "how": "emit closed low-cardinality class",
+          "extent": "no content or bearer data",
+          "examples": [
+            "stale epoch"
+          ]
+        }
+      }
+    ]
+  }
+}

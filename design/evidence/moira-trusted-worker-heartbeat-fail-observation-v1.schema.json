@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pantheon:moira:trusted-worker-heartbeat-fail-observation:v2",
+  "title": "Moira TrustedWorkerV1 Heartbeat/Fail Public Instrumentation V2",
+  "oneOf": [
+    { "$ref": "#/$defs/OwnerSagaEventV2" },
+    { "$ref": "#/$defs/MetricPointV2" }
+  ],
+  "$defs": {
+    "OperationV2": { "enum": ["Heartbeat", "Fail"] },
+    "StageV2": { "enum": ["Preflight", "AdvanceTime", "EffectCall", "PrivateCommit", "Receipt"] },
+    "ObservationOutcomeV2": {
+      "enum": ["Applied", "InvalidIntent", "NoActiveAttempt", "ExecutionNotBound", "EvidenceMismatch", "UnsupportedDisposition", "ExpiryOverflow", "OwnerRefusedUnauthorized", "OwnerRefusedLimit", "OwnerRefusedResultWithheld", "DomainRefused", "WrongCommandOutcome", "TransportOutcomeUnknown", "Fenced"]
+    },
+    "FailureClassV1": { "enum": ["Execution", "ResourceUnavailable", "Policy"] },
+    "FailureDispositionV1": { "enum": ["Retry", "Terminal"] },
+    "MetricNameV2": { "enum": ["requests_total", "errors_total", "duration_ms", "inflight", "fenced_total", "outcome_unknown_total", "advance_time_applied_total", "effect_applied_total", "lease_extension_ms"] },
+    "UnitV2": { "enum": ["Count", "Milliseconds"] },
+    "EventCorrelationV2": {
+      "description": "Fresh random event-only opaque [u8;16]. Never derived from owner/work identity, never a metric label, and never authority.",
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": { "type": "integer", "minimum": 0, "maximum": 255 }
+    },
+    "OwnerSagaEventV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["record", "event_correlation", "operation", "stage", "outcome"],
+      "properties": {
+        "record": { "const": "OwnerSagaEventV2" },
+        "event_correlation": { "$ref": "#/$defs/EventCorrelationV2" },
+        "operation": { "$ref": "#/$defs/OperationV2" },
+        "stage": { "$ref": "#/$defs/StageV2" },
+        "outcome": { "$ref": "#/$defs/ObservationOutcomeV2" },
+        "duration_ms": { "type": "integer", "minimum": 0 },
+        "lease_duration_ms": { "type": "integer", "minimum": 1 },
+        "failure_class": { "$ref": "#/$defs/FailureClassV1" },
+        "failure_disposition": { "$ref": "#/$defs/FailureDispositionV1" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "operation": { "const": "Heartbeat" } }, "required": ["operation"] },
+          "then": { "not": { "anyOf": [{ "required": ["failure_class"] }, { "required": ["failure_disposition"] }] } }
+        },
+        {
+          "if": { "required": ["lease_duration_ms"] },
+          "then": { "properties": { "operation": { "const": "Heartbeat" } } }
+        },
+        {
+          "if": { "anyOf": [{ "required": ["failure_class"] }, { "required": ["failure_disposition"] }] },
+          "then": { "properties": { "operation": { "const": "Fail" } } }
+        },
+        {
+          "if": { "properties": { "stage": { "const": "Preflight" } }, "required": ["stage"] },
+          "then": { "properties": { "outcome": { "enum": ["Applied", "InvalidIntent", "NoActiveAttempt", "ExecutionNotBound", "EvidenceMismatch", "UnsupportedDisposition", "ExpiryOverflow", "Fenced"] } } }
+        },
+        {
+          "if": { "properties": { "stage": { "const": "AdvanceTime" } }, "required": ["stage"] },
+          "then": { "properties": { "outcome": { "enum": ["Applied", "OwnerRefusedUnauthorized", "OwnerRefusedLimit", "OwnerRefusedResultWithheld", "DomainRefused", "WrongCommandOutcome", "TransportOutcomeUnknown"] } } }
+        },
+        {
+          "if": { "properties": { "stage": { "const": "EffectCall" } }, "required": ["stage"] },
+          "then": { "properties": { "outcome": { "enum": ["Applied", "OwnerRefusedUnauthorized", "OwnerRefusedLimit", "OwnerRefusedResultWithheld", "DomainRefused", "WrongCommandOutcome", "TransportOutcomeUnknown"] } } }
+        },
+        {
+          "if": { "properties": { "stage": { "enum": ["PrivateCommit", "Receipt"] } }, "required": ["stage"] },
+          "then": { "properties": { "outcome": { "const": "Applied" } } }
+        }
+      ]
+    },
+    "MetricPointV2": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["record", "metric", "operation", "stage", "value", "unit", "interval_start_unix_ms", "interval_end_unix_ms"],
+      "properties": {
+        "record": { "const": "MetricPointV2" },
+        "metric": { "$ref": "#/$defs/MetricNameV2" },
+        "operation": { "$ref": "#/$defs/OperationV2" },
+        "stage": { "$ref": "#/$defs/StageV2" },
+        "value": { "type": "integer", "minimum": 0 },
+        "unit": { "$ref": "#/$defs/UnitV2" },
+        "interval_start_unix_ms": { "type": "integer", "minimum": 0 },
+        "interval_end_unix_ms": { "type": "integer", "minimum": 0 }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "metric": { "enum": ["duration_ms", "lease_extension_ms"] } }, "required": ["metric"] },
+          "then": { "properties": { "unit": { "const": "Milliseconds" } } },
+          "else": { "properties": { "unit": { "const": "Count" } } }
+        },
+        {
+          "if": { "properties": { "metric": { "const": "lease_extension_ms" } }, "required": ["metric"] },
+          "then": { "properties": { "operation": { "const": "Heartbeat" }, "stage": { "const": "PrivateCommit" } } }
+        },
+        {
+          "if": { "properties": { "metric": { "const": "advance_time_applied_total" } }, "required": ["metric"] },
+          "then": { "properties": { "stage": { "const": "AdvanceTime" } } }
+        },
+        {
+          "if": { "properties": { "metric": { "const": "effect_applied_total" } }, "required": ["metric"] },
+          "then": { "properties": { "stage": { "const": "EffectCall" } } }
+        }
+      ]
+    }
+  }
+}

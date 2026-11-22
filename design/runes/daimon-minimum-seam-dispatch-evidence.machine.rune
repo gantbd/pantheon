@@ -1,0 +1,370 @@
+(machine daimon-minimum-seam-dispatch-evidence
+  (rosetta
+    (intent "preserve provider dispatch and refusal provenance for one bounded local-model attempt so Moira can settle only from owner-verifiable typed evidence")
+    (values owner-truth zero-effect-proof outcome-unknown-honesty no-retry telemetry-nonauthority)
+    (outcomes "authority decision predispatch dispatch started and terminal stages remain distinct" "provider calls are exact zero or one only when owner-verifiable and otherwise unknown" "NotSent is admitted only with typed no-start zero-call proof" "definitive Completed Failed Cancelled and TimedOut remain distinct" "provenance loss ambiguity or unknown effect becomes OutcomeUnknown and FenceUncertain" "no string inference retry fallback raw client or settlement authority exists")
+    (who "Daimon Hestia provider transport Aegis Moira and independent verifier")
+    (what "one minimum-seam typed dispatch evidence contract")
+    (when "after one exact Aegis decision and before Moira settlement")
+    (where "Daimon owner boundaries")
+    (why "collapsed refusal and launch truth can orphan leases or authorize duplicate effects")
+    (how "bind one immutable operation and retain typed stage call count effect certainty refusal class and terminal disposition")
+    (extent "design contract only with no projection implementation provider call retry integration runtime or rollout")
+    (examples "NotSent with owner proof maps unavailable-before-send" "a lost provider reply remains OutcomeUnknown"))
+  (ref depends-on rune:moira-minimum-breadth-safe-settlement)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target)
+  (initial evidence-bound)
+
+  (state evidence-bound
+    (rosetta
+      (intent "bind immutable parent contracts and one attempt")
+      (values provenance)
+      (outcomes "Moira Aegis Daimon mapping and owner source identities match exactly" "one task incarnation attempt execution authority operation provider profile and deadline are bound")
+      (who "Daimon owner")
+      (what "closed evidence manifest")
+      (when "before authority or dispatch classification")
+      (where "private owner state")
+      (why "evidence from another attempt is nonauthoritative")
+      (how "compare immutable digests and opaque correlations")
+      (extent "no effect")
+      (examples "mapping digest matches the admitted profile")))
+
+  (state authority-retained
+    (rosetta
+      (intent "retain exact Aegis decision without granting settlement authority")
+      (values least-authority)
+      (outcomes "allow or typed denial is bound to the exact operation" "allow grants one attempt only" "policy denial remains distinct from other refusals")
+      (who "Aegis and Daimon owners")
+      (what "authority evidence")
+      (when "before provider dispatch")
+      (where "authority adapter boundary")
+      (why "generic denial erases safe settlement meaning")
+      (how "retain owner receipt and effect certainty")
+      (extent "no provider call")
+      (examples "policy-denied plus zero effect remains policy-denied")))
+
+  (state predispatch-classified
+    (rosetta
+      (intent "classify only owner-proven zero-effect predispatch outcomes")
+      (values totality no-inference)
+      (outcomes "policy unavailable-or-not-ready invalid-work and NotSent are disjoint typed classes" "provider_calls equals zero and effect is absent by direct owner proof" "unclassified zero-effect refusal remains unclassified")
+      (who "Daimon Hestia transport and verifier")
+      (what "predispatch receipt")
+      (when "no provider call crossed the boundary")
+      (where "provider dispatch boundary")
+      (why "NotSent cannot be inferred from a timeout or message")
+      (how "consume typed owner receipt and direct provider ledger")
+      (extent "no retry fallback or settlement")
+      (examples "owner not-ready is unavailable-before-send")))
+
+  (state dispatch-started
+    (rosetta
+      (intent "retain that exactly one provider call started")
+      (values effect-truth)
+      (outcomes "provider_calls equals one" "the exact invocation evidence is retained" "any missing contradictory or ambiguous reply remains OutcomeUnknown")
+      (who "Daimon provider owner")
+      (what "started dispatch receipt")
+      (when "the provider boundary accepts the call")
+      (where "provider ledger")
+      (why "a started effect cannot be relabeled NotSent")
+      (how "commit start before accepting a terminal result")
+      (extent "one call only")
+      (examples "transport loss after send retains one started call")))
+
+  (state terminal-retained
+    (rosetta
+      (intent "retain one definitive provider outcome without reinterpretation")
+      (values terminal-fidelity)
+      (outcomes "Completed Failed Cancelled and TimedOut remain distinct" "result and invocation evidence bind the exact attempt" "Uncertain is not terminal success or failure")
+      (who "Daimon provider and Moira owners")
+      (what "terminal child receipt")
+      (when "one definitive result exists")
+      (where "Daimon owner store")
+      (why "Moira settlement depends on exact disposition")
+      (how "compare operation execution invocation and result digests")
+      (extent "evidence only; no parent transition")
+      (examples "TimedOut remains TimedOut")))
+
+  (state evidence-fenced
+    (rosetta
+      (intent "fence ambiguous authority launch effect or projection truth")
+      (values fail-closed)
+      (outcomes "effect certainty and provider_calls are unknown where not owner-proven" "no nearby refusal class is selected" "the original operation requires owner reconciliation")
+      (who "first detecting owner")
+      (what "OutcomeUnknown evidence")
+      (when "provenance or effect truth is incomplete contradictory or lost")
+      (where "first failing boundary")
+      (why "guessing can duplicate effects")
+      (how "retain last proven stage and fence")
+      (extent "no retry fallback resend raw client or settlement")
+      (examples "lost reply after possible send fences")))
+
+  (state receipt-retained
+    (rosetta
+      (intent "retain one bounded child receipt for Moira")
+      (values composability privacy)
+      (outcomes "stage class provider-call disposition effect certainty and evidence digests are durable" "the receipt grants no settlement retry or Chronos authority" "telemetry derives from but cannot modify owner truth")
+      (who "Daimon owner")
+      (what "minimum-seam child receipt")
+      (when "classification is conclusive or fenced")
+      (where "private owner store")
+      (why "the parent needs exact evidence without bearer authority")
+      (how "commit a closed content-free receipt")
+      (extent "no protected content")
+      (examples "Completed receipt is consumable by Moira")))
+
+  (edge
+    (from evidence-bound)
+    (to authority-retained)
+    (emit authority-evidence-retained)
+
+    (rosetta
+      (intent "retain one exact authority decision before dispatch")
+      (values owner-truth)
+      (outcomes "authority evidence is exact")
+      (who "Aegis and Daimon")
+      (what "authority retention")
+      (when "before dispatch")
+      (where "authority boundary")
+      (why "prevent collapse")
+      (how "bind owner receipt")
+      (extent "no provider effect")
+      (examples "policy denial retained"))
+    (precondition "all immutable parent and owner identities match; exactly one bounded operation exists; Aegis returns one typed allow or refusal bound to it; and no provider call has occurred"))
+
+  (edge
+    (from authority-retained)
+    (to predispatch-classified)
+    (emit predispatch-evidence-classified)
+
+    (rosetta
+      (intent "classify only typed owner-proven zero-effect evidence")
+      (values no-inference)
+      (outcomes "one predispatch class is exact")
+      (who "Daimon owner")
+      (what "predispatch classification")
+      (when "zero calls are proven")
+      (where "dispatch boundary")
+      (why "protect settlement")
+      (how "use typed receipts")
+      (extent "no retry")
+      (examples "NotSent proven"))
+    (precondition "exactly one typed predispatch class is owner-proven: policy-denied, unavailable-or-not-ready, invalid-work, NotSent, or unclassified-zero-effect; a direct ledger proves provider_calls zero and effect absent; no string inference or fallback occurs"))
+
+  (edge
+    (from authority-retained)
+    (to dispatch-started)
+    (emit dispatch-started)
+
+    (rosetta
+      (intent "record exactly one started provider call")
+      (values effect-truth)
+      (outcomes "one call is durable")
+      (who "provider owner")
+      (what "dispatch start")
+      (when "call crosses boundary")
+      (where "provider ledger")
+      (why "started differs from NotSent")
+      (how "commit before result")
+      (extent "one call")
+      (examples "call started"))
+    (precondition "Aegis allowed the exact operation; the provider owner durably records one started invocation before accepting a terminal result; provider_calls equals one; and no second dispatch retry fallback or raw-client route exists"))
+
+  (edge
+    (from dispatch-started)
+    (to terminal-retained)
+    (emit terminal-evidence-retained)
+
+    (rosetta
+      (intent "retain one definitive provider outcome")
+      (values terminal-fidelity)
+      (outcomes "one disposition is exact")
+      (who "Daimon owner")
+      (what "terminal retention")
+      (when "definitive result exists")
+      (where "owner store")
+      (why "parent needs exact truth")
+      (how "bind result evidence")
+      (extent "no settlement")
+      (examples "TimedOut retained"))
+    (precondition "one definitive result bound to the exact execution invocation and result evidence is exactly Completed Failed Cancelled or TimedOut; no contradictory result exists; and Uncertain is ineligible"))
+
+  (edge
+    (from predispatch-classified)
+    (to receipt-retained)
+    (emit child-receipt-retained)
+
+    (rosetta
+      (intent "commit exact predispatch evidence without parent authority")
+      (values composability)
+      (outcomes "child receipt is durable")
+      (who "Daimon owner")
+      (what "receipt commit")
+      (when "predispatch class is exact")
+      (where "owner store")
+      (why "support Moira")
+      (how "commit closed receipt")
+      (extent "no settlement authority")
+      (examples "zero-effect receipt"))
+    (precondition "the receipt preserves exact predispatch class stage zero-call proof effect absence operation and owner evidence; it grants no settlement or retry authority"))
+
+  (edge
+    (from terminal-retained)
+    (to receipt-retained)
+    (emit child-receipt-retained)
+
+    (rosetta
+      (intent "commit exact terminal evidence without parent authority")
+      (values composability)
+      (outcomes "terminal receipt is durable")
+      (who "Daimon owner")
+      (what "receipt commit")
+      (when "terminal class is exact")
+      (where "owner store")
+      (why "support Moira")
+      (how "commit closed receipt")
+      (extent "no settlement authority")
+      (examples "Completed receipt"))
+    (precondition "the receipt preserves exact terminal disposition one-call proof invocation and result evidence; it grants no parent transition or settlement authority"))
+
+  (edge
+    (from authority-retained)
+    (to evidence-fenced)
+    (emit evidence-fenced)
+
+    (rosetta
+      (intent "fence unknown or contradictory authority evidence")
+      (values fail-closed)
+      (outcomes "unknown remains nonpermission")
+      (who "first detecting owner")
+      (what "authority fence")
+      (when "truth is incomplete")
+      (where "authority boundary")
+      (why "avoid invented class")
+      (how "retain last proof")
+      (extent "no effect")
+      (examples "mismatch fences"))
+    (precondition "authority provenance effect truth or accepted decision is unknown contradictory mismatched or impossible; provider_calls is retained as exact only if owner-proven and otherwise unknown; and no predispatch or terminal class is invented"))
+
+  (edge
+    (from dispatch-started)
+    (to evidence-fenced)
+    (emit evidence-fenced)
+
+    (rosetta
+      (intent "fence unknown terminal truth after dispatch start")
+      (values no-duplicate-effect)
+      (outcomes "started effect remains unresolved")
+      (who "first detecting owner")
+      (what "result fence")
+      (when "reply is uncertain")
+      (where "result boundary")
+      (why "avoid resend")
+      (how "retain one started call")
+      (extent "no retry")
+      (examples "lost reply fences"))
+    (precondition "a terminal reply is missing contradictory invalid impossible Uncertain or provenance-incomplete after one started dispatch; no retry fallback resend Fail or Complete occurs"))
+
+  (edge
+    (from evidence-fenced)
+    (to receipt-retained)
+    (emit child-receipt-retained)
+
+    (rosetta
+      (intent "retain OutcomeUnknown as durable nonpermission")
+      (values honesty)
+      (outcomes "unknown receipt is durable")
+      (who "Daimon owner")
+      (what "unknown receipt")
+      (when "fence is exact")
+      (where "owner store")
+      (why "support reconciliation")
+      (how "commit last proven stage")
+      (extent "no action authority")
+      (examples "OutcomeUnknown retained"))
+    (precondition "one OutcomeUnknown receipt retains last proven stage operation provider-call disposition effect uncertainty and reconciliation owner without granting action authority"))
+
+  (signal authority-evidence-retained
+    (rosetta
+      (intent "observe authority evidence retention")
+      (values observability)
+      (outcomes "bounded stage and class are attributable")
+      (who "authorized observers")
+      (what "authority evidence signal")
+      (when "owner evidence is retained")
+      (where "owner outbox")
+      (why "authority collapse must be visible")
+      (how "emit closed attributes")
+      (extent "no authority")
+      (examples "policy denial retained")))
+
+  (signal predispatch-evidence-classified
+    (rosetta
+      (intent "observe zero-effect classification")
+      (values observability)
+      (outcomes "class and zero-call proof are attributable")
+      (who "authorized observers")
+      (what "predispatch signal")
+      (when "classification is exact")
+      (where "owner outbox")
+      (why "zero-effect claims need provenance")
+      (how "emit bounded facts")
+      (extent nonauthoritative)
+      (examples "NotSent proven")))
+
+  (signal dispatch-started
+    (rosetta
+      (intent "observe one started dispatch")
+      (values observability)
+      (outcomes "one-call fact is attributable")
+      (who "authorized observers")
+      (what "dispatch signal")
+      (when "owner commits start")
+      (where "owner outbox")
+      (why "started differs from NotSent")
+      (how "emit closed stage")
+      (extent "no content")
+      (examples "one call started")))
+
+  (signal terminal-evidence-retained
+    (rosetta
+      (intent "observe definitive disposition retention")
+      (values observability)
+      (outcomes "terminal class is attributable")
+      (who "authorized observers")
+      (what "terminal signal")
+      (when "result is retained")
+      (where "owner outbox")
+      (why "settlement needs exact truth")
+      (how "emit class and digests")
+      (extent "no output content")
+      (examples "TimedOut retained")))
+
+  (signal evidence-fenced
+    (rosetta
+      (intent "observe unknown effect containment")
+      (values honesty)
+      (outcomes "last proven stage and unknown truth are attributable")
+      (who "authorized observers")
+      (what "fence signal")
+      (when "evidence is ambiguous")
+      (where "first failing boundary")
+      (why "unknown must not normalize")
+      (how "emit bounded nonpermission")
+      (extent "no retry authority")
+      (examples "reply lost")))
+
+  (signal child-receipt-retained
+    (rosetta
+      (intent "observe durable child evidence")
+      (values provenance)
+      (outcomes "receipt identity and class are attributable")
+      (who "Moira and independent verifier")
+      (what "child receipt signal")
+      (when "owner commit succeeds")
+      (where "Daimon owner store")
+      (why "composition requires durable evidence")
+      (how "emit receipt digest")
+      (extent "no settlement authority")
+      (examples "receipt retained")))
+  (epistemic-tier bool))

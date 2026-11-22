@@ -1,0 +1,359 @@
+(machine daimon-authority-refusal-fidelity-v2-target-tests
+  (rosetta
+    (intent "independently qualify the additive Daimon authority-refusal-fidelity V2 target with legacy byte fixtures a fifteen-class cross-layer matrix capability downgrade mutants provider-call-zero oracles hostile wire cases provenance checks and noninterfering instrumentation")
+    (values independent-oracle mutation-testing byte-compatibility no-provider-on-refusal semantic-preservation)
+    (outcomes "all current V1 golden bytes frame kinds and refusal tags zero through twenty remain exact" "the capability matrix admits only an exact required V2 profile and refuses every downgrade before authority or provider dispatch" "all fifteen source classes traverse host model wire agent wire and client with the same canonical ordinal and tags twenty-one through thirty-five" "provider_call equals zero for every initial refusal and compatibility failure" "OutcomeUnknownAfterSend and negotiation uncertainty fence the original operation and never retry" "hostile tags frames correlations and mixed-mode replies refuse" "child receipts remain generically composable and contain no parent-saga transition priority settlement or orchestration authority" "RED USE golden and cost observations diagnose but cannot change a verdict")
+    (who "independent verifier Daimon Aegis protocol wire client and operators")
+    (what "one CODE-independent qualification machine")
+    (when "before Smith projection or production mutation")
+    (where "deterministic fixtures plus proportional real-process boundaries")
+    (why "a table written by the implementation is not proof of semantic preservation")
+    (how "derive fixtures independently from frozen legacy bytes and the canonical source taxonomy, flip one field per mutant, inspect owner and provider ledgers directly, and bind exact source and tool identities")
+    (extent "design qualification only; no Rust mutation, no production rollout, and no runtime success claim without sovereign evidence")
+    (examples "each of fifteen initial refusals asserts provider_call zero" "a peer offering the right version with the wrong mapping digest refuses"))
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-tests)
+  (initial fixtures-bound)
+
+  (state fixtures-bound
+    (rosetta
+      (intent "bind independent legacy capability authority and provider fixtures")
+      (values provenance oracle-independence)
+      (outcomes "frozen V1 frames tags and source digests, an independent fifteen-row source oracle, model and agent codec oracles, owner receipt fixtures, and a direct provider-call ledger are immutable" "the oracle does not import generated tables or implementation mapping functions")
+      (who "independent verifier")
+      (what "one exact fixture set")
+      (when "before test execution")
+      (where "isolated deterministic stores and sockets")
+      (why "shared implementation errors can make roundtrips falsely green")
+      (how "construct expected bytes and ordinals independently and bind hashes")
+      (extent "fixtures only")
+      (examples "expected tag for fenced is literal thirty-five")))
+
+  (state legacy-qualified
+    (rosetta
+      (intent "prove V1 is byte-for-byte unchanged")
+      (values compatibility)
+      (outcomes "every current session request reply and refusal golden frame matches exactly" "all model and agent refusal tags zero through twenty retain their current variants and decoders reject twenty-one through thirty-five in V1 mode" "legacy clients send requests immediately after the unchanged handshake and observe identical replies")
+      (who "independent wire verifier")
+      (what "legacy regression family")
+      (when "fixtures are bound")
+      (where "model and agent codecs and local daemon")
+      (why "additive claims require exact old behavior")
+      (how "compare bytes and behavior against frozen fixtures")
+      (extent "V1 only")
+      (examples "DAIMONW1 session-opened frame is unchanged")))
+
+  (state compatibility-qualified
+    (rosetta
+      (intent "prove explicit negotiation and fail-closed downgrade behavior")
+      (values no-downgrade zero-effect)
+      (outcomes "only exact session family capability version mapping digest operation identity required mode and ordering admits V2" "absent legacy unsupported refused malformed wrong-session wrong-family wrong-version wrong-digest duplicate late and uncertain cases stop with zero authority_request and provider_call" "a legacy immediate request retains V1 while a V2-required client never falls back to it")
+      (who "independent client-daemon verifier")
+      (what "compatibility matrix")
+      (when "legacy behavior qualifies")
+      (where "post-handshake boundary")
+      (why "negotiation is a security boundary")
+      (how "exercise every offer and disposition mutant and inspect effect ledgers")
+      (extent "connection setup only")
+      (examples "wrong digest refuses before authority")))
+
+  (state mapping-qualified
+    (rosetta
+      (intent "prove all fifteen classes are identical at every layer")
+      (values exhaustive-fidelity)
+      (outcomes "each independent source fixture produces its canonical ordinal one through fifteen, same named host model and agent variants, model and agent tags twenty-one through thirty-five, and same client class" "owner and operation correlations remain exact" "the versioned child receipt supplies only refusal evidence and no parent saga or cross-machine policy" "no class reaches a generic legacy variant")
+      (who "independent cross-layer verifier")
+      (what "fifteen-row mapping matrix")
+      (when "compatibility qualifies")
+      (where "Aegis adapter host model wire agent wire and client")
+      (why "one missing row reintroduces semantic collapse")
+      (how "drive one source fixture per row and compare every boundary to literal expectations")
+      (extent "fifteen refusal paths")
+      (examples "UnknownSession and UnknownGrant both map only to canonical ordinal eight")))
+
+  (state zero-call-qualified
+    (rosetta
+      (intent "prove initial refusal cannot dispatch a provider")
+      (values no-effect exact-counter)
+      (outcomes "provider_call equals zero independently for every one of fifteen source rows and every compatibility refusal" "authority OutcomeUnknownAfterSend leaves provider_call zero and one unresolved authority operation" "repeated observation and client reconnect do not change the original counter")
+      (who "independent provider-ledger verifier")
+      (what "provider-call-zero oracle")
+      (when "mapping qualifies")
+      (where "service dispatch boundary")
+      (why "refusal fidelity is unsafe if execution already began")
+      (how "read the provider ledger directly rather than trusting emitted metrics")
+      (extent "initial authority handling only")
+      (examples "fifteen fixtures each assert literal zero")))
+
+  (state mutants-qualified
+    (rosetta
+      (intent "prove malformed mixed and impossible states cannot be normalized")
+      (values fail-closed mutation-resistance)
+      (outcomes "unassigned tags zero-width truncated oversized trailing duplicate reordered and wrong-kind frames refuse" "tag collisions ordinal swaps wrong-family replies correlation substitutions mixed V1 V2 replies and an accepted impossible Aegis decision fence" "agent-layer failures reached from a valid model projection retain the model evidence and first failing agent stage" "client-layer failures reached from a valid agent projection retain the agent evidence and first failing client stage" "no mutant produces a provider call or nearby refusal")
+      (who "independent adversarial verifier")
+      (what "wire semantic and provenance mutants")
+      (when "zero-call law qualifies")
+      (where "every decoding and mapping boundary")
+      (why "attackers target parser and compatibility ambiguity")
+      (how "flip exactly one bounded dimension per case and inspect direct effects")
+      (extent "bounded deterministic mutation set")
+      (examples "tag thirty-six is malformed not InvalidInput")))
+
+  (state instrumentation-qualified
+    (rosetta
+      (intent "prove useful private non-controlling observations")
+      (values observability privacy noninterference)
+      (outcomes "RED request error duration USE utilization saturation golden latency traffic errors saturation and cost-zero facts use closed bounded schemas" "credentials policy scope grant prompt reply frame and raw identifiers remain absent" "dropping duplicating delaying reordering or forging Hermes or Oculus observations cannot alter owner verdict mapping tag provider counter or recovery")
+      (who "Hermes Oculus and independent verifier")
+      (what "instrumentation and noninterference family")
+      (when "semantic mutants qualify")
+      (where "owner outboxes and observation query")
+      (why "telemetry must not become authority")
+      (how "validate allow-lists cardinality causality gaps and direct-owner invariance")
+      (extent "content-free signals only")
+      (examples "a forged success metric cannot admit V2")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "bind a conclusive design result to exact sources evidence and nonclaims")
+      (values provenance honest-completion)
+      (outcomes "legacy compatibility negotiation mapping zero-call mutation and instrumentation families all pass against exact identities" "any unavailable real-process owner remains an explicit nonclaim" "the result permits private Scry and Smith compatibility only and does not authorize Rust mutation or rollout")
+      (who "independent verifier component directors and human sponsor")
+      (what "one design qualification result")
+      (when "all prior families are conclusive")
+      (where "retained verification evidence")
+      (why "partial green evidence cannot authorize projection")
+      (how "bind hashes tool identities results dissent and nonclaims")
+      (extent "projection-readiness decision only")
+      (examples "design proven while runtime remains unclaimed")))
+
+  (edge
+    (from fixtures-bound)
+    (to legacy-qualified)
+    (emit legacy-qualified)
+    (precondition "all frozen V1 golden frames and source digests match; server-first session bytes existing frame kinds fields and model and agent refusal tags zero through twenty compare byte-for-byte; V1 decoders reject tags twenty-one through thirty-five; legacy client-daemon behavior is unchanged")
+
+    (rosetta
+      (intent "qualify legacy invariance")
+      (values compatibility)
+      (outcomes "V1 regression family passes")
+      (who "independent verifier")
+      (what "legacy gate")
+      (when "fixtures are exact")
+      (where "V1 boundaries")
+      (why "old behavior is contractual")
+      (how "compare literal bytes")
+      (extent V1)
+      (examples "tag twenty remains unchanged")))
+
+  (edge
+    (from legacy-qualified)
+    (to compatibility-qualified)
+    (emit compatibility-qualified)
+    (precondition "the exact post-handshake DAIMONW1 transport-control offer and disposition admit once before any DAIMONW1 model or DAIMONA2 agent request; absent legacy unsupported refused malformed wrong-magic wrong-session wrong-family wrong-version wrong-digest wrong-operation preferred-mode duplicate late replay and OutcomeUnknown mutants all refuse or fence with authority_request zero provider_call zero and no legacy fallback; immediate legacy requests still follow V1")
+
+    (rosetta
+      (intent "qualify negotiation")
+      (values no-downgrade)
+      (outcomes "capability matrix passes")
+      (who "independent verifier")
+      (what "negotiation gate")
+      (when "legacy passes")
+      (where "connection boundary")
+      (why "capability must be explicit")
+      (how "mutate each field")
+      (extent pre-request)
+      (examples "legacy peer close refuses")))
+
+  (edge
+    (from compatibility-qualified)
+    (to mapping-qualified)
+    (emit mapping-qualified)
+    (precondition "the independent literal matrix proves row one PrincipalMismatch to principal-mismatch host model agent client tag twenty-one; row two grant-context mismatch to authority-context-mismatch tag twenty-two; row three NotAuthorized to policy-denied tag twenty-three; row four InvalidScope or InvalidInput to invalid-request-or-scope tag twenty-four; row five Expired to expired tag twenty-five; row six Revoked to revoked tag twenty-six; row seven StaleEpoch to stale-epoch tag twenty-seven; row eight UnknownGrant or UnknownSession to unknown-grant-or-session tag twenty-eight; row nine GrantOwnedByAnotherSession to wrong-owner tag twenty-nine; row ten Capacity to capacity tag thirty; row eleven Exhausted to identity-or-request-exhaustion tag thirty-one; row twelve transport NotSent to unavailable-before-send tag thirty-two; row thirteen transport OutcomeUnknown after send to outcome-unknown-after-send tag thirty-three; row fourteen codec error or wrong accepted decision to invalid-or-impossible-reply tag thirty-four; row fifteen durable host Fenced to fenced tag thirty-five; every correlation matches and no generic legacy refusal appears; the versioned child receipt contains refusal evidence only and mutants adding parent transition priority settlement or orchestration authority refuse")
+
+    (rosetta
+      (intent "qualify exhaustive mapping")
+      (values semantic-preservation)
+      (outcomes "all fifteen rows pass")
+      (who "independent verifier")
+      (what "mapping gate")
+      (when "negotiation passes")
+      (where "all layers")
+      (why "the table is the contract")
+      (how "compare literal expectations")
+      (extent "fifteen rows")
+      (examples "stale epoch is twenty-seven everywhere")))
+
+  (edge
+    (from mapping-qualified)
+    (to zero-call-qualified)
+    (emit zero-call-qualified)
+    (precondition "for each of the fifteen rows and each compatibility refusal the direct provider ledger remains exactly zero; outcome-unknown-after-send retains one unresolved authority operation and zero provider calls; repeated observation reconnect and attempted fallback do not dispatch")
+
+    (rosetta
+      (intent "qualify zero provider effect")
+      (values no-effect)
+      (outcomes "zero-call family passes")
+      (who "independent verifier")
+      (what "effect gate")
+      (when "mapping passes")
+      (where "provider boundary")
+      (why "initial refusals precede execution")
+      (how "read ledger directly")
+      (extent "all refusal fixtures")
+      (examples "fifteen zeros")))
+
+  (edge
+    (from zero-call-qualified)
+    (to mutants-qualified)
+    (emit mutants-qualified)
+    (precondition "all bounded codec mapping provenance ordering replay mixed-mode impossible-reply and tag-collision mutants refuse or fence at the first boundary, retain their exact stage, never substitute a nearby class, and leave provider_call zero; independently drive a valid model projection followed by each wrong agent tag ordinal class correlation duplicate and mixed-mode mutant and require the model evidence plus first failing agent stage; independently drive a valid agent projection followed by each wrong client decode ordinal class correlation duplicate mixed-mode and next-action mutant and require the agent evidence plus first failing client stage")
+
+    (rosetta
+      (intent "qualify adversarial behavior")
+      (values fail-closed)
+      (outcomes "mutant family passes")
+      (who "independent verifier")
+      (what "mutation gate")
+      (when "zero-call passes")
+      (where "cross-layer boundaries")
+      (why "ambiguity is attack surface")
+      (how "flip one dimension")
+      (extent "bounded mutants")
+      (examples "ordinal swap fences")))
+
+  (edge
+    (from mutants-qualified)
+    (to instrumentation-qualified)
+    (emit instrumentation-qualified)
+    (precondition "all observation schemas satisfy strict allow-lists and bounded cardinality for RED USE golden capability recovery and cost-zero signals; protected content is absent; dropped duplicated delayed reordered or forged Hermes and Oculus observations leave owner state mapping wire bytes client verdict and provider counter unchanged")
+
+    (rosetta
+      (intent "qualify instrumentation")
+      (values noninterference)
+      (outcomes "telemetry family passes")
+      (who "independent verifier")
+      (what "observation gate")
+      (when "mutants pass")
+      (where "Hermes and Oculus")
+      (why "observations are not control")
+      (how "compare direct owner facts")
+      (extent content-free)
+      (examples "dropped metric changes nothing")))
+
+  (edge
+    (from instrumentation-qualified)
+    (to qualification-complete)
+    (emit qualification-complete)
+    (precondition "all prior families are conclusive and bind exact CODE TEST Scry IR Smith compatibility tool fixture and evidence identities; no row or mutant is omitted; unavailable sovereign real-process checks remain explicit nonclaims")
+
+    (rosetta
+      (intent "complete design qualification")
+      (values provenance)
+      (outcomes "one projection-readiness verdict exists")
+      (who "independent verifier")
+      (what "qualification gate")
+      (when "all evidence is conclusive")
+      (where "evidence record")
+      (why "completion is scoped")
+      (how "bind exact results")
+      (extent "no Rust or rollout")
+      (examples "private compatibility may proceed")))
+
+  (signal legacy-qualified
+    (rosetta
+      (intent "observe legacy proof")
+      (values observability)
+      (outcomes "fixture count and digest are attributable")
+      (who reviewers)
+      (what "legacy test signal")
+      (when "legacy passes")
+      (where "test evidence")
+      (why "byte claims need proof")
+      (how "emit digests")
+      (extent "no frame content")
+      (examples "V1 exact")))
+
+  (signal compatibility-qualified
+    (rosetta
+      (intent "observe negotiation proof")
+      (values observability)
+      (outcomes "case count and zero effects are attributable")
+      (who reviewers)
+      (what "compatibility test signal")
+      (when "matrix passes")
+      (where "test evidence")
+      (why "downgrade safety matters")
+      (how "emit counts")
+      (extent "no peer data")
+      (examples "all mutants refused")))
+
+  (signal mapping-qualified
+    (rosetta
+      (intent "observe mapping proof")
+      (values observability)
+      (outcomes "fifteen rows and thirty codec roundtrips are attributable")
+      (who reviewers)
+      (what "mapping signal")
+      (when "rows pass")
+      (where "test evidence")
+      (why "coverage must be explicit")
+      (how "emit counts and digest")
+      (extent "no owner content")
+      (examples "fifteen of fifteen")))
+
+  (signal zero-call-qualified
+    (rosetta
+      (intent "observe effect proof")
+      (values observability)
+      (outcomes "all refusal counters equal zero")
+      (who reviewers)
+      (what "provider oracle signal")
+      (when "oracle passes")
+      (where "test evidence")
+      (why "effects define safety")
+      (how "emit counts")
+      (extent "no provider data")
+      (examples zero)))
+
+  (signal mutants-qualified
+    (rosetta
+      (intent "observe adversarial proof")
+      (values observability)
+      (outcomes "mutant count and first-boundary refusal are attributable")
+      (who reviewers)
+      (what "mutant signal")
+      (when "mutants pass")
+      (where "test evidence")
+      (why "attack coverage matters")
+      (how "emit closed families")
+      (extent "no raw frames")
+      (examples "tag collision caught")))
+
+  (signal instrumentation-qualified
+    (rosetta
+      (intent "observe telemetry proof")
+      (values observability)
+      (outcomes "privacy and noninterference results are attributable")
+      (who reviewers)
+      (what "instrumentation signal")
+      (when "telemetry passes")
+      (where "test evidence")
+      (why "telemetry must stay subordinate")
+      (how "emit result")
+      (extent "no protected content")
+      (examples noninterfering)))
+
+  (signal qualification-complete
+    (rosetta
+      (intent "observe scoped completion")
+      (values honest-completion)
+      (outcomes "exact identities verdict and nonclaims are retained")
+      (who "directors and sponsor")
+      (what "qualification signal")
+      (when "all gates pass")
+      (where "evidence record")
+      (why "review requires provenance")
+      (how "emit hashes and verdict")
+      (extent "design only")
+      (examples "projection-ready or withheld"))))

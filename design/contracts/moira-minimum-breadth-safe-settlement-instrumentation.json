@@ -1,0 +1,109 @@
+{
+  "schema": "MoiraMinimumBreadthSafeSettlementInstrumentationV1",
+  "version": 1,
+  "disposition": "design_candidate_not_admitted",
+  "lineage": {
+    "previous_sha256": "d454afcf63008135140c0d889aa2fe66aec169cfaacfd9af006ef764d218d003",
+    "correction": "binding owner semantics for pre-Claim deadline refusal, classified zero-provider Fail, Active Andon, uncertainty fence, and lost-settlement OutcomeUnknown"
+  },
+  "scope": {
+    "tasks": 1,
+    "active_claims": 1,
+    "provider_calls_max": 1,
+    "tool_calls_max": 0,
+    "renewals_max": 0,
+    "retries_max": 0,
+    "fallbacks_max": 0
+  },
+  "event": {
+    "name": "MinimumSettlementEventV1",
+    "additional_fields_forbidden": true,
+    "fields": {
+      "event_correlation": "fresh random event-only opaque 16 bytes; never a metric label or authority",
+      "operation": ["Claim", "DeadlineGate", "AuthorityGate", "Dispatch", "Complete", "Fail", "FenceUncertain", "Andon", "Reconcile"],
+      "stage": ["Preflight", "OwnerCall", "OwnerReply", "PrivateCommit", "Receipt"],
+      "outcome": ["Applied", "Refused", "NotSent", "ZeroEffectClassified", "ZeroEffectUnclassified", "OutcomeUnknown", "Inconclusive", "Blocked"],
+      "certainty": ["Definitive", "Unknown", "NotApplicable"],
+      "result_class": ["None", "Completed", "Failed", "Cancelled", "TimedOut", "Uncertain"],
+      "failure_class": ["None", "Execution", "Policy", "ResourceUnavailable"],
+      "failure_disposition": ["None", "Retry", "Terminal"],
+      "duration_bucket": ["Le1ms", "Le10ms", "Le100ms", "Le1s", "Gt1s"],
+      "deadline_headroom_bucket": ["Invalid", "LeSafetyMargin", "Le2xSafetyMargin", "Gt2xSafetyMargin"]
+    }
+  },
+  "metrics": {
+    "allowed_labels": ["operation", "stage", "outcome", "certainty", "result_class", "failure_class", "failure_disposition"],
+    "RED": [
+      { "name": "settlement_requests_total", "unit": "count" },
+      { "name": "settlement_errors_total", "unit": "count" },
+      { "name": "settlement_duration_ms", "unit": "milliseconds" }
+    ],
+    "USE": [
+      { "name": "settlement_inflight", "unit": "count", "maximum": 1 },
+      { "name": "settlement_capacity", "unit": "count", "constant": 1 },
+      { "name": "settlement_saturation_total", "unit": "count" },
+      { "name": "deadline_headroom_ms", "unit": "milliseconds", "rule": "bounded aggregate or histogram only; never exact per-task label" }
+    ],
+    "golden_signals": {
+      "traffic": ["settlement_requests_total"],
+      "latency": ["settlement_duration_ms"],
+      "errors": ["settlement_errors_total"],
+      "saturation": ["settlement_inflight", "settlement_saturation_total"]
+    },
+    "semantic_counters": [
+      "claims_total",
+      "preclaim_refusals_total",
+      "provider_calls_total",
+      "tool_calls_total",
+      "complete_calls_total",
+      "fail_calls_total",
+      "fence_calls_total",
+      "retries_total",
+      "fallbacks_total",
+      "renewals_total",
+      "ready_for_review_receipts_total"
+    ]
+  },
+  "conditional_invariants": [
+    "invalid deadline lease overflow equality mixed-clock or reversed-order input increments preclaim_refusals_total and leaves claims_total provider_calls_total and all settlement counters zero",
+    "provider_calls_total is 0 or 1; tool_calls_total retries_total fallbacks_total renewals_total are always 0",
+    "complete_calls_total plus fail_calls_total plus fence_calls_total is at most 1",
+    "ready_for_review_receipts_total may be 1 only when complete_calls_total is 1 and a definitive Chronos receipt exists",
+    "result_class Completed permits failure_class None failure_disposition None and Complete only",
+    "result_class Failed permits failure_class Execution failure_disposition Retry and Fail only",
+    "result_class Cancelled permits failure_class Policy failure_disposition Terminal and Fail only",
+    "result_class TimedOut permits failure_class ResourceUnavailable failure_disposition Retry and Fail only",
+    "missed safe dispatch after valid Claim and proven zero provider effect permits failure_class ResourceUnavailable failure_disposition Retry and Fail only",
+    "Aegis zero-effect denial permits failure_class Policy failure_disposition Terminal and Fail only; design identity alone conveys no authority",
+    "Daimon definitive pre-provider policy unavailable-not-ready invalid-work and NotSent map respectively Policy Terminal, ResourceUnavailable Retry, InvalidWork Terminal, and ResourceUnavailable Retry",
+    "unclassified proven zero-effect refusal permits Andon and Reconcile only while Active; it forbids Complete Fail Fence retry fallback renewal and provider dispatch",
+    "certainty Unknown for authority effect refusal or dispatch permits FenceUncertain only and forbids Complete Fail retry and fallback",
+    "a lost Complete Fail or Fence reply records OutcomeUnknown for the original operation, forbids resend and ready_for_review_receipts_total, and permits owner reconciliation only",
+    "deadline_headroom_bucket Invalid or LeSafetyMargin before Claim forbids Claim and provider dispatch; after valid Claim a missed safe dispatch follows its exact zero-provider Fail mapping",
+    "Blocked identifies the retained abc1c335 full-owner projection blocker and cannot be counted as runtime failure or success"
+  ],
+  "privacy": {
+    "prohibited_event_and_metric_content": [
+      "task id or key",
+      "incarnation or attempt",
+      "claim lease grant or raw worker/client",
+      "owner expires_at attempt_deadline safety_margin or exact timestamp",
+      "principal credential tenant user or agent identity",
+      "prompt result output failure text path URL host or model content",
+      "Aegis decision or Daimon operation identity",
+      "event correlation as a metric label"
+    ],
+    "retention": "best-effort bounded private owner-approved sink; otherwise aggregate then discard",
+    "delivery": "lossy duplicateable reorderable and nonauthoritative"
+  },
+  "observer_invariance": "enabled disabled backpressured and failed observation modes must preserve identical owner calls states decisions receipts and counters except observation-delivery debt",
+  "nonclaims": [
+    "not admitted",
+    "not implemented",
+    "not an owner receipt",
+    "not effect or absence proof",
+    "not Oculus delivery",
+    "not an SLO",
+    "not ReadyForReview Done acceptance go-no-go rollout or release authority"
+  ]
+}

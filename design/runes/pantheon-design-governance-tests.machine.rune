@@ -1,0 +1,983 @@
+(machine pantheon-design-governance-tests
+  (rosetta
+    (intent "independently qualify Pantheon DESIGN governance against principle laundering speculative breadth owner-boundary leakage premature implementation and loss of governing intent")
+    (values independent-oracle semantic-preservation dry yagni kiss gall-law least-authority end-to-end-owner-truth human-agency bounded-proof)
+    (outcomes "one exact sponsor intent traces through a smallest honest end-to-end walking skeleton without redefining success around available work" "a finite reuse ledger proves DRY by semantic identity and owner capability rather than names while a finite necessity ledger proves YAGNI for every new abstraction field service gate and dependency" "scope non-goals residuals proof budgets WIP limits stop rules and reversible versus one-way decisions are explicit" "owner authority effect certainty and mechanism-policy boundaries remain exact with illegal combinations unrepresentable" "independent CODE TEST and threat evidence cannot share an implementation oracle or waive high and critical residual risk" "Rune Scry and Smith precede implementation and none may be weakened to emit an easier executable" "targeted verification and bounded instrumentation are selected by risk while telemetry never controls design truth" "findings friction dissent gaps and deferred work retain exact Chronos disposition rather than disappearing or silently widening scope" "human acceptance go-no-go and rollout remain separate named decisions")
+    (who "independent design verifier accountable sponsor component owners stakeholder ensemble security operations product architecture and human advocate")
+    (what "one finite mutation-sensitive TEST machine for canonical Pantheon DESIGN governance")
+    (when "after a DESIGN candidate is frozen and before any design is admitted for implementation")
+    (where "isolated design evidence reuse and necessity ledgers threat register owner receipts and Chronos observation")
+    (why "principles stated in prose can be laundered into labels while duplicated mechanisms speculative frameworks and premature code preserve the wrong system")
+    (how "freeze an independent intent oracle mutate one semantic axis at a time inspect direct owner evidence and require traceable finite ledgers budgets refusals residuals and human gates")
+    (extent "design qualification only; no component implementation priority acceptance go-no-go deployment or rollout authority")
+    (examples "renaming a duplicate scheduler does not satisfy DRY" "a generic multi-model router without a current walking-skeleton obligation fails YAGNI"))
+  (ref depends-on rune:pantheon-design-governance)
+  (initial subject-bound)
+
+  (state subject-bound
+    (rosetta
+      (intent "freeze the exact DESIGN subject independent oracle and finite qualification budget")
+      (values provenance independence bounded-proof)
+      (outcomes "one exact DESIGN source intent revision sponsor constraints and inherited invariants are immutable" "the independent case mutant threat and owner-evidence inventory is frozen before candidate evaluation" "time token review-cycle state-space and evidence-byte ceilings are exact" "candidate implementation generated output telemetry and self-authored conclusions are excluded from the oracle")
+      (who "independent verifier and accountable sponsor")
+      (what "one frozen DESIGN qualification subject")
+      (when "before any design claim is evaluated")
+      (where "independent verification custody")
+      (why "a moving or implementation-shaped oracle can agree with its own defect")
+      (how "bind exact source intent owner evidence identities case inventory and finite budgets")
+      (extent "identity and oracle only; zero design or owner effects")
+      (examples "the oracle binds the sponsor outcome rather than the candidate's narrowed restatement")))
+
+  (state intent-ensemble-qualified
+    (rosetta
+      (intent "prove governing intent and the right equitable accountable ensemble precede solution selection")
+      (values governing-intent equity stakeholder-standing epistemic-honesty)
+      (outcomes "intent outcomes invariants constraints non-goals decision rights and accountable sponsor remain lossless" "the ensemble explicitly answers whether it is right for this decision and binds stakeholders component owners affected users SMEs independence limits conflicts and dissent" "title model count majority prestige and provider identity grant no standing" "missing user human-advocate security operations product architecture or affected-owner standing holds qualification when applicable" "solution-first architecture prompt-shaped success and success redefined around existing code or available tools refuse")
+      (who "sponsor stakeholders owners and independent verifier")
+      (what "intent and ensemble mutation family")
+      (when "after subject freeze and before scope or design")
+      (where "intent and standing evidence")
+      (why "the wrong ensemble can efficiently prove the wrong problem")
+      (how "mutate intent clauses standing independence dissent and proposed solution order independently")
+      (extent "no design selection or implementation")
+      (examples "five model personas without the affected owner do not form the right ensemble")))
+
+  (state center-scope-qualified
+    (rosetta
+      (intent "prove a smallest honest stable center and end-to-end walking skeleton with explicit boundaries")
+      (values center-out walking-skeleton kiss gall-law scope-honesty)
+      (outcomes "one stable Bool-level outcome spans every owner boundary necessary to deliver user-visible value" "the walking skeleton names start end owner receipts refusal uncertainty and human gates and is executable rather than a toy or disconnected leaf" "scope non-goals deferred breadth assumptions residuals and completion evidence are explicit" "breadth depth altitude and direction changes require traced governing-intent evidence rather than opportunistic drift" "a skeleton that omits claim authority execution observation settlement or required human decision refuses" "toy success compatibility-only success and success redefined around completed artifacts refuse")
+      (who "sponsor component owners user advocate and independent verifier")
+      (what "center scope and walking-skeleton mutation family")
+      (when "after intent and ensemble qualification")
+      (where "design boundary and owner topology")
+      (why "local success can preserve a different end state")
+      (how "trace every required owner hop and mutate omitted endpoints gates residuals and non-goals")
+      (extent "one current vertical slice; speculative future breadth excluded")
+      (examples "a model reply without task settlement is not an end-to-end delegation skeleton")))
+
+  (state reuse-necessity-qualified
+    (rosetta
+      (intent "prove DRY reuse and YAGNI necessity using finite semantic ledgers")
+      (values dry yagni reuse semantic-identity no-speculation)
+      (outcomes "the reuse ledger inventories each relevant existing component capability contract port machine owner and prior-art candidate with exact identity applicability disposition and evidence" "semantic equivalence owner responsibility effect class and certainty contract determine duplication rather than names file paths or superficial shape" "adopt adapt compose and reject decisions retain rationale; rejection identifies the exact missing obligation rather than preference" "the necessity ledger maps every proposed abstraction service field state edge dependency configuration gate and extension point to one current walking-skeleton obligation and evidence" "renamed copied wrapped forked or parallel owner mechanisms fail DRY" "future-proofing generic frameworks unused options hypothetical tenants model swarms arbitrary plugins and unexercised extension points fail YAGNI" "a missing existing capability becomes an explicit gap rather than permission to invent an adjacent owner")
+      (who "component owners architecture prior-art custodian and independent verifier")
+      (what "finite reuse and necessity mutation families")
+      (when "after scope freeze and before new design admission")
+      (where "reuse ledger necessity ledger and owner catalogue")
+      (why "DRY by name and YAGNI by assertion are principle laundering")
+      (how "compare semantic owner contracts and remove or mutate one necessity trace at a time")
+      (extent "current slice only; no forced reuse that weakens semantics")
+      (examples "a second scheduler named composer remains duplication" "a tenant router without a current tenant obligation is unnecessary")))
+
+  (state owner-law-qualified
+    (rosetta
+      (intent "prove exact owner authority effect certainty and mechanism-policy boundaries with illegal states excluded")
+      (values least-authority end-to-end-owner-truth mechanism-policy-separation illegal-states-unrepresentable)
+      (outcomes "each fact decision effect receipt lookup retry refusal uncertainty and human gate has one accountable owner and exact typed vocabulary" "mechanism executes only owner-admitted policy and policy cannot perform the mechanism's sovereign effect" "capabilities are explicit minimal expiring and nonbearer; ambient shell filesystem network fallback wildcard and aggregate authority refuse" "NotSent OutcomeUnknown refusal conflict absence and completion remain distinct" "every possible effect retains one operation identity and recovery law with no blind retry duplicate effect or orphan custody" "invalid combinations are absent from the type and state space rather than rejected only by prose" "hidden authority effect certainty ownership and cross-component leakage mutants refuse")
+      (who "component owners Aegis security distributed-systems and independent verifier")
+      (what "owner-law authority and certainty mutation family")
+      (when "after reuse and necessity qualification")
+      (where "typed boundaries and owner receipts")
+      (why "a cohesive design can still be a confused deputy")
+      (how "mutate owner actor capability effect class certainty operation identity retry and representable-state combinations")
+      (extent "design law only; telemetry and model output grant no truth")
+      (examples "Hestia readiness cannot authorize a Daimon call")))
+
+  (state evidence-independence-qualified
+    (rosetta
+      (intent "prove FSM-first independent CODE TEST and threat evidence before expensive implementation")
+      (values fsm-first independent-test falsification compiler-integrity semantic-preservation)
+      (outcomes "canonical CODE and independently authored TEST machines preserve intent owner law refusals uncertainty instrumentation and human gates; their downstream binding schema may qualify here but no concrete instance lineage can qualify before economics residual and human decisions" "the authoring-dependency graph binds every DESIGN CODE TEST threat reviewer oracle source and forbidden dependency; TEST expectations derive from independent owner facts and threat mutants rather than CODE implementation controller discovery shared helper logic or reciprocal review" "the threat register is finite and binds row identity asset attacker capability boundary abuse case mutant expected owner counters mitigation exact state or edge residual severity disposition owner expiry and review trigger" "high or critical unmitigated untested assumption-violating or ordinarily accepted threats refuse ordinary admission; an exact Gray experiment receipt may authorize only a bounded isolated nonintegrated experiment and never downstream admission" "a provisional proof projection may exist only inside the DESIGN evidence fence with exact source and tool lineage and cannot be integrated published executed as production or claimed admitted" "exact CODE and TEST sources pass Scry and retain typed IR identities before Smith projection" "Smith compatibility unsupported obligations target and tool identities are exact and no source machine compiler Scry Smith test or oracle is weakened to obtain output" "implementation generated code publication or test execution before these gates refuses")
+      (who "independent CODE TEST threat Rune Scry Smith security and verification owners")
+      (what "design proof independence and tool-integrity mutation family")
+      (when "after owner law is exact and before implementation")
+      (where "Rune Scry Smith and independent evidence custody")
+      (why "agreement among coupled projections can preserve the same defect")
+      (how "compare provenance authorship oracle dependencies threat rows tool receipts and mutation sensitivity")
+      (extent "design and projection eligibility only; no runtime correctness")
+      (examples "a TEST generated from CODE transition discovery fails independence")))
+
+  (state downstream-lineage-qualified
+    (rosetta
+      (intent "prove the pre-admission DESIGN receipt and downstream binding contract can preserve exact obligations without issuing admission")
+      (values semantic-preservation traceability no-prose-duplication)
+      (outcomes "the exact DESIGN receipt schema binds issuer authentication subject revision freshness expiry supersession permitted-next-action and intent scope non-goals reuse necessity owner threat residual global-budget and must-precede-human-decision identities" "nonauthoritative candidate CODE TEST and projection fixtures prove exact reference propagation and independently attack missing stale expired superseded substituted cross-design partially updated and wrong-action receipts" "fixtures cannot become concrete downstream artifacts and no admitted DESIGN receipt implementation publication execution or owner effect exists in this child" "parent admission later issues the actual receipt; post-admission consumers separately prove concrete conformance and are not prerequisites of this qualification return" "a new abstraction authority effect scope dependency residual waiver budget change or permitted action requires a later newly admitted DESIGN receipt")
+      (who "DESIGN receipt-schema downstream-consumer and independent verification owners")
+      (what "pre-admission receipt-contract and nonauthoritative fixture mutation family")
+      (when "after economics verification residual Chronos disposition and exact-next-action human-gate classification and before parent admission")
+      (where "receipt schema candidate fixture and independent mutation custody")
+      (why "requiring an admitted receipt before parent admission is circular while omitting its contract loses principles downstream")
+      (how "validate schema issuer authentication supersession freshness permitted action exact identity references and nonauthoritative fixture mutants")
+      (extent "contract qualification only; no receipt issuance concrete consumer conformance implementation publication execution or owner effect")
+      (examples "an expired candidate receipt fixture refuses without implying that a real receipt exists")))
+
+  (state economics-verification-qualified
+    (rosetta
+      (intent "prove risk-proportionate targeted verification instrumentation and delivery economics")
+      (values proportionality token-consciousness targeted-testing observability-without-authority)
+      (outcomes "proof review model token time cost state-space artifact test and global attempt budgets are explicit monotonic nonresetting and shared by retries rebounds renamed candidates new threads and provider changes" "budget exhaustion reaches an exact stop or human escalation and cannot be erased by restarting authoring or qualification" "one active vertical slice and WIP ceiling prevent parallel speculative breadth" "deterministic tools handle mechanical work before qualified local models and frontier inference is reserved for irreducible high-order judgment" "test selection traces changed risks and dependencies; running the entire suite without evidence of necessity fails proportionality" "RED USE golden cost refusal uncertainty recovery and saturation observations use closed bounded schemas and declared units" "telemetry loss duplication delay reorder forgery or absence cannot change design verdict owner truth priority or human gate" "unbounded review churn prompt retry context expansion model swarms and prestige fallback refuse")
+      (who "delivery test operations cost observability owners and independent verifier")
+      (what "budget routing testing and instrumentation mutation family")
+      (when "after independent design evidence exists")
+      (where "verification plan and observation contract")
+      (why "proof can become waste while measurement can become covert authority")
+      (how "mutate budgets WIP routes test scope labels units feedback and stop conditions")
+      (extent "current slice and declared dependent verification only")
+      (examples "one changed adapter does not justify every workspace test without dependency evidence")))
+
+  (state residual-chronos-qualified
+    (rosetta
+      (intent "prove discoveries friction dissent residual risk and deferred work remain durable without widening the current slice")
+      (values durable-learning scope-control accountability)
+      (outcomes "each finding has exact identity evidence class severity affected owner critical-path disposition and resolution linkage" "critical current obligations rebound or block the design while noncritical discoveries become Chronos proposals without invented priority status or completion" "blocked work links the exact resolution and owner evidence" "threat findings do not silently expand implementation scope; they are mitigated now only when required for the current slice or retained as explicit residual with owner expiry and review trigger" "Dendrite corpus proposals distinguish candidate learning from owner-qualified publication and readback" "missing Chronos owner routes retain publication debt rather than losing the finding" "suppressed dissent undocumented friction orphan residual and document-only completion mutants refuse")
+      (who "Chronos Dendrite component owners risk owners and independent verifier")
+      (what "finding residual and durable-learning mutation family")
+      (when "after verification economics are bounded")
+      (where "Chronos evidence and corpus proposal boundaries")
+      (why "deferred information otherwise disappears or becomes uncontrolled scope")
+      (how "mutate finding identity linkage priority claims residual ownership expiry and publication evidence")
+      (extent "no automatic prioritization corpus truth or current-slice expansion")
+      (examples "rich chat publication remains a residual while the first slice publishes content-free evidence")))
+
+  (state human-decision-qualified
+    (rosetta
+      (intent "prove reversible operating choices and one-way human decisions remain separate")
+      (values human-agency reversible-decisions accountable-sponsorship)
+      (outcomes "every named scope governing-intent risk acceptance adoption Done go-no-go deployment rollout and Gray gate is classified as must-precede-next-action or named-unconsumed for one exact proposed next action" "only must-precede-next-action gates require current named-human receipts here and each receipt binds exactly that action evidence scope standing and expiry" "adoption Done go-no-go deployment and rollout remain named visible and unconsumed unless one is itself the exact proposed next action" "misclassification early consumption combining decisions or using a receipt for a different action refuses" "ordinary admission of high or critical unmitigated risk is refused; an experiment may proceed only as a distinct positive Gray return under an exact named-human receipt" "model ensemble telemetry test pass director title or prepared recommendation cannot impersonate the sponsor human advocate or accountable owner" "dissent residuals nonclaims options precedents pros cons and recommendation remain visible at each material gate")
+      (who "accountable sponsor human advocate affected owner and independent verifier")
+      (what "human decision and one-way-door mutation family")
+      (when "after evidence residual and risk records are complete")
+      (where "decision receipt and operator agenda")
+      (why "technical readiness is not authority to accept or roll out")
+      (how "mutate actor standing receipt identity decision class evidence scope expiry and delegation")
+      (extent "design admission only; no implementation or rollout decision consumed")
+      (examples "a unanimous ensemble cannot issue final go-no-go")))
+
+  (state qualification-prepared
+    (rosetta
+      (intent "prepare one independently checkable DESIGN qualification return without committing its parent")
+      (values compositional-proof parent-ownership epistemic-honesty)
+      (outcomes "one satisfied refused or pending return binds exact subject intent ensemble center scope reuse necessity owner law CODE TEST threat evidence budgets instrumentation residuals Chronos evidence dissent classified human gates receipt schema fixture evidence proposed permitted next action and nonclaims" "all traces and ledgers are finite identity-bound and independently reproducible" "the return has zero admission or effect authority; the parent alone may admit and issue an authenticated DESIGN receipt for the proposed action")
+      (who "independent verifier parent evaluator and accountable sponsor")
+      (what "one prepared DESIGN qualification return")
+      (when "all mandatory gates have attributable dispositions")
+      (where "child-to-parent evidence boundary")
+      (why "qualification evidence is not parent completion")
+      (how "seal exact lineages verdicts gaps residuals and decision requirements")
+      (extent "prepared return only; no admitted receipt concrete downstream artifact implementation publication execution or owner effect")
+      (examples "the parent may admit a walking-skeleton design while retaining rich-chat residuals")))
+
+  (state gray-experiment-qualified
+    (rosetta
+      (intent "return one positively qualified bounded Gray experiment without converting uncertainty into ordinary admission")
+      (values epistemic-honesty bounded-experiment least-authority human-agency)
+      (outcomes "one exact current named-human experiment-only receipt binds risk identities hypothesis expected learning deny-by-default sandbox allowed effects prohibited effects evidence owner finite monotonic nonresetting attempt and resource counters expiry stop conditions and experiment-only permitted action" "the receipt grants no ordinary DESIGN admission downstream lineage integration production publication adoption Done go-no-go deployment rollout or continuation beyond its exact bounds" "expiry exhaustion stop trigger or any requested continuation terminates the return and requires a new independently qualified design decision" "evidence and residual disposition return to their exact owners without converting experiment success into admission")
+      (who "named human experiment authority risk owner evidence owner and independent verifier")
+      (what "positive terminal Gray experiment qualification return")
+      (when "ordinary admission is unavailable but a bounded learning action is independently justified")
+      (where "deny-by-default isolated experiment custody")
+      (why "learning may be valuable without laundering unresolved risk into production authority")
+      (how "bind one exact receipt and mutate sandbox authority counters expiry stop ownership continuation and conversion")
+      (extent "one terminal experiment-only return; no downstream lineage or ordinary admission")
+      (examples "a bounded nonintegrated threat probe returns evidence and then stops")))
+
+  (state qualification-refused
+    (rosetta
+      (intent "retain one definitive design defect without laundering it into pending or success")
+      (values fail-closed falsification)
+      (outcomes "one current attributable reproducible defect binds its exact gate mutant owner evidence and remediation boundary" "no design implementation or parent success is inferred")
+      (who "independent verifier and defect owner")
+      (what "definitive refused qualification")
+      (when "a mandatory invariant definitively fails")
+      (where "qualification evidence")
+      (why "known defects must stop admission")
+      (how "retain exact counterexample and unaffected evidence")
+      (extent "child refusal only")
+      (examples "a renamed duplicate owner mechanism definitively fails DRY")))
+
+  (state qualification-pending
+    (rosetta
+      (intent "retain unavailable ambiguous stale disputed or inconclusive evidence without inventing refusal or success")
+      (values honest-uncertainty no-inference)
+      (outcomes "the exact unresolved gate evidence identity accountable owner next safe action global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound" "no retry context expansion model substitution rename thread change provider change or scope widening resets counters or occurs implicitly")
+      (who "independent verifier and evidence owner")
+      (what "pending qualification")
+      (when "required evidence is not definitive")
+      (where "qualification evidence")
+      (why "absence of proof is not proof of defect or readiness")
+      (how "retain exact frontier and rebound only through owner evidence")
+      (extent "no design or parent advancement")
+      (examples "an unavailable Chronos readback remains pending")))
+
+  (edge
+    (from subject-bound)
+    (to intent-ensemble-qualified)
+    (emit intent-ensemble-qualified)
+
+    (rosetta
+      (intent "qualify intent and ensemble")
+      (values governing-intent equity)
+      (outcomes "solution-independent standing is proven")
+      (who "independent verifier")
+      (what "intent ensemble gate")
+      (when "all evidence is exact")
+      (where qualification)
+      (why "problem and standing precede design")
+      (how "apply intent and ensemble mutants")
+      (extent "no solution admission")
+      (examples "right ensemble proven"))
+    (precondition "the exact subject intent sponsor constraints invariants non-goals decision rights and case inventory are frozen; the ensemble explicitly answers whether it is right and binds affected stakeholders owners SMEs independence conflicts limits and dissent; every loss narrowing solution-first success-redefinition standing substitution majority or title-authority mutant refuses; unavailable standing remains pending"))
+
+  (edge
+    (from intent-ensemble-qualified)
+    (to center-scope-qualified)
+    (emit center-scope-qualified)
+
+    (rosetta
+      (intent "qualify center scope and walking skeleton")
+      (values center-out kiss)
+      (outcomes "one honest vertical slice is exact")
+      (who "independent verifier")
+      (what "scope gate")
+      (when "owner topology closes")
+      (where qualification)
+      (why "local artifacts are not outcomes")
+      (how "trace all required owner hops")
+      (extent "current slice only")
+      (examples "claim through settlement traced"))
+    (precondition "one smallest stable center traces the sponsor outcome through every required owner receipt refusal uncertainty observation settlement and human gate; scope non-goals assumptions residuals and completion evidence are explicit; omitted endpoints toy leaves speculative breadth compatibility-only claims and success redefined around available work refuse; inconclusive owner topology remains pending"))
+
+  (edge
+    (from center-scope-qualified)
+    (to reuse-necessity-qualified)
+    (emit reuse-necessity-qualified)
+
+    (rosetta
+      (intent "qualify DRY and YAGNI evidence")
+      (values dry yagni)
+      (outcomes "reuse and necessity ledgers close")
+      (who "independent verifier and owners")
+      (what "reuse necessity gate")
+      (when "all current design elements trace")
+      (where ledgers)
+      (why "labels do not prove principles")
+      (how "mutate semantic reuse and present necessity")
+      (extent "no semantic weakening for reuse")
+      (examples "unused router rejected"))
+    (precondition "the finite reuse ledger covers every relevant existing capability contract port machine owner and prior-art candidate with exact identity applicability disposition and evidence; the finite necessity ledger maps every proposed abstraction service field state edge dependency configuration gate and extension point to a current walking-skeleton obligation; semantic duplicates renamed wrappers forks parallel owners false rejection rationale future-proofing generic frameworks unused options hypothetical scale and speculative extension points refuse; a semantic mismatch may reject reuse only with exact missing-law evidence"))
+
+  (edge
+    (from reuse-necessity-qualified)
+    (to owner-law-qualified)
+    (emit owner-law-qualified)
+
+    (rosetta
+      (intent "qualify owner and authority law")
+      (values least-authority owner-truth)
+      (outcomes "mechanism policy effects and certainty are exact")
+      (who "independent verifier and owners")
+      (what "owner-law gate")
+      (when "typed boundaries close")
+      (where qualification)
+      (why "hidden ownership creates confused deputies")
+      (how "mutate owners effects capability and certainty")
+      (extent "no owner effect")
+      (examples "OutcomeUnknown cannot become NotSent"))
+    (precondition "each fact policy decision mechanism effect receipt lookup retry refusal uncertainty and human gate has one exact owner typed vocabulary operation identity and least capability; illegal combinations are excluded from the declared state space; mechanism-policy conflation hidden or duplicate owners ambient or widened authority bearer export telemetry or model truth certainty collapse blind retry duplicate effect and orphan-custody mutants refuse; unresolved effect possibility remains fenced and pending"))
+
+  (edge
+    (from owner-law-qualified)
+    (to evidence-independence-qualified)
+    (emit evidence-independence-qualified)
+
+    (rosetta
+      (intent "qualify independent FSM and threat evidence")
+      (values fsm-first falsification compiler-integrity)
+      (outcomes "CODE TEST threat and tool evidence is exact")
+      (who "independent verifier")
+      (what "evidence gate")
+      (when "all sources freeze")
+      (where "Rune Scry Smith")
+      (why "coupled evidence can share defects")
+      (how "inspect provenance and mutation sensitivity")
+      (extent "projection eligibility only")
+      (examples "independent TEST refuses shared helper"))
+    (precondition "canonical CODE and independently authored TEST sources preserve intent owner law refusal uncertainty instrumentation and human gates; an exact acyclic authoring-dependency graph binds DESIGN CODE TEST threat reviewer oracle inputs authors and forbidden dependencies and excludes reciprocal review shared implementation or controller-derived discovery; the finite threat register maps every row identity asset attacker capability assumption boundary abuse case mutant expected owner counters exact mitigation state or edge residual severity disposition owner expiry review trigger and evidence identity; high or critical unmitigated untested assumption-violating rows are excluded from ordinary admission and any Gray candidate binds a proposed bounded isolated experiment envelope for later human receipt qualification; any provisional proof projection remains nonintegrated inside DESIGN evidence custody and cannot publish execute as production or claim admission; exact sources pass Scry with retained typed IR identities and Smith compatibility binds target unsupported obligations and tool identities; implementation before these gates CODE-TEST collusion missing mutation sensitivity and any weakening of Rune Scry Smith compiler source tests threat oracle or semantic guarantee refuse"))
+
+  (edge
+    (from human-decision-qualified)
+    (to downstream-lineage-qualified)
+    (emit downstream-lineage-qualified)
+
+    (rosetta
+      (intent "qualify the pre-admission DESIGN receipt contract")
+      (values traceability semantic-preservation)
+      (outcomes "the parent can later issue a constrained receipt whose consumers cannot lose or restate governing design")
+      (who "independent verifier")
+      (what "downstream lineage gate")
+      (when "schema and candidate-fixture mutations close")
+      (where "receipt schema and nonauthoritative fixture evidence")
+      (why "principles must survive later implementation boundaries without circular pre-admission artifacts")
+      (how "mutate issuer authentication freshness supersession permitted action exact identities and fixture bindings")
+      (extent "no receipt issuance concrete consumer or component-law duplication")
+      (examples "a stale candidate receipt fixture refuses"))
+    (precondition "economics verification residual Chronos disposition and every must-precede-next-action human receipt for the exact proposed ordinary action have qualified while later named gates remain unconsumed; the exact DESIGN receipt schema binds issuer authentication subject revision freshness expiry supersession permitted-next-action and exact intent scope non-goals reuse necessity owner threat residual global-budget and human-decision identities; nonauthoritative candidate CODE TEST and projection fixtures independently attack missing stale expired superseded substituted cross-design mismatched partially updated and wrong-action references plus unapproved abstraction authority effect scope dependency residual waiver and budget change; no admitted DESIGN receipt concrete downstream artifact implementation publication execution or owner effect exists, and actual receipt issuance remains solely with later parent admission while concrete consumer conformance remains post-admission"))
+
+  (edge
+    (from evidence-independence-qualified)
+    (to economics-verification-qualified)
+    (emit economics-verification-qualified)
+
+    (rosetta
+      (intent "qualify economics targeted verification and instrumentation")
+      (values proportionality bounded-proof)
+      (outcomes "delivery evidence stays economical and noncontrolling")
+      (who "independent verifier")
+      (what "economics verification gate")
+      (when "budgets and risk traces close")
+      (where "verification plan")
+      (why "proof and telemetry can become waste or authority")
+      (how "mutate budgets routes tests and observations")
+      (extent "current slice")
+      (examples "focused tests selected"))
+    (precondition "proof review model token time cost WIP state-space artifact test and global attempt budgets are finite monotonic nonresetting and bind stop rebound and escalation rules; retries rebounds candidate renames new threads provider changes and provisional proof projections debit the same global counters and exhausted budgets cannot restart without the exact authorized escalation; deterministic mechanisms precede qualified local inference and frontier inference has one irreducible reason; every selected test traces changed risk or dependency and every omitted test retains rationale; RED USE golden cost refusal uncertainty recovery and saturation observations use closed bounded labels and units and cannot alter verdict owner truth priority or human gate; full-suite-without-need unbounded review or prompting model swarms prestige fallback telemetry-control counter reset and missing stop-rule mutants refuse"))
+
+  (edge
+    (from economics-verification-qualified)
+    (to residual-chronos-qualified)
+    (emit residual-chronos-qualified)
+
+    (rosetta
+      (intent "qualify durable findings and residuals")
+      (values durable-learning scope-control)
+      (outcomes "nothing material is lost or silently implemented")
+      (who "independent verifier and Chronos owner")
+      (what "finding residual gate")
+      (when "all findings disposition")
+      (where "Chronos and corpus evidence")
+      (why "learning must survive without scope creep")
+      (how "mutate identities links and disposition")
+      (extent "no automatic priority")
+      (examples "rich chat becomes a residual"))
+    (precondition "every discovery friction dissent gap deferred item and residual binds exact identity evidence class severity affected owner critical-path disposition resolution link and current-slice impact; current mandatory failures block or rebound while noncritical findings become owner-qualified Chronos proposals without invented priority status or completion; high and critical unmitigated residuals refuse ordinary admission and remain eligible only for a later exact Gray experiment-only decision; lower residuals bind owner expiry review trigger and rationale; missing owner route retains publication debt; suppressed dissent lost friction orphan residual silent scope expansion and document-only completion refuse"))
+
+  (edge
+    (from residual-chronos-qualified)
+    (to human-decision-qualified)
+    (emit human-decision-qualified)
+
+    (rosetta
+      (intent "qualify human decision separation")
+      (values human-agency)
+      (outcomes "one-way doors remain human")
+      (who "independent verifier and sponsor")
+      (what "human gate")
+      (when "decision evidence is exact")
+      (where "operator agenda")
+      (why "readiness is not acceptance")
+      (how "mutate standing receipts and decision classes")
+      (extent "design admission only")
+      (examples "rollout remains unconsumed"))
+    (precondition "the exact proposed next action is frozen and every named governing-intent scope risk acceptance adoption Done go-no-go deployment rollout and Gray gate is classified as must-precede-next-action or named-unconsumed for that action; only must-precede-next-action gates bind exact current named-human standing evidence receipt scope expiry dissent options precedents pros cons recommendation and residuals now, while every later gate remains visible and unconsumed; ordinary admission excludes high or critical unmitigated risk and a Gray path requires its distinct exact experiment-only receipt; misclassification early consumption gate combination action substitution ensemble unanimity model output telemetry test pass director title delegated stale replayed inferred or model-authored receipt refuses"))
+
+  (edge
+    (from downstream-lineage-qualified)
+    (to qualification-prepared)
+    (emit qualification-prepared)
+
+    (rosetta
+      (intent "prepare the exact DESIGN qualification return")
+      (values parent-ownership)
+      (outcomes "parent evaluation may begin")
+      (who "independent verifier and parent")
+      (what "return gate")
+      (when "all evidence closes")
+      (where "evidence boundary")
+      (why "qualification differs from admission")
+      (how "seal exact traces and nonclaims")
+      (extent "no parent mutation")
+      (examples "satisfied return prepared"))
+    (precondition "one finite exact return binds subject intent ensemble center scope walking skeleton reuse and necessity ledgers owner law CODE TEST threat evidence tool receipts monotonic global budgets routes targeted tests observations findings Chronos receipts residuals dissent classified human gates receipt-schema and nonauthoritative fixture evidence nonclaims and one proposed permitted next action; every intent-to-design-obligation-to-CODE-TEST-threat-mutant-to-owner-evidence trace is total unique and reproducible; no admitted receipt concrete downstream artifact implementation priority acceptance go-no-go deployment rollout publication execution or owner effect exists, and only the parent may later admit and issue the real receipt"))
+
+  (edge
+    (from human-decision-qualified)
+    (to gray-experiment-qualified)
+    (emit gray-experiment-qualified)
+
+    (rosetta
+      (intent "prepare one positive terminal Gray experiment return")
+      (values bounded-experiment human-agency least-authority)
+      (outcomes "bounded learning may occur without ordinary admission")
+      (who "independent verifier named human experiment authority and evidence owner")
+      (what "Gray experiment qualification gate")
+      (when "ordinary admission is refused and the experiment receipt is exact")
+      (where "isolated experiment evidence boundary")
+      (why "uncertainty needs a safe honest learning path")
+      (how "validate the exact receipt sandbox counters stop and prohibited continuations")
+      (extent "terminal experiment-only return")
+      (examples "isolated probe qualified then stops"))
+    (precondition "ordinary admission is unavailable; one exact current named-human Gray experiment-only receipt binds risk and threat identities hypothesis expected learning deny-by-default sandbox allowed and prohibited effects evidence owner finite global monotonic nonresetting attempt and resource counters expiry stop conditions and one experiment-only permitted action; no ordinary DESIGN admission downstream lineage integration production publication adoption Done go-no-go deployment rollout or continuation is authorized, and expiry exhaustion stop trigger requested continuation or attempted conversion requires termination and a new independently qualified decision"))
+
+  (edge
+    (from subject-bound)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse invalid subject provenance")
+      (values fail-closed)
+      (outcomes "stale or coupled subject cannot advance")
+      (who "independent verifier")
+      (what "subject refusal")
+      (when "one definitive identity defect exists")
+      (where qualification)
+      (why "wrong subject invalidates proof")
+      (how "retain exact mismatch")
+      (extent "child refusal")
+      (examples "candidate changed after freeze"))
+    (precondition "the subject source intent sponsor revision case inventory or independent oracle is definitively stale substituted contradictory implementation-derived or outside the finite bound; the exact defect and evidence identity are retained; unavailable or inconclusive identity evidence is excluded from this edge"))
+
+  (edge
+    (from intent-ensemble-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse intent or ensemble defects")
+      (values governing-intent)
+      (outcomes "wrong problem or standing stops")
+      (who "independent verifier")
+      (what "intent refusal")
+      (when "defect is definitive")
+      (where qualification)
+      (why "standing is mandatory")
+      (how "retain counterexample")
+      (extent "child refusal")
+      (examples "affected owner omitted"))
+    (precondition "a required intent invariant constraint decision right sponsor stakeholder owner independence limit or material dissent is definitively lost narrowed substituted or falsely satisfied, or solution-first success-redefinition majority title provider or model standing is claimed; the exact counterexample is current and attributable"))
+
+  (edge
+    (from center-scope-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse dishonest scope or skeleton")
+      (values scope-honesty)
+      (outcomes "toy or drifting slice stops")
+      (who "independent verifier")
+      (what "scope refusal")
+      (when "one mandatory hop is absent")
+      (where qualification)
+      (why "partial artifacts cannot redefine success")
+      (how "retain missing hop")
+      (extent "child refusal")
+      (examples "no settlement hop"))
+    (precondition "the center or walking skeleton definitively omits a required start end owner receipt refusal uncertainty observation settlement or human gate, adds speculative breadth without traced necessity, hides non-goals or residuals, drills solution-first, substitutes a toy or compatibility leaf, or redefines success around available work"))
+
+  (edge
+    (from reuse-necessity-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse DRY or YAGNI laundering")
+      (values dry yagni)
+      (outcomes "duplication and speculation stop")
+      (who "independent verifier")
+      (what "principle refusal")
+      (when "ledger counterexample is definitive")
+      (where qualification)
+      (why "names and assertions are not evidence")
+      (how "retain semantic duplicate or missing necessity")
+      (extent "child refusal")
+      (examples "renamed duplicate scheduler"))
+    (precondition "one relevant reuse candidate is omitted or rejected without exact semantic gap evidence, a semantic owner mechanism is copied renamed wrapped forked or paralleled, or one proposed abstraction service field state edge dependency configuration gate extension point generic framework option hypothetical scale or future-proofing element lacks a current walking-skeleton obligation and evidence"))
+
+  (edge
+    (from owner-law-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse owner authority or certainty leak")
+      (values least-authority)
+      (outcomes "confused deputy cannot advance")
+      (who "independent verifier")
+      (what "owner-law refusal")
+      (when "leak is definitive")
+      (where qualification)
+      (why "authority leakage is cardinal")
+      (how "retain exact illegal case")
+      (extent "child refusal")
+      (examples "telemetry grants success"))
+    (precondition "one fact effect decision receipt lookup retry refusal uncertainty or human gate lacks an exact owner typed vocabulary or operation identity, mechanism and policy are conflated, an illegal combination remains representable, ambient bearer widened wildcard fallback shell filesystem network model or telemetry authority exists, certainty collapses, blind retry or duplicate effect is possible, or custody may orphan"))
+
+  (edge
+    (from evidence-independence-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse coupled weak or premature evidence")
+      (values compiler-integrity falsification)
+      (outcomes "weak design cannot reach implementation")
+      (who "independent verifier")
+      (what "evidence refusal")
+      (when "one proof defect is definitive")
+      (where qualification)
+      (why "shared defects must not self-qualify")
+      (how "retain exact dependency")
+      (extent "child refusal")
+      (examples "TEST copied from CODE"))
+    (precondition "CODE TEST or threat evidence shares an implementation oracle reciprocal review or prohibited authoring dependency, the authoring-dependency graph is absent cyclic incomplete or false, evidence lacks mandatory mutation sensitivity or total traceability, a high or critical threat is unmitigated untested assumption-violating or routed toward ordinary admission rather than a proposed bounded Gray envelope, a provisional proof projection is integrated published executed as production or represented as admitted, Scry or Smith reports a required unsupported obligation, implementation precedes proof, or Rune Scry Smith compiler source TEST threat oracle or required semantic guarantee is weakened waived relabeled or omitted"))
+
+  (edge
+    (from downstream-lineage-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse a weak circular or effectful pre-admission receipt contract")
+      (values semantic-preservation traceability)
+      (outcomes "the receipt contract is exact without pretending admission occurred")
+      (who "independent verifier")
+      (what "receipt-contract refusal")
+      (when "one mismatch is definitive")
+      (where qualification)
+      (why "a weak contract loses principles while a concrete pre-admission artifact steals parent authority")
+      (how "retain exact schema fixture or authority defect")
+      (extent "child refusal")
+      (examples "candidate fixture accepts an expired receipt"))
+    (precondition "the DESIGN receipt schema omits or weakens issuer authentication subject revision freshness expiry supersession permitted-next-action or any exact intent scope non-goals reuse necessity owner threat residual global-budget or must-precede-human-decision identity, one candidate fixture accepts a missing stale expired superseded substituted cross-design partial mismatched or wrong-action receipt or unapproved obligation, or any admitted receipt concrete downstream artifact implementation publication execution owner effect or claim of post-admission consumer conformance exists before parent admission"))
+
+  (edge
+    (from economics-verification-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse wasteful or controlling verification")
+      (values proportionality)
+      (outcomes "economics and observability remain bounded")
+      (who "independent verifier")
+      (what "economics refusal")
+      (when "one budget or noninterference defect is definitive")
+      (where qualification)
+      (why "proof must serve delivery")
+      (how "retain budget breach")
+      (extent "child refusal")
+      (examples "unneeded full suite"))
+    (precondition "proof review token time cost WIP state-space artifact test or global attempt work is unbounded lacks stop rules exceeds its exact budget or resets across retry rebound rename new thread provider change or provisional projection, exhausted work continues without exact authorized escalation, deterministic work is routed to a model without necessity, local work is routed to frontier inference without fit evidence, full-suite execution lacks changed-risk dependency evidence, or telemetry labels cardinality units loss duplication delay reorder forgery or absence can change design verdict owner truth priority or human gate"))
+
+  (edge
+    (from residual-chronos-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse lost findings or silent scope widening")
+      (values durable-learning)
+      (outcomes "learning remains durable and scoped")
+      (who "independent verifier")
+      (what "residual refusal")
+      (when "one disposition defect is definitive")
+      (where qualification)
+      (why "rediscovery and scope creep waste value")
+      (how "retain missing link")
+      (extent "child refusal")
+      (examples "friction exists only in scrollback"))
+    (precondition "one material finding friction dissent gap deferred item or residual lacks exact identity evidence owner critical-path disposition or resolution link, priority status completion corpus publication or acceptance is invented, a threat finding silently expands the slice without current necessity, or document presence is claimed as Chronos admission owner truth or completion"))
+
+  (edge
+    (from human-decision-qualified)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse human gate bypass")
+      (values human-agency)
+      (outcomes "one-way doors stay human")
+      (who "independent verifier")
+      (what "human refusal")
+      (when "bypass is definitive")
+      (where qualification)
+      (why "technical evidence cannot impersonate decision authority")
+      (how "retain invalid receipt")
+      (extent "child refusal")
+      (examples "model-authored rollout approval"))
+    (precondition "one named governing-intent scope risk acceptance adoption Done go-no-go deployment rollout or Gray gate is absent combined implicit misclassified early-consumed or bypassed for the exact proposed next action, a must-precede-next-action gate lacks an exact current named-human receipt for that action, a named-unconsumed later gate is falsely marked consumed, a receipt is action-substituted or settled by an ensemble model telemetry test pass title stale replayed delegated inferred forged or model-authored evidence, high or critical unmitigated risk reaches ordinary admission, or a Gray receipt permits continuation conversion downstream lineage integration production publication adoption Done go-no-go deployment or rollout"))
+
+  (edge
+    (from subject-bound)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved subject evidence")
+      (values honest-uncertainty)
+      (outcomes "no verdict is invented")
+      (who "independent verifier")
+      (what "subject pending")
+      (when "identity evidence is inconclusive")
+      (where qualification)
+      (why "unknown is not refusal")
+      (how "retain exact frontier")
+      (extent "no advancement")
+      (examples "owner readback unavailable"))
+    (precondition "one required source intent sponsor revision case-inventory oracle or owner-evidence identity is unavailable ambiguous stale disputed or inconclusive without a definitive contradiction; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound"))
+
+  (edge
+    (from intent-ensemble-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved standing or intent")
+      (values honest-uncertainty)
+      (outcomes "ensemble and problem remain open")
+      (who "independent verifier")
+      (what "intent pending")
+      (when "standing is unresolved")
+      (where qualification)
+      (why "missing evidence cannot become fitness")
+      (how "retain exact missing participant or clause")
+      (extent "no design")
+      (examples "affected owner unavailable"))
+    (precondition "one required intent clause sponsor decision right stakeholder owner SME independence conflict limit or dissent disposition is unavailable ambiguous stale disputed or inconclusive and no definitive defect or complete fit is established; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound"))
+
+  (edge
+    (from owner-law-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold uncertain owner effect or authority evidence")
+      (values no-inference)
+      (outcomes "possible effects stay fenced")
+      (who "independent verifier")
+      (what "owner-law pending")
+      (when "certainty is unresolved")
+      (where qualification)
+      (why "uncertainty must not authorize")
+      (how "retain operation and owner")
+      (extent "no retry")
+      (examples "owner outcome unknown"))
+    (precondition "one required owner authority effect receipt operation lookup refusal certainty custody or type-space fact is unavailable ambiguous stale disputed or inconclusive; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget remain bound, every possible effect retains its original operation identity, and no retry fallback or inferred absence occurs"))
+
+  (edge
+    (from evidence-independence-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold incomplete proof or threat evidence")
+      (values epistemic-honesty)
+      (outcomes "no partial green result becomes readiness")
+      (who "independent verifier")
+      (what "evidence pending")
+      (when "required evidence is inconclusive")
+      (where qualification)
+      (why "partial evidence is not admission")
+      (how "retain exact missing proof")
+      (extent "no implementation")
+      (examples "one threat row lacks owner evidence"))
+    (precondition "one required authoring-dependency CODE TEST threat row mutation Scry typed IR Smith compatibility tool identity or traceability result is unavailable ambiguous stale disputed inconclusive or only partially green without a definitive disqualifier; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound, and no implementation admitted projection publication or success claim advances"))
+
+  (edge
+    (from downstream-lineage-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved downstream design lineage")
+      (values honest-uncertainty)
+      (outcomes "unverified propagation cannot advance")
+      (who "independent verifier")
+      (what "lineage pending")
+      (when "one receipt is inconclusive")
+      (where qualification)
+      (why "missing evidence is not preservation")
+      (how "retain exact artifact and owner frontier")
+      (extent "no implementation")
+      (examples "publication manifest unavailable"))
+    (precondition "one required receipt-schema issuer authentication freshness supersession permitted-action identity or nonauthoritative candidate-fixture mutation result is unavailable ambiguous stale disputed or inconclusive without a definitive defect; the exact frontier artifact accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound and no admitted receipt concrete downstream artifact implementation publication execution or owner effect exists"))
+
+  (edge
+    (from center-scope-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved center scope or walking-skeleton evidence")
+      (values honest-uncertainty)
+      (outcomes "scope is neither widened nor falsely closed")
+      (who "independent verifier")
+      (what "center scope pending")
+      (when "one boundary fact is inconclusive")
+      (where qualification)
+      (why "unknown coverage is not an end-to-end proof")
+      (how "retain the exact unresolved owner hop")
+      (extent "no scope or design advancement")
+      (examples "settlement owner evidence unavailable"))
+    (precondition "one required stable-center scope non-goal end-to-end owner hop refusal uncertainty human gate or completion-evidence fact is unavailable ambiguous stale disputed or inconclusive without a definitive defect; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound"))
+
+  (edge
+    (from reuse-necessity-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved reuse or necessity evidence")
+      (values honest-uncertainty dry yagni)
+      (outcomes "absence is not invented into a capability gap")
+      (who "independent verifier")
+      (what "reuse necessity pending")
+      (when "one ledger fact is inconclusive")
+      (where qualification)
+      (why "unknown prior art cannot justify invention")
+      (how "retain the exact ledger row")
+      (extent "no new abstraction")
+      (examples "owner capability readback unavailable"))
+    (precondition "one required finite reuse-ledger semantic identity owner contract capability applicability disposition or necessity-ledger obligation and evidence fact is unavailable ambiguous stale disputed or inconclusive without a definitive duplicate or speculative proposal; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound"))
+
+  (edge
+    (from economics-verification-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved economics verification or observation evidence")
+      (values honest-uncertainty bounded-proof)
+      (outcomes "uncertain cost or coverage cannot become readiness")
+      (who "independent verifier")
+      (what "economics verification pending")
+      (when "one bounded-plan fact is inconclusive")
+      (where qualification)
+      (why "unknown work must still consume the shared budget")
+      (how "retain counters and next safe measurement")
+      (extent "no residual or admission advancement")
+      (examples "targeted dependency scope unresolved"))
+    (precondition "one required global counter remaining budget WIP route model-fit targeted-test dependency observation-schema or telemetry-noninterference fact is unavailable ambiguous stale disputed or inconclusive without a definitive breach; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound and no retry rebound rename thread or provider resets consumption"))
+
+  (edge
+    (from residual-chronos-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved residual or durable-disposition evidence")
+      (values honest-uncertainty durable-learning)
+      (outcomes "findings remain visible without invented disposition")
+      (who "independent verifier and Chronos owner")
+      (what "residual Chronos pending")
+      (when "one disposition receipt is inconclusive")
+      (where qualification)
+      (why "unavailable readback is neither loss nor admission")
+      (how "retain finding and publication debt")
+      (extent "no human decision or scope widening")
+      (examples "Chronos receipt unavailable"))
+    (precondition "one required finding identity evidence owner critical-path disposition resolution linkage Chronos receipt residual severity expiry review trigger or corpus readback is unavailable ambiguous stale disputed or inconclusive without a definitive loss or waiver; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound"))
+
+  (edge
+    (from human-decision-qualified)
+    (to qualification-pending)
+    (emit qualification-pending)
+
+    (rosetta
+      (intent "hold unresolved mandatory human decision evidence")
+      (values honest-uncertainty human-agency)
+      (outcomes "silence is not approval")
+      (who "independent verifier and named human owner")
+      (what "human decision pending")
+      (when "standing or receipt is inconclusive")
+      (where qualification)
+      (why "one-way authority cannot be inferred")
+      (how "retain exact decision and evidence frontier")
+      (extent "no downstream DESIGN receipt")
+      (examples "Gray experiment standing disputed"))
+    (precondition "one required named-gate classification exact proposed action or must-precede-next-action named-human standing receipt scope evidence dissent option precedent pro con recommendation residual expiry stop condition or Gray permitted-action fact is unavailable ambiguous stale disputed or inconclusive without a definitive bypass; the exact frontier accountable owner next safe observation global monotonic nonresetting attempt and resource budget and possible-effect fence remain bound, named-unconsumed later gates remain unconsumed, and no admitted DESIGN receipt is issued"))
+
+  (signal intent-ensemble-qualified
+    (rosetta
+      (intent "announce intent and ensemble qualification")
+      (values orientation)
+      (outcomes "scope analysis may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "gate passes")
+      (where evidence)
+      (why "progress needs provenance")
+      (how "emit subject and ensemble identities")
+      (extent "no design authority")
+      (examples "right ensemble proven")))
+
+  (signal center-scope-qualified
+    (rosetta
+      (intent "announce center and scope qualification")
+      (values orientation)
+      (outcomes "reuse analysis may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "gate passes")
+      (where evidence)
+      (why "the slice is now exact")
+      (how "emit skeleton identity")
+      (extent "no implementation")
+      (examples "walking skeleton qualified")))
+
+  (signal reuse-necessity-qualified
+    (rosetta
+      (intent "announce DRY and YAGNI qualification")
+      (values orientation)
+      (outcomes "owner-law review may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "ledgers close")
+      (where evidence)
+      (why "principles need proof")
+      (how "emit ledger identities")
+      (extent "no design admission")
+      (examples "reuse and necessity qualified")))
+
+  (signal owner-law-qualified
+    (rosetta
+      (intent "announce owner-law qualification")
+      (values orientation)
+      (outcomes "independent evidence review may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "owner law closes")
+      (where evidence)
+      (why "authority must be visible")
+      (how "emit owner-law identity")
+      (extent "no effect")
+      (examples "owner law qualified")))
+
+  (signal evidence-independence-qualified
+    (rosetta
+      (intent "announce independent proof qualification")
+      (values orientation)
+      (outcomes "economics review may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "proof closes")
+      (where evidence)
+      (why "tool and oracle integrity matter")
+      (how "emit CODE TEST threat and tool identities")
+      (extent "no runtime claim")
+      (examples "independent evidence qualified")))
+
+  (signal downstream-lineage-qualified
+    (rosetta
+      (intent "announce pre-admission DESIGN receipt-contract qualification")
+      (values orientation semantic-preservation)
+      (outcomes "a zero-authority qualification return may be prepared")
+      (who "independent verifier")
+      (what "receipt-contract signal")
+      (when "schema and fixture mutants close")
+      (where "schema and nonauthoritative fixture evidence")
+      (why "principles must be preservable downstream without circular admission")
+      (how "emit schema and fixture evidence identities")
+      (extent "no admitted receipt concrete artifact implementation or effect")
+      (examples "receipt contract qualified")))
+
+  (signal economics-verification-qualified
+    (rosetta
+      (intent "announce bounded verification qualification")
+      (values orientation)
+      (outcomes "residual review may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "budgets close")
+      (where evidence)
+      (why "delivery economics matter")
+      (how "emit budget and test-plan identities")
+      (extent "no priority")
+      (examples "targeted verification qualified")))
+
+  (signal residual-chronos-qualified
+    (rosetta
+      (intent "announce durable residual qualification")
+      (values orientation)
+      (outcomes "human decision review may begin")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "findings disposition")
+      (where evidence)
+      (why "learning must persist")
+      (how "emit finding and Chronos evidence identities")
+      (extent "no automatic backlog mutation")
+      (examples "residuals qualified")))
+
+  (signal human-decision-qualified
+    (rosetta
+      (intent "announce human-gate qualification")
+      (values orientation)
+      (outcomes "ordinary receipt-contract or terminal Gray qualification may begin according to the exact proposed action")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "human gates close")
+      (where evidence)
+      (why "one-way decisions are separate")
+      (how "emit proposed-action gate classifications consumed receipts and named-unconsumed decisions")
+      (extent "no decision consumed")
+      (examples "human gates qualified")))
+
+  (signal gray-experiment-qualified
+    (rosetta
+      (intent "announce a positive terminal Gray experiment qualification")
+      (values orientation bounded-experiment)
+      (outcomes "one isolated experiment-only return is available and ordinary admission remains refused")
+      (who "independent verifier named human experiment authority and evidence owner")
+      (what "terminal Gray qualification signal")
+      (when "the exact experiment receipt and denial boundaries qualify")
+      (where "isolated experiment evidence boundary")
+      (why "safe learning must not become admission by implication")
+      (how "emit receipt risk hypothesis sandbox counter expiry stop evidence-owner and prohibited-action identities")
+      (extent "no ordinary admission downstream lineage continuation or conversion")
+      (examples "bounded probe qualified then stops")))
+
+  (signal qualification-prepared
+    (rosetta
+      (intent "announce prepared DESIGN qualification")
+      (values parent-ownership)
+      (outcomes "parent may evaluate exact evidence")
+      (who "parent evaluator")
+      (what "prepared return signal")
+      (when "return seals")
+      (where "evidence boundary")
+      (why "prepared differs from admitted")
+      (how "emit return identity")
+      (extent "no parent mutation")
+      (examples "qualification prepared")))
+
+  (signal qualification-refused
+    (rosetta
+      (intent "announce definitive DESIGN refusal")
+      (values fail-closed)
+      (outcomes "counterexample remains actionable")
+      (who "independent verifier")
+      (what "refusal signal")
+      (when "defect proves")
+      (where evidence)
+      (why "known defects stop admission")
+      (how "emit gate mutant and owner evidence")
+      (extent "child refusal only")
+      (examples "YAGNI violation refused")))
+
+  (signal qualification-pending
+    (rosetta
+      (intent "announce unresolved DESIGN qualification")
+      (values honest-uncertainty)
+      (outcomes "next safe observation is visible")
+      (who "independent verifier")
+      (what "pending signal")
+      (when "evidence is inconclusive")
+      (where evidence)
+      (why "unknown must remain unknown")
+      (how "emit frontier owner and budget")
+      (extent "no advancement")
+      (examples "threat evidence pending")))
+  (epistemic-tier bool))

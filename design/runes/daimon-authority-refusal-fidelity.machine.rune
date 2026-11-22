@@ -1,0 +1,412 @@
+(machine daimon-authority-refusal-fidelity
+  (rosetta
+    (intent "preserve one exact safe authority refusal from the Daimon host boundary through protocol wire and agent projections without converting denial uncertainty or fencing into one generic failure")
+    (values typed-outcomes owner-sovereignty append-only-evolution fail-closed-admission no-duplicate-effect content-minimization)
+    (outcomes "the canonical refusal class is one of principal-mismatch authority-context-mismatch policy-denied invalid-request-or-scope expired revoked stale-epoch unknown-grant-or-session wrong-owner capacity identity-or-request-exhaustion unavailable-before-send outcome-unknown-after-send invalid-or-impossible-reply or fenced" "every host refusal retains the same safe class through service protocol wire decode agent protocol and client observation" "existing wire tags retain their prior numeric meaning while every new class receives one unique append-only tag" "a refusal before provider admission performs zero provider calls and replay observation performs no new call" "unavailable-before-send remains retry-eligible only under a separately admitted attempt while outcome-unknown-after-send invalid-or-impossible-reply and fenced remain nonpermission pending owner reconciliation" "owner-native RED USE golden-signal cost refusal and recovery facts are emitted content-free without changing admission truth")
+    (who "the Daimon host service protocol wire agent client instrumentation and independent verification owners")
+    (what "one closed refusal-fidelity projection for one authority attempt")
+    (when "after Aegis or the Daimon authority adapter returns a typed refusal and before any provider preparation or invocation")
+    (where "the Daimon authority admission boundary and each public projection seam")
+    (why "collapsing unavailable denied expired stale or uncertain outcomes destroys safe recovery policy and can authorize duplicate effects")
+    (how "bind one owner refusal receipt; classify it without inference; project the same discriminant append-only through every boundary; retain the terminal receipt; and prove provider non-invocation independently")
+    (extent "design contract only; no Aegis lease ownership rebind policy automatic retry provider execution Rust mutation production acceptance or rollout")
+    (examples "Aegis policy denial remains policy-denied at the agent client" "a connect failure before send remains unavailable-before-send" "a lost reply after transmission remains outcome-unknown-after-send and never becomes denied"))
+  (initial authority-attempt-bound)
+
+  (state authority-attempt-bound
+    (context access-control-decision identity-design-decision)
+
+    (rosetta
+      (intent "bind one immutable authority attempt before interpreting its outcome")
+      (values exact-correlation nonbearer-identity)
+      (outcomes "the request identity execution task attempt principal profile resource action scope digest authority incarnation session generation and authorization attempt identity are exact" "no grant handle credential raw scope prompt path or provider content enters the public refusal receipt")
+      (who "Daimon host and authority adapter")
+      (what "bound authorization attempt")
+      (when "before classification")
+      (where "host authority boundary")
+      (why "a refusal without exact attempt correlation can be replayed against the wrong work")
+      (how "retain owner-issued nonbearer identities and bounded digests")
+      (extent "no decision or provider effect")
+      (examples "attempt A belongs to task incarnation two attempt three and resource R")))
+
+  (state owner-refusal-retained
+    (context external-calls access-control-decision)
+
+    (rosetta
+      (intent "retain the exact owner outcome before any lossy projection")
+      (values owner-source epistemic-honesty)
+      (outcomes "one definitive semantic refusal or one transport disposition is retained with source owner correlation" "not-sent outcome-unknown semantic refusal and impossible reply are distinguishable")
+      (who "Aegis adapter and Daimon host")
+      (what "owner refusal fact")
+      (when "the authority operation does not accept")
+      (where "host result algebra")
+      (why "transport stage determines whether retry can be safe")
+      (how "retain the owner result without relabeling it as denied")
+      (extent "no retry and no provider preparation")
+      (examples "connect failure is not sent" "lost response after command transmission is outcome unknown")))
+
+  (state safe-class-selected
+    (context identity-design-decision security-test-design)
+
+    (rosetta
+      (intent "select exactly one public safe refusal class without erasing recovery meaning")
+      (values total-classification least-disclosure)
+      (outcomes "the selected class is exactly one member of the canonical taxonomy" "distinct owner facts that require different recovery remain distinct" "unknown future or contradictory owner facts select invalid-or-impossible-reply and fence rather than defaulting to denied")
+      (who "Daimon host owner")
+      (what "canonical refusal classification")
+      (when "after exact owner retention")
+      (where "host-to-service seam")
+      (why "downstream recovery depends on distinguishability")
+      (how "apply one closed total mapping with an explicit impossible-reply sink")
+      (extent "safe class only; no sensitive detail")
+      (examples "revoked remains revoked" "request exhaustion remains identity-or-request-exhaustion")))
+
+  (state protocol-projected
+    (context architecture-flow-review)
+
+    (rosetta
+      (intent "project the canonical class into each Daimon service protocol without semantic collapse")
+      (values boundary-fidelity versioned-contract)
+      (outcomes "model and agent protocol families carry the same discriminant correlation and nonclaims" "no generic AuthorityDenied variant substitutes for unavailable uncertain invalid or fenced")
+      (who "Daimon service and protocol owners")
+      (what "typed protocol refusal")
+      (when "after safe classification")
+      (where "service-to-protocol boundaries")
+      (why "internal fidelity is useless if public protocols erase it")
+      (how "use one canonical semantic mapping into both closed protocol algebras")
+      (extent "no wire tag assigned yet")
+      (examples "agent and model surfaces both expose stale-epoch")))
+
+  (state wire-projected
+    (context network-design-decision migration-decision)
+
+    (rosetta
+      (intent "encode and decode the refusal with append-only wire compatibility")
+      (values stable-tags roundtrip-fidelity)
+      (outcomes "every preexisting tag keeps its numeric meaning" "every added class has one unique new tag" "decode encode and supported-version negotiation preserve the exact discriminant" "unknown duplicate contradictory or version-invalid tags refuse as invalid-or-impossible-reply and fence")
+      (who "Daimon wire owner")
+      (what "versioned refusal wire projection")
+      (when "after protocol projection")
+      (where "model and agent codecs")
+      (why "renumbering or permissive decoding can reinterpret old evidence")
+      (how "append tags and require exact roundtrip plus compatibility fixtures")
+      (extent "no peer capability inferred from connection success")
+      (examples "an older policy-denied tag remains policy-denied after new tags are appended")))
+
+  (state client-refusal-observed
+    (context claiming-completion)
+
+    (rosetta
+      (intent "deliver the exact safe class and correlation to the authorized client")
+      (values observable-failure actionable-orientation)
+      (outcomes "the client observes the same discriminant as the retained host fact" "guidance names the safe next owner action without granting retry or acceptance" "outcome-unknown invalid-or-impossible-reply and fenced explicitly require reconciliation")
+      (who "Daimon agent and client owners")
+      (what "terminal typed client refusal")
+      (when "after successful decode")
+      (where "public client boundary")
+      (why "users and supervisors need actionable truth rather than a generic failure")
+      (how "project the canonical class recovery posture and bounded receipt identity")
+      (extent "no raw owner internals or automatic action")
+      (examples "unavailable-before-send advises separately admitted retry" "outcome-unknown advises owner inspection")))
+
+  (state refusal-receipt-retained
+    (context instrumenting-test-pathways privacy-impact-decision)
+
+    (rosetta
+      (intent "retain one replay-stable content-free refusal and instrumentation receipt")
+      (values durable-evidence observer-invariance)
+      (outcomes "the owner receipt binds attempt class projection version terminal posture and provider-call count" "RED USE golden-signal cost refusal and recovery measurements derive from owner facts" "Hermes or Oculus export failure becomes typed instrumentation debt and cannot change refusal truth" "replay returns the same receipt without a provider call")
+      (who "Daimon owner Hermes delivery owner and Oculus observer")
+      (what "durable refusal receipt and auxiliary measurements")
+      (when "after client projection or a projection failure")
+      (where "Daimon durable owner state and auxiliary observation boundaries")
+      (why "transport loss and observer failure must not change semantic truth")
+      (how "commit owner truth first then export bounded content-free facts idempotently")
+      (extent "not Chronos completion human acceptance or rollout")
+      (examples "provider_call_count remains zero after receipt replay")))
+
+  (state projection-fenced
+    (context incident-response)
+
+    (rosetta
+      (intent "retain any contradictory impossible or uncertain projection as nonpermission")
+      (values fail-closed recovery-honesty)
+      (outcomes "the attempt remains fenced and no provider call occurs" "the exact failed seam and last definitive owner fact are retained" "resolution names an owner and read-only reconciliation action")
+      (who "the owner of the failed projection seam")
+      (what "terminal fidelity fence")
+      (when "classification projection codec correlation or persistence cannot be proven")
+      (where "the first failing boundary")
+      (why "guessing a class can authorize the wrong recovery")
+      (how "stop projection retain bounded evidence and require owner reconciliation")
+      (extent "no normalization retry or provider effect")
+      (examples "an unknown wire tag fences rather than becoming denied")))
+
+  (edge
+    (from authority-attempt-bound)
+    (to owner-refusal-retained)
+    (emit owner-refusal-observed)
+
+    (rosetta
+      (intent "advance only an exact retained refusal or transport disposition")
+      (values owner-source)
+      (outcomes "one source fact is available for classification")
+      (who "Daimon host")
+      (what "owner observation edge")
+      (when "authority did not accept")
+      (where "host boundary")
+      (why "projection requires source truth")
+      (how "bind source and attempt identities")
+      (extent "no provider action")
+      (examples "not-sent is retained"))
+    (precondition "authority-attempt-bound's outcomes hold; the owner result is definitive as a semantic refusal, unavailable-before-send, outcome-unknown-after-send, or invalid-or-impossible-reply; the exact source and attempt correlation are retained; and provider call count is zero"))
+
+  (edge
+    (from owner-refusal-retained)
+    (to safe-class-selected)
+    (emit refusal-classified)
+
+    (rosetta
+      (intent "advance only one total safe classification")
+      (values distinguishability)
+      (outcomes "one canonical class is selected")
+      (who "Daimon host owner")
+      (what "classification edge")
+      (when "source truth is exact")
+      (where "host algebra")
+      (why "downstream seams need one stable discriminant")
+      (how "apply the closed mapping")
+      (extent "no retry policy")
+      (examples "unavailable does not become denied"))
+    (precondition "owner-refusal-retained's outcomes hold; exactly one canonical class is selected; semantic distinctions and transport stage are preserved; any unknown contradictory or impossible source selects invalid-or-impossible-reply plus a fence; and no provider preparation or call occurred"))
+
+  (edge
+    (from safe-class-selected)
+    (to protocol-projected)
+    (emit protocol-refusal-projected)
+
+    (rosetta
+      (intent "advance the exact class into both public protocol families")
+      (values semantic-preservation)
+      (outcomes "protocol discriminants match the host class")
+      (who "service and protocol owners")
+      (what "protocol projection edge")
+      (when "classification is exact")
+      (where "service boundary")
+      (why "clients must receive the same meaning")
+      (how "map without fallback")
+      (extent "no codec claim")
+      (examples "fenced remains fenced"))
+    (precondition "safe-class-selected's outcomes hold; model and agent protocols each represent the exact class and recovery posture; no generic denied fallback exists; and all bounded correlation fields remain equal"))
+
+  (edge
+    (from protocol-projected)
+    (to wire-projected)
+    (emit wire-refusal-roundtripped)
+
+    (rosetta
+      (intent "advance only an append-only exact wire roundtrip")
+      (values compatibility)
+      (outcomes "encoded and decoded class equals the protocol class")
+      (who "wire owner")
+      (what "codec edge")
+      (when "both protocol projections exist")
+      (where "wire codecs")
+      (why "tag drift changes meaning")
+      (how "prove tags and roundtrip")
+      (extent "supported versions only")
+      (examples "old tags retain meaning"))
+    (precondition "protocol-projected's outcomes hold; the tag ledger proves every preexisting numeric assignment unchanged and every new assignment unique and appended; both model and agent encode-decode roundtrips return the exact class and correlation; unsupported or impossible input fences"))
+
+  (edge
+    (from wire-projected)
+    (to client-refusal-observed)
+    (emit client-refusal-delivered)
+
+    (rosetta
+      (intent "advance the decoded refusal to the authorized client")
+      (values user-orientation)
+      (outcomes "the client sees exact class and safe next action")
+      (who "agent and client owners")
+      (what "client delivery edge")
+      (when "decode is exact")
+      (where "client boundary")
+      (why "generic failure is operationally unsafe")
+      (how "project class correlation and posture")
+      (extent "no automatic retry")
+      (examples "outcome unknown requests reconciliation"))
+    (precondition "wire-projected's outcomes hold; the client-observed class equals the retained host class; actionable guidance does not grant authority; uncertainty and fencing require reconciliation; and provider call count remains zero"))
+
+  (edge
+    (from client-refusal-observed)
+    (to refusal-receipt-retained)
+    (emit refusal-receipt-committed)
+
+    (rosetta
+      (intent "advance only a durable exact receipt and observer-invariant measurements")
+      (values durable-truth)
+      (outcomes "replayable owner evidence exists")
+      (who "Daimon owner")
+      (what "receipt commit edge")
+      (when "client projection is exact")
+      (where "owner store")
+      (why "lost replies require replay")
+      (how "commit exact bounded fields before auxiliary export")
+      (extent "no work completion")
+      (examples "replay adds no provider call"))
+    (precondition "client-refusal-observed's outcomes hold; the durable receipt exactly binds source class, terminal class, attempt, projection versions and provider-call count zero; replay returns the same receipt and performs no new provider call; primary owner truth is independent of Hermes and Oculus availability"))
+
+  (edge
+    (from owner-refusal-retained)
+    (to projection-fenced)
+    (emit fidelity-fenced)
+
+    (rosetta
+      (intent "fence an unclassifiable owner result")
+      (values fail-closed)
+      (outcomes "no guessed class advances")
+      (who "Daimon host owner")
+      (what "classification fence")
+      (when "source truth is contradictory or outside the admitted algebra")
+      (where "host boundary")
+      (why "fallback denial is semantic loss")
+      (how "retain invalid-or-impossible-reply")
+      (extent "terminal pending reconciliation")
+      (examples "contradictory transport stage"))
+    (precondition "owner-refusal-retained's source fact cannot be mapped uniquely, or its attempt correlation is contradictory; invalid-or-impossible-reply is retained; and provider call count is zero"))
+
+  (edge
+    (from safe-class-selected)
+    (to projection-fenced)
+    (emit fidelity-fenced)
+
+    (rosetta
+      (intent "fence a lossy protocol projection")
+      (values no-collapse)
+      (outcomes "the canonical class is not replaced")
+      (who "service or protocol owner")
+      (what "protocol fence")
+      (when "a target protocol cannot represent the class exactly")
+      (where "protocol seam")
+      (why "partial support cannot be called fidelity")
+      (how "retain the failed seam and exact source")
+      (extent "no downgrade")
+      (examples "generic AuthorityDenied target is refused"))
+    (precondition "the model or agent protocol lacks an exact discriminant, correlation changes, or a generic fallback would be used; the exact source class and failed seam are retained; and provider call count is zero"))
+
+  (edge
+    (from protocol-projected)
+    (to projection-fenced)
+    (emit fidelity-fenced)
+
+    (rosetta
+      (intent "fence a nonappend-only or ambiguous wire projection")
+      (values stable-meaning)
+      (outcomes "tag drift cannot reach a client")
+      (who "wire owner")
+      (what "wire fence")
+      (when "tag or roundtrip proof fails")
+      (where "codec seam")
+      (why "ambiguous tags reinterpret history")
+      (how "retain invalid-or-impossible-reply")
+      (extent "no permissive decode")
+      (examples "renumbered legacy tag"))
+    (precondition "a legacy tag changed, a new tag collides, either codec roundtrip changes the discriminant, or version negotiation is unsupported; invalid-or-impossible-reply and the exact codec seam are retained; and provider call count is zero"))
+
+  (signal owner-refusal-observed
+    (rosetta
+      (intent "announce exact owner refusal retention")
+      (values observability)
+      (outcomes "source truth is inspectable")
+      (who "authorized observers")
+      (what "owner refusal signal")
+      (when "retention succeeds")
+      (where "Daimon owner")
+      (why "classification needs provenance")
+      (how "derive from owner receipt")
+      (extent content-free)
+      (examples "owner refusal observed")))
+
+  (signal refusal-classified
+    (rosetta
+      (intent "announce safe classification")
+      (values observability)
+      (outcomes "canonical class is inspectable")
+      (who "authorized observers")
+      (what "classification signal")
+      (when "classification succeeds")
+      (where "Daimon host")
+      (why "collapse must be detectable")
+      (how "derive from closed mapping")
+      (extent "no authority")
+      (examples "refusal classified")))
+
+  (signal protocol-refusal-projected
+    (rosetta
+      (intent "announce protocol fidelity")
+      (values observability)
+      (outcomes "protocol class is inspectable")
+      (who "authorized observers")
+      (what "protocol signal")
+      (when "projection succeeds")
+      (where "Daimon protocol")
+      (why "each seam is accountable")
+      (how "derive from projection")
+      (extent "no codec claim")
+      (examples "protocol projected")))
+
+  (signal wire-refusal-roundtripped
+    (rosetta
+      (intent "announce exact codec roundtrip")
+      (values observability)
+      (outcomes "tag and discriminant are inspectable")
+      (who "authorized observers")
+      (what "wire signal")
+      (when "roundtrip succeeds")
+      (where "Daimon wire")
+      (why "tag drift needs evidence")
+      (how "derive from codec proof")
+      (extent "no peer liveness claim")
+      (examples "wire roundtripped")))
+
+  (signal client-refusal-delivered
+    (rosetta
+      (intent "announce exact client observation")
+      (values observability)
+      (outcomes "terminal class is inspectable")
+      (who "authorized observers")
+      (what "client signal")
+      (when "delivery succeeds")
+      (where "Daimon client")
+      (why "user-facing truth matters")
+      (how "derive from client projection")
+      (extent "no acceptance")
+      (examples "client refusal delivered")))
+
+  (signal refusal-receipt-committed
+    (rosetta
+      (intent "announce durable refusal evidence")
+      (values observability)
+      (outcomes "receipt is replayable")
+      (who "authorized observers")
+      (what "receipt signal")
+      (when "owner commit succeeds")
+      (where "Daimon owner")
+      (why "lost replies require replay")
+      (how "derive from owner commit")
+      (extent "no task completion")
+      (examples "receipt committed")))
+
+  (signal fidelity-fenced
+    (rosetta
+      (intent "announce semantic-preservation failure")
+      (values observability)
+      (outcomes "failed seam and nonpermission are inspectable")
+      (who "authorized observers")
+      (what "fence signal")
+      (when "any fidelity obligation fails")
+      (where "first failing seam")
+      (why "failure must be actionable")
+      (how "derive from fence receipt")
+      (extent "no retry authority")
+      (examples "fidelity fenced")))
+  (epistemic-tier bool))

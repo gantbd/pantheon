@@ -8,6 +8,19 @@ fi
 
 root=$(CDPATH= cd -- "$(dirname "$0")/../.." && pwd -P)
 workspace=$(CDPATH= cd -- "$root/.." && pwd -P)
+owner_startup_timeout_seconds=${PANTHEON_LOCAL_OWNER_STARTUP_TIMEOUT_SECONDS:-20}
+case "$owner_startup_timeout_seconds" in
+  ''|*[!0-9]*)
+    echo 'FAIL: PANTHEON_LOCAL_OWNER_STARTUP_TIMEOUT_SECONDS must be an integer from 1 to 300' >&2
+    exit 1
+    ;;
+esac
+if [ "$owner_startup_timeout_seconds" -lt 1 ] || [ "$owner_startup_timeout_seconds" -gt 300 ]; then
+  echo 'FAIL: PANTHEON_LOCAL_OWNER_STARTUP_TIMEOUT_SECONDS must be from 1 to 300' >&2
+  exit 1
+fi
+# Preserve the existing 25 ms readiness cadence while bounding total startup.
+owner_startup_attempt_limit=$((owner_startup_timeout_seconds * 40))
 # Keep the composed Unix-domain topology below macOS's small socket-path limit.
 scratch=$(mktemp -d "/private/tmp/plm.XXXXXX")
 aegis_pid=
@@ -93,10 +106,10 @@ chronos_pid=$!
 attempt=0
 while [ ! -S "$scratch/aegis.sock" ] || [ ! -S "$scratch/chronos.sock" ]; do
   attempt=$((attempt + 1))
-  if ! kill -0 "$aegis_pid" 2>/dev/null || ! kill -0 "$chronos_pid" 2>/dev/null || [ "$attempt" -ge 100 ]; then
+  if ! kill -0 "$aegis_pid" 2>/dev/null || ! kill -0 "$chronos_pid" 2>/dev/null || [ "$attempt" -ge "$owner_startup_attempt_limit" ]; then
     sed -n '1,160p' "$scratch/aegis.err" >&2
     sed -n '1,160p' "$scratch/chronos.err" >&2
-    echo 'FAIL: live owner prerequisites did not become ready' >&2
+    echo "FAIL: live owner prerequisites did not become ready within ${owner_startup_timeout_seconds}s" >&2
     exit 1
   fi
   sleep 0.025
@@ -162,7 +175,7 @@ printf '%s\n' \
   '  "chronos": {' \
   '    "deployment": "hosted",' \
   "    \"workstreams\": [{\"name\": \"Local model review\", \"directory\": \"$scratch/workstream\"}]," \
-  '    "requires": ["tasks.observe.v1"],' \
+  '    "requires": ["tasks.workflow.observe.v9"],' \
   '    "moira": [],' \
   '    "daimon": [],' \
   '    "planning": null' \

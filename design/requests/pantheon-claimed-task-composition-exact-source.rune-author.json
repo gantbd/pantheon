@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "Private exact-existing-source capability probe only; no publication, implementation, acceptance, or rollout authority.",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:68c973089468baf69cb7bb41594dbb8c0208be60449fe001541b19ab90508878",
+      "sha256:6e5824b881e5669fcfed1eb02706d86ad9a0e5867a97de1197ede89146e2f4bd",
+      "sha256:31a2854baab344505ddaddf94f2ae27b4d1a5ea8684880d873122482876d6b63",
+      "sha256:658a8ee68ea7ea916babc8fc9ccb5376298c37fe72b0f64319768c12edb4c35f"
+    ],
+    "dissent": [
+      "The current structured Rune-author dialect cannot represent exact existing source, structural refs, or epistemic-tier; reconstructing these sources would weaken them.",
+      "Scry validity and Smith compatibility are private design evidence, not runtime qualification or publication permission.",
+      "Current Aegis V1 and current Daimon runtime remain ineligible even when their V2 target designs are structurally valid."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "exact_sources": [
+    {
+      "path": "design/runes/pantheon-claimed-task-local-agent-settlement.machine.rune",
+      "sha256": "sha256:68c973089468baf69cb7bb41594dbb8c0208be60449fe001541b19ab90508878"
+    },
+    {
+      "path": "design/runes/pantheon-claimed-task-local-agent-settlement-tests.machine.rune",
+      "sha256": "sha256:6e5824b881e5669fcfed1eb02706d86ad9a0e5867a97de1197ede89146e2f4bd"
+    },
+    {
+      "path": "design/runes/pantheon-claimed-task-composition-root.machine.rune",
+      "sha256": "sha256:31a2854baab344505ddaddf94f2ae27b4d1a5ea8684880d873122482876d6b63"
+    },
+    {
+      "path": "design/runes/pantheon-claimed-task-composition-root-tests.machine.rune",
+      "sha256": "sha256:658a8ee68ea7ea916babc8fc9ccb5376298c37fe72b0f64319768c12edb4c35f"
+    }
+  ]
+}

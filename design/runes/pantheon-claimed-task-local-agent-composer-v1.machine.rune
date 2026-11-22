@@ -1,0 +1,2923 @@
+(machine pantheon-claimed-task-local-agent-composer-v1
+  (rosetta
+    (intent "define the smallest private adapter target that projects the admitted claimed-task local-agent controller onto exact typed owner ports without restating its policy or exporting Chronos worker authority")
+    (values semantic-preservation closed-contracts owner-sovereignty typed-certainty single-dispatch no-ambient-authority honest-maturity)
+    (outcomes "closed canonical ExecutionPacketV1 ModelSelectionReceiptV1 ToolAdmissionSetV1 and PublicationSafetyReceiptV1 definitions validators and digests preserve the admitted controller's exact directed evidence chain for one workspace" "one private composer retains TrustedWorkerV1 and drives ClaimTask heartbeat Complete Fail and FenceUncertain without a public worker accessor" "one exact Hestia evidence join existing qualified authenticated owner-channel receipts and one typed Daimon certainty and refusal port replace stringly errors before any provider call" "one provider call occurs at most once with no retry fallback tools shell filesystem or arbitrary network" "Agora receives only one mechanically content-free fixed-template status record under a separate fresh Aegis decision and actor-publication operation and cannot reuse Daimon ToolAdmissionSetV1" "result publication settlement heartbeat Andon drain recovery and bounded content-free observations preserve owner truth" "a finite state and edge identity registry supports independent threat qualification while cross-tenant behavior compromised operating system hypervisor firmware physical and microarchitectural timing cache power or electromagnetic side channels remain explicit unqualified residuals" "missing current ports and qualifications remain explicit runtime-ineligible transitions rather than invented APIs")
+    (who "Pantheon private composer Chronos Aegis Daimon Hestia Agora Moira Hermes Oculus independent verifier and operator")
+    (what "one adapter target for one admitted claimed-task local-agent controller instance")
+    (when "after the parent controller and composition root are admitted and before any runtime or Rust projection")
+    (where "inside Pantheon's private composition root between the admitted controller and typed sovereign owner ports")
+    (why "the controller law is admitted but current runtime seams cannot execute it without closed artifact validators private worker custody exact model evidence and typed effect certainty")
+    (how "bind exact controller lineage qualify three closed canonical artifacts retain one private worker loop join current owner evidence invoke only typed ports and preserve every definite uncertain held and drained disposition")
+    (extent "adapter target CODE design only; no parent policy replacement no generic scheduler tool gateway provider registry public worker accessor shell filesystem arbitrary network runtime code generated code rollout or human acceptance")
+    (examples "a future qualified composer claims one task prepares one no-tool packet invokes one local model publishes once and settles ReadyForReview" "today's missing qualified ports enter runtime-ineligible with zero claims"))
+  (ref depends-on rune:pantheon-claimed-task-local-agent-settlement)
+  (ref depends-on rune:pantheon-claimed-task-composition-root)
+  (ref depends-on rune:aegis-authority-session-lease-owner)
+  (ref depends-on rune:aegis-v2-owner-mapping)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target)
+  (ref depends-on rune:daimon-agent-result-binding)
+  (ref depends-on rune:moira-actor-participation-relationship)
+  (ref depends-on rune:j1-strict-review-evidence)
+  (ref depends-on rune:pantheon-sovereign-effect-settlement)
+  (initial controller-lineage-bound)
+
+  (state controller-lineage-bound
+    (rosetta
+      (intent "bind the exact admitted controller and child-law lineage before defining an adapter instance")
+      (values provenance no-policy-copy)
+      (outcomes "the existing qualified controller and toolchain lineage receipts bind exact parent and adapter CODE and TEST source identities Scry IR profile and result identities Scry and Smith binary identities Smith compatibility receipt Rust toolchain target controller child-law review and threat-register identities" "every digest signature version and compatibility result is exact current and downgrade-resistant before a worker loop or claim exists" "each referenced child remains independently qualified and the adapter adds no parent transition priority provenance framework or weakened substitute" "the parsed canonical AST exposes state IDs as state slash exact state name and edge IDs as edge slash zero-padded canonical source ordinal slash exact from slash emit slash to; the complete duplicate-free ordered ID set count and digest are retained for finite threat-register coverage and any missing extra reordered or duplicate state or edge refuses activation")
+      (who "Pantheon composition root and independent verifier")
+      (what "one immutable controller-lineage receipt")
+      (when "before adapter construction")
+      (where "private design evidence")
+      (why "an adapter cannot safely implement a moving or unqualified controller")
+      (how "verify the existing exact lineage receipts and threat-surface identities with independently qualified Scry and Smith tools")
+      (extent "lineage only")
+      (examples "parent and child result digests agree")))
+
+  (state canonical-contracts-qualified
+    (rosetta
+      (intent "qualify four closed immutable adapter artifacts owner vocabularies channel bindings bounds and their independent validators")
+      (values closed-world canonical-encoding directed-evidence)
+      (outcomes "ComposerCanonicalV1 is RFC8785 canonical JSON over UTF-8 with exactly one closed schema per artifact; unknown missing duplicate or aliased members floats NaN infinities negative integers noncanonical numbers lone surrogates and any producer-side Unicode normalization are forbidden; keys enums hex and decimal-u64 strings are ASCII and owner UTF-8 strings compare by exact RFC8785 decoded code-point sequence and canonical bytes with no normalization" "u64 values use JSON strings of canonical decimal digits matching zero or a nonzero digit followed by at most nineteen digits and parse within zero through 18446744073709551615 with no sign whitespace exponent decimal point or leading zero; IDs are JSON strings of exactly thirty-two lowercase hexadecimal characters and digests are exactly sixty-four lowercase hexadecimal characters" "arrays are JSON arrays ordered ascending by their declared identity field canonical bytes, contain at most sixty-four elements, contain no duplicate identity or duplicate canonical value, and never derive order from map iteration locale or caller presentation" "ExecutionPacketV1 is an exact object with keys version packet_id workspace_id claim_receipt_id task_id task_incarnation task_attempt claim_revision input_revision intent_digest acceptance_digest dependency_digest room_id context_refs vellum_workspace_id vellum_manifest_id vellum_manifest_revision vellum_manifest_digest prompt_operation_id principal_id budgets; version is decimal-u64 exactly one; packet_id workspace_id claim_receipt_id vellum_workspace_id vellum_manifest_id prompt_operation_id and principal_id are fixed IDs; task_incarnation task_attempt claim_revision input_revision and vellum_manifest_revision are decimal-u64; intent_digest acceptance_digest dependency_digest and vellum_manifest_digest are fixed digests; task_id and room_id are bounded owner strings of one through 256 UTF-8 bytes; context_refs is ordered by ref_id and contains exact objects whose ref_id is a fixed ID revision is decimal-u64 digest is fixed and workspace_id exactly equals the packet; budgets is an exact object whose elapsed_ms input_tokens output_tokens context_bytes max_tool_calls output_bytes cost_microunits and resource_units are decimal-u64" "ModelSelectionReceiptV1 is an exact object with keys version selection_id workspace_id packet_id packet_digest provider_catalog_id provider_catalog_revision provider_catalog_digest provider_id harness_profile_id model_id qualification_operation_id qualification_evidence_digest hestia_runtime_id hestia_hosting_profile_id hestia_revision hestia_incarnation hestia_endpoint_id hestia_transport_profile_digest hestia_model_binding_digest readiness readiness_basis_digest resource_posture_digest sandbox_digest egress_digest fence_revision observed_at_ms task_fit task_fit_evidence_digest; version is one every member ending id is a fixed ID every digest member is fixed every revision incarnation fence and time is decimal-u64 readiness is ready refused or inconclusive and task_fit is fit refused or inconclusive; workspace_id packet_id and packet_digest exactly match the packet and only ready plus fit may advance" "ToolAdmissionSetV1 is an exact object with keys version admission_id workspace_id packet_id packet_digest selection_id selection_digest aegis_decision_id aegis_lease_lineage_digest aegis_owner_mapping_lineage_digest authority_incarnation session_id principal_id epoch idle_deadline_ms remaining_request_budget grant_id resource_id action operation_id expiry_ms close_disposition profile capabilities max_tool_calls allow_shell allow_filesystem allow_arbitrary_network allow_callback allow_continuation allow_fallback allow_aggregate_gateway; version is one every id and digest is fixed epoch deadline budget expiry and max_tool_calls are decimal-u64 workspace packet and selection correlations exactly match predecessors action is daimon.prompt.terminal-v1 close_disposition is open close-pending closed or destroyed profile is terminal-no-tool-v1 capabilities is empty max_tool_calls is zero and every allow field is JSON false" "PublicationSafetyReceiptV1 is an exact fixed-template proof object with keys version safety_receipt_id workspace_id packet_id task_reference_id task_incarnation task_attempt typed_disposition output_digest evidence_digest output_byte_count token_count owner_reference_id template_id template_version render_digest render_byte_count; it contains no model-authored text and proves the render is exactly the ASCII template task_ref equals fixed ID semicolon incarnation equals decimal-u64 semicolon attempt equals decimal-u64 semicolon disposition equals closed enum semicolon output_digest equals fixed digest semicolon evidence_digest equals fixed digest semicolon output_bytes equals decimal-u64 semicolon tokens equals decimal-u64 semicolon owner_ref equals fixed ID with no other bytes" "the fixed publication template contains no raw output URLs mentions markup HTML Markdown paths credentials bearer material control or bidi characters terminal escapes callbacks tool or command payloads or human name role signature approval acceptance or attribution; any inability to construct the exact template is Refused and there is no redaction extension point" "LocalAgentMechanicalBoundsV1 fixes elapsed_ms at most 300000 input_tokens at most 8192 output_tokens at most 4096 context_bytes at most 65536 output_bytes at most 65536 provider_call at most one max_tool_calls zero owner_reply_bytes at most 1048576 lookup_count at most sixteen lookup_window_ms at most 300000 and drain_timeout_ms at most 300000; definite saturation backpressure capacity or elapsed-bound refusal is typed Fail only under an exact live lease while uncertain transport owner or provider truth is fenced and neither class retries" "existing qualified authenticated owner-channel receipts for Chronos Hestia Aegis Daimon Agora Hermes and Oculus bind the exact workspace authenticated session peer credential epoch transport profile expiry and owner incarnation; the adapter references those receipts without defining a new authentication protocol and any credential epoch peer session incarnation transport or workspace rotation invalidates further use without reinterpreting prior receipts" "this V1 process is admitted for one exact workspace under operating-system process isolation; cross-tenant composition is not implemented tested or qualified and remains an explicit residual rather than a passed control" "ClaimTaskOutcomeV1 variants are Claimed NotSent Refused Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated and NotFoundQualified; AegisDecisionOutcomeV1 variants are Accepted NotSent the fifteen exact AuthorityRefusalV2 classes Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed and Unauthenticated; DaimonPromptOutcomeV1 variants are Completed NotSent RefusedV2 Nonconformant Failed Cancelled TimedOut Running Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed and Unauthenticated; AgoraPublicationOutcomeV1 variants are Committed PreviouslyCommitted NotSent Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated and Absent; ChronosSettlementOutcomeV1 variants are Complete Fail Fenced NotSent Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated and NotFoundQualified" "OwnerEffectCountersV1 has exact decimal-u64 send_count lookup_count owner_effect_count provider_call_count retry_count fallback_count append_count settlement_count and fence_count; every transition states exact deltas, provider_call append settlement and fence are at most one for their original operations, retry and fallback remain zero, and Chronos settlement NotSent or NotFoundQualified remains chronos-settlement-recovery-fenced forever without redispatch" "artifact digest preimage is ASCII domain bytes for pantheon.execution-packet.v1 pantheon.model-selection-receipt.v1 pantheon.tool-admission-set.v1 or pantheon.publication-safety-receipt.v1 followed by one zero byte followed by unsigned sixty-four-bit big-endian canonical-byte length followed by exact RFC8785 canonical bytes; SHA-256 output is exactly sixty-four lowercase hexadecimal characters" "four independent validators parse closed schemas enforce workspace owner-receipt bounds vocabulary and counter laws recompute canonical bytes length digest and directed predecessor identity validate owner receipts and inverse uniqueness and refuse telemetry or later artifacts supplying any missing earlier fact")
+      (who "Pantheon contract validator and independent verifier")
+      (what "one closed ComposerContractsV1 receipt")
+      (when "after controller lineage and before owner access")
+      (where "pure bounded validation boundary")
+      (why "string maps optional defaults and circular back-binding would weaken the admitted evidence chain")
+      (how "parse and canonicalize with RFC8785 validate exact JSON member names scalar and collection contracts recompute the domain zero-byte u64be-length SHA-256 digest then validate packet selection and admission in that order")
+      (extent "three artifacts only; no owner call authority code generation or runtime readiness")
+      (examples "a ToolAdmissionSet cannot supply a missing packet field")))
+
+  (state worker-loop-retained
+    (rosetta
+      (intent "retain one private ClaimTask composer loop over the sole native TrustedWorkerV1")
+      (values nonexportability bounded-concurrency startup-order)
+      (outcomes "TrustedWorkerV1 is retained inside the composition root before the Chronos owner loop and has no clone serialize log event prompt socket UI callback or public accessor path" "the loop binds one exact workspace and references the current qualified authenticated Chronos owner-channel receipt while admitting at most one active claimed attempt" "credential epoch channel session peer owner-incarnation or workspace rotation invalidates new use while prior receipts remain evidence only" "lease bytes stay in private owner-bound memory and all projected attempt task and revision values are authority-free correlation")
+      (who "Pantheon composition root and Chronos owner")
+      (what "one private composer custody object")
+      (when "after exact contract qualification and owner construction")
+      (where "host-owned memory")
+      (why "a public worker accessor or late attachment would export mutation authority")
+      (how "move the retained handle into one sealed composer instance")
+      (extent "custody only; no claim")
+      (examples "presentation observes idle without receiving a worker handle")))
+
+  (state task-observed
+    (rosetta
+      (intent "observe one exact current task candidate before ClaimTask")
+      (values owner-truth no-authority-by-display)
+      (outcomes "one Chronos owner snapshot binds Open dependency-ready executable status task incarnation intent acceptance dependencies linked room current revision and namespace-registry digest" "no task snapshot field grants worker Aegis Daimon or Agora authority")
+      (who "Chronos owner and private composer")
+      (what "one read-only task candidate")
+      (when "while the private loop is idle")
+      (where "Chronos observation port")
+      (why "only current owner truth may precede claim")
+      (how "read through the bounded owner client")
+      (extent "one candidate; no mutation")
+      (examples "task T incarnation two is Open")))
+
+  (state attempt-bound
+    (rosetta
+      (intent "retain one exact owner-issued ClaimTask receipt and immutable ExecutionPacketV1")
+      (values exclusive-custody exact-input)
+      (outcomes "ClaimTask returns workspace task identity incarnation attempt private lease worker identity immutable claim revision grant identity deadline namespace-registry digest and exact qualified authenticated Chronos owner-channel receipt identity" "the independently validated ExecutionPacketV1 is constructed only after the claim and binds the same workspace and ClaimTask receipt without embedding lease bytes" "claim and packet remain distinct cross-workspace or rotated-channel correlation refuses and later receipts cannot mutate or back-bind either")
+      (who "Chronos owner and private composer")
+      (what "one claimed attempt and packet")
+      (when "after exact eligible observation")
+      (where "private Chronos composer boundary")
+      (why "dispatch without an owner attempt or immutable input cannot settle safely")
+      (how "send ClaimTask once then validate and freeze the packet")
+      (extent "one attempt; no Aegis decision or provider call")
+      (examples "claim C and packet E remain separate exact artifacts")))
+
+  (state model-evidence-joined
+    (rosetta
+      (intent "join exact current provider qualification and Hestia runtime evidence into ModelSelectionReceiptV1")
+      (values current-readiness model-fit exact-owner-evidence)
+      (outcomes "one typed HestiaEvidenceV1 owner receipt supplies workspace exact qualified authenticated Hestia owner-channel receipt identity runtime identity hosting profile revision incarnation endpoint identity transport-profile digest exact model binding readiness disposition basis resource posture sandbox egress fence and observation time" "runtime and endpoint evidence remain nonauthoritative and one current authenticated Daimon provider qualification and provider-catalog revision agree exactly with Hestia and the packet's bounded task-fit evaluation" "the independent ModelSelectionReceiptV1 validator binds the same workspace immutable packet digest and rejects stale missing substituted rotated-channel cross-workspace cross-runtime cross-endpoint or inconclusive evidence")
+      (who "Daimon provider owner Hestia runtime owner bounded fit evaluator and private composer")
+      (what "one exact ModelSelectionReceiptV1")
+      (when "after packet freeze and before Aegis")
+      (where "typed owner-evidence join")
+      (why "configured or healthy does not prove exact runtime identity readiness or task fit")
+      (how "join typed owner receipts without a provider registry or string-name inference")
+      (extent "evidence only; zero authority and provider calls")
+      (examples "runtime incarnation H4 and model digest M match the qualified provider")))
+
+  (state command-admitted
+    (rosetta
+      (intent "bind one independently validated terminal ToolAdmissionSetV1 for the exact packet and selection")
+      (values least-authority no-tools fresh-decision)
+      (outcomes "one fresh qualified Aegis V2 decision binds workspace exact qualified authenticated Aegis owner-channel receipt identity exact Daimon Prompt action resource caller operation packet selection principal expiry and remaining budget" "ToolAdmissionSetV1 is terminal-no-tool-v1 with empty capabilities max_tool_calls zero and explicit no shell filesystem arbitrary network callback continuation fallback aggregate gateway or wildcard" "the decision cannot authorize Agora publication and credential epoch decision expiry channel or owner rotation invalidates future use without replay or reauthorization")
+      (who "Aegis owner and private composer")
+      (what "one exact command admission")
+      (when "after current packet selection claim and runtime revalidation")
+      (where "Aegis typed admission port")
+      (why "task ownership and model readiness are not execution authority")
+      (how "request one resource-bound decision and run the independent ToolAdmissionSetV1 validator")
+      (extent "one Prompt with zero tools")
+      (examples "terminal inference is admitted without ambient capabilities")))
+
+  (state prompt-dispatched
+    (rosetta
+      (intent "dispatch one typed Daimon Prompt operation at most once")
+      (values single-effect typed-certainty no-fallback)
+      (outcomes "DaimonPromptPortV1 accepts only exact packet selection admission operation and bounds after durable prepared-state evidence" "the closed return is Sent with execution identity and provider_call one, NotSent with provider_call zero, RefusedV2 with one exact safe class and provider_call zero, Nonconformant with exact wrong identity correlation class tag ordinal duplicate mixed-mode or Malformed evidence plus definitive owner-recorded call and terminal disposition, or OutcomeUnknown with preserved operation and owner lookup identity; no Err String exists" "retry fallback alternate provider alternate model tool continuation and second provider call are unrepresentable")
+      (who "Daimon owner and private composer")
+      (what "one typed Prompt disposition")
+      (when "after exact command admission")
+      (where "typed Daimon certainty and refusal port")
+      (why "string errors erase send certainty and safe refusal meaning")
+      (how "prepare durably invoke once and retain the exact closed disposition")
+      (extent "one provider call maximum and zero tools")
+      (examples "NotSent proves provider_call zero while OutcomeUnknown forbids replay")))
+
+  (state result-bound
+    (rosetta
+      (intent "bind one definitive typed Daimon terminal result to the claimed attempt")
+      (values exact-correlation durable-result)
+      (outcomes "Completed EndTurn binds session turn execution operation task incarnation attempt terminal cursor output digest bytes and provider evidence through daimon-agent-result-binding" "Refused Failed Cancelled and TimedOut remain closed typed noncompletion results and cannot become Completed" "provider_call is exactly one for a sent operation and tool_call remains zero")
+      (who "Daimon owner private composer and result-binding verifier")
+      (what "one exact terminal result receipt")
+      (when "after a definitive sent Prompt result")
+      (where "Daimon result owner boundary")
+      (why "assistant bytes or session readiness are not completion evidence")
+      (how "apply the qualified result-binding child without reinterpretation")
+      (extent "result evidence only")
+      (examples "Completed output digest D binds attempt three")))
+
+  (state publication-safety-qualified
+    (rosetta
+      (intent "derive one mechanically content-free fixed publication record from owner receipts without copying model-authored text")
+      (values content-free fixed-template no-model-attribution)
+      (outcomes "PublicationSafetyReceiptV1 binds workspace packet task reference incarnation attempt typed disposition output digest evidence digest bounded output and token counts owner reference fixed template identity version render digest and render byte count" "the render is the one exact ASCII template and contains only those fixed labels and canonical scalar values" "raw model output URLs mentions markup HTML Markdown paths credentials bearer material controls bidi terminal escapes callbacks tool command payloads and human names roles signatures approval acceptance or attribution are structurally absent because no source-text field or extension point exists")
+      (who "private composer and independent fixed-template verifier")
+      (what "one exact PublicationSafetyReceiptV1 and content-free render digest")
+      (when "after exact Completed result and before publication authority")
+      (where "pure bounded safety projection")
+      (why "raw model output may contain active terminal disclosure or attribution hazards")
+      (how "select only owner-receipt scalar fields encode the fixed ASCII template recompute its digest and reject any extra byte or field")
+      (extent "one content-free render; no raw output owner call actor attribution publication or settlement authority")
+      (examples "the record names output digest and count but contains no output bytes")))
+
+  (state publication-admitted
+    (rosetta
+      (intent "admit one separate actor-bound Agora publication operation")
+      (values separate-authority attribution zero-retry)
+      (outcomes "one owner-selected ActorPublicationV1 binds workspace nonzero operation exact room expected revision logical time addressed set actor session subject provenance fixed-template render digest and proposal digest" "one exact PublicationSafetyReceiptV1 proves the content-free render and any nonexact template is Refused" "one separate fresh Aegis V2 decision binds that exact Agora action resource operation room actor revision and render digest" "Daimon ToolAdmissionSetV1 model output and model identity supply no publication authority clock actor human attribution addressed set or operation identity")
+      (who "Aegis Agora actor owner Moira participation owner and private composer")
+      (what "one admitted publication request")
+      (when "after definitive Completed result")
+      (where "Agora actor-publication boundary")
+      (why "terminal inference authority cannot be widened into conversation authority")
+      (how "validate current actor participation then request a fresh resource-bound publication decision")
+      (extent "one publication operation with zero retries")
+      (examples "publication operation P is distinct from Prompt operation Q")))
+
+  (state publication-settled
+    (rosetta
+      (intent "retain one durable Agora owner publication receipt")
+      (values durable-visibility attribution owner-truth)
+      (outcomes "Committed or PreviouslyCommitted or exact matching read-only observation of the original operation binds room message sequence revision author fixed-template digest task and attempt" "NotSent is a definitive zero-retry noncompletion" "OutcomeUnknown Absent Conflict Unavailable HistoryGap Malformed or Unauthenticated never authorizes republish or success")
+      (who "Agora owner Moira and private composer")
+      (what "one exact publication disposition")
+      (when "after one actor-publication send")
+      (where "Agora durable owner boundary")
+      (why "model output and transport success do not prove durable shared context")
+      (how "validate the exact owner receipt or observe only the original operation")
+      (extent "one message; no Chronos mutation")
+      (examples "Committed message M binds output D")))
+
+  (state chronos-settled
+    (rosetta
+      (intent "retain one exact Chronos owner settlement for Complete or known noncompletion Fail")
+      (values exact-settlement no-orphaned-lease human-separation)
+      (outcomes "Complete is sent once only after strict result publication and evidence composition and returns ReadyForReview for the exact live attempt" "Fail is sent once only for typed NotSent Refused Failed Cancelled TimedOut definite pre-effect refusal or Nonconformant whose exact original task incarnation attempt operation and definitive terminal disposition are independently owner-proven while the exact lease is live" "any unbound mismatched or effect-uncertain Nonconformant enters Prompt recovery and FenceUncertain rather than Fail" "both operations bind the immutable claim and packet plus the unbroken heartbeat revision chain through the current revision" "Done acceptance go-no-go and rollout remain absent")
+      (who "Chronos owner retained TrustedWorkerV1 and private composer")
+      (what "one exact terminal owner receipt")
+      (when "after definitive success evidence or known live-attempt noncompletion")
+      (where "Chronos worker boundary")
+      (why "technical delivery and noncompletion both require owner settlement")
+      (how "send the exact typed settlement once and validate owner evidence")
+      (extent "ReadyForReview or owner-selected Fail disposition only")
+      (examples "durable message settles ReadyForReview")))
+
+  (state owner-disposition-observed
+    (rosetta
+      (intent "observe ended task custody without a former-worker mutation")
+      (values owner-sovereignty no-stale-mutation)
+      (outcomes "an exact Chronos receipt proves the lease expired was released fenced or was reassigned and names current revision and disposition" "no Fail Complete FenceUncertain release heartbeat publication retry or cleanup is sent" "already-dispatched Prompt or publication identities remain available only for owner lookup")
+      (who "Chronos owner and former private composer")
+      (what "one read-only owner-disposition receipt")
+      (when "the exact lease is definitively no longer live")
+      (where "Chronos observation boundary")
+      (why "ended custody cannot authorize worker mutation or erase an external effect")
+      (how "retain exact owner evidence and stop")
+      (extent "read-only terminal disposition")
+      (examples "lease expiry during provider work preserves Prompt lookup")))
+
+  (state andon-held
+    (rosetta
+      (intent "halt new effects at any reachable stage while preserving existing owner truth")
+      (values universal-andon effect-custody no-auto-resume)
+      (outcomes "before claim the task stays unclaimed with an owner-visible concern" "one independently identified durable child saga binds the attributed concern stage accountable owner and disposition and no parent continuation occurs without a separately authorized attributed disposition" "after claim Chronos owns an exact held or fenced attempt disposition" "after Prompt dispatch the original operation remains available for Daimon result and certainty lookup even if the live provider call cannot pause" "no retry fallback publication settlement inferred cancellation or automatic resume occurs")
+      (who "any IC supervisor director stakeholder operator sponsor Chronos and Daimon")
+      (what "one attributed Andon hold")
+      (when "an attributed concern is raised")
+      (where "private composer and owner-visible child saga")
+      (why "safety and dissent must be reachable before and after external effects")
+      (how "stop the next effect and retain exact owner custody")
+      (extent "hold and orientation only")
+      (examples "a disclosure concern holds an in-flight result")))
+
+  (state claim-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain ClaimTask operation")
+      (values maybe-preservation no-duplicate-claim)
+      (outcomes "the exact ClaimTask operation input digest candidate revision and worker identity survive restart" "Chronos lookup returns exactly Claimed NotSent Refused Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or NotFoundQualified" "matching Claimed alone may advance without resending; NotSent Refused and NotFoundQualified prove no claim; every other class remains fenced")
+      (who "Chronos owner private composer and operator")
+      (what "one origin-tag claim recovery record")
+      (when "ClaimTask may have crossed")
+      (where "Chronos ClaimTask lookup")
+      (why "claim uncertainty cannot create a second attempt")
+      (how "lookup the original operation and map only its closed owner vocabulary")
+      (extent "no ClaimTask redispatch")
+      (examples "matching Claimed recovers the original attempt")))
+
+  (state model-evidence-recovery-fenced
+    (rosetta
+      (intent "fence inconclusive packet provider or Hestia evidence for a live claim")
+      (values epistemic-honesty no-orphaned-lease)
+      (outcomes "the packet and exact missing owner-evidence identities survive restart" "the live attempt receives at most one FenceUncertain operation tagged model-evidence and a lost fence reply is looked up not resent" "later provider or Hestia evidence cannot retroactively authorize this fenced parent instance")
+      (who "Chronos Daimon Hestia private composer and operator")
+      (what "one model-evidence recovery record")
+      (when "selection evidence is inconclusive after claim")
+      (where "owner evidence and Chronos fence lookup")
+      (why "inconclusive readiness is neither refusal nor permission")
+      (how "retain exact gap and issue or observe one fence")
+      (extent "no Aegis or provider operation")
+      (examples "unavailable Hestia receipt fences the attempt")))
+
+  (state prompt-aegis-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain Prompt Aegis decision")
+      (values maybe-preservation no-duplicate-authority)
+      (outcomes "the exact Aegis operation packet selection resource action decision-input digest and owner vector survive restart" "Aegis lookup returns exactly matching Accepted NotSent one of the fifteen AuthorityRefusalV2 classes Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed or Unauthenticated" "Accepted alone may advance without another decision; NotSent or an exact refusal may Fail only under the exact live lease; every other class remains fenced")
+      (who "Aegis Chronos private composer and operator")
+      (what "one origin-tag Prompt-Aegis recovery record")
+      (when "the authority request may have crossed")
+      (where "Aegis decision lookup")
+      (why "a request budget or decision may already be consumed")
+      (how "lookup the original operation and never replay it")
+      (extent "no second Aegis request or provider call")
+      (examples "matching Accepted recovers command admission")))
+
+  (state prompt-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain Daimon Prompt")
+      (values maybe-preservation single-provider-call)
+      (outcomes "the exact Prompt operation prepared-envelope digest execution identity if known and provider-call counter survive restart" "Daimon lookup returns exactly matching Completed NotSent RefusedV2 Nonconformant Failed Cancelled TimedOut Running Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed or Unauthenticated" "Completed advances to result binding; known noncompletion may Fail only with exact task attempt operation binding and live lease; unresolved classes remain fenced; provider_call never exceeds one")
+      (who "Daimon Chronos private composer and operator")
+      (what "one origin-tag Prompt recovery record")
+      (when "Prompt or result truth is uncertain")
+      (where "Daimon operation lookup")
+      (why "provider work must not be duplicated")
+      (how "lookup the original operation and preserve owner counters")
+      (extent "no Prompt retry fallback or alternate provider")
+      (examples "matching Completed recovers result binding")))
+
+  (state agora-aegis-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain Agora Aegis decision")
+      (values maybe-preservation separate-authority)
+      (outcomes "the exact Aegis publication operation fixed-template room actor revision render digest and owner vector survive restart" "lookup returns exactly matching Accepted NotSent one of the fifteen AuthorityRefusalV2 classes Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed or Unauthenticated" "Accepted alone may advance to the original publication operation; exact nonacceptance may Fail only under the exact live lease; every other class remains fenced")
+      (who "Aegis Chronos private composer and operator")
+      (what "one origin-tag Agora-Aegis recovery record")
+      (when "the publication authority request may have crossed")
+      (where "Aegis decision lookup")
+      (why "publication authority cannot be replayed or borrowed")
+      (how "lookup the original operation")
+      (extent "no repeated decision or append")
+      (examples "Accepted recovers publication admission")))
+
+  (state agora-publication-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain Agora publication")
+      (values maybe-preservation no-duplicate-message)
+      (outcomes "the exact actor-publication operation request digest and durable evidence identity survive restart" "Agora observation returns exactly matching Committed PreviouslyCommitted NotSent Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or Absent" "matching durable evidence alone advances; NotSent may Fail under the exact live lease with zero retry; Absent and every unresolved class remain fenced and never authorize a new offer")
+      (who "Agora Chronos private composer and operator")
+      (what "one origin-tag Agora-publication recovery record")
+      (when "publication may have crossed")
+      (where "Agora publication observation")
+      (why "absence is not permission to republish")
+      (how "observe the original operation only")
+      (extent "zero publication retries")
+      (examples "matching Committed recovers the message")))
+
+  (state chronos-settlement-recovery-fenced
+    (rosetta
+      (intent "reconcile only the original uncertain Complete Fail or FenceUncertain settlement")
+      (values maybe-preservation no-duplicate-settlement)
+      (outcomes "the exact settlement kind operation evidence digest attempt lease predecessor revision and expected result survive restart" "Chronos lookup returns exactly matching Complete Fail Fenced NotSent Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or NotFoundQualified" "only a matching Complete Fail or Fenced owner receipt settles; NotSent or NotFoundQualified never authorizes resend; unresolved classes remain fenced")
+      (who "Chronos owner private composer and operator")
+      (what "one origin-tag Chronos-settlement recovery record")
+      (when "a terminal worker mutation may have crossed")
+      (where "Chronos worker-operation lookup")
+      (why "lost settlement replies cannot authorize replay")
+      (how "lookup the original operation and preserve exact counters")
+      (extent "no Complete Fail or FenceUncertain resend")
+      (examples "matching Fail recovers owner settlement")))
+
+  (state pre-send-revalidation-recovery-fenced
+    (rosetta
+      (intent "fence uncertain immediate revalidation before a Prompt or Agora send without replaying prior authority")
+      (values fresh-owner-truth no-reauthorization no-stale-send)
+      (outcomes "origin is exactly prompt-pre-send or agora-pre-send and binds workspace claim heartbeat lineage provider qualification Hestia runtime incarnation readiness fence Aegis epoch decision expiry fixed-template safety receipt existing qualified owner-channel receipt identities and original operation identities" "the exact live attempt receives at most one FenceUncertain operation and every owner lookup uses original identities within lookup count sixteen and window 300000ms" "a recovered prior Accepted decision is never refreshed or reauthorized in this parent; definite stale expired rotated or cross-workspace truth may Fail the live lease and every uncertain class remains fenced")
+      (who "Chronos Hestia Aegis Daimon Agora private composer and operator")
+      (what "one origin-tag immediate-pre-send recovery record")
+      (when "required pre-send freshness is uncertain")
+      (where "typed owner lookup boundaries")
+      (why "a previously accepted decision does not prove current send safety")
+      (how "retain the exact freshness vector issue or observe one fence and never reauthorize or send")
+      (extent "no Prompt append retry authority refresh or fallback")
+      (examples "rotating Hestia incarnation before Prompt remains fenced")))
+
+  (state draining
+    (rosetta
+      (intent "stop admission and discharge or explicitly fence every retained operation before composer disposal")
+      (values lifecycle-symmetry clean-custody)
+      (outcomes "new task observation and ClaimTask stop" "every active Aegis Prompt Agora Chronos and heartbeat operation has exact settled owner-disposition held or recovery-fenced evidence" "bounded drain returns a typed clean uncertain or timed-out disposition without converting uncertainty or timeout into cancellation absence cleanup or released custody" "TrustedWorkerV1 disposal occurs only through the Chronos owner lifecycle and is never inferred from process exit")
+      (who "composition root private composer and sovereign owners")
+      (what "one bounded composer drain")
+      (when "shutdown topology replacement or explicit operator drain begins")
+      (where "private host lifecycle")
+      (why "abandoned authority and in-flight effects make restart unsafe")
+      (how "stop intake then settle observe or fence in dependency order")
+      (extent "no new work or inferred cancellation")
+      (examples "OutcomeUnknown remains fenced during drain")))
+
+  (state stopped
+    (rosetta
+      (intent "prove clean composer disposal")
+      (values clean-stop restart-safety)
+      (outcomes "the private loop is stopped the TrustedWorkerV1 handle is unusable and every owner operation has exact terminal or durable fenced evidence" "no public authority or ambient resource remains")
+      (who "composition root Chronos owner and operator")
+      (what "one clean stop receipt")
+      (when "drain evidence is complete")
+      (where "host lifecycle evidence")
+      (why "a new incarnation requires proof that old custody ended")
+      (how "validate all owner stop and disposal receipts")
+      (extent "shutdown only")
+      (examples "a new topology may start after clean stop")))
+
+  (state runtime-ineligible
+    (rosetta
+      (intent "name present runtime gaps without inventing adapter APIs or claiming readiness")
+      (values honest-maturity fail-closed)
+      (outcomes "current runtime lacks an admitted projected ComposerContractsV1 validator bundle private composer loop exact typed HestiaEvidenceV1 join and fully qualified DaimonPromptPortV1 certainty and V2 refusal mapping" "current Aegis V1 current collapsed Daimon errors including Err String and any generic host scheduler provider registry or tool gateway are ineligible substitutes" "zero ClaimTask Aegis provider publication heartbeat Complete Fail or FenceUncertain effects occur")
+      (who "Pantheon composition root component owners and operator")
+      (what "one explicit compatibility refusal")
+      (when "any required projected port validator or qualification is absent weaker ambiguous or unverified")
+      (where "pre-activation gate")
+      (why "design vocabulary cannot be treated as an implemented runtime contract")
+      (how "report the exact missing owner seam and remain inert")
+      (extent "observation and drain only")
+      (examples "stringly Daimon errors keep activation ineligible")))
+
+  (state refused
+    (rosetta
+      (intent "retain one definite adapter validation or owner refusal without fallback")
+      (values typed-refusal actionable-orientation)
+      (outcomes "the exact artifact field validator owner stage safe class and next action remain distinct" "no later effect is attempted and no string error substitutes for a typed result")
+      (who "refusing owner private composer and operator")
+      (what "one definite refusal")
+      (when "a required fact definitively fails before uncertainty")
+      (where "first detecting boundary")
+      (why "nearby defaults and generic errors weaken semantic preservation")
+      (how "return one closed refusal and stop")
+      (extent "no retry fallback or inferred cleanup")
+      (examples "unknown packet field refuses before claim")))
+
+  (edge
+    (from controller-lineage-bound)
+    (to canonical-contracts-qualified)
+    (emit contracts-qualified)
+    (precondition "the existing qualified lineage receipts for exact parent and adapter CODE TEST source IR profile result Scry Smith binary Smith compatibility Rust toolchain target controller child-law review and threat-surface identities recompute and agree with no downgrade substitution mismatch or unsupported target; the four closed ComposerCanonicalV1 definitions field schemas domain tags digests owner vocabularies bounds existing owner-channel receipt references counters and independent validators are complete bounded deterministic and contain no unknown optional default map callback executable path credential bearer or ambient capability")
+
+    (rosetta
+      (intent "qualify exact adapter artifacts")
+      (values provenance closed-world)
+      (outcomes "three canonical validators are available")
+      (who "contract validator and verifier")
+      (what "contract qualification")
+      (when "lineage is exact")
+      (where "pure validation")
+      (why "typed ports require stable artifacts")
+      (how "recompute all identities")
+      (extent "no owner access")
+      (examples "packet digest domain is exact")))
+
+  (edge
+    (from controller-lineage-bound)
+    (to runtime-ineligible)
+    (emit runtime-ineligible)
+    (precondition "any parent adapter CODE TEST source IR profile result Scry Smith binary compatibility Rust toolchain target controller child-law review threat-surface identity is missing stale ambiguous mismatched downgraded substituted unsupported or not independently qualified")
+
+    (rosetta
+      (intent "refuse an unqualified controller target")
+      (values fail-closed)
+      (outcomes "zero effects occur")
+      (who "composition root")
+      (what "lineage ineligibility")
+      (when "proof is incomplete")
+      (where "activation gate")
+      (why "an adapter cannot repair parent law")
+      (how "name the exact missing receipt")
+      (extent "no fallback")
+      (examples "unqualified child blocks activation")))
+
+  (edge
+    (from canonical-contracts-qualified)
+    (to worker-loop-retained)
+    (emit worker-loop-retained)
+    (precondition "the exact Chronos owner is not running and constructs one ready writable atomic owner-locked instance; its sole native TrustedWorkerV1 moves into one sealed private composer before the owner loop; one workspace is exact under the stated single-tenant process-isolation assumption; existing qualified authenticated owner-channel receipts for Chronos Hestia Aegis Daimon Agora Hermes and Oculus bind exact workspace session peer credential epoch transport profile expiry and owner incarnation; exact typed owner ports and four validators are projected implemented independently qualified and enforce owner replies at most 1048576 bytes; no public accessor clone serializer socket callback event log UI prompt or agent path can expose the worker lease credential or channel secret")
+
+    (rosetta
+      (intent "construct private composer custody")
+      (values startup-order nonexportability)
+      (outcomes "one idle private loop exists")
+      (who "composition root and Chronos")
+      (what "composer construction")
+      (when "all ports qualify")
+      (where "host memory")
+      (why "authority must be retained before startup")
+      (how "move the handle once")
+      (extent "no claim")
+      (examples "worker is private")))
+
+  (edge
+    (from canonical-contracts-qualified)
+    (to runtime-ineligible)
+    (emit runtime-ineligible)
+    (precondition "the private composer loop exact TrustedWorkerV1 custody typed HestiaEvidenceV1 port typed DaimonPromptPortV1 V2 refusal fidelity separate Agora actor-publication admission or any closed validator is absent weaker stringly generic unqualified or only described by this design")
+
+    (rosetta
+      (intent "retain honest present runtime status")
+      (values honest-maturity)
+      (outcomes "activation remains inert")
+      (who "composition root and operator")
+      (what "port ineligibility")
+      (when "a required seam is not operational")
+      (where "activation gate")
+      (why "a Rune target is not a runtime API")
+      (how "report exact gaps")
+      (extent "zero effects")
+      (examples "Err String is rejected")))
+
+  (edge
+    (from claim-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during ClaimTask recovery; retain origin claim operation input digest lookup and effect counters and current fence state; no claim lookup mutation redispatch or automatic resume occurs")
+
+    (rosetta
+      (intent "hold claim recovery")
+      (values andon maybe-preservation)
+      (outcomes "claim certainty and counters remain exact")
+      (who "any level Chronos and composer")
+      (what "claim-recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "recovery remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "claim lookup concern")))
+
+  (edge
+    (from model-evidence-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during model-evidence recovery; retain missing-evidence identities original FenceUncertain operation lookup counters and fence state; no evidence advance authority request provider call or autoresume occurs")
+
+    (rosetta
+      (intent "hold model-evidence recovery")
+      (values andon epistemic-honesty)
+      (outcomes "the evidence gap remains exact")
+      (who "any level owners and composer")
+      (what "model-evidence recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "uncertainty remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "Hestia lookup concern")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during Prompt-Aegis recovery; retain exact decision operation input owner vector send lookup effect and fence counters; no decision replay provider call or autoresume occurs")
+
+    (rosetta
+      (intent "hold Prompt-authority recovery")
+      (values andon no-duplicate-authority)
+      (outcomes "authority certainty remains exact")
+      (who "any level Aegis Chronos and composer")
+      (what "Prompt-Aegis recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "authority recovery remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "decision lookup concern")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during Prompt recovery; retain exact operation prepared digest provider_call send lookup retry fallback effect and fence counters; no result inference redispatch fallback or autoresume occurs")
+
+    (rosetta
+      (intent "hold Prompt recovery")
+      (values andon effect-custody)
+      (outcomes "provider certainty remains exact")
+      (who "any level Daimon Chronos and composer")
+      (what "Prompt recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "in-flight effect truth must persist")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "provider lookup concern")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during Agora-Aegis recovery; retain exact decision operation fixed-template digest owner vector send lookup append effect and fence counters; no decision replay append or autoresume occurs")
+
+    (rosetta
+      (intent "hold publication-authority recovery")
+      (values andon separate-authority)
+      (outcomes "publication authority certainty remains exact")
+      (who "any level Aegis Chronos and composer")
+      (what "Agora-Aegis recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "publication recovery remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "publication decision concern")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during Agora publication recovery; retain exact operation request digest send lookup append retry effect and fence counters; no republish result inference rollback or autoresume occurs")
+
+    (rosetta
+      (intent "hold publication recovery")
+      (values andon no-duplicate-message)
+      (outcomes "message certainty remains exact")
+      (who "any level Agora Chronos and composer")
+      (what "publication recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "message uncertainty must persist")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "append lookup concern")))
+
+  (edge
+    (from chronos-settlement-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during Chronos settlement recovery; retain settlement kind operation evidence attempt lease revision send lookup settlement fence and effect counters; no Complete Fail FenceUncertain resend status inference or autoresume occurs")
+
+    (rosetta
+      (intent "hold settlement recovery")
+      (values andon no-duplicate-settlement)
+      (outcomes "settlement certainty remains exact")
+      (who "any level Chronos and composer")
+      (what "settlement recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "terminal uncertainty remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "Complete lookup concern")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon arrives during prompt-pre-send or agora-pre-send recovery; retain origin freshness vector original operations lookup and fence counters; no reauthorization Prompt append or autoresume occurs")
+
+    (rosetta
+      (intent "hold pre-send recovery")
+      (values andon no-stale-send)
+      (outcomes "freshness uncertainty remains exact")
+      (who "any level owners and composer")
+      (what "pre-send recovery Andon")
+      (when "concern arrives during recovery")
+      (where Pantheon)
+      (why "freshness recovery remains challengeable")
+      (how "retain origin and stop")
+      (extent "no autoresume")
+      (examples "credential epoch concern")))
+
+  (edge
+    (from task-observed)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake before ClaimTask; the observed task remains unclaimed and no Aegis provider publication heartbeat or settlement effect exists")
+
+    (rosetta
+      (intent "drain before claim")
+      (values lifecycle-symmetry)
+      (outcomes "no new claim occurs")
+      (who "composition root and composer")
+      (what "task-frontier drain")
+      (when "drain begins before ClaimTask")
+      (where "private loop")
+      (why "drain must stop intake first")
+      (how "retain observation and stop")
+      (extent "no mutation")
+      (examples "candidate is not claimed")))
+
+  (edge
+    (from attempt-bound)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake after claim; if the exact lease is live TrustedWorkerV1 sends one drain-reason Fail and receives exact owner settlement, while uncertain lease or Fail truth first obtains exact FenceUncertain or stage-specific Chronos lookup evidence; no model selection Aegis provider publication or new claim occurs")
+
+    (rosetta
+      (intent "drain a claimed pre-model attempt")
+      (values no-orphaned-lease no-new-effects)
+      (outcomes "the lease is settled or explicitly fenced")
+      (who "Chronos and composer")
+      (what "attempt-frontier drain")
+      (when "drain follows claim")
+      (where "Chronos worker boundary")
+      (why "claimed custody cannot be abandoned")
+      (how "Fail live lease or retain exact fence lookup")
+      (extent "no downstream dispatch")
+      (examples "pre-model claim fails for drain")))
+
+  (edge
+    (from model-evidence-joined)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and sends no Prompt-Aegis request; an exact live lease receives one drain-reason Fail with owner receipt, while uncertain custody or settlement enters exact Chronos lookup or fence evidence; selection remains evidence only and no provider or publication occurs")
+
+    (rosetta
+      (intent "drain after model evidence")
+      (values no-new-authority no-orphaned-lease)
+      (outcomes "no Aegis or provider effect begins")
+      (who "Chronos and composer")
+      (what "selection-frontier drain")
+      (when "drain precedes authority")
+      (where "private composer")
+      (why "drain must not start the next effect")
+      (how "Fail live lease or retain exact fence lookup")
+      (extent "no dispatch")
+      (examples "selection drains without admission")))
+
+  (edge
+    (from command-admitted)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and never exercises ToolAdmissionSetV1; provider_call remains zero; an exact live lease receives one drain-reason Fail with owner receipt, while uncertain custody or Fail truth retains exact Chronos settlement lookup or fence evidence; no Prompt or publication occurs")
+
+    (rosetta
+      (intent "drain before Prompt")
+      (values no-new-effects least-authority)
+      (outcomes "provider_call remains zero")
+      (who "Chronos and composer")
+      (what "command-frontier drain")
+      (when "drain follows admission")
+      (where "private composer")
+      (why "admission need not be exercised")
+      (how "Fail live lease or retain exact settlement recovery")
+      (extent "no Prompt")
+      (examples "unused admission drains")))
+
+  (edge
+    (from prompt-dispatched)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and sends no new Prompt publication or fallback; exact Daimon lookup of the original operation first proves known terminal truth or retains prompt-recovery-fenced evidence; a known noncompletion or completed-but-undeliverable result under an exact live lease receives one drain-reason Fail, while uncertain effect or settlement receives exact FenceUncertain or Chronos lookup evidence; provider_call remains at most one")
+
+    (rosetta
+      (intent "drain after Prompt without losing effect truth")
+      (values effect-custody no-redispatch)
+      (outcomes "the original Prompt is settled or fenced")
+      (who "Daimon Chronos and composer")
+      (what "Prompt-frontier drain")
+      (when "drain follows provider dispatch")
+      (where "owner lookup boundaries")
+      (why "drain cannot infer cancellation")
+      (how "lookup original Prompt then Fail live lease or fence")
+      (extent "no second provider call")
+      (examples "running provider operation is fenced")))
+
+  (edge
+    (from result-bound)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and sends no publication Aegis request or append; the exact result remains retained; an exact live lease receives one drain-reason Fail with owner receipt, while uncertain custody or settlement retains exact fence or Chronos lookup evidence")
+
+    (rosetta
+      (intent "drain after result before publication")
+      (values no-new-publication no-orphaned-lease)
+      (outcomes "result remains unpublished and lease settles or fences")
+      (who "Chronos Daimon and composer")
+      (what "result-frontier drain")
+      (when "drain precedes publication")
+      (where "private composer")
+      (why "drain must not create visibility effects")
+      (how "Fail live lease or retain exact fence lookup")
+      (extent "no publication")
+      (examples "completed result drains as Fail")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake after fixed-template qualification and sends no publication Aegis request or append; the content-free record remains evidence only; an exact live lease receives one drain-reason Fail or uncertain custody and settlement retain exact fence or lookup evidence")
+
+    (rosetta
+      (intent "drain after fixed-template qualification")
+      (values no-new-publication no-orphaned-lease)
+      (outcomes "the record remains unpublished and lease settles or fences")
+      (who "Chronos and composer")
+      (what "safety-frontier drain")
+      (when "drain precedes publication authority")
+      (where "private composer")
+      (why "drain must not start publication")
+      (how "Fail live lease or retain fence lookup")
+      (extent "no publication")
+      (examples "fixed record drains unpublished")))
+
+  (edge
+    (from publication-admitted)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and does not exercise the publication decision; if no append was sent an exact live lease receives one drain-reason Fail; if append certainty is not definitive the exact Agora operation is looked up and retained fenced before any Chronos fence or settlement; no new publication or retry occurs")
+
+    (rosetta
+      (intent "drain at publication frontier")
+      (values zero-retry no-new-effects)
+      (outcomes "append is absent or explicitly fenced")
+      (who "Agora Chronos and composer")
+      (what "publication-frontier drain")
+      (when "drain follows publication admission")
+      (where "owner boundaries")
+      (why "drain cannot consume or replay publication authority")
+      (how "Fail before send or lookup and fence original operation")
+      (extent "zero retries")
+      (examples "unused publication admission drains")))
+
+  (edge
+    (from publication-settled)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake after durable publication and sends no Complete; the exact message remains owner truth; an exact live lease receives one drain-reason Fail with owner receipt, while uncertain custody or settlement retains exact Chronos fence or lookup evidence; no deletion rollback republish or new task occurs")
+
+    (rosetta
+      (intent "drain after publication before success settlement")
+      (values durable-evidence no-new-settlement)
+      (outcomes "message remains true and lease settles or fences")
+      (who "Agora Chronos and composer")
+      (what "post-publication drain")
+      (when "drain precedes Complete")
+      (where "owner boundaries")
+      (why "drain cannot erase publication or claim success")
+      (how "retain message then Fail live lease or fence")
+      (extent "no Complete or rollback")
+      (examples "published result drains without ReadyForReview")))
+
+  (edge
+    (from worker-loop-retained)
+    (to task-observed)
+    (emit task-observed)
+    (precondition "the loop has capacity one and no active attempt; a bounded Chronos owner read returns one exact Open dependency-ready executable task snapshot with linked room current revision and exact namespace-registry digest; Backlog Blocked InProgress ReadyForReview Done stale unlinked or ambiguous candidates do not advance")
+
+    (rosetta
+      (intent "observe one eligible candidate")
+      (values owner-truth)
+      (outcomes "one authority-free candidate exists")
+      (who "Chronos and composer")
+      (what "task observation")
+      (when "loop is idle")
+      (where Chronos)
+      (why "claim begins from current owner state")
+      (how "read one bounded snapshot")
+      (extent "no mutation")
+      (examples "Open candidate observed")))
+
+  (edge
+    (from task-observed)
+    (to attempt-bound)
+    (emit attempt-bound)
+    (precondition "the candidate remains exact and one ClaimTask is sent once through private TrustedWorkerV1; Chronos returns one exact current owner receipt; lease bytes remain private; the ExecutionPacketV1 validator then derives canonical bytes and digest from the distinct claim plus current task Vellum context operation principal and budgets; no later artifact supplies a missing packet field")
+
+    (rosetta
+      (intent "claim and freeze exact input")
+      (values exclusive-custody directed-evidence)
+      (outcomes "one claim and one packet exist")
+      (who "Chronos and composer")
+      (what "claim and packet transition")
+      (when "candidate remains current")
+      (where "private worker boundary")
+      (why "work requires exact custody and input")
+      (how "claim once then validate packet")
+      (extent "no provider effect")
+      (examples "claim C precedes packet E")))
+
+  (edge
+    (from task-observed)
+    (to refused)
+    (emit adapter-refused)
+    (precondition "ClaimTask returns one definitive typed owner refusal before a claim exists, including ineligible status dependency refusal wrong worker capacity or definite NotSent; the receipt binds the original operation and candidate revision; no claim lease packet Aegis decision provider call publication or worker settlement exists")
+
+    (rosetta
+      (intent "retain definite ClaimTask refusal without inventing an attempt")
+      (values typed-refusal owner-truth)
+      (outcomes "the task remains unclaimed")
+      (who "Chronos and composer")
+      (what "ClaimTask refusal")
+      (when "the claim definitely did not succeed")
+      (where Chronos)
+      (why "refusal is not an attempt")
+      (how "retain the owner class and stop")
+      (extent "no retry or settlement")
+      (examples "wrong-worker refuses")))
+
+  (edge
+    (from task-observed)
+    (to claim-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "ClaimTask may have crossed and no definitive Chronos owner receipt is available; retain the exact operation input digest candidate revision and worker identity; do not send ClaimTask again and use only the closed ClaimTask lookup vocabulary")
+
+    (rosetta
+      (intent "fence uncertain ClaimTask")
+      (values no-duplicate-claim)
+      (outcomes "no second attempt is created")
+      (who "Chronos and composer")
+      (what "claim recovery entry")
+      (when "claim truth is unknown")
+      (where "Chronos lookup")
+      (why "duplicate claims corrupt custody")
+      (how "retain and lookup original operation")
+      (extent "no redispatch")
+      (examples "lost ClaimTask reply")))
+
+  (edge
+    (from task-observed)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives before ClaimTask; Chronos retains an owner-visible task concern and no claim lease Aegis decision provider call or publication occurs")
+
+    (rosetta
+      (intent "hold before claim")
+      (values universal-andon)
+      (outcomes "task remains unclaimed")
+      (who "any level and Chronos")
+      (what "preclaim hold")
+      (when "concern precedes claim")
+      (where Pantheon)
+      (why "challenge must precede authority")
+      (how "stop loop and retain concern")
+      (extent "no effect")
+      (examples "scope concern")))
+
+  (edge
+    (from attempt-bound)
+    (to model-evidence-joined)
+    (emit model-evidence-joined)
+    (precondition "the claim lease remains live under the same worker and packet bytes are immutable; one completed current Daimon provider qualification and one exact typed HestiaEvidenceV1 receipt agree on provider harness model runtime identity revision incarnation readiness resource sandbox egress and fence; bounded task-fit is Fit; the ModelSelectionReceiptV1 validator binds only those prior facts and its packet predecessor exactly")
+
+    (rosetta
+      (intent "join current model evidence")
+      (values current-readiness)
+      (outcomes "one selection receipt exists")
+      (who "Daimon Hestia and composer")
+      (what "model evidence join")
+      (when "packet remains exact")
+      (where "typed evidence boundary")
+      (why "selection requires owner evidence")
+      (how "join exact receipts")
+      (extent "zero provider calls")
+      (examples "Hestia incarnation matches")))
+
+  (edge
+    (from attempt-bound)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "the exact claim lease remains live current and held by the same worker, while packet validation provider qualification Hestia readiness or bounded task fit returns one definitive typed refusal bound to the exact claim and available evidence; no Aegis or provider operation exists; TrustedWorkerV1 sends Fail once and Chronos returns the exact owner settlement")
+
+    (rosetta
+      (intent "settle definite post-claim input or model refusal")
+      (values no-orphaned-lease typed-refusal)
+      (outcomes "the live attempt fails without dispatch")
+      (who "Chronos Hestia Daimon and composer")
+      (what "model-evidence refusal Fail")
+      (when "evidence definitely refuses")
+      (where "owner boundaries")
+      (why "a live claim still requires settlement")
+      (how "bind refusal and Fail once")
+      (extent "zero provider calls")
+      (examples "runtime model mismatch fails")))
+
+  (edge
+    (from attempt-bound)
+    (to model-evidence-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "packet validation provider qualification Hestia readiness or task-fit evidence is inconclusive unavailable contradictory stale-with-unknown-owner or OutcomeUnknown after claim; no Aegis or provider operation occurs; if the lease is definitively live send FenceUncertain once tagged model-evidence or observe its original operation")
+
+    (rosetta
+      (intent "fence inconclusive model evidence")
+      (values epistemic-honesty no-orphaned-lease)
+      (outcomes "fit is neither inferred nor retried")
+      (who "Chronos Hestia Daimon and composer")
+      (what "model-evidence recovery entry")
+      (when "evidence cannot settle")
+      (where "owner evidence and Chronos")
+      (why "unavailable is not refusal or permission")
+      (how "retain gap and fence once")
+      (extent "no authority or provider call")
+      (examples "Hestia observation unavailable")))
+
+  (edge
+    (from model-evidence-joined)
+    (to command-admitted)
+    (emit command-admitted)
+    (precondition "claim packet selection provider and Hestia evidence remain exact and current; one fresh qualified Aegis V2 decision binds the exact Prompt action resource caller operation packet and selection; the ToolAdmissionSetV1 validator proves the exact directed predecessor chain terminal-no-tool-v1 empty capabilities max_tool_calls zero all explicit ambient prohibitions and no cross-command reuse")
+
+    (rosetta
+      (intent "admit one terminal Prompt")
+      (values least-authority)
+      (outcomes "one no-tool admission exists")
+      (who "Aegis and composer")
+      (what "command admission")
+      (when "evidence remains current")
+      (where Aegis)
+      (why "selection is not authority")
+      (how "decide and validate once")
+      (extent "Prompt only")
+      (examples "empty tool set admitted")))
+
+  (edge
+    (from model-evidence-joined)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "the exact claim lease remains live current under the same worker and the Prompt-specific Aegis request returns definite NotSent or one exact V2 refusal bound to packet selection resource action and operation; provider_call remains zero; TrustedWorkerV1 sends Fail once and Chronos returns exact owner settlement")
+
+    (rosetta
+      (intent "settle definite Prompt-authority refusal")
+      (values typed-authority no-orphaned-lease)
+      (outcomes "no Prompt is admitted")
+      (who "Aegis Chronos and composer")
+      (what "Prompt-Aegis refusal Fail")
+      (when "authority definitely refuses")
+      (where "Aegis and Chronos")
+      (why "authority refusal cannot orphan a live claim")
+      (how "bind refusal and Fail once")
+      (extent "provider_call zero")
+      (examples "stale epoch fails")))
+
+  (edge
+    (from model-evidence-joined)
+    (to prompt-aegis-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "the Prompt-specific Aegis decision may have crossed and its result is OutcomeUnknown Unavailable Malformed Conflict HistoryGap or Unauthenticated; retain the exact operation decision-input digest packet selection owner vector and counters; do not repeat the request; if the lease is definitively live send FenceUncertain once or observe its original operation")
+
+    (rosetta
+      (intent "fence uncertain Prompt authority")
+      (values no-duplicate-authority)
+      (outcomes "no provider call occurs")
+      (who "Aegis Chronos and composer")
+      (what "Prompt-Aegis recovery entry")
+      (when "decision truth is unknown")
+      (where "Aegis lookup")
+      (why "budget or decision may be consumed")
+      (how "retain and lookup original operation")
+      (extent "no retry")
+      (examples "lost Aegis reply")))
+
+  (edge
+    (from command-admitted)
+    (to prompt-dispatched)
+    (emit prompt-dispatched)
+    (precondition "immediately before send the exact workspace claim and heartbeat lineage remain live current same-worker; one provider qualification one Hestia runtime identity revision incarnation model readiness and fence still equal the selection; the Prompt Aegis epoch existing authenticated owner-channel receipt and decision expiry remain current; elapsed_ms is at most 300000 input_tokens 8192 output_tokens 4096 context_bytes 65536 output_bytes 65536 tools zero and every owner reply at most 1048576 bytes; Daimon durably records the prepared envelope and sends the caller-reserved operation once with provider_call exactly one and retry fallback alternate-provider and second-call counters zero")
+
+    (rosetta
+      (intent "send one Prompt")
+      (values single-effect)
+      (outcomes "one provider call is in owner custody")
+      (who "Daimon and composer")
+      (what "Prompt send")
+      (when "all inputs remain exact")
+      (where Daimon)
+      (why "execution must be bounded and attributable")
+      (how "prepare durably and send once")
+      (extent "one provider call zero tools")
+      (examples "Sent returns execution X")))
+
+  (edge
+    (from command-admitted)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "immediate pre-send revalidation definitively proves stale expired rotated cross-workspace saturated backpressured over-bound or wrong-owner claim heartbeat provider qualification Hestia runtime incarnation readiness fence Aegis epoch owner-channel receipt or decision expiry before Prompt send, or DaimonPromptPortV1 returns typed NotSent or a definite V2 refusal for the exact operation with provider_call zero retry zero fallback zero; the exact Chronos lease remains live current and owned by the same worker; TrustedWorkerV1 sends one Fail bound to that typed evidence and Chronos returns the exact settled owner disposition")
+
+    (rosetta
+      (intent "settle known pre-provider noncompletion")
+      (values typed-certainty no-orphaned-lease)
+      (outcomes "known failure cannot become success")
+      (who "Daimon Chronos and composer")
+      (what "Prompt NotSent or refusal Fail")
+      (when "provider call did not occur")
+      (where "Daimon and Chronos")
+      (why "NotSent is definitive but not retry permission")
+      (how "bind typed receipt and Fail once")
+      (extent "no retry")
+      (examples "transport NotSent settles Fail")))
+
+  (edge
+    (from command-admitted)
+    (to prompt-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "DaimonPromptPortV1 returns OutcomeUnknown Malformed Conflict Unavailable HistoryGap or Unauthenticated for the caller-reserved operation, or the lease disposition becomes uncertain; no Prompt is resent; if the claim is definitively live TrustedWorkerV1 sends FenceUncertain once or observes the original fence operation")
+
+    (rosetta
+      (intent "fence uncertain Prompt send")
+      (values maybe-preservation)
+      (outcomes "no second provider call occurs")
+      (who "Daimon Chronos and composer")
+      (what "Prompt uncertainty")
+      (when "send truth is unknown")
+      (where "owner lookup boundaries")
+      (why "unknown cannot authorize replay")
+      (how "retain operation and fence once")
+      (extent "no redispatch")
+      (examples "lost reply preserves operation")))
+
+  (edge
+    (from command-admitted)
+    (to pre-send-revalidation-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "immediate Prompt pre-send revalidation of workspace claim heartbeat provider qualification Hestia runtime incarnation readiness fence Aegis epoch existing authenticated owner-channel receipt decision expiry or exact bounds is unavailable contradictory OutcomeUnknown or otherwise inconclusive; provider_call remains zero; retain origin prompt-pre-send and send or observe one FenceUncertain without reauthorizing or dispatching")
+
+    (rosetta
+      (intent "fence uncertain Prompt freshness")
+      (values no-stale-send no-reauthorization)
+      (outcomes "provider_call remains zero")
+      (who "Chronos Hestia Aegis Daimon and composer")
+      (what "prompt-pre-send recovery entry")
+      (when "freshness cannot settle")
+      (where "owner lookups")
+      (why "Accepted earlier is not current permission")
+      (how "retain exact vector and fence once")
+      (extent "no send or refresh")
+      (examples "Hestia fence lookup unavailable")))
+
+  (edge
+    (from prompt-dispatched)
+    (to prompt-dispatched)
+    (emit heartbeat-recorded)
+    (precondition "the immutable claim and packet input revision remain unchanged; for the first heartbeat the claim revision and for every later heartbeat the prior owner-issued successor revision equals this request predecessor; Chronos returns an exact same-task same-incarnation same-attempt same-lease same-worker predecessor successor current-revision deadline receipt; any gap fork substitution stale receipt or owner uncertainty stops heartbeat")
+
+    (rosetta
+      (intent "maintain one live attempt revision lineage")
+      (values lease-freshness no-progress-inference)
+      (outcomes "one contiguous heartbeat receipt is retained")
+      (who "Chronos and composer")
+      (what "lease heartbeat")
+      (when "provider operation remains exact and lease live")
+      (where Chronos)
+      (why "long work needs current custody")
+      (how "bind predecessor and successor")
+      (extent "lease only")
+      (examples "heartbeat does not claim provider progress")))
+
+  (edge
+    (from prompt-dispatched)
+    (to result-bound)
+    (emit result-bound)
+    (precondition "Daimon returns one definitive Completed EndTurn for the original operation with provider_call one tool_call zero; daimon-agent-result-binding proves exact session turn execution task incarnation attempt terminal cursor bytes output digest and provider evidence; no pending contradictory or uncertain owner fact exists")
+
+    (rosetta
+      (intent "bind exact completion")
+      (values durable-result)
+      (outcomes "one result receipt exists")
+      (who "Daimon and verifier")
+      (what "result binding")
+      (when "completion is definitive")
+      (where Daimon)
+      (why "bytes alone are not completion")
+      (how "apply qualified child")
+      (extent "no publication")
+      (examples "output D binds execution X")))
+
+  (edge
+    (from prompt-dispatched)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Daimon returns one definitive typed Refused Nonconformant Failed Cancelled or TimedOut receipt for the original operation; Nonconformant is eligible only when independent owner evidence proves the exact original task incarnation attempt operation and definitive terminal provider-call disposition despite the exact wrong correlation class tag ordinal duplicate mixed-mode or malformed evidence; otherwise it enters prompt-recovery-fenced; provider_call is owner-recorded as zero or one tool_call zero retry zero fallback zero; the exact Chronos lease remains live current and owned by the same worker; TrustedWorkerV1 sends Fail once and validates the exact owner disposition")
+
+    (rosetta
+      (intent "settle definitive model noncompletion")
+      (values typed-outcomes no-orphaned-lease)
+      (outcomes "noncompletion remains distinct")
+      (who "Daimon Chronos and composer")
+      (what "known result Fail")
+      (when "terminal result is noncompletion")
+      (where "Daimon and Chronos")
+      (why "terminal is not successful")
+      (how "bind receipt and Fail once")
+      (extent "no publication")
+      (examples "TimedOut settles Fail")))
+
+  (edge
+    (from prompt-dispatched)
+    (to prompt-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "the provider or Daimon result is OutcomeUnknown Unavailable Conflict Malformed HistoryGap or Unauthenticated, a Fail reply is lost after send, or lease custody becomes uncertain; the Prompt Fail and Fence operations retain their original identities and none is replayed")
+
+    (rosetta
+      (intent "fence execution uncertainty")
+      (values maybe-preservation)
+      (outcomes "one uncertain effect remains inspectable")
+      (who "Daimon Chronos and composer")
+      (what "execution recovery")
+      (when "terminal truth is unknown")
+      (where "owner lookup")
+      (why "unknown cannot become failure or success")
+      (how "retain and observe original operations")
+      (extent "no retry")
+      (examples "provider reply loss fences")))
+
+  (edge
+    (from prompt-dispatched)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives after Prompt send; Chronos records an exact held or fenced attempt disposition without inferring provider cancellation; the original Daimon operation remains available for result and certainty lookup and no retry fallback publication or settlement occurs")
+
+    (rosetta
+      (intent "hold after external dispatch")
+      (values effect-custody universal-andon)
+      (outcomes "later effects stop while Prompt truth remains")
+      (who "any level Chronos Daimon and composer")
+      (what "post-dispatch hold")
+      (when "concern follows Prompt")
+      (where Pantheon)
+      (why "Andon cannot erase an effect")
+      (how "hold and preserve lookup")
+      (extent "no inferred cancellation")
+      (examples "disclosure concern")))
+
+  (edge
+    (from attempt-bound)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives after claim and before model-evidence join; Chronos records the exact held-attempt or owner-fence disposition for the live claim; no Hestia join Aegis decision provider call publication or settlement occurs")
+
+    (rosetta
+      (intent "hold after claim before model evidence")
+      (values universal-andon no-orphaned-lease)
+      (outcomes "the claim remains owner-held or fenced")
+      (who "any level Chronos and composer")
+      (what "attempt-frontier hold")
+      (when "concern follows claim")
+      (where Pantheon)
+      (why "claimed work must remain challengeable")
+      (how "stop next effect and retain owner disposition")
+      (extent "no later effect")
+      (examples "packet concern")))
+
+  (edge
+    (from model-evidence-joined)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives before Prompt Aegis decision; Chronos records an exact held or fenced attempt; selection remains evidence only and no authority provider publication or settlement effect occurs")
+
+    (rosetta
+      (intent "hold before Prompt authority")
+      (values universal-andon)
+      (outcomes "no Aegis request occurs")
+      (who "any level Chronos and composer")
+      (what "selection-frontier hold")
+      (when "concern follows selection")
+      (where Pantheon)
+      (why "fit evidence may be challenged")
+      (how "stop next effect and retain owner disposition")
+      (extent "no authority")
+      (examples "runtime posture concern")))
+
+  (edge
+    (from command-admitted)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives before Prompt send; Chronos records an exact held or fenced attempt; the admission is not exercised; provider_call retry fallback publication and settlement counters remain zero")
+
+    (rosetta
+      (intent "hold before Prompt dispatch")
+      (values universal-andon least-authority)
+      (outcomes "provider_call remains zero")
+      (who "any level Chronos and composer")
+      (what "command-frontier hold")
+      (when "concern precedes Prompt")
+      (where Pantheon)
+      (why "admission need not be exercised")
+      (how "stop dispatch and retain owner disposition")
+      (extent "no provider effect")
+      (examples "model-fit concern")))
+
+  (edge
+    (from result-bound)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives before publication Aegis decision; Chronos records an exact held or fenced attempt; the result and original Prompt certainty remain retained; no publication authority append or settlement occurs")
+
+    (rosetta
+      (intent "hold before publication authority")
+      (values universal-andon effect-custody)
+      (outcomes "result remains retained and unpublished")
+      (who "any level Chronos Daimon and composer")
+      (what "result-frontier hold")
+      (when "concern follows result")
+      (where Pantheon)
+      (why "content may require challenge")
+      (how "stop next effect and retain result truth")
+      (extent "no publication")
+      (examples "disclosure concern")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives after safety projection and before publication authority; Chronos records an exact held or fenced attempt; the source result safety receipt and inert render digest remain retained; no Aegis decision append settlement or regenerated render occurs")
+
+    (rosetta
+      (intent "hold after safety projection")
+      (values universal-andon safe-render)
+      (outcomes "the safety artifact remains evidence only")
+      (who "any level Chronos and composer")
+      (what "safety-frontier hold")
+      (when "concern follows safety qualification")
+      (where Pantheon)
+      (why "safety evidence may be challenged")
+      (how "stop publication authority and retain exact artifacts")
+      (extent "no regeneration or publication")
+      (examples "fixed-template field concern")))
+
+  (edge
+    (from publication-admitted)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives before Agora append; Chronos records an exact held or fenced attempt; the publication decision is not exercised and append retry settlement counters remain zero")
+
+    (rosetta
+      (intent "hold before Agora append")
+      (values universal-andon no-stale-mutation)
+      (outcomes "no message is appended")
+      (who "any level Chronos Agora and composer")
+      (what "publication-frontier hold")
+      (when "concern precedes append")
+      (where Pantheon)
+      (why "publication authority need not be exercised")
+      (how "stop append and retain decision truth")
+      (extent "no publication")
+      (examples "addressed-set concern")))
+
+  (edge
+    (from publication-settled)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives after durable publication and before Chronos Complete; Chronos records an exact held or fenced attempt; the message and original operation remain durable owner truth; no Complete Fail retry rollback deletion or inferred cancellation occurs")
+
+    (rosetta
+      (intent "hold after publication before settlement")
+      (values universal-andon durable-evidence)
+      (outcomes "message remains true and task remains unsettled")
+      (who "any level Chronos Agora and composer")
+      (what "settlement-frontier hold")
+      (when "concern follows publication")
+      (where Pantheon)
+      (why "published evidence may still be contested")
+      (how "stop settlement and preserve message truth")
+      (extent "no rollback or settlement")
+      (examples "verifier dissent")))
+
+  (edge
+    (from chronos-settled)
+    (to andon-held)
+    (emit andon-held)
+    (precondition "an attributed Andon concern arrives after exact Chronos settlement; the owner receipt and resulting status remain unchanged; the child saga records the post-settlement concern without rollback reopening cancellation acceptance Done or automatic continuation")
+
+    (rosetta
+      (intent "retain a safe post-settlement Andon")
+      (values universal-andon owner-truth)
+      (outcomes "settlement remains exact while concern is visible")
+      (who "any level Chronos and composer")
+      (what "post-settlement concern")
+      (when "concern follows owner settlement")
+      (where Pantheon)
+      (why "Andon accessibility must not falsify owner history")
+      (how "open child saga without mutation")
+      (extent "read-only concern; no rollback")
+      (examples "review concern after ReadyForReview")))
+
+  (edge
+    (from result-bound)
+    (to publication-safety-qualified)
+    (emit publication-safety-qualified)
+    (precondition "the exact Completed result workspace packet task incarnation attempt operation output digest evidence digest output byte count token count and owner reference are independently bound; the fixed-template verifier selects only those owner-receipt scalars and constructs the one exact bounded ASCII record; any extra missing noncanonical raw-output URL mention markup path credential control bidi terminal callback tool command or human-attribution field or byte refuses")
+
+    (rosetta
+      (intent "qualify inert bounded publication bytes")
+      (values safe-render no-active-content)
+      (outcomes "one PublicationSafetyReceiptV1 exists")
+      (who "fixed-template verifier")
+      (what "publication safety projection")
+      (when "result is exact")
+      (where "pure bounded safety boundary")
+      (why "raw model bytes cannot be published directly")
+      (how "encode the fixed template and reject every extra byte")
+      (extent "no authority or publication")
+      (examples "inert plaintext render qualifies")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to publication-admitted)
+    (emit publication-admitted)
+    (precondition "the exact workspace lease heartbeat lineage and existing qualified authenticated Chronos Hestia Aegis Daimon and Agora owner-channel receipts remain current; PublicationSafetyReceiptV1 byte-identically binds the fixed content-free template to the result owner scalars; Moira proves current admitted actor participation; the owner constructs one ActorPublicationV1 from that record; a separate fresh qualified Aegis V2 decision binds the exact Agora action resource operation room actor expected revision render digest workspace channel epoch and expiry; Prompt ToolAdmissionSetV1 is not reused widened combined or replayed")
+
+    (rosetta
+      (intent "admit separate safe publication authority")
+      (values separate-authority attribution safe-render)
+      (outcomes "one publication operation is ready")
+      (who "Aegis Agora Moira and composer")
+      (what "publication admission")
+      (when "safety receipt and owner facts are exact")
+      (where "actor publication boundary")
+      (why "Prompt authority and raw output cannot publish")
+      (how "bind safety actor and fresh decision")
+      (extent "one zero-retry operation")
+      (examples "P differs from Prompt Q")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "PublicationSafetyReceiptV1 fixed-template validation refuses or the fresh publication Aegis decision or actor-publication preparation returns exact NotSent or typed refusal before any Agora append; publication retry equals zero; the exact workspace Chronos lease remains live current under the same worker and current qualified authenticated owner channel receipt; TrustedWorkerV1 sends Fail once bound to the exact refusal and Chronos returns exact owner settlement")
+
+    (rosetta
+      (intent "settle definite prepublication noncompletion")
+      (values zero-retry no-orphaned-lease)
+      (outcomes "no message or success is invented")
+      (who "Aegis Agora Chronos and composer")
+      (what "publication preparation Fail")
+      (when "append did not occur")
+      (where "publication and Chronos")
+      (why "definite refusal cannot reach review")
+      (how "bind and Fail once")
+      (extent "no republish")
+      (examples "disclosure refusal")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to agora-aegis-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "the fresh publication-specific Aegis decision may have crossed without a definitive receipt or workspace lease owner-channel or fixed-template binding custody becomes uncertain; neither the Aegis decision fixed-template projection nor any Agora operation is repeated; the original identities remain fenced")
+
+    (rosetta
+      (intent "fence publication-admission uncertainty")
+      (values no-blind-retry)
+      (outcomes "no append is attempted by inference")
+      (who "Aegis Chronos and composer")
+      (what "publication authority uncertainty")
+      (when "decision truth is unknown")
+      (where "owner lookup")
+      (why "authority consumption may have occurred")
+      (how "retain original operation")
+      (extent "no retry")
+      (examples "lost Aegis reply")))
+
+  (edge
+    (from publication-admitted)
+    (to publication-settled)
+    (emit publication-settled)
+    (precondition "immediately before send the exact workspace claim heartbeat lineage one provider qualification Hestia runtime incarnation readiness fence fixed-template receipt Agora actor participation Aegis epoch existing authenticated owner-channel receipts and publication-decision expiry remain current; ActorPublicationV1 contains only the fixed template; Agora receives the caller-reserved operation once and returns Committed or PreviouslyCommitted evidence, or read-only lookup of that original operation proves the exact matching receipt; append_count is one retry zero and room message sequence revision actor render task attempt and digests all agree")
+
+    (rosetta
+      (intent "settle durable publication")
+      (values owner-truth durable-visibility)
+      (outcomes "one exact message exists")
+      (who "Agora and composer")
+      (what "publication settlement")
+      (when "owner evidence is durable")
+      (where Agora)
+      (why "transport success is insufficient")
+      (how "validate owner receipt")
+      (extent "one message")
+      (examples "Committed M")))
+
+  (edge
+    (from publication-admitted)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "immediate Agora pre-send revalidation definitively proves stale expired rotated cross-workspace saturated backpressured over-bound or wrong-owner claim heartbeat provider qualification Hestia runtime incarnation readiness fence fixed-template receipt actor participation Aegis epoch owner-channel receipt or decision expiry before append, or Agora returns typed NotSent for the exact caller-reserved publication operation and proves no append; retry equals zero; the exact Chronos lease remains live current under the same worker; TrustedWorkerV1 sends Fail once and validates the exact owner disposition")
+
+    (rosetta
+      (intent "settle zero-retry publication NotSent")
+      (values zero-retry typed-certainty)
+      (outcomes "NotSent does not authorize republish")
+      (who "Agora Chronos and composer")
+      (what "publication NotSent Fail")
+      (when "append definitely did not cross")
+      (where "Agora and Chronos")
+      (why "declared zero-retry policy is exact")
+      (how "Fail once")
+      (extent "no new offer")
+      (examples "connection refusal settles Fail")))
+
+  (edge
+    (from publication-admitted)
+    (to agora-publication-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Agora returns OutcomeUnknown Malformed Conflict Unavailable HistoryGap Unauthenticated or Absent for the original publication operation, or lease custody becomes uncertain; no status authorizes a new offer; the original operation remains fenced and read-only lookup is the only permitted recovery")
+
+    (rosetta
+      (intent "fence publication uncertainty")
+      (values no-duplicate-message)
+      (outcomes "the message is not republished")
+      (who "Agora Chronos and composer")
+      (what "publication recovery")
+      (when "durable truth is not exact")
+      (where "Agora lookup")
+      (why "absence is not retry permission")
+      (how "observe original operation")
+      (extent "no resend")
+      (examples "OutcomeUnknown remains fenced")))
+
+  (edge
+    (from publication-admitted)
+    (to pre-send-revalidation-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "immediate Agora pre-send revalidation of workspace claim heartbeat provider qualification Hestia runtime incarnation readiness fence fixed-template receipt actor participation Aegis epoch existing authenticated owner-channel receipts decision expiry or exact bounds is unavailable contradictory OutcomeUnknown or otherwise inconclusive before append; append_count remains zero; retain origin agora-pre-send and send or observe one FenceUncertain without reauthorization or publication")
+
+    (rosetta
+      (intent "fence uncertain Agora freshness")
+      (values no-stale-send no-reauthorization)
+      (outcomes "append_count remains zero")
+      (who "Chronos Hestia Aegis Agora and composer")
+      (what "agora-pre-send recovery entry")
+      (when "freshness cannot settle")
+      (where "owner lookups")
+      (why "Accepted earlier is not current permission")
+      (how "retain exact vector and fence once")
+      (extent "no append or refresh")
+      (examples "Aegis expiry observation unavailable")))
+
+  (edge
+    (from publication-settled)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "the exact claim packet selection command admission separate publication decision Daimon result Moira participation and Agora message pass j1-strict-review-evidence; the immutable claim and packet input revision plus every heartbeat predecessor successor receipt form one unbroken same-incarnation same-attempt same-lease same-worker chain to the exact current revision; the lease remains live; TrustedWorkerV1 sends Complete once and Chronos proves ReadyForReview for that attempt")
+
+    (rosetta
+      (intent "settle exact technical success")
+      (values exact-settlement human-separation)
+      (outcomes "ReadyForReview is owner truth")
+      (who "Chronos composer and verifier")
+      (what "Complete settlement")
+      (when "strict evidence and revision lineage pass")
+      (where Chronos)
+      (why "publication must precede technical settlement")
+      (how "Complete once and validate receipt")
+      (extent "no Done or acceptance")
+      (examples "attempt awaits human review")))
+
+  (edge
+    (from publication-settled)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "strict evidence or heartbeat lineage is missing ambiguous retention-gapped or OutcomeUnknown, the Complete operation may have crossed without a definitive Chronos receipt, or lease custody becomes uncertain; Complete is not resent and no success is inferred")
+
+    (rosetta
+      (intent "fence settlement uncertainty")
+      (values maybe-preservation)
+      (outcomes "ReadyForReview remains unclaimed")
+      (who "Chronos and composer")
+      (what "settlement recovery")
+      (when "evidence or effect truth is unknown")
+      (where "owner lookup")
+      (why "unknown is not completion")
+      (how "retain original identities")
+      (extent "no resend")
+      (examples "lost Complete reply fences")))
+
+  (edge
+    (from attempt-bound)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "a definitive packet provider Hestia or task-fit refusal exists under a live lease but the resulting Chronos Fail operation may have crossed without an exact owner receipt; retain settlement kind Fail original operation refusal digest attempt lease predecessor revision and counters; never resend Fail")
+
+    (rosetta
+      (intent "fence uncertain model-evidence Fail")
+      (values no-duplicate-settlement)
+      (outcomes "the live claim is not orphaned by inference")
+      (who "Chronos and composer")
+      (what "model-evidence Fail recovery entry")
+      (when "Fail reply is unknown")
+      (where "Chronos lookup")
+      (why "lost Fail reply is not retry permission")
+      (how "lookup the original settlement")
+      (extent "no resend")
+      (examples "packet refusal Fail reply lost")))
+
+  (edge
+    (from model-evidence-joined)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "a definite Prompt-Aegis NotSent or refusal exists under a live lease but the Chronos Fail operation may have crossed without an exact owner receipt; retain original settlement identity authority refusal digest attempt lease revision and counters; never resend Fail")
+
+    (rosetta
+      (intent "fence uncertain authority-refusal Fail")
+      (values no-duplicate-settlement)
+      (outcomes "no provider call or settlement replay occurs")
+      (who "Chronos Aegis and composer")
+      (what "Prompt-Aegis Fail recovery entry")
+      (when "Fail reply is unknown")
+      (where "Chronos lookup")
+      (why "settlement certainty is separate from refusal certainty")
+      (how "lookup original Fail")
+      (extent "no resend")
+      (examples "stale-epoch Fail reply lost")))
+
+  (edge
+    (from command-admitted)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Daimon Prompt definite NotSent or refusal is exact with provider_call zero but the Chronos Fail operation may have crossed without an exact owner receipt; retain original Fail operation noncompletion digest attempt lease revision and counters; no Prompt or Fail is repeated")
+
+    (rosetta
+      (intent "fence uncertain pre-provider Fail")
+      (values no-duplicate-settlement)
+      (outcomes "provider_call remains zero")
+      (who "Daimon Chronos and composer")
+      (what "Prompt-NotSent Fail recovery entry")
+      (when "Fail truth is unknown")
+      (where "Chronos lookup")
+      (why "known NotSent does not make Fail replay safe")
+      (how "lookup original Fail")
+      (extent "no resend")
+      (examples "Fail reply lost")))
+
+  (edge
+    (from prompt-dispatched)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "one independently exact Refused Failed Cancelled TimedOut or bound Nonconformant result exists but the Chronos Fail operation may have crossed without owner receipt; retain original Fail identity result digest attempt lease revision and counters; no Prompt or Fail is repeated")
+
+    (rosetta
+      (intent "fence uncertain result Fail")
+      (values no-duplicate-settlement)
+      (outcomes "terminal noncompletion remains exact")
+      (who "Daimon Chronos and composer")
+      (what "result Fail recovery entry")
+      (when "Fail reply is unknown")
+      (where "Chronos lookup")
+      (why "known result and settlement certainty are separate")
+      (how "lookup original Fail")
+      (extent "no resend")
+      (examples "TimedOut Fail reply lost")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "one definite fixed-template publication-authority or preparation NotSent or refusal exists before append but the Chronos Fail operation may have crossed without owner receipt; retain original Fail identity template or refusal digest workspace attempt lease revision and counters; neither template projection authority publication nor Fail is repeated")
+
+    (rosetta
+      (intent "fence uncertain prepublication Fail")
+      (values no-duplicate-settlement)
+      (outcomes "no append or settlement replay occurs")
+      (who "Aegis Agora Chronos and composer")
+      (what "prepublication Fail recovery entry")
+      (when "Fail reply is unknown")
+      (where "Chronos lookup")
+      (why "known refusal does not settle task")
+      (how "lookup original Fail")
+      (extent "no resend")
+      (examples "disclosure Fail reply lost")))
+
+  (edge
+    (from publication-admitted)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Agora typed NotSent is exact with append and retry zero but the Chronos Fail operation may have crossed without owner receipt; retain original Fail identity NotSent digest attempt lease revision and counters; neither publication nor Fail is repeated")
+
+    (rosetta
+      (intent "fence uncertain publication-NotSent Fail")
+      (values zero-retry no-duplicate-settlement)
+      (outcomes "no republish or Fail replay occurs")
+      (who "Agora Chronos and composer")
+      (what "publication Fail recovery entry")
+      (when "Fail reply is unknown")
+      (where "Chronos lookup")
+      (why "two certainty boundaries remain distinct")
+      (how "lookup original Fail")
+      (extent "no resend")
+      (examples "publication Fail reply lost")))
+
+  (edge
+    (from attempt-bound)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned and names exact task incarnation attempt current revision and disposition before later effects; the composer sends no worker mutation")
+
+    (rosetta
+      (intent "observe ended custody")
+      (values owner-sovereignty)
+      (outcomes "packet grants no authority")
+      (who "Chronos and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "former custody cannot mutate")
+      (how "retain receipt")
+      (extent read-only)
+      (examples "expiry observed")))
+
+  (edge
+    (from model-evidence-joined)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned and names exact task incarnation attempt current revision and disposition; selection remains evidence only and no Aegis or worker mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody after selection")
+      (values owner-sovereignty)
+      (outcomes "selection cannot revive lease")
+      (who "Chronos and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "fit is not custody")
+      (how "retain receipt")
+      (extent read-only)
+      (examples "release observed")))
+
+  (edge
+    (from command-admitted)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned before Prompt dispatch; admission is not exercised and no Fail release heartbeat or other worker mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody before Prompt")
+      (values no-stale-mutation)
+      (outcomes "unused admission stops")
+      (who "Chronos and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "admission is not ownership")
+      (how "retain receipt")
+      (extent read-only)
+      (examples "reassignment observed")))
+
+  (edge
+    (from prompt-dispatched)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned after Prompt dispatch; original Daimon operation remains available for read-only certainty and result lookup; no Fail fence release heartbeat retry fallback publication or settlement is sent")
+
+    (rosetta
+      (intent "observe ended custody while retaining effect truth")
+      (values owner-sovereignty effect-custody)
+      (outcomes "Prompt lookup remains exact")
+      (who "Chronos Daimon and composer")
+      (what "owner observation")
+      (when "lease ends after dispatch")
+      (where "owner lookup")
+      (why "ended custody does not erase effect")
+      (how "retain identities and stop")
+      (extent read-only)
+      (examples "expiry during call")))
+
+  (edge
+    (from result-bound)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned; result remains evidence only and no publication Fail or settlement mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody after result")
+      (values owner-sovereignty)
+      (outcomes "result cannot publish")
+      (who "Chronos and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "result is not custody")
+      (how "retain receipt")
+      (extent read-only)
+      (examples "fenced result stops")))
+
+  (edge
+    (from publication-safety-qualified)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original workspace lease expired was released fenced or reassigned after fixed-template qualification; the content-free receipt remains evidence only and no publication authority append Fail or settlement mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody after fixed-template qualification")
+      (values owner-sovereignty)
+      (outcomes "the content-free record cannot publish")
+      (who "Chronos and composer")
+      (what "safety-frontier owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "fixed evidence is not custody")
+      (how "retain owner receipt")
+      (extent read-only)
+      (examples "fenced record stops")))
+
+  (edge
+    (from publication-admitted)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned before Agora append; publication decision is not exercised and no worker or publication mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody before publication")
+      (values no-stale-mutation)
+      (outcomes "publication stops")
+      (who "Chronos and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "publication authority cannot revive task custody")
+      (how "retain receipt")
+      (extent read-only)
+      (examples "release before append")))
+
+  (edge
+    (from publication-settled)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos definitively proves the original lease expired was released fenced or was reassigned after durable publication; the message remains true owner evidence and no Complete Fail release or cleanup mutation occurs")
+
+    (rosetta
+      (intent "observe ended custody after publication")
+      (values owner-sovereignty durable-evidence)
+      (outcomes "message remains visible without task settlement")
+      (who "Chronos Agora and composer")
+      (what "owner observation")
+      (when "lease is ended")
+      (where Chronos)
+      (why "message truth does not revive custody")
+      (how "retain both receipts")
+      (extent read-only)
+      (examples "expired attempt remains unsettled")))
+
+  (edge
+    (from claim-recovery-fenced)
+    (to attempt-bound)
+    (emit attempt-bound)
+    (precondition "Chronos lookup of the original ClaimTask operation returns matching Claimed with exact task incarnation attempt worker lease claim revision deadline registry digest and input digest; no ClaimTask is resent; the ExecutionPacketV1 validator freezes the distinct packet from that recovered receipt")
+
+    (rosetta
+      (intent "recover an exact original claim")
+      (values owner-truth no-redispatch)
+      (outcomes "the recovered claim advances once")
+      (who "Chronos and composer")
+      (what "ClaimTask recovery success")
+      (when "lookup proves matching Claimed")
+      (where "Chronos lookup")
+      (why "owner evidence can recover a lost reply")
+      (how "validate the original receipt and packet")
+      (extent "no new claim")
+      (examples "matching attempt three recovers")))
+
+  (edge
+    (from claim-recovery-fenced)
+    (to refused)
+    (emit adapter-refused)
+    (precondition "Chronos lookup of the original ClaimTask returns NotSent Refused or NotFoundQualified for the exact operation and input digest; no claim or lease exists and no ClaimTask retry or worker settlement occurs")
+
+    (rosetta
+      (intent "settle definite claim absence without retry")
+      (values typed-certainty)
+      (outcomes "no attempt is invented")
+      (who "Chronos and composer")
+      (what "ClaimTask recovery refusal")
+      (when "owner proves no claim")
+      (where "Chronos lookup")
+      (why "definite absence is not retry policy")
+      (how "retain owner disposition")
+      (extent "no mutation")
+      (examples "NotSent remains unclaimed")))
+
+  (edge
+    (from claim-recovery-fenced)
+    (to claim-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "ClaimTask lookup returns Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or a mismatched Claimed receipt; claim lookup count and reconciliation age increase while every mutation counter remains unchanged")
+
+    (rosetta
+      (intent "retain unresolved claim uncertainty")
+      (values epistemic-honesty)
+      (outcomes "claim remains fenced")
+      (who "Chronos and operator")
+      (what "ClaimTask unresolved lookup")
+      (when "owner truth cannot settle")
+      (where "Chronos lookup")
+      (why "mismatch cannot authorize work")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "HistoryGap remains fenced")))
+
+  (edge
+    (from model-evidence-recovery-fenced)
+    (to model-evidence-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "bounded Daimon Hestia or Chronos fence lookup remains inconclusive unavailable contradictory stale retention-gapped Pending OutcomeUnknown or HistoryGap; the exact missing-evidence identities original FenceUncertain operation lookup count and reconciliation age are retained; no selection Aegis decision provider call or fence resend occurs")
+
+    (rosetta
+      (intent "retain unresolved model-evidence fence")
+      (values epistemic-honesty)
+      (outcomes "the parent instance never retroactively advances")
+      (who "Chronos Daimon Hestia and operator")
+      (what "model-evidence recovery observation")
+      (when "evidence remains inconclusive")
+      (where "owner lookups")
+      (why "later availability cannot rewrite the fenced attempt")
+      (how "observe exact identities only")
+      (extent read-only)
+      (examples "Hestia HistoryGap remains fenced")))
+
+  (edge
+    (from model-evidence-recovery-fenced)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos lookup of the original model-evidence FenceUncertain operation returns exact matching Fenced for the same workspace task incarnation attempt lease operation missing-evidence digest and counters; no fence is resent and the owner disposition remains authoritative")
+
+    (rosetta
+      (intent "recover exact model-evidence fence")
+      (values owner-sovereignty no-duplicate-settlement)
+      (outcomes "the attempt is owner-fenced")
+      (who "Chronos and composer")
+      (what "model-evidence fence recovery")
+      (when "lookup proves matching Fenced")
+      (where "Chronos lookup")
+      (why "owner fence closes the uncertain attempt")
+      (how "retain exact receipt")
+      (extent "no resend")
+      (examples "matching model-evidence fence recovers")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to command-admitted)
+    (emit command-admitted)
+    (precondition "Aegis lookup of the original Prompt decision operation returns matching Accepted with exact workspace packet selection resource action principal owner vector decision expiry and input digest; immediate current claim heartbeat provider Hestia epoch owner-channel and expiry checks pass; no decision request is repeated; the ToolAdmissionSetV1 validator constructs the exact terminal no-tool artifact")
+
+    (rosetta
+      (intent "recover exact Prompt authority")
+      (values owner-truth no-duplicate-authority)
+      (outcomes "one command admission is recovered")
+      (who "Aegis and composer")
+      (what "Prompt-Aegis recovery success")
+      (when "lookup proves matching Accepted")
+      (where "Aegis lookup")
+      (why "owner evidence can recover a lost reply")
+      (how "validate decision then admission")
+      (extent "no repeated decision")
+      (examples "matching decision recovers")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Aegis lookup returns definite NotSent or one exact V2 refusal for the original Prompt decision and input digest, or returns Accepted whose immediate revalidation definitively proves stale expired rotated cross-workspace or wrong-owner before use; provider_call remains zero; the exact Chronos lease is independently observed live current and same-worker; TrustedWorkerV1 sends Fail once and Chronos returns exact settlement without reauthorization")
+
+    (rosetta
+      (intent "settle recovered definite Prompt-authority refusal")
+      (values typed-authority no-orphaned-lease)
+      (outcomes "the live attempt fails without provider work")
+      (who "Aegis Chronos and composer")
+      (what "Prompt-Aegis recovery Fail")
+      (when "lookup proves nonacceptance")
+      (where "Aegis and Chronos")
+      (why "definite refusal still requires lease settlement")
+      (how "bind refusal and Fail once")
+      (extent "provider_call zero")
+      (examples "NotSent fails live attempt")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to prompt-aegis-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup returns Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated a mismatched Accepted or impossible reply; decision lookup count and reconciliation age increase while decision send provider-call and settlement counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved Prompt authority")
+      (values maybe-preservation)
+      (outcomes "no provider call occurs")
+      (who "Aegis and operator")
+      (what "Prompt-Aegis unresolved lookup")
+      (when "decision truth cannot settle")
+      (where "Aegis lookup")
+      (why "unknown decision cannot be replayed")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "OutcomeUnknown remains fenced")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup proves definite Prompt-decision NotSent or refusal and a live lease, but the resulting Chronos Fail may have crossed without owner receipt; retain the original Fail operation refusal digest attempt lease revision and counters; do not resend Fail")
+
+    (rosetta
+      (intent "move recovered authority refusal to settlement recovery")
+      (values no-duplicate-settlement)
+      (outcomes "authority truth stays definite while Fail truth stays unknown")
+      (who "Aegis Chronos and composer")
+      (what "Prompt-Aegis to Fail recovery")
+      (when "Fail reply is lost")
+      (where "Chronos lookup")
+      (why "certainty is stage-specific")
+      (how "retain original Fail")
+      (extent "no resend")
+      (examples "recovered NotSent Fail is unknown")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to pre-send-revalidation-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup recovers matching Accepted but immediate workspace claim heartbeat provider Hestia epoch owner-channel or expiry truth is uncertain; no decision refresh or Prompt occurs; retain origin prompt-pre-send and issue or observe one FenceUncertain")
+
+    (rosetta
+      (intent "fence uncertain freshness after recovered Prompt authority")
+      (values no-reauthorization no-stale-send)
+      (outcomes "provider_call remains zero")
+      (who "Chronos Hestia Aegis and composer")
+      (what "recovered Prompt pre-send fence")
+      (when "Accepted is not currently usable")
+      (where "owner lookups")
+      (why "recovery is not reauthorization")
+      (how "retain decision and fence")
+      (extent "no send")
+      (examples "recovered decision expiry uncertain")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to result-bound)
+    (emit result-bound)
+    (precondition "Daimon lookup of the original Prompt operation returns matching Completed with exact task attempt operation execution session turn cursor output bytes digest evidence and provider_call one; no Prompt is repeated and daimon-agent-result-binding independently validates the receipt")
+
+    (rosetta
+      (intent "recover exact Prompt completion")
+      (values owner-truth single-provider-call)
+      (outcomes "one result binding is recovered")
+      (who "Daimon and composer")
+      (what "Prompt recovery success")
+      (when "lookup proves matching Completed")
+      (where "Daimon lookup")
+      (why "owner result can recover a lost reply")
+      (how "validate exact result")
+      (extent "provider_call one no resend")
+      (examples "Completed output D recovers")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Daimon lookup returns typed NotSent Refused Failed Cancelled TimedOut or Nonconformant for the original Prompt; Nonconformant is eligible only when independent owner evidence proves exact original task incarnation attempt operation and definitive terminal provider-call disposition; the exact Chronos lease is independently live current same-worker; TrustedWorkerV1 sends Fail once and validates settlement")
+
+    (rosetta
+      (intent "settle recovered known Prompt noncompletion")
+      (values typed-outcomes no-orphaned-lease)
+      (outcomes "only independently bound noncompletion may Fail")
+      (who "Daimon Chronos and composer")
+      (what "Prompt recovery Fail")
+      (when "lookup proves exact known noncompletion")
+      (where "Daimon and Chronos")
+      (why "unbound Nonconformant is uncertainty")
+      (how "prove binding then Fail once")
+      (extent "no retry or fallback")
+      (examples "bound Nonconformant fails")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to prompt-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Daimon lookup returns Running Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated a mismatched Completed or Nonconformant without independent exact task attempt operation and terminal binding; lookup and reconciliation counters increase while provider_call remains owner-recorded zero or one and retry fallback settlement counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved Prompt truth")
+      (values maybe-preservation)
+      (outcomes "provider_call never exceeds one")
+      (who "Daimon and operator")
+      (what "Prompt unresolved lookup")
+      (when "result truth cannot settle")
+      (where "Daimon lookup")
+      (why "unbound reply cannot become failure or success")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "unbound Nonconformant fences")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Daimon lookup proves exact known noncompletion and a live lease, including only independently bound Nonconformant, but the resulting Chronos Fail may have crossed without owner receipt; retain the original Fail operation result digest attempt lease revision and counters; do not resend Fail")
+
+    (rosetta
+      (intent "move recovered Prompt noncompletion to settlement recovery")
+      (values no-duplicate-settlement)
+      (outcomes "result truth stays definite while Fail truth stays unknown")
+      (who "Daimon Chronos and composer")
+      (what "Prompt to Fail recovery")
+      (when "Fail reply is lost")
+      (where "Chronos lookup")
+      (why "known result does not settle task")
+      (how "retain original Fail")
+      (extent "no resend")
+      (examples "recovered TimedOut Fail is unknown")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to publication-admitted)
+    (emit publication-admitted)
+    (precondition "Aegis lookup of the original publication decision returns matching Accepted with exact workspace fixed-template proposal room actor revision render digest resource action owner vector expiry and input digest; immediate claim heartbeat Hestia actor epoch owner-channel safety and expiry checks pass; no decision is repeated and the original ActorPublicationV1 remains byte-identical")
+
+    (rosetta
+      (intent "recover exact publication authority")
+      (values separate-authority no-duplicate-authority)
+      (outcomes "the original publication may advance once")
+      (who "Aegis and composer")
+      (what "Agora-Aegis recovery success")
+      (when "lookup proves matching Accepted")
+      (where "Aegis lookup")
+      (why "owner evidence can recover a lost reply")
+      (how "validate exact decision")
+      (extent "no repeat")
+      (examples "publication decision recovers")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Aegis lookup returns definite NotSent or exact V2 refusal for the original publication decision, or returns Accepted whose immediate revalidation definitively proves stale expired rotated cross-workspace or wrong-owner before append; no append exists; the exact Chronos lease is independently live current same-worker; TrustedWorkerV1 sends Fail once and validates exact owner settlement without reauthorization")
+
+    (rosetta
+      (intent "settle recovered publication-authority refusal")
+      (values typed-authority no-orphaned-lease)
+      (outcomes "no message is invented")
+      (who "Aegis Chronos and composer")
+      (what "Agora-Aegis recovery Fail")
+      (when "lookup proves nonacceptance")
+      (where "Aegis and Chronos")
+      (why "live claim needs owner settlement")
+      (how "bind refusal and Fail once")
+      (extent "no append")
+      (examples "policy refusal fails")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to agora-aegis-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup returns Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated mismatch or impossible reply; lookup and reconciliation counters increase while decision send append and settlement counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved publication authority")
+      (values maybe-preservation)
+      (outcomes "no append occurs")
+      (who "Aegis and operator")
+      (what "Agora-Aegis unresolved lookup")
+      (when "decision truth cannot settle")
+      (where "Aegis lookup")
+      (why "unknown authority cannot publish")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "HistoryGap remains fenced")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup proves definite publication-decision NotSent or refusal and a live lease, but the resulting Chronos Fail may have crossed without owner receipt; retain the original Fail operation refusal digest attempt lease revision and counters; do not resend Fail")
+
+    (rosetta
+      (intent "move recovered publication refusal to settlement recovery")
+      (values no-duplicate-settlement)
+      (outcomes "authority truth stays definite while Fail truth stays unknown")
+      (who "Aegis Chronos and composer")
+      (what "Agora-Aegis to Fail recovery")
+      (when "Fail reply is lost")
+      (where "Chronos lookup")
+      (why "known refusal does not settle task")
+      (how "retain original Fail")
+      (extent "no resend")
+      (examples "publication refusal Fail is unknown")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to pre-send-revalidation-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Aegis lookup recovers matching Accepted but immediate workspace claim heartbeat Hestia actor safety owner-channel or expiry truth is uncertain; no decision refresh or append occurs; retain origin agora-pre-send and issue or observe one FenceUncertain")
+
+    (rosetta
+      (intent "fence uncertain freshness after recovered publication authority")
+      (values no-reauthorization no-stale-send)
+      (outcomes "append_count remains zero")
+      (who "Chronos Hestia Aegis Agora and composer")
+      (what "recovered Agora pre-send fence")
+      (when "Accepted is not currently usable")
+      (where "owner lookups")
+      (why "recovery is not reauthorization")
+      (how "retain decision and fence")
+      (extent "no append")
+      (examples "recovered actor channel uncertain")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to publication-settled)
+    (emit publication-settled)
+    (precondition "Agora observation of the original publication operation returns exact matching Committed or PreviouslyCommitted evidence with identical request digest room message sequence revision actor body task and attempt; no publication is repeated")
+
+    (rosetta
+      (intent "recover durable publication")
+      (values owner-truth no-duplicate-message)
+      (outcomes "one message receipt is recovered")
+      (who "Agora and composer")
+      (what "publication recovery success")
+      (when "observation proves exact durable message")
+      (where "Agora observation")
+      (why "owner evidence can recover a lost reply")
+      (how "validate exact receipt")
+      (extent "zero retries")
+      (examples "Committed M recovers")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Agora observation returns typed NotSent for the exact original operation and proves no append; publication retry remains zero; the exact Chronos lease is independently live current same-worker; TrustedWorkerV1 sends Fail once and validates owner settlement")
+
+    (rosetta
+      (intent "settle recovered publication NotSent")
+      (values zero-retry no-orphaned-lease)
+      (outcomes "no new offer occurs")
+      (who "Agora Chronos and composer")
+      (what "publication recovery Fail")
+      (when "owner proves NotSent")
+      (where "Agora and Chronos")
+      (why "zero-retry policy remains exact")
+      (how "bind NotSent and Fail once")
+      (extent "no republish")
+      (examples "NotSent fails live attempt")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to agora-publication-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Agora observation returns Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated Absent or mismatched durable evidence; lookup and reconciliation counters increase while append retry and settlement counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved publication truth")
+      (values maybe-preservation)
+      (outcomes "no message is republished")
+      (who "Agora and operator")
+      (what "publication unresolved observation")
+      (when "durability cannot settle")
+      (where "Agora observation")
+      (why "Absent is not permission")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "Absent remains fenced")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Agora observation proves exact publication NotSent and a live lease with retry zero, but the resulting Chronos Fail may have crossed without owner receipt; retain original Fail operation NotSent digest attempt lease revision and counters; do not resend publication or Fail")
+
+    (rosetta
+      (intent "move recovered publication NotSent to settlement recovery")
+      (values zero-retry no-duplicate-settlement)
+      (outcomes "publication truth stays definite while Fail truth stays unknown")
+      (who "Agora Chronos and composer")
+      (what "publication to Fail recovery")
+      (when "Fail reply is lost")
+      (where "Chronos lookup")
+      (why "known NotSent does not settle task")
+      (how "retain original Fail")
+      (extent "no resend")
+      (examples "publication NotSent Fail is unknown")))
+
+  (edge
+    (from chronos-settlement-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "Chronos lookup of the original settlement operation returns exact matching Complete or Fail owner receipt with identical task incarnation attempt lease predecessor revision evidence digest operation and expected result; no worker mutation is repeated")
+
+    (rosetta
+      (intent "recover exact terminal settlement")
+      (values owner-truth no-duplicate-settlement)
+      (outcomes "one owner settlement is recovered")
+      (who "Chronos and composer")
+      (what "settlement recovery success")
+      (when "lookup proves matching Complete or Fail")
+      (where "Chronos lookup")
+      (why "owner evidence can recover a lost reply")
+      (how "validate exact receipt")
+      (extent "no resend")
+      (examples "matching Complete recovers")))
+
+  (edge
+    (from chronos-settlement-recovery-fenced)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos lookup of the original FenceUncertain operation returns exact matching Fenced owner receipt for the same task incarnation attempt lease operation and evidence digest; no fence is resent and the owner disposition remains authoritative")
+
+    (rosetta
+      (intent "recover exact owner fence")
+      (values owner-sovereignty no-duplicate-settlement)
+      (outcomes "the attempt is owner-fenced")
+      (who "Chronos and composer")
+      (what "fence recovery success")
+      (when "lookup proves matching Fenced")
+      (where "Chronos lookup")
+      (why "fence truth belongs to owner")
+      (how "retain exact receipt")
+      (extent "no resend")
+      (examples "matching fence recovers")))
+
+  (edge
+    (from chronos-settlement-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "Chronos lookup returns NotSent NotFoundQualified Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or a mismatched terminal receipt; lookup and reconciliation counters increase while Complete Fail FenceUncertain resend and owner-effect counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved settlement truth")
+      (values maybe-preservation)
+      (outcomes "no terminal mutation is repeated")
+      (who "Chronos and operator")
+      (what "settlement unresolved lookup")
+      (when "owner truth cannot settle")
+      (where "Chronos lookup")
+      (why "NotSent does not authorize resend")
+      (how "retain original operation")
+      (extent read-only)
+      (examples "NotFound remains fenced")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to owner-disposition-observed)
+    (emit owner-disposition-observed)
+    (precondition "Chronos lookup of the original pre-send FenceUncertain returns exact matching Fenced for the same workspace task incarnation attempt lease origin operation freshness-vector digest and counters; no fence is resent")
+
+    (rosetta
+      (intent "recover exact pre-send fence")
+      (values owner-sovereignty)
+      (outcomes "the attempt is owner-fenced")
+      (who "Chronos and composer")
+      (what "pre-send fence recovery")
+      (when "lookup proves matching Fenced")
+      (where "Chronos lookup")
+      (why "owner fence closes freshness uncertainty")
+      (how "retain exact receipt")
+      (extent "no resend")
+      (examples "prompt-pre-send fence recovers")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to chronos-settled)
+    (emit chronos-settled)
+    (precondition "bounded lookup within count sixteen and window 300000ms definitively proves the prompt-pre-send or agora-pre-send freshness vector stale expired rotated cross-workspace saturated backpressured or over-bound before any send; the exact lease remains live current same-worker; TrustedWorkerV1 sends one Fail and Chronos returns exact settlement; no reauthorization Prompt or append occurs")
+
+    (rosetta
+      (intent "settle definite stale pre-send recovery")
+      (values no-stale-send no-orphaned-lease)
+      (outcomes "no external effect begins")
+      (who "Chronos owners and composer")
+      (what "pre-send recovery Fail")
+      (when "freshness definitively refuses")
+      (where "owner boundaries")
+      (why "definite staleness must discharge live custody")
+      (how "bind evidence and Fail once")
+      (extent "no send or refresh")
+      (examples "expired decision fails")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to chronos-settlement-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "freshness is definitively stale under a live lease but the one Chronos Fail may have crossed without owner receipt; retain original Fail operation freshness evidence attempt lease revision and counters and never resend")
+
+    (rosetta
+      (intent "fence uncertain pre-send Fail")
+      (values no-duplicate-settlement)
+      (outcomes "freshness refusal remains definite while settlement is unknown")
+      (who "Chronos and composer")
+      (what "pre-send Fail recovery entry")
+      (when "Fail reply is lost")
+      (where "Chronos lookup")
+      (why "known stale does not settle task")
+      (how "retain original Fail")
+      (extent "no resend")
+      (examples "expired-decision Fail is unknown")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to pre-send-revalidation-recovery-fenced)
+    (emit recovery-fenced)
+    (precondition "bounded owner lookup remains Pending Conflict OutcomeUnknown Unavailable HistoryGap Malformed Unauthenticated or otherwise inconclusive within count sixteen and window 300000ms; lookup and reconciliation counters increase while authority Prompt append retry fallback settlement and fence-resend counters remain unchanged")
+
+    (rosetta
+      (intent "retain unresolved pre-send freshness")
+      (values maybe-preservation)
+      (outcomes "no stale effect is sent")
+      (who "owners and operator")
+      (what "pre-send unresolved lookup")
+      (when "freshness cannot settle")
+      (where "owner lookups")
+      (why "unknown is not send permission")
+      (how "retain original vector")
+      (extent read-only)
+      (examples "credential epoch lookup unavailable")))
+
+  (edge
+    (from worker-loop-retained)
+    (to draining)
+    (emit draining)
+    (precondition "shutdown begins while no task is claimed; intake stops and Chronos accepts private worker disposal through its owner lifecycle")
+
+    (rosetta
+      (intent "drain idle composer")
+      (values lifecycle-symmetry)
+      (outcomes "no new claim occurs")
+      (who "composition root and Chronos")
+      (what "idle drain")
+      (when "shutdown begins")
+      (where "host lifecycle")
+      (why "authority requires explicit disposal")
+      (how "stop intake and dispose through owner")
+      (extent "no work")
+      (examples "idle stop")))
+
+  (edge
+    (from chronos-settled)
+    (to draining)
+    (emit draining)
+    (precondition "shutdown begins after exact owner settlement; no active Prompt publication heartbeat or settlement operation remains and worker disposal proceeds only through Chronos")
+
+    (rosetta
+      (intent "drain settled composer")
+      (values clean-custody)
+      (outcomes "settled evidence is retained")
+      (who "composition root and Chronos")
+      (what "post-settlement drain")
+      (when "attempt is discharged")
+      (where "host lifecycle")
+      (why "clean stop needs exact evidence")
+      (how "stop and dispose")
+      (extent "no new claim")
+      (examples "ReadyForReview then drain")))
+
+  (edge
+    (from owner-disposition-observed)
+    (to draining)
+    (emit draining)
+    (precondition "shutdown begins after exact owner-ended custody and every already-dispatched operation has a retained terminal or recovery-fenced identity; no former-worker mutation occurs")
+
+    (rosetta
+      (intent "drain after owner-ended custody")
+      (values owner-sovereignty)
+      (outcomes "former worker remains inert")
+      (who "composition root and Chronos")
+      (what "owner-ended drain")
+      (when "owner disposition is exact")
+      (where "host lifecycle")
+      (why "disposal must preserve effect truth")
+      (how "retain lookup evidence and dispose")
+      (extent "no mutation")
+      (examples "expired lease drains")))
+
+  (edge
+    (from andon-held)
+    (to draining)
+    (emit draining)
+    (precondition "the attributed Andon remains retained and Chronos proves the task unclaimed or the attempt held fenced or owner-ended; every already-dispatched operation has terminal or recovery-fenced owner evidence; shutdown does not infer cancellation or close the Andon child saga")
+
+    (rosetta
+      (intent "drain without erasing Andon")
+      (values dissent-preservation)
+      (outcomes "concern survives shutdown")
+      (who "composition root owners and operator")
+      (what "Andon drain")
+      (when "shutdown occurs under hold")
+      (where "host lifecycle")
+      (why "shutdown is not adjudication")
+      (how "retain saga and owner receipts")
+      (extent "no auto-close")
+      (examples "held attempt drains")))
+
+  (edge
+    (from claim-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake; exact ClaimTask lookup proves no claim or preserves the original claim operation durably fenced; if lookup proves a claim the exact live lease is failed once or fenced through Chronos before disposal; no ClaimTask is repeated")
+
+    (rosetta
+      (intent "drain ClaimTask recovery")
+      (values no-duplicate-claim maybe-preservation)
+      (outcomes "claim truth remains exact or fenced")
+      (who "Chronos and composer")
+      (what "claim-recovery drain")
+      (when "shutdown begins")
+      (where "Chronos lookup")
+      (why "drain cannot guess claim absence")
+      (how "lookup then settle or fence")
+      (extent "no new claim")
+      (examples "unknown claim remains fenced")))
+
+  (edge
+    (from model-evidence-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and retains the model-evidence origin plus exact Chronos FenceUncertain receipt or unresolved original fence lookup; no later evidence selection Aegis decision provider call or new fence occurs")
+
+    (rosetta
+      (intent "drain model-evidence recovery")
+      (values maybe-preservation)
+      (outcomes "the attempt remains explicitly fenced")
+      (who "Chronos Hestia Daimon and composer")
+      (what "model-evidence drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot retroactively qualify evidence")
+      (how "retain exact fence evidence")
+      (extent "no new effects")
+      (examples "Hestia gap remains fenced")))
+
+  (edge
+    (from prompt-aegis-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake; exact Aegis lookup settles the original Prompt decision or retains it fenced; accepted authority is never exercised during drain; an exact live lease is failed once or fenced through Chronos; no Aegis request or Prompt is repeated")
+
+    (rosetta
+      (intent "drain Prompt-authority recovery")
+      (values no-duplicate-authority)
+      (outcomes "authority and lease truth remain exact")
+      (who "Aegis Chronos and composer")
+      (what "Prompt-Aegis drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot consume recovered authority")
+      (how "lookup then Fail live lease or fence")
+      (extent "no Prompt")
+      (examples "unknown decision remains fenced")))
+
+  (edge
+    (from prompt-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake; exact Daimon lookup settles or retains the original Prompt fenced with provider_call at most one; known terminal truth under a live lease is failed once, uncertainty is fenced through Chronos, and no Prompt publication or fallback is issued")
+
+    (rosetta
+      (intent "drain Prompt recovery")
+      (values single-provider-call maybe-preservation)
+      (outcomes "Prompt and lease are settled or fenced")
+      (who "Daimon Chronos and composer")
+      (what "Prompt-recovery drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot duplicate provider work")
+      (how "lookup then Fail or fence")
+      (extent "no redispatch")
+      (examples "running call remains fenced")))
+
+  (edge
+    (from agora-aegis-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake; exact Aegis lookup settles or retains the original publication decision fenced; accepted authority is not exercised; an exact live lease is failed once or fenced; no decision or append is repeated")
+
+    (rosetta
+      (intent "drain publication-authority recovery")
+      (values separate-authority no-duplicate-authority)
+      (outcomes "no append begins")
+      (who "Aegis Chronos and composer")
+      (what "Agora-Aegis drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot consume publication authority")
+      (how "lookup then Fail or fence")
+      (extent "no append")
+      (examples "unknown publication decision remains fenced")))
+
+  (edge
+    (from agora-publication-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake; exact Agora observation settles or retains the original publication fenced with retry zero; durable messages remain true; an exact live lease is failed once or fenced through Chronos; no append deletion rollback or republish occurs")
+
+    (rosetta
+      (intent "drain publication recovery")
+      (values no-duplicate-message durable-evidence)
+      (outcomes "message truth and lease truth remain exact")
+      (who "Agora Chronos and composer")
+      (what "publication-recovery drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot infer absence or erase a message")
+      (how "observe then Fail or fence")
+      (extent "zero retries")
+      (examples "OutcomeUnknown remains fenced")))
+
+  (edge
+    (from chronos-settlement-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and performs only read-only lookup of the original Complete Fail or FenceUncertain operation; matching owner settlement is retained and every unresolved class remains durably fenced; no terminal worker mutation is resent")
+
+    (rosetta
+      (intent "drain settlement recovery")
+      (values no-duplicate-settlement)
+      (outcomes "owner settlement truth remains exact or fenced")
+      (who "Chronos and composer")
+      (what "settlement-recovery drain")
+      (when "shutdown begins")
+      (where "Chronos lookup")
+      (why "drain cannot replay terminal mutations")
+      (how "lookup original operation only")
+      (extent "no resend")
+      (examples "lost Complete remains fenced")))
+
+  (edge
+    (from pre-send-revalidation-recovery-fenced)
+    (to draining)
+    (emit draining)
+    (precondition "drain stops intake and retains the prompt-pre-send or agora-pre-send origin exact freshness vector and FenceUncertain receipt or lookup; no authority refresh Prompt append publication or new claim occurs; disposal completes within 300000ms or returns typed timed-out drain evidence")
+
+    (rosetta
+      (intent "drain pre-send freshness recovery")
+      (values no-stale-send maybe-preservation)
+      (outcomes "no pending effect is started")
+      (who "Chronos owners and composer")
+      (what "pre-send recovery drain")
+      (when "shutdown begins")
+      (where "owner lookups")
+      (why "drain cannot resolve freshness by sending")
+      (how "retain fence evidence and dispose")
+      (extent "no new effects")
+      (examples "prompt-pre-send fence drains")))
+
+  (edge
+    (from runtime-ineligible)
+    (to draining)
+    (emit draining)
+    (precondition "the inert composition is stopped with zero task or owner effects and any partially constructed owner is disposed through its own exact lifecycle receipt")
+
+    (rosetta
+      (intent "drain inert adapter")
+      (values honest-maturity)
+      (outcomes "no activation is invented")
+      (who "composition root")
+      (what "ineligible drain")
+      (when "operator stops")
+      (where "host lifecycle")
+      (why "ineligible still needs lifecycle truth")
+      (how "dispose exact partial owners")
+      (extent "zero work effects")
+      (examples "missing Hestia port drains")))
+
+  (edge
+    (from draining)
+    (to stopped)
+    (emit stopped)
+    (precondition "intake is closed; exact owner receipts prove all endpoints retired and TrustedWorkerV1 unusable; each operation is definitively settled owner-ended held or durably recovery-fenced with its original identity; no public accessor credential ambient resource or inferred cleanup remains")
+
+    (rosetta
+      (intent "prove composer stop")
+      (values restart-safety)
+      (outcomes "one stop receipt exists")
+      (who "composition root and verifier")
+      (what "clean custody stop")
+      (when "drain proof is complete")
+      (where "host lifecycle")
+      (why "restart requires ended old custody")
+      (how "validate disposal receipts")
+      (extent "shutdown only")
+      (examples "worker handle is unusable")))
+
+  (edge
+    (from canonical-contracts-qualified)
+    (to refused)
+    (emit adapter-refused)
+    (precondition "any artifact definition digest validator inverse relation domain tag ordinal bound or canonical encoding is missing duplicated aliased reordered widened ambiguous or self-referential")
+
+    (rosetta
+      (intent "refuse weak adapter contracts")
+      (values semantic-preservation)
+      (outcomes "zero owner effects occur")
+      (who "contract validator")
+      (what "contract refusal")
+      (when "closed validation fails")
+      (where "pure boundary")
+      (why "runtime cannot repair ambiguous artifacts")
+      (how "name exact field")
+      (extent "no fallback")
+      (examples "unknown field refuses")))
+
+  (signal contracts-qualified
+    (rosetta
+      (intent "announce contract qualification without artifact content")
+      (values red-use-golden nonauthority)
+      (outcomes "four-validator version digest outcome duration and refusal counts are observable only through current qualified Hermes and Oculus owner-channel receipts; rotated or unavailable telemetry channels create typed observation debt and never alter semantic state")
+      (who "Hermes Oculus and operators")
+      (what "content-free contract signal")
+      (when "qualification settles")
+      (where "adapter observation")
+      (why "schema drift must be visible")
+      (how "emit identities and counters only")
+      (extent "no field bytes authority or verdict control")
+      (examples "four validators qualified")))
+
+  (signal worker-loop-retained
+    (rosetta
+      (intent "announce private loop readiness without authority bytes")
+      (values use nonauthority)
+      (outcomes "loop readiness capacity and startup duration are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free loop signal")
+      (when "custody is retained")
+      (where "host observation")
+      (why "startup must be diagnosable")
+      (how "emit digest and counters")
+      (extent "no worker or lease")
+      (examples "capacity one")))
+
+  (signal task-observed
+    (rosetta
+      (intent "announce candidate observation")
+      (values red nonauthority)
+      (outcomes "eligible refused and latency counts are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free task signal")
+      (when "observation settles")
+      (where "Chronos observation")
+      (why "candidate flow needs visibility")
+      (how "emit correlation digest only")
+      (extent "no task content")
+      (examples "one eligible candidate")))
+
+  (signal attempt-bound
+    (rosetta
+      (intent "announce claim and packet binding")
+      (values red golden nonauthority)
+      (outcomes "claim packet validation duration and failure class are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free attempt signal")
+      (when "packet binds")
+      (where "private composer")
+      (why "claim friction needs evidence")
+      (how "emit opaque identities")
+      (extent "no lease prompt or context")
+      (examples "packet validated")))
+
+  (signal model-evidence-joined
+    (rosetta
+      (intent "announce model evidence join")
+      (values red-use-golden nonauthority)
+      (outcomes "qualification readiness fit latency staleness and saturation are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free model signal")
+      (when "selection settles")
+      (where "evidence join")
+      (why "Hestia and provider gaps need visibility")
+      (how "emit profile digests and dispositions")
+      (extent "no model input or authority")
+      (examples "fit selected")))
+
+  (signal command-admitted
+    (rosetta
+      (intent "announce terminal no-tool admission")
+      (values red-use-golden nonauthority)
+      (outcomes "decision rate latency remaining budget and refusal class are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free admission signal")
+      (when "Aegis decision settles")
+      (where "Aegis observation")
+      (why "authority use needs evidence")
+      (how "emit operation digest and counters")
+      (extent "no grant decision or credential bytes")
+      (examples "zero-tool admitted")))
+
+  (signal prompt-dispatched
+    (rosetta
+      (intent "announce one Prompt send")
+      (values red-use-golden cost nonauthority)
+      (outcomes "send certainty provider-call count queue utilization duration token budget and cost are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free Prompt signal")
+      (when "typed send settles")
+      (where "Daimon observation")
+      (why "single-call law and cost need evidence")
+      (how "emit opaque operation and counters")
+      (extent "no prompt output or context")
+      (examples "provider_call one")))
+
+  (signal heartbeat-recorded
+    (rosetta
+      (intent "announce heartbeat lineage")
+      (values red-use-golden nonauthority)
+      (outcomes "rate latency errors deadline headroom and lineage gaps are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free heartbeat signal")
+      (when "heartbeat settles")
+      (where "Chronos observation")
+      (why "lease health needs visibility")
+      (how "emit revision digests and counters")
+      (extent "no lease or progress claim")
+      (examples "successor recorded")))
+
+  (signal result-bound
+    (rosetta
+      (intent "announce typed result binding")
+      (values red golden cost nonauthority)
+      (outcomes "terminal class duration output bytes token and cost counts are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free result signal")
+      (when "result binds")
+      (where "Daimon observation")
+      (why "terminal outcomes need visibility")
+      (how "emit digest and counters")
+      (extent "no output bytes")
+      (examples "Completed bound")))
+
+  (signal publication-safety-qualified
+    (rosetta
+      (intent "announce fixed-template qualification without model content")
+      (values golden nonauthority content-free)
+      (outcomes "template identity version render byte count digest and refusal count are observable while raw output URLs paths credentials and human attribution are structurally absent")
+      (who "Hermes Oculus and operators")
+      (what "content-free fixed-template signal")
+      (when "PublicationSafetyReceiptV1 qualifies")
+      (where "adapter observation")
+      (why "publication bytes must be mechanically inspectable")
+      (how "emit template and digest counters only through current qualified telemetry owner receipts")
+      (extent "no output bytes authority or semantic control")
+      (examples "fixed status template qualified")))
+
+  (signal publication-admitted
+    (rosetta
+      (intent "announce separate publication admission")
+      (values red-use-golden nonauthority)
+      (outcomes "decision latency refusal and zero-retry counters are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free publication-admission signal")
+      (when "fresh Aegis decision settles")
+      (where "Aegis observation")
+      (why "cross-command separation needs evidence")
+      (how "emit distinct operation digests")
+      (extent "no message content or authority")
+      (examples "publication decision distinct")))
+
+  (signal publication-settled
+    (rosetta
+      (intent "announce durable publication")
+      (values red-use-golden nonauthority)
+      (outcomes "Committed PreviouslyCommitted NotSent unknown latency and retry-zero counts are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free publication signal")
+      (when "Agora disposition settles")
+      (where "Agora observation")
+      (why "durability and uncertainty need visibility")
+      (how "emit owner receipt digest and counters")
+      (extent "no message body")
+      (examples "Committed observed")))
+
+  (signal chronos-settled
+    (rosetta
+      (intent "announce exact attempt settlement")
+      (values red-use-golden cost nonauthority)
+      (outcomes "Complete Fail resulting owner status lease disposition duration and cost are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free settlement signal")
+      (when "Chronos receipt is exact")
+      (where "Chronos observation")
+      (why "orphan prevention needs evidence")
+      (how "emit opaque receipt and counters")
+      (extent "no authority acceptance or Done")
+      (examples "ReadyForReview recorded")))
+
+  (signal owner-disposition-observed
+    (rosetta
+      (intent "announce ended custody observation")
+      (values red golden nonauthority)
+      (outcomes "expiry release fence reassignment and suppressed-mutation counts are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free owner signal")
+      (when "owner disposition is exact")
+      (where "Chronos observation")
+      (why "stale mutation prevention needs evidence")
+      (how "emit disposition and counters")
+      (extent "no lease bytes")
+      (examples "expiry observed")))
+
+  (signal andon-held
+    (rosetta
+      (intent "announce attributed Andon hold")
+      (values human-agency nonauthority)
+      (outcomes "stage age owner and retained-effect certainty are observable")
+      (who "Hermes Oculus operators and stakeholders")
+      (what "content-free Andon signal")
+      (when "hold settles")
+      (where "child saga observation")
+      (why "concerns must remain visible")
+      (how "emit attributed identity and state only")
+      (extent "no concern content authority or auto-resolution")
+      (examples "post-dispatch hold")))
+
+  (signal recovery-fenced
+    (rosetta
+      (intent "announce unresolved operation recovery")
+      (values red-use-golden nonauthority)
+      (outcomes "owner stage certainty lookup count reconciliation age and fence state are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free recovery signal")
+      (when "uncertainty is retained or observed")
+      (where "owner lookup observation")
+      (why "unknown effects need orientation")
+      (how "emit original operation digest and counters")
+      (extent "no semantic verdict control")
+      (examples "OutcomeUnknown age visible")))
+
+  (signal draining
+    (rosetta
+      (intent "announce composer drain")
+      (values use-golden nonauthority)
+      (outcomes "active settled held fenced and disposal counters plus duration are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free drain signal")
+      (when "drain begins")
+      (where "host lifecycle")
+      (why "shutdown blockers need visibility")
+      (how "emit counts only")
+      (extent "no cleanup inference")
+      (examples "one fenced operation remains")))
+
+  (signal stopped
+    (rosetta
+      (intent "announce exact composer stop")
+      (values golden nonauthority)
+      (outcomes "stop duration disposal outcome and restart eligibility are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free stop signal")
+      (when "stop receipt qualifies")
+      (where "host lifecycle")
+      (why "restart safety needs evidence")
+      (how "emit receipt digest")
+      (extent "no authority")
+      (examples "worker disposed")))
+
+  (signal runtime-ineligible
+    (rosetta
+      (intent "announce exact missing runtime seam")
+      (values honest-maturity actionable-orientation nonauthority)
+      (outcomes "component port qualification and resolution-owner gap counts are visible")
+      (who "Hermes Oculus and operators")
+      (what "content-free ineligibility signal")
+      (when "activation refuses")
+      (where "pre-activation observation")
+      (why "gaps must not masquerade as readiness")
+      (how "emit closed gap codes and digests")
+      (extent "no automatic remediation or activation")
+      (examples "HestiaEvidenceV1 missing")))
+
+  (signal adapter-refused
+    (rosetta
+      (intent "announce definite adapter refusal")
+      (values red actionable-orientation nonauthority)
+      (outcomes "stage safe class count latency and next owner are observable")
+      (who "Hermes Oculus and operators")
+      (what "content-free refusal signal")
+      (when "refusal is exact")
+      (where "adapter observation")
+      (why "generic errors impede recovery")
+      (how "emit closed code and correlation digest")
+      (extent "no private field or authority")
+      (examples "noncanonical packet refused"))))

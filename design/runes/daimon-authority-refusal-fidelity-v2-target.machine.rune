@@ -1,0 +1,464 @@
+(machine daimon-authority-refusal-fidelity-v2-target
+  (rosetta
+    (intent "define the smallest additive Daimon target mapping that preserves every existing V1 byte and tag while carrying fifteen safe authority outcomes without collapse from Aegis transport through host model protocol model wire agent protocol agent wire and client observation")
+    (values semantic-preservation append-only-wire fail-closed-negotiation no-provider-on-refusal owner-provenance outcome-unknown-honesty)
+    (outcomes "the server-first DAIMONW1 session-opened frame and every existing V1 request reply kind field and refusal tag zero through twenty remain byte-for-byte unchanged" "a post-handshake pre-request capability exchange explicitly admits authority-refusal-fidelity-v2 before any V2-required authority attempt" "fifteen new authority-specific variants use append-only tags twenty-one through thirty-five identically in the model and agent refusal families" "each Aegis or transport source has one exact host model agent wire and client class with no generic denial substitution" "a missing refused malformed mismatched or uncertain capability exchange stops before authority and provider dispatch and never downgrades" "every initial authority refusal has provider_call equal to zero" "OutcomeUnknownAfterSend fences the original authority operation and never authorizes retry fallback or execution" "the terminal exact child receipt or refusal is generically composable without granting this child ownership of a parent saga or cross-machine policy" "owner receipts correlation and bounded RED USE golden and cost signals remain content-free and non-controlling")
+    (who "Daimon host protocol wire local daemon client agent service Aegis adapter independent verifier and operators")
+    (what "one additive authority-refusal-fidelity V2 compatibility and mapping contract")
+    (when "after the unchanged V1 session-opened frame and before the first authority-bearing request")
+    (where "Daimon's host-to-protocol-to-wire-to-agent boundary")
+    (why "the current Denied Expired Unavailable host taxonomy and downstream collapse erase recovery meaning and cannot safely support the claimed-task composition")
+    (how "negotiate one exact capability digest, retain one authority operation identity, map one closed source class to the same ordinal at every layer, append wire tags only, and refuse any downgrade before provider dispatch")
+    (extent "one refusal-fidelity child contract only; design target with no Rust mutation, no parent-saga orchestration, no hardcoded task-agent journey, no cross-machine composition policy, no reinterpretation of V1 tags, no implicit peer inference, no retry, no provider call, no production projection, and no rollout")
+    (examples "Aegis StaleEpoch becomes AuthorityStaleEpochV2 and wire tag twenty-seven at both protocol families" "a V1-only peer closes on the capability offer and the V2 caller returns compatibility-unavailable with provider_call zero rather than sending a legacy request"))
+  (ref depends-on rune:daimon-authority-refusal-fidelity)
+  (ref depends-on rune:aegis-authority-session-lease-owner)
+  (ref depends-on rune:pantheon-managing-director-operating-model)
+  (initial legacy-contract-bound)
+
+  (state legacy-contract-bound
+    (rosetta
+      (intent "freeze the current public bytes before defining an additive path")
+      (values compatibility provenance)
+      (outcomes "the exact V1 source digests golden frames server-first handshake frame kinds and model and agent refusal tags zero through twenty are retained as an immutable ledger" "MODEL_REPLY_V2 through MODEL_REPLY_V4 keep their current meanings")
+      (who "Daimon wire owners and independent verifier")
+      (what "one V1 byte ledger")
+      (when "before capability design")
+      (where "model and agent wire families")
+      (why "source compatibility is weaker than byte compatibility")
+      (how "bind exact golden bytes and tag tables from the current source")
+      (extent "read-only legacy evidence")
+      (examples "model tag two remains AuthorityDenied and agent tag seven remains AuthorityDenied")))
+
+  (state compatibility-negotiated
+    (rosetta
+      (intent "admit V2 only by an explicit mutually understood capability")
+      (values explicit-versioning no-downgrade)
+      (outcomes "the unchanged server-first V1 session-opened frame is followed by one client capability offer and one server disposition before any authority-bearing request" "the offer binds session component family authority-refusal-fidelity-v2 version two exact mapping digest operation identity and required rather than preferred mode" "acceptance echoes the exact session capability version mapping digest and operation identity" "legacy clients that send an existing request immediately continue on the identical V1 path")
+      (who "Daimon client and local daemon")
+      (what "one post-handshake compatibility exchange")
+      (when "only before the first request on the connection")
+      (where "new append-only DAIMONW1 transport-control frame kinds nine capability-offer and ten capability-disposition, before either DAIMONW1 model requests or DAIMONA2 agent requests")
+      (why "a server-first V1 handshake cannot be changed without breaking old clients")
+      (how "treat the exact capability digest as a connection-local immutable profile and reject mixed mode")
+      (extent "negotiation only; zero authority and provider calls")
+      (examples "a V2 client offers the model family mapping digest after decoding the ordinary session frame")))
+
+  (state source-outcome-retained
+    (rosetta
+      (intent "retain one exact authority source and transport disposition")
+      (values owner-truth transport-honesty)
+      (outcomes "the adapter preserves principal mismatch authority-context mismatch policy denial invalid request or scope expired revoked stale epoch unknown grant or session wrong owner capacity identity or request exhaustion unavailable before send outcome unknown after send invalid or impossible reply and fenced as fifteen disjoint classes" "transport NotSent and OutcomeUnknown are never conflated" "accepted replies with wrong engine action resource expiry or decision identity are invalid-or-impossible-reply rather than policy denial")
+      (who "Aegis client adapter and Daimon host")
+      (what "one classified authority operation")
+      (when "after exact V2 negotiation and before execution admission")
+      (where "Aegis-to-Daimon adapter boundary")
+      (why "recovery and safety differ by source class")
+      (how "bind the original authority operation identity owner receipt or transport disposition and exact safe class")
+      (extent "authority result only; no provider dispatch")
+      (examples "GrantOwnedByAnotherSession maps to wrong-owner while UnknownGrant maps to unknown-grant-or-session")))
+
+  (state host-classified
+    (rosetta
+      (intent "represent every safe class independently in the host contract")
+      (values closed-taxonomy no-collapse)
+      (outcomes "AuthorityRefusalV2 has exactly fifteen variants in canonical ordinal order and carries owner correlation separately from the safe public class" "the legacy AuthorityRefusalV1 Denied Expired Unavailable contract remains unchanged and is ineligible for V2-required execution")
+      (who "Daimon host")
+      (what "one V2 host refusal")
+      (when "after source classification")
+      (where "execution authorizer boundary")
+      (why "downstream precision cannot recover an upstream collapse")
+      (how "construct only the ordinal-matched V2 variant")
+      (extent "host result only")
+      (examples "ordinal thirteen is outcome-unknown-after-send")))
+
+  (state model-wire-projected
+    (rosetta
+      (intent "project the host class through model protocol and wire without changing V1")
+      (values append-only-wire exact-roundtrip)
+      (outcomes "model protocol exposes fifteen authority-specific V2 refusal variants and the model wire maps canonical ordinals one through fifteen to append-only tags twenty-one through thirty-five" "encode then decode returns the identical class and rejects every unassigned tag" "the reply retains session request authority operation and owner-receipt correlations outside the one-byte safe tag")
+      (who "Daimon model service protocol wire and client")
+      (what "one model refusal roundtrip")
+      (when "after V2 host refusal")
+      (where "model protocol and model wire")
+      (why "generic AuthorityDenied or InvalidInput would erase recovery meaning")
+      (how "use the same canonical mapping table and connection capability profile")
+      (extent "one refused model reply; no provider call")
+      (examples "canonical ordinal seven stale-epoch maps to tag twenty-seven")))
+
+  (state agent-wire-projected
+    (rosetta
+      (intent "project the same class through agent protocol and wire without reinterpretation")
+      (values end-to-end-fidelity exact-roundtrip)
+      (outcomes "agent protocol exposes the same fifteen authority-specific V2 variants and agent wire uses the identical append-only tags twenty-one through thirty-five" "agent service maps model class to the identical agent class rather than its nearest legacy refusal" "encode then decode returns the identical class and rejects every unassigned tag")
+      (who "Daimon agent service protocol wire and client")
+      (what "one agent refusal roundtrip")
+      (when "after model refusal classification")
+      (where "agent protocol and agent wire")
+      (why "the user-facing boundary must preserve the owner's safe recovery class")
+      (how "copy the canonical ordinal and correlations without a second policy decision")
+      (extent "one refused agent reply; no provider call")
+      (examples "tag thirty-four remains invalid-or-impossible-reply at the agent client")))
+
+  (state client-refusal-observed
+    (rosetta
+      (intent "return one actionable safe refusal with its provenance")
+      (values operator-orientation provenance)
+      (outcomes "the client observes exactly one of the fifteen safe classes plus session request authority operation owner receipt stage and next safe action" "the receipt is a versioned child result suitable for a generic interaction candidate and contains no parent transition priority settlement or orchestration decision" "no credential grant scope raw policy prompt or private identifier is disclosed" "provider_call remains zero")
+      (who "Daimon client operator and supervisor")
+      (what "one terminal V2 refusal receipt")
+      (when "after exact model and agent roundtrips")
+      (where "public client result and owner evidence")
+      (why "a safe class without correlation cannot support reconciliation")
+      (how "join opaque correlations exactly and expose a closed action code")
+      (extent "refusal evidence only")
+      (examples "outcome-unknown-after-send directs reconciliation of the original authority operation and forbids retry")))
+
+  (state compatibility-refused
+    (rosetta
+      (intent "stop a V2-required attempt when compatibility is not conclusively admitted")
+      (values fail-closed no-downgrade)
+      (outcomes "missing unsupported refused malformed wrong-session wrong-family wrong-version wrong-digest duplicate late or uncertain negotiation returns a distinct compatibility disposition" "no authority request model request agent request or provider call occurs" "an uncertain capability exchange fences that connection and operation identity")
+      (who "Daimon client and local daemon")
+      (what "one terminal compatibility refusal")
+      (when "negotiation is not an exact acceptance")
+      (where "connection setup boundary")
+      (why "downgrading would knowingly destroy the required refusal semantics")
+      (how "close or fence without sending a legacy authority-bearing request")
+      (extent "no automatic reconnect fallback or V1 retry")
+      (examples "a V1 server closes after frame kind nine and the client reports peer-capability-unavailable")))
+
+  (state mapping-fenced
+    (rosetta
+      (intent "fence any impossible cross-layer state")
+      (values semantic-integrity no-invention)
+      (outcomes "unknown source variants mismatched ordinals unassigned tags missing correlations duplicate replies and mixed V1 V2 replies cannot become a refusal or execution permission" "provider_call remains zero for initial authority handling")
+      (who "Daimon service and supervisor")
+      (what "one terminal semantic fence")
+      (when "mapping proof fails")
+      (where "the first detecting boundary")
+      (why "guessing a nearby class weakens both safety and recovery")
+      (how "retain exact evidence and stop")
+      (extent "no fallback or projection")
+      (examples "agent tag thirty-six is rejected rather than mapped to InvalidInput")))
+
+  (edge
+    (from legacy-contract-bound)
+    (to compatibility-negotiated)
+    (emit compatibility-negotiated)
+    (precondition "the current server-first session-opened bytes and all existing frame and refusal tag golden fixtures match exactly; one post-handshake DAIMONW1 transport-control capability offer on new frame kind nine is answered once on new kind ten with the same session component family authority-refusal-fidelity-v2 version two exact mapping digest operation identity and required mode before any DAIMONW1 model request or DAIMONA2 agent request; no request or provider call preceded acceptance")
+
+    (rosetta
+      (intent "admit the additive profile")
+      (values compatibility)
+      (outcomes "one immutable V2 connection profile exists")
+      (who "client and daemon")
+      (what "compatibility acceptance")
+      (when "before requests")
+      (where "local connection")
+      (why "V2 must be explicit")
+      (how "compare exact fields")
+      (extent "zero authority effects")
+      (examples "digest equality admits")))
+
+  (edge
+    (from legacy-contract-bound)
+    (to compatibility-refused)
+    (emit compatibility-refused)
+    (precondition "the V2-required capability exchange is absent unsupported refused malformed mismatched duplicate late or OutcomeUnknown, including a legacy peer close after the offer; no legacy authority-bearing request is sent and provider_call equals zero")
+
+    (rosetta
+      (intent "refuse downgrade")
+      (values fail-closed)
+      (outcomes "the attempt stops before authority")
+      (who client)
+      (what "compatibility refusal")
+      (when "acceptance is not exact")
+      (where "connection boundary")
+      (why "lossy compatibility is unsafe")
+      (how "fence the operation")
+      (extent "no retry")
+      (examples "missing capability refuses")))
+
+  (edge
+    (from compatibility-negotiated)
+    (to source-outcome-retained)
+    (emit authority-source-retained)
+    (precondition "one V2-required authority operation is issued under the negotiated profile and returns exactly one source disposition: PrincipalMismatch to principal-mismatch; grant-context mismatch to authority-context-mismatch; NotAuthorized to policy-denied; InvalidScope or InvalidInput to invalid-request-or-scope; Expired to expired; Revoked to revoked; StaleEpoch to stale-epoch; UnknownGrant or UnknownSession to unknown-grant-or-session; GrantOwnedByAnotherSession to wrong-owner; Capacity to capacity; Exhausted to identity-or-request-exhaustion; transport NotSent to unavailable-before-send; transport OutcomeUnknown after a completed send to outcome-unknown-after-send; codec error or an accepted reply with wrong engine action resource expiry or decision identity to invalid-or-impossible-reply; durable host Fenced to fenced; no provider call occurs")
+
+    (rosetta
+      (intent "retain exact source meaning")
+      (values owner-truth)
+      (outcomes "one of fifteen source classes exists")
+      (who "Aegis adapter")
+      (what "authority classification")
+      (when "after negotiation")
+      (where "adapter boundary")
+      (why "source truth is canonical")
+      (how "apply the closed table")
+      (extent "no execution")
+      (examples "Revoked stays revoked")))
+
+  (edge
+    (from source-outcome-retained)
+    (to host-classified)
+    (emit host-refusal-classified)
+    (precondition "the source class maps one-to-one to AuthorityRefusalV2 canonical ordinal one principal-mismatch two authority-context-mismatch three policy-denied four invalid-request-or-scope five expired six revoked seven stale-epoch eight unknown-grant-or-session nine wrong-owner ten capacity eleven identity-or-request-exhaustion twelve unavailable-before-send thirteen outcome-unknown-after-send fourteen invalid-or-impossible-reply or fifteen fenced, with exact operation and owner correlation and provider_call zero")
+
+    (rosetta
+      (intent "form the host refusal")
+      (values no-collapse)
+      (outcomes "one V2 host variant exists")
+      (who "Daimon host")
+      (what "host mapping")
+      (when "source is exact")
+      (where "host contract")
+      (why "precision begins at host")
+      (how "preserve ordinal")
+      (extent "no provider")
+      (examples "fenced is ordinal fifteen")))
+
+  (edge
+    (from host-classified)
+    (to model-wire-projected)
+    (emit model-refusal-projected)
+    (precondition "the host ordinal maps to the identically named model V2 refusal and append-only wire tag equal to twenty plus the ordinal, leaving every V1 byte and tag zero through twenty unchanged; decoding returns the same ordinal and all correlation fields agree; provider_call equals zero")
+
+    (rosetta
+      (intent "project model refusal")
+      (values exact-roundtrip)
+      (outcomes "model client retains the class")
+      (who "model protocol and wire")
+      (what "model mapping")
+      (when "host refusal exists")
+      (where "model boundary")
+      (why "wire must be lossless")
+      (how "tag equals twenty plus ordinal")
+      (extent "one reply")
+      (examples "ordinal one uses tag twenty-one")))
+
+  (edge
+    (from model-wire-projected)
+    (to agent-wire-projected)
+    (emit agent-refusal-projected)
+    (precondition "the model ordinal maps to the identically named agent V2 refusal and the same append-only tag twenty-one through thirty-five; decoding returns the same ordinal; no legacy nearest-match substitution occurs; all session request authority operation and owner correlations agree and provider_call equals zero")
+
+    (rosetta
+      (intent "project agent refusal")
+      (values end-to-end-fidelity)
+      (outcomes "agent client retains the class")
+      (who "agent service protocol and wire")
+      (what "agent mapping")
+      (when "model refusal is exact")
+      (where "agent boundary")
+      (why "users observe the agent boundary")
+      (how "copy ordinal without policy")
+      (extent "one reply")
+      (examples "ordinal twelve stays unavailable-before-send")))
+
+  (edge
+    (from model-wire-projected)
+    (to mapping-fenced)
+    (emit mapping-fenced)
+    (precondition "the agent service protocol or wire detects a wrong or unassigned tag mismatched ordinal changed class missing or substituted correlation duplicate reply mixed V1 V2 mode or any other nonexact projection from the retained model refusal; the model-stage evidence and first failing agent stage are retained, no substitute class or retry is selected, and provider_call remains zero")
+
+    (rosetta
+      (intent "fence an agent-layer projection gap")
+      (values semantic-integrity provenance)
+      (outcomes "the first failing agent boundary is exact and no client refusal is invented")
+      (who "agent service protocol wire or client decoder")
+      (what "agent-layer semantic fence")
+      (when "agent projection is not exact")
+      (where "first detecting agent boundary")
+      (why "a valid model refusal does not excuse a lossy agent projection")
+      (how "retain prior model evidence and exact mismatch then stop")
+      (extent "no substitute retry fallback or provider call")
+      (examples "agent tag ordinal swap fences after the model refusal")))
+
+  (edge
+    (from agent-wire-projected)
+    (to client-refusal-observed)
+    (emit refusal-receipt-retained)
+    (precondition "the client decodes the identical canonical ordinal and exact opaque correlations, returns its closed safe class and next-action code, records provider_call zero, and emits only allow-listed content-free stage class latency error saturation capability version and cost-zero observations")
+
+    (rosetta
+      (intent "orient the caller")
+      (values provenance)
+      (outcomes "one terminal refusal receipt exists")
+      (who "client and operator")
+      (what "public refusal")
+      (when "roundtrip is exact")
+      (where "client boundary")
+      (why "operators need safe action")
+      (how "retain receipt")
+      (extent "no secret content")
+      (examples "stale epoch directs fresh authority acquisition")))
+
+  (edge
+    (from agent-wire-projected)
+    (to mapping-fenced)
+    (emit mapping-fenced)
+    (precondition "the final client decoder or receipt join detects a wrong or unassigned tag mismatched ordinal changed class missing or substituted session request authority-operation or owner correlation duplicate reply mixed V1 V2 mode invalid next-action code or any other nonexact observation; the agent-stage evidence and first failing client stage are retained, no substitute refusal or retry is selected, and provider_call remains zero")
+
+    (rosetta
+      (intent "fence a client-layer observation gap")
+      (values semantic-integrity provenance)
+      (outcomes "the first failing client boundary is exact and no public refusal is invented")
+      (who "Daimon client receipt joiner or supervisor")
+      (what "client-layer semantic fence")
+      (when "client observation is not exact")
+      (where "first detecting client boundary")
+      (why "wire success without exact client provenance is not end-to-end fidelity")
+      (how "retain prior agent evidence and exact mismatch then stop")
+      (extent "no substitute retry fallback or provider call")
+      (examples "owner-correlation substitution fences after the agent roundtrip")))
+
+  (edge
+    (from source-outcome-retained)
+    (to mapping-fenced)
+    (emit mapping-fenced)
+    (precondition "the source disposition is outside the closed table or lacks exact operation or owner correlation; no substitute class is chosen and provider_call equals zero")
+
+    (rosetta
+      (intent "fence source gaps")
+      (values honesty)
+      (outcomes "no projection occurs")
+      (who adapter)
+      (what "mapping refusal")
+      (when "source is incomplete")
+      (where "source boundary")
+      (why "unknown is not denied")
+      (how stop)
+      (extent "no fallback")
+      (examples "unclassified transport error fences")))
+
+  (edge
+    (from host-classified)
+    (to mapping-fenced)
+    (emit mapping-fenced)
+    (precondition "any protocol variant ordinal wire tag capability profile or correlation differs across layers, a V1 decoder accepts a new tag, a V2 decoder reinterprets an old tag, or provider_call is nonzero for an initial refusal")
+
+    (rosetta
+      (intent "fence projection gaps")
+      (values semantic-integrity)
+      (outcomes "no client refusal is claimed")
+      (who "first detecting layer")
+      (what "projection fence")
+      (when "mapping differs")
+      (where "cross-layer boundary")
+      (why "near matches are semantic loss")
+      (how "retain mismatch")
+      (extent "no retry")
+      (examples "tag collision fences")))
+
+  (signal compatibility-negotiated
+    (rosetta
+      (intent "observe V2 admission")
+      (values observability)
+      (outcomes "version family digest and outcome are measurable")
+      (who operators)
+      (what "content-free negotiation signal")
+      (when "negotiation settles")
+      (where "owner outbox")
+      (why "compatibility failures need diagnosis")
+      (how "emit closed labels and latency")
+      (extent "no session or capability bytes")
+      (examples accepted)))
+
+  (signal compatibility-refused
+    (rosetta
+      (intent "observe compatibility refusal")
+      (values observability)
+      (outcomes "reason and provider-call-zero are measurable")
+      (who operators)
+      (what "content-free refusal signal")
+      (when "negotiation fails")
+      (where "owner outbox")
+      (why "downgrade refusal must be actionable")
+      (how "emit closed reason")
+      (extent "no peer details")
+      (examples digest-mismatch)))
+
+  (signal authority-source-retained
+    (rosetta
+      (intent "observe source classification")
+      (values observability)
+      (outcomes "RED class and latency are measurable")
+      (who operators)
+      (what "source signal")
+      (when "authority settles")
+      (where "owner outbox")
+      (why "authority health matters")
+      (how "emit class only")
+      (extent "no policy content")
+      (examples revoked)))
+
+  (signal host-refusal-classified
+    (rosetta
+      (intent "observe host mapping")
+      (values observability)
+      (outcomes "ordinal and zero-call oracle are measurable")
+      (who verifiers)
+      (what "host signal")
+      (when "host maps")
+      (where "test evidence")
+      (why "collapse begins here")
+      (how "emit ordinal")
+      (extent "no identity")
+      (examples "ordinal six")))
+
+  (signal model-refusal-projected
+    (rosetta
+      (intent "observe model projection")
+      (values observability)
+      (outcomes "tag roundtrip and latency are measurable")
+      (who verifiers)
+      (what "model signal")
+      (when "model wire settles")
+      (where "test evidence")
+      (why "wire drift must surface")
+      (how "emit tag and result")
+      (extent "no frame bytes")
+      (examples "tag twenty-six")))
+
+  (signal agent-refusal-projected
+    (rosetta
+      (intent "observe agent projection")
+      (values observability)
+      (outcomes "tag roundtrip and latency are measurable")
+      (who verifiers)
+      (what "agent signal")
+      (when "agent wire settles")
+      (where "test evidence")
+      (why "agent collapse must surface")
+      (how "emit tag and result")
+      (extent "no frame bytes")
+      (examples "tag twenty-six")))
+
+  (signal refusal-receipt-retained
+    (rosetta
+      (intent "observe terminal refusal")
+      (values observability)
+      (outcomes "safe class stage latency provider-call-zero and cost-zero are measurable")
+      (who operators)
+      (what "golden refusal signal")
+      (when "client observes")
+      (where "owner outbox")
+      (why "operators need orientation")
+      (how "emit closed labels")
+      (extent "no protected content")
+      (examples fenced)))
+
+  (signal mapping-fenced
+    (rosetta
+      (intent "observe semantic fence")
+      (values observability)
+      (outcomes "first failing layer and mismatch family are measurable")
+      (who operators)
+      (what "fence signal")
+      (when "mapping fails")
+      (where "owner outbox")
+      (why "semantic gaps are incidents")
+      (how "emit closed layer and reason")
+      (extent "no raw reply")
+      (examples unassigned-tag))))

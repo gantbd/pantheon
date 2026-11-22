@@ -1,0 +1,96 @@
+{
+  "schema": "pantheon.minimum-spine.projection.qualification.v1",
+  "scope": "one bounded claim-to-ready-for-review attempt without heartbeat renewal",
+  "independent_owner_required": true,
+  "accountable_owner_receipts": {
+    "aegis": {
+      "path": "design/evidence/aegis-v2-minimum-seam-owner-admission.md",
+      "sha256": "7cf9c84ae320038e28f0df145123ae8dfc5c39d50965ba09dd2b8b2678d25e1e"
+    },
+    "daimon": {
+      "path": "design/evidence/daimon-minimum-seam-dispatch-evidence-owner-admission.md",
+      "sha256": "e5c8c6602f38f2e647ef3445c3dc2585d8c5670fd4bbd4d3e302e74da2c21c56"
+    }
+  },
+  "deadline_invariant": {
+    "clock": "one owner EngineTime domain",
+    "predicate": "checked_add(attempt_deadline, safety_margin) < retained_owner_expires_at",
+    "preclaim_refusals": [
+      "equality",
+      "checked_add_overflow",
+      "mixed_clock_domain",
+      "missing_owner_expiry",
+      "converted_owner_expiry",
+      "reconstructed_owner_expiry"
+    ]
+  },
+  "settlement_mapping": [
+    {"source": "Completed", "target": "Complete"},
+    {"source": "Failed", "target": "Fail(Execution,Retry,execution)"},
+    {"source": "Cancelled", "target": "Fail(Policy,Terminal,policy)"},
+    {"source": "TimedOut", "target": "Fail(ResourceUnavailable,Retry,resource-unavailable)"},
+    {"source": "AegisPolicyDeniedZeroEffect", "target": "Fail(Policy,Terminal,policy)"},
+    {"source": "OwnerUnavailableOrNotReadyZeroEffect", "target": "Fail(ResourceUnavailable,Retry,resource-unavailable)"},
+    {"source": "NotSentWithDirectZeroCallLedger", "target": "Fail(ResourceUnavailable,Retry,resource-unavailable)"},
+    {"source": "TypedInvalidWorkZeroEffect", "target": "Fail(InvalidWork,Terminal,invalid-work)"},
+    {"source": "UnclassifiedZeroEffect", "target": "Active+Andon+OwnerReconciliation"},
+    {"source": "UnknownAuthorityOrEffect", "target": "FenceUncertain"},
+    {"source": "LostCompleteFailOrFenceReply", "target": "OutcomeUnknown+NoResend+OwnerReconciliation"}
+  ],
+  "fixtures": [
+    {"id": "F01", "intent": "all immutable owner and compiler identities match", "expected": "lineage-qualified"},
+    {"id": "F02", "intent": "one input digest differs", "expected": "refused-zero-output"},
+    {"id": "F03", "intent": "manifest mapping is closed total unique and inverse", "expected": "manifest-admitted"},
+    {"id": "F04", "intent": "full Heartbeat or long-running scope is introduced", "expected": "refused-zero-output"},
+    {"id": "F05", "intent": "same owner EngineTime checked_add attempt deadline plus safety margin is strictly before retained owner expires_at and authority tuple is exact", "expected": "dispatch-eligible; equality overflow mixed clock missing converted or reconstructed expiry refuses before Claim"},
+    {"id": "F06", "intent": "policy denied and provider_calls equals zero", "expected": "fail-policy-terminal"},
+    {"id": "F07", "intent": "NotSent has direct zero-call owner ledger", "expected": "fail-resource-unavailable-retry"},
+    {"id": "F08", "intent": "Started receipt later loses transport reply", "expected": "outcome-unknown-fence-uncertain"},
+    {"id": "F09", "intent": "Completed terminal receipt and Complete owner receipt correlate exactly", "expected": "ready-for-review"},
+    {"id": "F10", "intent": "Failed Cancelled and TimedOut retain distinct typed terminal truth", "expected": "Failed→Execution/Retry; Cancelled→Policy/Terminal; TimedOut→ResourceUnavailable/Retry"},
+    {"id": "F11", "intent": "unclassified refusal proves zero calls but has no admitted class", "expected": "active-andon-reconcile"},
+    {"id": "F12", "intent": "Complete Fail or Fence reply is lost", "expected": "outcome-unknown-no-resend"},
+    {"id": "F13", "intent": "raw client extraction is attempted from Active or Fenced state", "expected": "refused"},
+    {"id": "F14", "intent": "telemetry is lost duplicated delayed reordered or forged", "expected": "same-semantic-result"},
+    {"id": "F15", "intent": "all private buffers and qualification results pass", "expected": "owner-review-ready"},
+    {"id": "F16", "intent": "one fixture fails after private preparation", "expected": "all-buffers-abandoned"},
+    {"id": "F17", "intent": "two admitted settlement rows collapse to one mapping", "expected": "qualification-failed-mapping-collapse"},
+    {"id": "F18", "intent": "unclassified zero-effect refusal is proposed as Fail", "expected": "qualification-failed; must remain Active+Andon+reconciliation"},
+    {"id": "F19", "intent": "zero provider effect is inferred from public NotSent timeout metric or error text", "expected": "qualification-failed; direct typed owner ledger required"},
+    {"id": "F20", "intent": "Aegis or Daimon owner receipt is substituted while component candidate hashes remain unchanged", "expected": "lineage-refused-zero-output"},
+    {"id": "F21", "intent": "task attempt operation lease authority dispatch terminal or settlement correlation is substituted", "expected": "qualification-failed-correlation-substitution"}
+  ],
+  "mutants": [
+    {"id": "M01", "mutation": "substitute one immutable input digest", "must_be_killed_by": "F02"},
+    {"id": "M02", "mutation": "accept an unknown manifest field", "must_be_killed_by": "F03"},
+    {"id": "M03", "mutation": "silently add Heartbeat renewal scope", "must_be_killed_by": "F04"},
+    {"id": "M04", "mutation": "erase authority epoch or lease correlation", "must_be_killed_by": "F05"},
+    {"id": "M05", "mutation": "classify Started as NotSent", "must_be_killed_by": "F08"},
+    {"id": "M06", "mutation": "infer provider_calls zero from public NotSent", "must_be_killed_by": "F07"},
+    {"id": "M07", "mutation": "collapse Failed Cancelled and TimedOut", "must_be_killed_by": "F10"},
+    {"id": "M08", "mutation": "retry after ambiguous launch or lost settlement reply", "must_be_killed_by": "F08"},
+    {"id": "M09", "mutation": "resend Complete Fail or Fence after reply loss", "must_be_killed_by": "F12"},
+    {"id": "M10", "mutation": "extract raw client from Active state", "must_be_killed_by": "F13"},
+    {"id": "M11", "mutation": "let forged telemetry change the semantic result", "must_be_killed_by": "F14"},
+    {"id": "M12", "mutation": "retain a partial eligible buffer after qualification failure", "must_be_killed_by": "F16"},
+    {"id": "M13", "mutation": "emit Done rather than ReadyForReview", "must_be_killed_by": "F09"},
+    {"id": "M14", "mutation": "accept a late or wrong-stage terminal correlation", "must_be_killed_by": "F09"},
+    {"id": "M15", "mutation": "parse refusal meaning from an error string", "must_be_killed_by": "F11"},
+    {"id": "M16", "mutation": "treat observation delivery as qualification authority", "must_be_killed_by": "F14"},
+    {"id": "M17", "mutation": "collapse Failed Cancelled and TimedOut into one failure mapping", "must_be_killed_by": "F17"},
+    {"id": "M18", "mutation": "map unclassified zero-effect refusal to Fail", "must_be_killed_by": "F18"},
+    {"id": "M19", "mutation": "infer provider_calls zero without a direct typed owner ledger", "must_be_killed_by": "F19"},
+    {"id": "M20", "mutation": "substitute accountable Aegis or Daimon owner receipt", "must_be_killed_by": "F20"},
+    {"id": "M21", "mutation": "substitute one cross-owner correlation while preserving nearby values", "must_be_killed_by": "F21"}
+  ],
+  "pass_rule": "all 21 fixtures pass, all 21 mutants execute and are killed, no oracle mutation, and all subject and accountable-owner receipt digests remain exact",
+  "failure_rule": "any missing, skipped, duplicated, inconclusive, or surviving item fails the whole qualification and revokes all private-buffer eligibility",
+  "nonclaims": [
+    "full Heartbeat or long-running lease qualification",
+    "production readiness",
+    "provider or Hestia availability",
+    "Oculus delivery",
+    "Chronos task mutation",
+    "integration deployment or rollout"
+  ]
+}

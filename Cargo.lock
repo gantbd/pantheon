@@ -1272,6 +1272,7 @@ dependencies = [
  "ratatui",
  "serde",
  "serde_json",
+ "sha2",
  "tellus",
  "vellum-sdk-client",
  "vellum-tui",

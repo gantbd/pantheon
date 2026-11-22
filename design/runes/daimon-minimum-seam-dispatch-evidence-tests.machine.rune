@@ -1,0 +1,312 @@
+(machine daimon-minimum-seam-dispatch-evidence-tests
+  (rosetta
+    (intent "independently qualify the Daimon minimum-seam dispatch evidence contract with literal owner fixtures direct call ledgers ambiguity mutants and noninterfering telemetry")
+    (values independent-oracle mutation-testing effect-truth privacy)
+    (outcomes "every admitted predispatch class requires literal typed owner evidence and zero calls" "started dispatch can never become NotSent" "all definitive outcomes remain distinct" "ambiguity and provenance loss always fence" "telemetry cannot alter semantic results")
+    (who "independent verifier and owner fixture custodians")
+    (what "one CODE-independent qualification machine")
+    (when "before projection implementation or breadth execution")
+    (where "deterministic fixtures and direct owner ledgers")
+    (why "shared mapping code and emitted metrics can make false proof")
+    (how "bind literal fixtures mutate one dimension and compare direct owner effects")
+    (extent "design qualification only")
+    (examples "a transport timeout cannot prove NotSent"))
+  (ref depends-on rune:daimon-minimum-seam-dispatch-evidence)
+  (initial fixtures-bound)
+
+  (state fixtures-bound
+    (rosetta
+      (intent "bind independent parent source and owner fixtures")
+      (values provenance)
+      (outcomes "immutable parent hashes owner source hashes literal class fixtures and direct provider ledger are exact" "fixtures import no implementation mapping table")
+      (who "independent verifier")
+      (what "closed fixture manifest")
+      (when "before qualification")
+      (where "isolated test custody")
+      (why "oracle independence is required")
+      (how "bind literal inputs and expectations")
+      (extent "no execution effect")
+      (examples "literal NotSent receipt")))
+
+  (state predispatch-qualified
+    (rosetta
+      (intent "prove total zero-effect predispatch classification")
+      (values no-inference)
+      (outcomes "policy unavailable-or-not-ready invalid-work NotSent and unclassified-zero-effect remain disjoint" "each accepted row proves provider_calls zero" "strings and nearby classes are rejected")
+      (who "independent verifier")
+      (what "predispatch matrix")
+      (when "fixtures are bound")
+      (where "authority readiness validation and transport boundaries")
+      (why "zero-effect mapping controls settlement")
+      (how "drive literal typed fixtures and inspect direct ledgers")
+      (extent "no provider call")
+      (examples "not-ready remains unavailable-before-send")))
+
+  (state dispatch-qualified
+    (rosetta
+      (intent "prove one started dispatch remains distinct")
+      (values effect-truth)
+      (outcomes "one owner start record produces provider_calls one" "transport loss after start is OutcomeUnknown" "duplicate start retry fallback and NotSent substitution fail")
+      (who "independent verifier")
+      (what "dispatch effect family")
+      (when "predispatch matrix qualifies")
+      (where "provider boundary")
+      (why "started effects cannot be repeated")
+      (how "inspect direct provider ledger")
+      (extent "one call maximum")
+      (examples "lost reply fences")))
+
+  (state outcomes-qualified
+    (rosetta
+      (intent "prove exact terminal disposition fidelity")
+      (values semantic-preservation)
+      (outcomes "Completed Failed Cancelled and TimedOut roundtrip distinctly" "wrong invocation result operation or attempt correlation fences" "Uncertain is never terminal")
+      (who "independent verifier")
+      (what "terminal matrix")
+      (when "dispatch qualifies")
+      (where "provider result through child receipt")
+      (why "parent settlement consumes exact disposition")
+      (how "compare literal identities and classes")
+      (extent "evidence only")
+      (examples "Cancelled never becomes Failed")))
+
+  (state mutants-qualified
+    (rosetta
+      (intent "prove ambiguity and provenance loss fail closed")
+      (values mutation-resistance)
+      (outcomes "missing contradictory malformed duplicate late replayed mixed-version and wrong-correlation evidence fences" "no mutant selects a nearby row or changes call count" "no raw client retry fallback or settlement authority appears")
+      (who "independent adversarial verifier")
+      (what "bounded mutant family")
+      (when "terminal matrix qualifies")
+      (where "every evidence boundary")
+      (why "ambiguity is the duplicate-effect attack surface")
+      (how "flip one dimension per mutant")
+      (extent "bounded deterministic mutations")
+      (examples "wrong execution digest fences")))
+
+  (state instrumentation-qualified
+    (rosetta
+      (intent "prove bounded private noncontrolling observations")
+      (values privacy noninterference)
+      (outcomes "RED USE golden and cost schemas use closed bounded attributes" "protected content and unbounded labels are absent" "drop duplicate delay reorder or forge cannot change owner verdict")
+      (who "independent verifier Hermes and Oculus")
+      (what "telemetry family")
+      (when "mutants qualify")
+      (where "owner outbox and observation sinks")
+      (why "telemetry is not authority")
+      (how "compare owner truth under observation faults")
+      (extent content-free)
+      (examples "forged success changes nothing")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "bind one conclusive design verdict")
+      (values honest-completion)
+      (outcomes "all families pass against exact identities or the result is HOLD" "unavailable sovereign runtime checks remain nonclaims")
+      (who "independent verifier and accountable owners")
+      (what "design qualification receipt")
+      (when "all prior gates are conclusive")
+      (where "retained evidence")
+      (why "partial evidence cannot authorize projection")
+      (how "bind hashes counts results dissent and nonclaims")
+      (extent "no implementation or runtime")
+      (examples "design qualified runtime unclaimed")))
+
+  (edge
+    (from fixtures-bound)
+    (to predispatch-qualified)
+    (emit predispatch-tests-passed)
+
+    (rosetta
+      (intent "qualify typed zero-effect predispatch evidence")
+      (values independent-proof)
+      (outcomes "predispatch rows are exact")
+      (who "independent verifier")
+      (what "predispatch tests")
+      (when "fixtures are bound")
+      (where "test boundary")
+      (why "prevent inference")
+      (how "use literal fixtures")
+      (extent "zero calls")
+      (examples "NotSent tested"))
+    (precondition "literal typed fixtures prove each admitted predispatch class and unclassified-zero-effect independently; direct provider ledgers equal zero; strings caller enums metrics and implementation mapping tables cannot classify"))
+
+  (edge
+    (from predispatch-qualified)
+    (to dispatch-qualified)
+    (emit dispatch-tests-passed)
+
+    (rosetta
+      (intent "qualify zero one and unknown dispatch truth")
+      (values effect-proof)
+      (outcomes "call truth is exact")
+      (who "independent verifier")
+      (what "dispatch tests")
+      (when "predispatch passes")
+      (where "provider ledger")
+      (why "separate started from NotSent")
+      (how "inspect direct counts")
+      (extent "one call maximum")
+      (examples "lost reply tested"))
+    (precondition "one started fixture records exactly one provider call; every no-start fixture records zero; transport loss after start becomes OutcomeUnknown; retry fallback duplicate dispatch and NotSent substitution are rejected"))
+
+  (edge
+    (from dispatch-qualified)
+    (to outcomes-qualified)
+    (emit outcome-tests-passed)
+
+    (rosetta
+      (intent "qualify definitive terminal disposition fidelity")
+      (values semantic-proof)
+      (outcomes "four dispositions remain distinct")
+      (who "independent verifier")
+      (what "outcome tests")
+      (when "dispatch passes")
+      (where "result boundary")
+      (why "support exact settlement")
+      (how "compare literal identities")
+      (extent "evidence only")
+      (examples "Cancelled tested"))
+    (precondition "literal Completed Failed Cancelled and TimedOut fixtures retain exact operation execution invocation result and attempt identity through the child receipt; Uncertain and every identity mismatch fence"))
+
+  (edge
+    (from outcomes-qualified)
+    (to mutants-qualified)
+    (emit mutant-tests-passed)
+
+    (rosetta
+      (intent "qualify fail-closed ambiguity and provenance mutants")
+      (values mutation-resistance)
+      (outcomes "all mutants fence")
+      (who "adversarial verifier")
+      (what "mutant tests")
+      (when "outcomes pass")
+      (where "all boundaries")
+      (why "ambiguity is attack surface")
+      (how "flip one dimension")
+      (extent "bounded mutants")
+      (examples "wrong digest killed"))
+    (precondition "all bounded missing contradictory malformed duplicate late replay mixed-version wrong-correlation wrong-stage wrong-count and raw-client mutants fence at the first boundary without nearby classification retry fallback resend or settlement authority"))
+
+  (edge
+    (from mutants-qualified)
+    (to instrumentation-qualified)
+    (emit instrumentation-tests-passed)
+
+    (rosetta
+      (intent "qualify telemetry privacy and noninterference")
+      (values privacy)
+      (outcomes "observations cannot control")
+      (who "independent verifier")
+      (what "telemetry tests")
+      (when "mutants pass")
+      (where "observation boundary")
+      (why "telemetry is not authority")
+      (how "inject observation faults")
+      (extent content-free)
+      (examples "forgery ignored"))
+    (precondition "schemas pass allow-list privacy and bounded-cardinality checks; observation drop duplicate delay reorder and forgery leave direct owner state class call count effect certainty and receipt unchanged"))
+
+  (edge
+    (from instrumentation-qualified)
+    (to qualification-complete)
+    (emit qualification-complete)
+
+    (rosetta
+      (intent "bind one scoped qualification verdict")
+      (values honest-completion)
+      (outcomes "verdict and nonclaims are exact")
+      (who "accountable owners")
+      (what "qualification receipt")
+      (when "all gates conclude")
+      (where "evidence store")
+      (why "partial proof cannot admit")
+      (how "bind identities and results")
+      (extent "design only")
+      (examples "HOLD if omitted"))
+    (precondition "every prior family is conclusive and binds exact FSM TEST instrumentation threat fixture owner-source and tool identities; any omitted case or unavailable owner remains HOLD or explicit nonclaim"))
+
+  (signal predispatch-tests-passed
+    (rosetta
+      (intent "record predispatch proof")
+      (values observability)
+      (outcomes "row count and zero-call facts are attributable")
+      (who reviewers)
+      (what "test signal")
+      (when "matrix passes")
+      (where "test evidence")
+      (why "zero-effect proof matters")
+      (how "emit counts and digests")
+      (extent "no protected content")
+      (examples "five rows passed")))
+
+  (signal dispatch-tests-passed
+    (rosetta
+      (intent "record dispatch proof")
+      (values observability)
+      (outcomes "zero one and unknown call facts are attributable")
+      (who reviewers)
+      (what "test signal")
+      (when "dispatch family passes")
+      (where "test evidence")
+      (why "started differs from NotSent")
+      (how "emit closed counts")
+      (extent "no provider content")
+      (examples "one start passed")))
+
+  (signal outcome-tests-passed
+    (rosetta
+      (intent "record terminal fidelity proof")
+      (values observability)
+      (outcomes "four definitive classes are attributable")
+      (who reviewers)
+      (what "test signal")
+      (when "outcomes pass")
+      (where "test evidence")
+      (why "settlement needs exact class")
+      (how "emit class counts")
+      (extent "no output content")
+      (examples "four of four")))
+
+  (signal mutant-tests-passed
+    (rosetta
+      (intent "record fail-closed mutation proof")
+      (values observability)
+      (outcomes "mutant count and first boundary are attributable")
+      (who reviewers)
+      (what "test signal")
+      (when "mutants pass")
+      (where "test evidence")
+      (why "ambiguity must fence")
+      (how "emit bounded counts")
+      (extent "no raw fixtures")
+      (examples "all mutants killed")))
+
+  (signal instrumentation-tests-passed
+    (rosetta
+      (intent "record telemetry noninterference proof")
+      (values observability)
+      (outcomes "schema and fault-family results are attributable")
+      (who reviewers)
+      (what "test signal")
+      (when "telemetry passes")
+      (where "test evidence")
+      (why "observation is not control")
+      (how "emit counts")
+      (extent content-free)
+      (examples "forgery changed nothing")))
+
+  (signal qualification-complete
+    (rosetta
+      (intent "record scoped design qualification")
+      (values provenance)
+      (outcomes "verdict and nonclaims are attributable")
+      (who "accountable owners")
+      (what "qualification signal")
+      (when "all gates conclude")
+      (where "verification evidence")
+      (why "scope must remain honest")
+      (how "emit digest and verdict")
+      (extent "no implementation authority")
+      (examples "ADMIT DESIGN ONLY")))
+  (epistemic-tier bool))

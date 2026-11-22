@@ -1,0 +1,372 @@
+(machine moira-trusted-worker-heartbeat-fail-owner
+  (rosetta
+    (intent "extend the existing Moira TrustedWorker owner facade with exact two-call heartbeat and typed-fail sagas while preserving private lease custody immutable admission identity and effect uncertainty")
+    (values least-authority owner-semantics two-call-certainty no-replay closed-failure-policy telemetry-nonauthority)
+    (outcomes "claim retains the exact owner-returned expiry" "heartbeat and fail validate locally then call AdvanceTime before their effect call" "only definitive effect success commits" "any owner-call non-success fences" "fail policy is derived from a closed mapping" "raw client extraction is Idle-only")
+    (who "Moira TrustedWorker Chronos WorkerClient Aegis supervisor and independent verifier")
+    (what "one bounded owner-seam extension")
+    (when "after claim custody and before composer integration")
+    (where "moira-chronos-worker adapter")
+    (why "the composer needs lease maintenance and known failure settlement without raw-client escape")
+    (how "retain private authority; validate intent; perform exact AdvanceTime then effect saga; commit only exact Ok; fence every post-call non-success")
+    (extent "heartbeat fail and safe client extraction only; no composer orchestration retry reconciliation persistence or rollout")
+    (examples "TimedOut derives ResourceUnavailable Retry" "a lost Heartbeat reply fences"))
+  (initial idle)
+
+  (state idle
+    (rosetta
+      (intent "hold no active task authority")
+      (values least-authority)
+      (outcomes "client extraction is eligible" "heartbeat and fail are refused")
+      (who TrustedWorker)
+      (what "idle custody")
+      (when "before claim or after definitive settlement")
+      (where "private adapter state")
+      (why "no lease is active")
+      (how "retain client only")
+      (extent "no task mutation")
+      (examples NoActiveAttempt)))
+
+  (state active
+    (rosetta
+      (intent "retain one exact accepted claim and its private authority")
+      (values private-custody immutable-admission-identity)
+      (outcomes "task incarnation attempt admission revision lease exact owner expiry and optional result binding are private")
+      (who TrustedWorker)
+      (what "active attempt")
+      (when "claim is definitive")
+      (where "private adapter state")
+      (why "callers must not reconstruct authority")
+      (how "retain exact owner fields")
+      (extent "one attempt")
+      (examples "owner-returned expires_at")))
+
+  (state heartbeat-time-advanced
+    (rosetta
+      (intent "retain exact engine time for one heartbeat effect call")
+      (values call-order bounded-authority)
+      (outcomes "one Heartbeat is compelled with same task lease configured duration and returned engine time")
+      (who TrustedWorker)
+      (what "heartbeat saga midpoint")
+      (when "AdvanceTime returns exact Ok")
+      (where "private adapter state")
+      (why "SystemTime is not EngineTime")
+      (how "ephemeral engine-time custody")
+      (extent "one compelled call")
+      (examples "no receipt yet")))
+
+  (state fail-time-advanced
+    (rosetta
+      (intent "retain exact engine time and closed mapping for one fail effect call")
+      (values call-order closed-policy)
+      (outcomes "one Fail is compelled with same task lease derived mapping and returned engine time")
+      (who TrustedWorker)
+      (what "fail saga midpoint")
+      (when "AdvanceTime returns exact Ok")
+      (where "private adapter state")
+      (why "failure policy is not caller authority")
+      (how "ephemeral engine-time and mapping custody")
+      (extent "one compelled call")
+      (examples "Cancelled carries Policy Terminal")))
+
+  (state fenced
+    (rosetta
+      (intent "retain unreconciled authority after an owner-call non-success")
+      (values containment uncertainty-honesty)
+      (outcomes "no effect call replay heartbeat fail or client extraction is eligible")
+      (who "TrustedWorker and supervisor")
+      (what "unreconciled owner saga")
+      (when "either call is refused wrong withheld domain-failed or transport-unknown")
+      (where "private adapter state")
+      (why "effect truth cannot be invented")
+      (how "retain self and refuse operations")
+      (extent "until separate reconciliation")
+      (examples FencedAuthorityUnreconciled)))
+
+  (edge
+    (from idle)
+    (to active)
+    (emit claim-retained)
+    (precondition "the existing claim owner call returns an exact Running Claim; task incarnation attempt immutable admission revision LeaseToken and exact owner-returned expires_at are retained privately; expiry is not reconstructed")
+
+    (rosetta
+      (intent "retain accepted claim custody")
+      (values owner-truth)
+      (outcomes "active attempt exists")
+      (who TrustedWorker)
+      (what "claim commit")
+      (when "owner claim succeeds")
+      (where "private adapter")
+      (why "heartbeat needs exact expiry")
+      (how "retain owner fields")
+      (extent "existing claim path")
+      (examples "Running Claim")))
+
+  (edge
+    (from active)
+    (to heartbeat-time-advanced)
+    (emit owner-call-advanced)
+    (precondition "HeartbeatIntentV2 task and attempt match active; configured duration is nonzero; intent now plus duration is representable; AdvanceTime is called once with exact intent now and returns exact AdvanceTime Ok engine time; no admission revision arithmetic occurs")
+
+    (rosetta
+      (intent "advance owner time for heartbeat")
+      (values exact-order)
+      (outcomes "heartbeat effect call is compelled")
+      (who "TrustedWorker and WorkerClient")
+      (what "heartbeat call one")
+      (when "preflight passes")
+      (where "owner seam")
+      (why "Chronos owns EngineTime")
+      (how AdvanceTime)
+      (extent "one call")
+      (examples "candidate expiry retained privately")))
+
+  (edge
+    (from heartbeat-time-advanced)
+    (to active)
+    (emit heartbeat-applied)
+    (precondition "exactly one Heartbeat uses retained TaskId same retained LeaseToken exact returned EngineTime and configured duration; CommandOutcomeV2 Heartbeat Ok is definitive; retained expiry becomes the checked candidate; immutable admission revision and all other active identity remain unchanged; receipt contains no current revision or authority")
+
+    (rosetta
+      (intent "commit definitive heartbeat")
+      (values owner-definitive immutable-identity)
+      (outcomes "active lease expiry is refreshed")
+      (who TrustedWorker)
+      (what "heartbeat commit")
+      (when "effect call is exact Ok")
+      (where "private state and authority-free receipt")
+      (why "only the owner proves application")
+      (how "replace expiry only")
+      (extent "no revision claim")
+      (examples Definitive)))
+
+  (edge
+    (from active)
+    (to fail-time-advanced)
+    (emit owner-call-advanced)
+    (precondition "FailedSettlementIntentV2 exact result matches active effect execution task incarnation attempt; disposition is Failed Cancelled or TimedOut; mapping is respectively Execution Retry execution, Policy Terminal policy, or ResourceUnavailable Retry resource-unavailable; AdvanceTime is called once with exact intent now and returns exact AdvanceTime Ok engine time")
+
+    (rosetta
+      (intent "advance owner time for fail")
+      (values exact-binding closed-policy)
+      (outcomes "fail effect call is compelled")
+      (who "TrustedWorker and WorkerClient")
+      (what "fail call one")
+      (when "preflight passes")
+      (where "owner seam")
+      (why "result and policy must be exact")
+      (how "AdvanceTime and closed mapping")
+      (extent "one call")
+      (examples "Failed maps to Execution Retry")))
+
+  (edge
+    (from fail-time-advanced)
+    (to idle)
+    (emit fail-applied)
+    (precondition "exactly one Fail uses retained TaskId same retained LeaseToken mapping-derived class and disposition and exact returned EngineTime; CommandOutcomeV2 Fail Ok is definitive; receipt binds exact result immutable admission revision mapping and Definitive; active task lease binding and expiry custody end; no current revision is claimed")
+
+    (rosetta
+      (intent "commit definitive fail settlement")
+      (values owner-definitive custody-end)
+      (outcomes "known failure is settled and worker becomes Idle")
+      (who TrustedWorker)
+      (what "fail commit")
+      (when "effect call is exact Ok")
+      (where "private state and authority-free receipt")
+      (why "owner success ends active eligibility")
+      (how "destroy active custody")
+      (extent "one settlement")
+      (examples "TimedOut receipt")))
+
+  (edge
+    (from active)
+    (to active)
+    (emit preflight-refused)
+    (precondition "a heartbeat or fail preflight returns InvalidIntent ExecutionNotBound EvidenceMismatch UnsupportedDisposition or ExpiryOverflow before any owner call; active custody is unchanged and no retry is initiated")
+
+    (rosetta
+      (intent "refuse invalid local intent without consuming authority")
+      (values zero-effect)
+      (outcomes "active state remains exact")
+      (who TrustedWorker)
+      (what "preflight refusal")
+      (when "local validation fails")
+      (where adapter)
+      (why "owner need not see invalid work")
+      (how "typed error")
+      (extent "zero owner calls")
+      (examples ExecutionNotBound)))
+
+  (edge
+    (from active)
+    (to fenced)
+    (emit owner-call-fenced)
+    (precondition "the AdvanceTime call for heartbeat or fail returns owner refusal matching domain refusal wrong command outcome ResultWithheld or transport error; no effect call occurs; exact error is returned; no replay is eligible")
+
+    (rosetta
+      (intent "fence call-one non-success")
+      (values containment)
+      (outcomes "saga stops before effect call")
+      (who TrustedWorker)
+      (what "AdvanceTime fence")
+      (when "call one is not exact Ok")
+      (where adapter)
+      (why "time effect truth is not definitive")
+      (how "fence state")
+      (extent "no call two")
+      (examples TransportOutcomeUnknown)))
+
+  (edge
+    (from heartbeat-time-advanced)
+    (to fenced)
+    (emit owner-call-fenced)
+    (precondition "Heartbeat returns owner refusal matching domain refusal wrong command outcome ResultWithheld or transport error; candidate expiry is not committed; no application is claimed; no replay is eligible")
+
+    (rosetta
+      (intent "fence heartbeat non-success")
+      (values containment no-replay)
+      (outcomes "heartbeat truth remains unreconciled")
+      (who TrustedWorker)
+      (what "heartbeat fence")
+      (when "call two is not exact Ok")
+      (where adapter)
+      (why "partial saga cannot be normalized")
+      (how "fence state")
+      (extent "no retry")
+      (examples "lost reply")))
+
+  (edge
+    (from fail-time-advanced)
+    (to fenced)
+    (emit owner-call-fenced)
+    (precondition "Fail returns owner refusal matching domain refusal wrong command outcome ResultWithheld or transport error; no settlement is claimed; no replay is eligible")
+
+    (rosetta
+      (intent "fence fail non-success")
+      (values containment no-replay)
+      (outcomes "fail truth remains unreconciled")
+      (who TrustedWorker)
+      (what "fail fence")
+      (when "call two is not exact Ok")
+      (where adapter)
+      (why "settlement cannot be inferred")
+      (how "fence state")
+      (extent "no retry")
+      (examples ResultWithheld)))
+
+  (edge
+    (from idle)
+    (to idle)
+    (emit client-extracted)
+    (precondition "try_into_client consumes the Idle worker and returns only its already-held client; no active or fenced authority exists; extraction makes no durable settlement claim")
+
+    (rosetta
+      (intent "allow safe idle client extraction")
+      (values least-authority)
+      (outcomes "client is returned only without active custody")
+      (who "TrustedWorker owner")
+      (what "idle extraction")
+      (when "state is Idle")
+      (where "owner API")
+      (why "test and host ownership may need the client")
+      (how "state-checked consuming method")
+      (extent "existing client only")
+      (examples "Ok client")))
+
+  (signal claim-retained
+    (rosetta
+      (intent "observe private claim custody without disclosing it")
+      (values privacy)
+      (outcomes "claim utilization is countable")
+      (who "private observer")
+      (what "claim event")
+      (when "claim commits")
+      (where "bounded sink")
+      (why "USE visibility")
+      (how "closed dimensions")
+      (extent "no identity or authority")
+      (examples "inflight one")))
+
+  (signal owner-call-advanced
+    (rosetta
+      (intent "observe exact saga stage")
+      (values operational-evidence)
+      (outcomes "AdvanceTime traffic latency and applied count are visible")
+      (who "private observer")
+      (what "call-one event")
+      (when "AdvanceTime is exact Ok")
+      (where "bounded sink")
+      (why "diagnose saga latency")
+      (how "operation stage outcome")
+      (extent nonauthoritative)
+      (examples Applied)))
+
+  (signal heartbeat-applied
+    (rosetta
+      (intent "observe definitive heartbeat without authority content")
+      (values RED-USE-golden)
+      (outcomes "effect count and bounded lease extension are visible")
+      (who "private observer")
+      (what "heartbeat event")
+      (when "owner returns exact Ok")
+      (where "bounded sink")
+      (why "operational orientation")
+      (how "closed fields")
+      (extent "not owner proof")
+      (examples effect_applied_total)))
+
+  (signal fail-applied
+    (rosetta
+      (intent "observe definitive fail without result content")
+      (values RED-USE-golden)
+      (outcomes "effect count and closed mapping dimensions are visible")
+      (who "private observer")
+      (what "fail event")
+      (when "owner returns exact Ok")
+      (where "bounded sink")
+      (why "operational orientation")
+      (how "closed fields")
+      (extent "not settlement authority")
+      (examples "Policy Terminal")))
+
+  (signal preflight-refused
+    (rosetta
+      (intent "observe bounded local refusal")
+      (values diagnostics)
+      (outcomes "exact closed outcome and zero-call stage are visible")
+      (who "private observer")
+      (what "preflight event")
+      (when "local validation refuses")
+      (where "bounded sink")
+      (why "orient caller")
+      (how "closed outcome")
+      (extent "no content")
+      (examples InvalidIntent)))
+
+  (signal owner-call-fenced
+    (rosetta
+      (intent "observe an unreconciled owner saga")
+      (values uncertainty-honesty)
+      (outcomes "fenced and outcome-unknown counts are visible")
+      (who "private observer and supervisor")
+      (what "fence event")
+      (when "an owner call is not exact Ok")
+      (where "bounded sink")
+      (why "trigger separate reconciliation without retry")
+      (how "closed stage and outcome")
+      (extent "no resume authority")
+      (examples TransportOutcomeUnknown)))
+
+  (signal client-extracted
+    (rosetta
+      (intent "observe idle ownership transfer")
+      (values accountability)
+      (outcomes "state-safe extraction is countable")
+      (who "private observer")
+      (what "extraction event")
+      (when "Idle extraction occurs")
+      (where "bounded sink")
+      (why "detect facade lifecycle")
+      (how "closed event")
+      (extent "no client content")
+      (examples Idle))))

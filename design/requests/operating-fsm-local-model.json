@@ -1,0 +1,53 @@
+{
+  "principal": "81818181818181818181818181818181",
+  "aegis_socket": "/private/tmp/pantheon-operating-fsm-v1/aegis.sock",
+  "aegis_expected_epoch": 0,
+  "aegis_grant_now": 1,
+  "aegis_grant_expires_at": 4000000000,
+  "chronos_socket": "/private/tmp/pantheon-operating-fsm-v1/attempt.sock",
+  "daimon_socket": "/private/tmp/pantheon-operating-fsm-v1/model.sock",
+  "store_directory": "/private/tmp/pantheon-operating-fsm-v1/model-store",
+  "provider": {
+    "provider_id": "82828282828282828282828282828282",
+    "harness_profile_id": "83838383838383838383838383838383",
+    "model": "openai/gpt-oss-20b",
+    "address": "127.0.0.1:1234",
+    "host_header": "127.0.0.1:1234",
+    "path": "/v1/chat/completions",
+    "structured_output": false,
+    "structured_tools": true,
+    "sampling_temperature_milli": 0,
+    "connect_timeout_ms": 5000,
+    "io_timeout_ms": 300000,
+    "max_request_bytes": 65536,
+    "max_response_bytes": 1048576
+  },
+  "task_bindings": [{
+    "external_task_key": "84848484848484848484848484848484",
+    "chronos_task_id": "operating-fsm-policy"
+  }],
+  "task_execution": {
+    "task_incarnation": 1,
+    "attempt_number": 1,
+    "budget": {
+      "max_elapsed_millis": 300000,
+      "max_input_tokens": 8192,
+      "max_output_tokens": 4096,
+      "max_tool_calls": 1,
+      "max_context_bytes": 65536,
+      "max_output_bytes": 65536
+    }
+  },
+  "context": [{
+    "reference": "85858585858585858585858585858585",
+    "kind": "chronos_work",
+    "text": "Prepare a minimal amendment specification for Pantheon's already-proven Managing Director operating-model Rune. Do not rewrite or weaken the existing machine. Require every delegated work item to bind an exact operator-visible Agora room/thread to its Chronos task, incarnation, and attempt before execution. Require attributable activation, progress, evidence, dissent, Andon, handoff, and settlement messages. Agora is shared coordination context, not work truth, authority, event transport, or acceptance: Chronos owns work truth; Aegis authority; Hermes durable triggers; Moira review; Oculus observation; Vellum bounded context; Rune/Scry proof; Smith projection only. Formalize supervised persistent roles for SRE, Chronos hygiene/product management, test execution, and archive curation: roles persist, model processes are replaceable; Hermes events trigger bounded activations; Daimon enforces deterministic-first then qualified local-model then typed frontier escalation, exact context/tool/token/time/cost budgets, Pantheon-only tools, no shell/direct filesystem/network, renewable leases, durable receipts, and Andon. Include failure states for absent/stale room linkage, publication debt, authority expiry, outcome unknown, model mismatch, and unavailable owner routes. Include RED/USE/golden/cost instrumentation and mutants proving work cannot execute without valid visible coordination, Agora cannot mutate Chronos or grant authority, and missing visibility cannot become success. Pies and Engram are read-only prior art with exact hash/line/adopt-or-reject provenance; Rune stays canonical. Return a compact state/transition/precondition/test amendment packet, explicit nonclaims, and the smallest safe fold into the existing machine. Do not invent APIs or identifiers."
+  }],
+  "messages": [{
+    "role": "system",
+    "content": "You are a bounded mechanical design reviewer inside Daimon. Use only the supplied evidence packet. Be concise, preserve uncertainty, and do not claim to be a human or owner."
+  }],
+  "io_timeout_ms": 300000,
+  "max_executions": 8,
+  "max_requests_per_connection": 4
+}

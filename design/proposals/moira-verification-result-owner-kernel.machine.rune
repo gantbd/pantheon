@@ -1,0 +1,405 @@
+(machine moira-verification-result-owner-kernel
+  (rosetta
+    (intent "own one bounded versioned verification-result record set whose exact operation identity makes apply replay-safe and whose exact lookup distinguishes durable presence from absence without mutating Chronos or impersonating Vellum, Daimon, or Aegis")
+    (values owner-sovereignty semantic-clarity exact-provenance idempotency bounded-capacity fail-closed honest-nonclaims)
+    (outcomes "a new valid result is atomically retained at one monotone storage revision" "matching operation replay returns the original receipt without mutation while conflicting reuse refuses" "lookup reports exact presence or absence without effects" "checkpoint recovery preserves ordering, limits, records, and revision or refuses" "no result record completes a Chronos task, authenticates a supplied owner fact, grants authority, or constitutes human acceptance")
+    (who "the Moira verification-result owner, its persistence adapter, Pantheon's effect-free composer, and accountable reviewers")
+    (what "the proposed Moira V1 pure record, replay, lookup, checkpoint, and recovery kernel")
+    (when "after Pantheon has reconciled typed facts from current Vellum, Daimon, Aegis, and Chronos owners and before the parent workflow evaluates verification-recorded")
+    (where "Moira's deterministic no-I/O core behind a separately qualified persistence and protocol boundary")
+    (why "verification evidence needs one durable semantic owner; caller JSON, transport success, process exit, and task settlement are not substitutes")
+    (how "validate opaque typed identities and digests; compare the full semantic record under one operation key; insert only within capacity at the next checked revision; replay exact matches; refuse conflicts; expose exact lookup; recover only a canonical checkpoint")
+    (extent "one bounded in-memory V1 kernel and checkpoint form; no hashing, owner authentication, I/O, clock, retry, scheduling, task mutation, acceptance, rollout, or claim of durable persistence before an adapter commits the checkpoint")
+    (examples "a failed test result is durably recordable without marking its Chronos task successful" "a reply lost after commit is recovered by exact operation lookup" "the same operation with a different execution digest refuses as conflict"))
+  (initial request-bound)
+
+  (state request-bound
+    (rosetta
+      (intent "bind one closed apply, lookup, or recovery request to the exact V1 contract and current kernel limits")
+      (values typed-boundary exact-input)
+      (outcomes "the command kind, opaque operation identity, complete proposed record or checkpoint, and applicable limit are available without ambient authority")
+      (who "the Moira kernel caller and Moira core")
+      (what "one inert owner-kernel request")
+      (when "at the pure API boundary")
+      (where "owned memory")
+      (why "representation-shaped caller input must not enter owner state unchecked")
+      (how "construct closed Rust types before transition evaluation")
+      (extent "request binding only")
+      (examples "an apply carries one complete VerificationResultRecordV1")))
+
+  (state record-applied
+    (rosetta
+      (intent "retain one new exact verification-result record at the next storage revision")
+      (values atomicity provenance monotonicity)
+      (outcomes "the record is retrievable by operation identity; storage revision advanced exactly once; the receipt binds operation and record revision; replayed is false")
+      (who "Moira core")
+      (what "terminal new-record settlement")
+      (when "the record is valid, absent, and within capacity")
+      (where "the bounded record map")
+      (why "parent evaluation requires stable owner evidence")
+      (how "check the next revision before a single insertion")
+      (extent "one new record")
+      (examples "a passed result becomes record revision twelve")))
+
+  (state record-replayed
+    (rosetta
+      (intent "return the retained receipt for an exactly matching operation replay")
+      (values idempotency no-duplicate-effect)
+      (outcomes "the original record and revision remain unchanged and the receipt marks replayed true")
+      (who "Moira core")
+      (what "terminal matching replay")
+      (when "the operation already owns the identical full record")
+      (where "the bounded record map")
+      (why "transport recovery must not create another result")
+      (how "compare the complete semantic record before returning its receipt")
+      (extent "one read-only replay")
+      (examples "a lost reply is retried with identical bytes")))
+
+  (state record-conflict
+    (rosetta
+      (intent "refuse reuse of an operation identity for different semantics")
+      (values tamper-evidence fail-closed)
+      (outcomes "the retained record and revision remain unchanged and the conflict is attributable to operation reuse")
+      (who "Moira core")
+      (what "terminal idempotency conflict")
+      (when "an existing operation is paired with a nonidentical record")
+      (where "the owner boundary")
+      (why "idempotency identity cannot become a mutable alias")
+      (how "compare every field, not a caller-selected subset")
+      (extent "one conflicting apply")
+      (examples "the execution digest differs under the same operation")))
+
+  (state record-capacity-refused
+    (rosetta
+      (intent "refuse a new record when the admitted capacity is full without breaking replay or lookup")
+      (values bounded-resources availability-honesty)
+      (outcomes "no record or revision changes; existing exact replay and lookup remain available")
+      (who "Moira core and capacity owner")
+      (what "terminal capacity refusal")
+      (when "a valid absent operation would exceed max records")
+      (where "the bounded record map")
+      (why "unbounded evidence retention is a denial-of-service path")
+      (how "check existing identity before the new-entry capacity gate")
+      (extent "one refused new record")
+      (examples "the thousand-and-twenty-fifth distinct result refuses")))
+
+  (state lookup-found
+    (rosetta
+      (intent "return the exact retained record and receipt without mutation")
+      (values authoritative-presence observation-without-effect)
+      (outcomes "presence is proven for one operation at its retained revision and replay is not inferred from lookup")
+      (who "Moira core")
+      (what "terminal exact lookup presence")
+      (when "the operation exists")
+      (where "the bounded record map")
+      (why "lost publication replies require owner presence evidence")
+      (how "read by the full opaque operation key")
+      (extent "one read-only lookup")
+      (examples "operation seven returns the failed result receipt")))
+
+  (state lookup-absent
+    (rosetta
+      (intent "report authoritative absence for one exact operation without inventing failure")
+      (values authoritative-absence epistemic-honesty)
+      (outcomes "the operation is absent in the observed owner state and no record or revision changes")
+      (who "Moira core")
+      (what "terminal exact lookup absence")
+      (when "the operation does not exist")
+      (where "the bounded record map")
+      (why "timeout alone cannot establish mutation absence")
+      (how "perform one exact map lookup")
+      (extent "absence at the observed in-memory revision only")
+      (examples "operation eight is not retained")))
+
+  (state checkpoint-recovered
+    (rosetta
+      (intent "reconstruct the exact bounded owner state from one canonical V1 checkpoint")
+      (values deterministic-recovery contract-evolution)
+      (outcomes "limits, monotone storage revision, sorted unique records, and every record invariant are preserved exactly")
+      (who "Moira core and the separately qualified persistence adapter")
+      (what "terminal checkpoint recovery")
+      (when "a checkpoint is loaded before serving commands")
+      (where "a new kernel instance")
+      (why "durability requires deterministic restart without semantic repair")
+      (how "validate version, capacity, revision bounds, ordering, uniqueness, and every record before construction")
+      (extent "one checkpoint; no migration or I/O")
+      (examples "a revision-twelve checkpoint recovers twelve ordered records")))
+
+  (state request-refused
+    (rosetta
+      (intent "refuse invalid limits, identities, digests, record semantics, revision exhaustion, or checkpoint structure without mutation")
+      (values fail-closed actionable-attribution)
+      (outcomes "the typed refusal identifies the violated owner invariant and no partial state is admitted")
+      (who "Moira core")
+      (what "terminal validation or recovery refusal")
+      (when "a closed invariant fails")
+      (where "the owner boundary")
+      (why "the kernel must not repair, normalize, or weaken security-relevant input")
+      (how "return a closed refusal enum and preserve prior state")
+      (extent "one request")
+      (examples "zero operation identity or a duplicate checkpoint key refuses")))
+
+  (edge
+    (from request-bound)
+    (to record-applied)
+    (emit record-applied)
+
+    (rosetta
+      (intent "apply one new exact record")
+      (values atomicity)
+      (outcomes "one new receipt exists")
+      (who "Moira core")
+      (what "new apply")
+      (when "valid and absent")
+      (where "record map")
+      (why "retain evidence")
+      (how "checked insert")
+      (extent "one record")
+      (examples "failed result inserted"))
+    (precondition "the command is apply; limits are valid; every opaque identity and required digest is nonzero; disposition is passed or failed; task, candidate, profile, authority, execution, result, and nonclaim fields form one complete V1 record; the operation is absent; capacity remains; and the storage revision has a checked successor"))
+
+  (edge
+    (from request-bound)
+    (to record-replayed)
+    (emit record-replayed)
+
+    (rosetta
+      (intent "observe an exact replay")
+      (values idempotency)
+      (outcomes "the original receipt returns")
+      (who "Moira core")
+      (what "matching replay")
+      (when "operation and record match")
+      (where "record map")
+      (why "avoid duplicate effect")
+      (how "full equality")
+      (extent "one replay")
+      (examples "lost reply recovered"))
+    (precondition "the command is apply and the operation already owns a byte-for-byte and field-for-field equal semantic record, regardless of current new-entry capacity"))
+
+  (edge
+    (from request-bound)
+    (to record-conflict)
+    (emit operation-conflicted)
+
+    (rosetta
+      (intent "reject conflicting operation reuse")
+      (values tamper-evidence)
+      (outcomes "state is unchanged")
+      (who "Moira core")
+      (what "operation conflict")
+      (when "existing record differs")
+      (where "owner boundary")
+      (why "identity is immutable")
+      (how "full inequality")
+      (extent "one conflict")
+      (examples "different output digest"))
+    (precondition "the command is apply and the operation already exists with any semantic field different from the proposed record"))
+
+  (edge
+    (from request-bound)
+    (to record-capacity-refused)
+    (emit capacity-refused)
+
+    (rosetta
+      (intent "bound new evidence retention")
+      (values availability)
+      (outcomes "state is unchanged")
+      (who "Moira core")
+      (what "capacity refusal")
+      (when "map is full")
+      (where "record map")
+      (why "prevent exhaustion")
+      (how "gate new identity")
+      (extent "one refusal")
+      (examples "new record refused at limit"))
+    (precondition "the command is apply; the record is otherwise valid; its operation is absent; and the current record count equals the admitted nonzero maximum"))
+
+  (edge
+    (from request-bound)
+    (to lookup-found)
+    (emit lookup-found)
+
+    (rosetta
+      (intent "observe exact presence")
+      (values owner-truth)
+      (outcomes "the retained record returns")
+      (who "Moira core")
+      (what "lookup presence")
+      (when "key exists")
+      (where "record map")
+      (why "reconcile publication")
+      (how "exact lookup")
+      (extent "one key")
+      (examples "receipt found"))
+    (precondition "the command is lookup; the operation identity is nonzero; and the exact operation exists"))
+
+  (edge
+    (from request-bound)
+    (to lookup-absent)
+    (emit lookup-absent)
+
+    (rosetta
+      (intent "observe exact absence")
+      (values epistemic-honesty)
+      (outcomes "absence returns")
+      (who "Moira core")
+      (what "lookup absence")
+      (when "key is missing")
+      (where "record map")
+      (why "timeout is insufficient")
+      (how "exact lookup")
+      (extent "one key")
+      (examples "receipt absent"))
+    (precondition "the command is lookup; the operation identity is nonzero; and the exact operation does not exist"))
+
+  (edge
+    (from request-bound)
+    (to checkpoint-recovered)
+    (emit checkpoint-recovered)
+
+    (rosetta
+      (intent "recover canonical state")
+      (values deterministic-recovery)
+      (outcomes "one exact engine exists")
+      (who "Moira core")
+      (what "checkpoint recovery")
+      (when "checkpoint is valid")
+      (where "new engine")
+      (why "restart preserves truth")
+      (how "closed validation")
+      (extent "one checkpoint")
+      (examples "ordered records recovered"))
+    (precondition "the command is recover; checkpoint version is one; limits are nonzero; record count is within capacity; records are strictly ordered by unique nonzero operation identity; every record is valid; every record revision is nonzero and no greater than the storage revision; and empty state has revision zero"))
+
+  (edge
+    (from request-bound)
+    (to request-refused)
+    (emit request-refused)
+
+    (rosetta
+      (intent "reject invalid owner input")
+      (values fail-closed)
+      (outcomes "no state changes")
+      (who "Moira core")
+      (what "typed refusal")
+      (when "any invariant fails")
+      (where "owner boundary")
+      (why "invalid input grants nothing")
+      (how "closed refusal")
+      (extent "one request")
+      (examples "zero digest refuses"))
+    (precondition "the command is apply, lookup, or recover and a required limit, identity, digest, disposition, record, revision, ordering, uniqueness, version, or checkpoint invariant fails, or a new record requires a storage revision successor that does not exist"))
+
+  (signal record-applied
+    (rosetta
+      (intent "announce one new retained result")
+      (values owner-truth)
+      (outcomes "receipt is available")
+      (who "Moira consumers")
+      (what "apply signal")
+      (when "insert succeeds")
+      (where "owner boundary")
+      (why "distinguish new mutation")
+      (how "emit content-free classification")
+      (extent "one signal")
+      (examples "record applied")))
+
+  (signal record-replayed
+    (rosetta
+      (intent "announce exact replay")
+      (values idempotency)
+      (outcomes "original receipt is available")
+      (who "Moira consumers")
+      (what "replay signal")
+      (when "full record matches")
+      (where "owner boundary")
+      (why "distinguish recovery")
+      (how "emit content-free classification")
+      (extent "one signal")
+      (examples "record replayed")))
+
+  (signal operation-conflicted
+    (rosetta
+      (intent "announce immutable identity conflict")
+      (values tamper-evidence)
+      (outcomes "remediation requires a new valid operation or corrected caller")
+      (who operators)
+      (what "conflict signal")
+      (when "record differs")
+      (where "owner boundary")
+      (why "surface misuse")
+      (how "emit content-free classification")
+      (extent "one signal")
+      (examples "operation conflict")))
+
+  (signal capacity-refused
+    (rosetta
+      (intent "announce bounded-capacity refusal")
+      (values availability)
+      (outcomes "capacity owner action is required")
+      (who operators)
+      (what "capacity signal")
+      (when "new entry cannot fit")
+      (where "owner boundary")
+      (why "orient remediation")
+      (how "emit usage without content")
+      (extent "one signal")
+      (examples "capacity full")))
+
+  (signal lookup-found
+    (rosetta
+      (intent "announce authoritative lookup presence")
+      (values owner-truth)
+      (outcomes "reconciliation may use the receipt")
+      (who "Moira consumers")
+      (what "presence signal")
+      (when "operation exists")
+      (where "owner boundary")
+      (why "close unknown publication")
+      (how "emit receipt reference")
+      (extent "one signal")
+      (examples "record found")))
+
+  (signal lookup-absent
+    (rosetta
+      (intent "announce authoritative lookup absence")
+      (values epistemic-honesty)
+      (outcomes "caller may separately decide whether resubmission is safe")
+      (who "Moira consumers")
+      (what "absence signal")
+      (when "operation is absent")
+      (where "owner boundary")
+      (why "absence differs from timeout")
+      (how "emit observed revision")
+      (extent "one signal")
+      (examples "record absent")))
+
+  (signal checkpoint-recovered
+    (rosetta
+      (intent "announce exact recovery")
+      (values deterministic-recovery)
+      (outcomes "kernel may serve requests")
+      (who "Moira composition root")
+      (what "recovery signal")
+      (when "checkpoint validates")
+      (where "startup boundary")
+      (why "restart needs evidence")
+      (how "emit version and usage")
+      (extent "one signal")
+      (examples "checkpoint recovered")))
+
+  (signal request-refused
+    (rosetta
+      (intent "announce typed invariant refusal")
+      (values fail-closed)
+      (outcomes "no result is admitted")
+      (who operators)
+      (what "refusal signal")
+      (when "validation fails")
+      (where "owner boundary")
+      (why "orient correction")
+      (how "emit invariant class without sensitive content")
+      (extent "one signal")
+      (examples "invalid checkpoint")))
+  (epistemic-tier bool))

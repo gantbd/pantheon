@@ -1,0 +1,440 @@
+(actor pantheon-recursive-frame-settlement
+ (states frame-admitted leaf-qualified children-bound child-results-collected
+  return-prepared parent-commit-observed frame-returned frame-pending)
+ (initial frame-admitted)
+ (events (event children-collected) (event frame-held) (event frame-rebound)
+  (event frame-returned) (event leaf-qualified)
+  (event parent-commit-observed) (event refinement-bound)
+  (event return-prepared))
+ (compass
+  (intent
+   "settle one bounded recursive frame into exactly one typed return without allowing a child to commit its parent transition or forcing owner-specific decomposition policy into the invariant spine")
+  (values holofractal-recursion semantic-preservation well-foundedness
+   parent-ownership uncertainty-honesty)
+  (outcomes
+   "every admitted frame is exactly one directly executable leaf or one finite refinement whose children have strictly smaller well-founded rank"
+   "each child is an independently identified instance of the same frame law bound to one parent obligation return condition inherited gates and nonclaims"
+   "a child prepares exactly one typed return of satisfied with evidence or refused with evidence while pending remains nonterminal and blocks dependent parent advancement"
+   "the parent evaluator alone commits the enabled parent edge after consuming the exact admissible prepared child-return composition"
+   "the child reaches terminal local closure only after re-observing that exact parent commit"
+   "a refused child becomes attributable parent evidence and never automatically decides parent refusal refinement or abandonment"
+   "the closed edge-effect classification is: leaf-qualified sovereign-qualification owner effect; refinement-bound evaluation-only; children-collected evaluation-only; return-prepared evaluation-only; parent-commit-observed evaluation-only parent commit; frame-returned child-cycle-journal owner effect; frame-held child-cycle-journal owner effect; frame-rebound child-cycle-journal owner effect"))
+ (narrative
+  (who
+   "the parent evaluator, bounded child instances, sovereign evidence owners, planning authority, and independent verifier")
+  (what "the reusable recursive-frame admission composition and return law")
+  (when
+   "whenever one admitted obligation is directly executed or refined into bounded child obligations")
+  (where
+   "the parent frame, exact child cycle records, typed return boundary, and parent transition journal")
+  (why
+   "recursion without an admitted base case rank and parent-owned commit can livelock duplicate children or allow a child to mutate authority outside its frame")
+  (how
+   "admit leaf or strict-rank refinement; retain each child identity and state; qualify leaf evidence or compose all required child returns; keep pending nonterminal; prepare one typed return; let only the parent commit; and have the child re-observe that commit before closing its frame")
+  (extent
+   "one parent obligation and its exact bounded refinement tree; no component choice child count owner API retry policy parent disposition acceptance go-no-go or rollout")
+  (examples "a rank-zero leaf returns one qualified owner receipt"
+   "two smaller child frames return satisfied evidence that composes into one parent precondition"
+   "one refused child is presented to the parent authority for re-refinement hold or terminal disposition"))
+ (rune-source
+  (machine pantheon-recursive-frame-settlement
+   (rosetta
+    (intent
+     "settle one bounded recursive frame into exactly one typed return without allowing a child to commit its parent transition or forcing owner-specific decomposition policy into the invariant spine")
+    (values holofractal-recursion semantic-preservation well-foundedness
+     parent-ownership uncertainty-honesty)
+    (outcomes
+     "every admitted frame is exactly one directly executable leaf or one finite refinement whose children have strictly smaller well-founded rank"
+     "each child is an independently identified instance of the same frame law bound to one parent obligation return condition inherited gates and nonclaims"
+     "a child prepares exactly one typed return of satisfied with evidence or refused with evidence while pending remains nonterminal and blocks dependent parent advancement"
+     "the parent evaluator alone commits the enabled parent edge after consuming the exact admissible prepared child-return composition"
+     "the child reaches terminal local closure only after re-observing that exact parent commit"
+     "a refused child becomes attributable parent evidence and never automatically decides parent refusal refinement or abandonment"
+     "the closed edge-effect classification is: leaf-qualified sovereign-qualification owner effect; refinement-bound evaluation-only; children-collected evaluation-only; return-prepared evaluation-only; parent-commit-observed evaluation-only parent commit; frame-returned child-cycle-journal owner effect; frame-held child-cycle-journal owner effect; frame-rebound child-cycle-journal owner effect")
+    (who
+     "the parent evaluator, bounded child instances, sovereign evidence owners, planning authority, and independent verifier")
+    (what
+     "the reusable recursive-frame admission composition and return law")
+    (when
+     "whenever one admitted obligation is directly executed or refined into bounded child obligations")
+    (where
+     "the parent frame, exact child cycle records, typed return boundary, and parent transition journal")
+    (why
+     "recursion without an admitted base case rank and parent-owned commit can livelock duplicate children or allow a child to mutate authority outside its frame")
+    (how
+     "admit leaf or strict-rank refinement; retain each child identity and state; qualify leaf evidence or compose all required child returns; keep pending nonterminal; prepare one typed return; let only the parent commit; and have the child re-observe that commit before closing its frame")
+    (extent
+     "one parent obligation and its exact bounded refinement tree; no component choice child count owner API retry policy parent disposition acceptance go-no-go or rollout")
+    (examples "a rank-zero leaf returns one qualified owner receipt"
+     "two smaller child frames return satisfied evidence that composes into one parent precondition"
+     "one refused child is presented to the parent authority for re-refinement hold or terminal disposition"))
+   (ref depends-on rune:pantheon-sovereign-effect-settlement)
+   (initial frame-admitted)
+   (state frame-admitted
+    (rosetta
+     (intent
+      "bind one exact parent obligation and decide only whether its lawful shape is leaf or refinement")
+     (values exact-scope no-invention)
+     (outcomes
+      "the governing intent parent frame obligation return condition inherited gates nonclaims and well-founded rank are exact")
+     (who "the parent evaluator and planning authority")
+     (what "one inert recursive frame")
+     (when "before leaf execution or child creation")
+     (where "the parent frame record")
+     (why "decomposition cannot precede exact obligation binding")
+     (how "retain exact lineage and require one exclusive shape")
+     (extent "admission only")
+     (examples "rank zero is eligible only for the admitted leaf predicate")))
+   (state leaf-qualified
+    (rosetta
+     (intent
+      "qualify a directly executable base case without hidden children")
+     (values bounded-execution owner-truth)
+     (outcomes
+      "the base-case predicate holds at rank zero no unresolved child obligation exists and exact owner-qualified evidence satisfies or refuses the bound return condition")
+     (who "the sovereign owner and independent verifier")
+     (what "one qualified leaf result")
+     (when "the frame is directly executable")
+     (where "the exact owner boundary")
+     (why "a leaf must be proven rather than chosen for convenience")
+     (how
+      "apply the sovereign-effect settlement law and retain its exact evidence")
+     (extent "one leaf result; no parent commit")
+     (examples
+      "one pure projector and its independent oracle satisfy the return condition")))
+   (state children-bound
+    (rosetta
+     (intent
+      "bind a finite strict-rank refinement without broadening the parent")
+     (values termination bounded-context)
+     (outcomes
+      "a finite nonempty required child set is exact and every child has smaller rank preserves inherited gates and names its composition membership")
+     (who "the parent evaluator planning authority and independent reviewer")
+     (what "one admitted refinement")
+     (when "the obligation is not an admitted base case")
+     (where "the parent refinement record")
+     (why "unranked recursion can expand forever or hide missing work")
+     (how
+      "prove strict rank decrease and exact composition before starting children")
+     (extent "child admission only; no child or parent success")
+     (examples "rank three refines into two rank-two obligations")))
+   (state child-results-collected
+    (rosetta
+     (intent
+      "collect the complete required child set without treating dispatch or partial progress as settlement")
+     (values exact-membership no-laundering)
+     (outcomes
+      "every required child identity cycle state and prepared typed satisfied or refused return is current and no required child remains pending unknown duplicate stale or unreturnable")
+     (who "the parent evaluator and child owners")
+     (what "one complete child-return set")
+     (when
+      "all required children have prepared typed returns awaiting parent evaluation")
+     (where "the parent composition boundary")
+     (why "partial child success cannot satisfy a parent")
+     (how
+      "match exact membership lineage rank return conditions and nonclaims")
+     (extent "evidence collection only; no parent edge commit")
+     (examples
+      "two required children prepare returns and a third pending child blocks collection")))
+   (state return-prepared
+    (rosetta
+     (intent "prepare one unambiguous typed return for parent evaluation")
+     (values compositional-proof parent-ownership)
+     (outcomes
+      "exact leaf evidence or one admissible composition yields satisfied with evidence or refused with evidence under the bound return condition")
+     (who "the frame evaluator and independent reviewer")
+     (what "one typed child return")
+     (when "leaf qualification or complete child composition is exact")
+     (where "the child-to-parent return boundary")
+     (why "a child may supply evidence but cannot decide its parent's state")
+     (how
+      "bind frame child evidence nonclaims and return condition without committing the parent")
+     (extent "prepared return only")
+     (examples "refused evidence names the exact unmet owner condition")))
+   (state parent-commit-observed
+    (rosetta
+     (intent
+      "observe that the parent alone committed the exact edge enabled by this return")
+     (values owner-preservation replay-stability)
+     (outcomes
+      "the parent commit binds the evaluated parent frame source edge and exact prepared return and is owner-natively re-observed")
+     (who "the parent evaluator and returning child")
+     (what "one confirmed parent commit")
+     (when "the parent independently accepts the prepared return")
+     (where "the parent transition journal")
+     (why "child-owned parent mutation breaks frame authority")
+     (how "parent commits once and child re-observes the exact commit")
+     (extent "one parent edge; no neighboring advancement")
+     (examples
+      "the parent consumes a satisfied receipt and commits its one enabled fold")))
+   (state frame-returned
+    (rosetta
+     (intent "close the local frame after confirmed parent settlement")
+     (values exact-closure)
+     (outcomes
+      "the child cycle records its typed return and confirmed parent commit with no remaining local effect")
+     (who "the child frame owner and parent evaluator")
+     (what "one terminal local return")
+     (when "the exact parent commit is observed")
+     (where "the child cycle record")
+     (why "local completion must remain distinct from root completion")
+     (how "append the confirmed return lineage and close the local frame")
+     (extent "this child frame only")
+     (examples "the child closes after observing the parent fold")))
+   (state frame-pending
+    (rosetta
+     (intent
+      "hold unresolved recursive work without duplicating children or inventing a return")
+     (values uncertainty-honesty resumability)
+     (outcomes
+      "the exact frame required child identities states cycles pending reasons and owner-linked resolutions remain bound and duplicate child creation is ineligible")
+     (who "the frame owner child owners and resolution authorities")
+     (what "one nonterminal recursive hold")
+     (when
+      "a required child owner result or parent commit is unknown stale or unresolved")
+     (where "the frame cycle record")
+     (why "unknown recursive state cannot become refusal or success")
+     (how "retain exact instances and reconcile before retry")
+     (extent "nonterminal hold; no parent commit")
+     (examples "a child result is unknown after reply loss")))
+   (edge (from frame-admitted) (to leaf-qualified) (emit leaf-qualified)
+    (rosetta (intent "admit and qualify the recursive base case")
+     (values well-foundedness) (outcomes "one leaf result is exact")
+     (who "frame and owner evaluators") (what "leaf edge")
+     (when "rank is zero") (where "owner boundary")
+     (why "recursion needs a base")
+     (how "prove the base predicate and settle the owner operation")
+     (extent "one leaf") (examples "direct leaf"))
+    (precondition
+     "the exact admitted base-case predicate holds; well-founded rank is zero; no unresolved child obligation exists; the sovereign-effect law settles every owner action; and the bound return condition is exactly satisfied or refused by current owner-qualified evidence"))
+   (edge (from frame-admitted) (to children-bound) (emit refinement-bound)
+    (rosetta (intent "admit a strict-rank refinement") (values termination)
+     (outcomes "the exact required children are bound")
+     (who "parent evaluator") (what "refinement edge")
+     (when "the base case does not hold") (where "frame record")
+     (why "necessary complexity must remain finite")
+     (how "prove exact coverage and rank decrease") (extent "one refinement")
+     (examples "two smaller children"))
+    (precondition
+     "the base-case predicate does not hold; one finite nonempty child set exactly covers the parent obligation; every child binds the same governing intent law gates and nonclaims; every child rank is strictly smaller than the parent rank; and the composition and return conditions are admitted before child execution"))
+   (edge (from leaf-qualified) (to return-prepared) (emit return-prepared)
+    (rosetta (intent "prepare a leaf return") (values parent-ownership)
+     (outcomes "one typed return is ready") (who "frame evaluator")
+     (what "leaf return edge") (when "leaf evidence is qualified")
+     (where "return boundary") (why "evidence and parent commit differ")
+     (how "bind the exact evidence") (extent "no parent mutation")
+     (examples "satisfied leaf"))
+    (precondition
+     "leaf-qualified's outcomes hold and exactly one typed satisfied or refused return binds the leaf evidence frame identity parent obligation return condition gates and nonclaims"))
+   (edge (from children-bound) (to child-results-collected)
+    (emit children-collected)
+    (rosetta (intent "collect the complete required child return set")
+     (values exact-membership) (outcomes "composition may be evaluated")
+     (who "parent evaluator") (what "collection edge")
+     (when "all children returned") (where "composition boundary")
+     (why "partial success is insufficient") (how "match exact instances")
+     (extent "one child set") (examples "all required children returned"))
+    (precondition
+     "every required child instance has one current prepared typed satisfied or refused return and has not yet claimed terminal local closure; membership lineage cycle identities ranks gates and nonclaims match the admitted refinement; and no child is pending unknown duplicate stale or unreturnable"))
+   (edge (from children-bound) (to frame-pending) (emit frame-held)
+    (rosetta (intent "hold incomplete child settlement") (values uncertainty)
+     (outcomes "child state is retained") (who "frame owner")
+     (what "child hold edge") (when "any child is unresolved")
+     (where "frame record") (why "unknown is not return")
+     (how "retain exact child instances") (extent nonterminal)
+     (examples "one child pending"))
+    (precondition
+     "one or more required child instances is pending unknown stale or otherwise unable to prepare a typed return; an exact prepared refused return remains eligible for collection as parent evidence rather than entering this hold; exact child identities states cycles evidence and resolution authorities are retained; and duplicate child creation is prohibited"))
+   (edge (from child-results-collected) (to return-prepared)
+    (emit return-prepared)
+    (rosetta (intent "compose the complete child set into one typed return")
+     (values monadic-composition)
+     (outcomes "one return is ready or composition refuses")
+     (who "parent frame evaluator and verifier") (what "composition edge")
+     (when "membership is complete") (where "return boundary")
+     (why "a result pile is not parent evidence")
+     (how "evaluate the admitted composition law")
+     (extent "one typed return") (examples "two satisfied receipts compose"))
+    (precondition
+     "one and only one admissible dependency-ordered composition of the complete child set satisfies the bound return condition as satisfied or refused; missing conflicting broader ambiguous or non-idempotently replayed evidence refuses and enters frame-pending rather than being invented"))
+   (edge (from child-results-collected) (to frame-pending) (emit frame-held)
+    (rosetta
+     (intent
+      "hold a child set whose admitted composition cannot yet produce one typed return")
+     (values uncertainty no-invention)
+     (outcomes
+      "the exact collected set and failed composition clause remain actionable")
+     (who "parent frame evaluator and resolution authority")
+     (what "composition hold edge")
+     (when
+      "composition is missing conflicting broader ambiguous or replay-unstable")
+     (where "the frame record")
+     (why "invalid composition cannot be invented into a return")
+     (how "retain the set failed clause and resolution owner")
+     (extent "nonterminal hold; no parent commit")
+     (examples "two returns conflict under the admitted ordering"))
+    (precondition
+     "the complete collected child set has no single admissible dependency-ordered composition under the bound return condition because evidence is missing conflicting broader ambiguous or non-idempotently replayed; the exact set failed clause and resolution authority are retained; and no typed return or parent commit is claimed"))
+   (edge (from return-prepared) (to parent-commit-observed)
+    (emit parent-commit-observed)
+    (rosetta (intent "let only the parent commit and re-observe that commit")
+     (values parent-ownership)
+     (outcomes "the exact parent transition is confirmed")
+     (who "parent evaluator and child") (what "parent commit edge")
+     (when "the parent independently accepts the return")
+     (where "parent transition journal")
+     (why "children cannot mutate parents")
+     (how "parent commits then child re-observes")
+     (extent "one exact parent edge") (examples "parent fold confirmed"))
+    (precondition
+     "the parent evaluator alone re-evaluates its current frame checkpoint source state and selected edge against the exact prepared return; commits at most one independently enabled parent edge; and the child owner-natively re-observes that exact durable commit before recording success"))
+   (edge (from return-prepared) (to frame-pending) (emit frame-held)
+    (rosetta (intent "hold an uncommitted or disputed parent return")
+     (values uncertainty)
+     (outcomes "the prepared return remains nonadvancing")
+     (who "parent and child evaluators") (what "parent hold edge")
+     (when "parent commit is unavailable") (where "frame record")
+     (why "prepared evidence is not commitment")
+     (how "retain exact return and parent state") (extent nonterminal)
+     (examples "parent source changed"))
+    (precondition
+     "the parent commit is unknown stale competing disputed or no longer enabled; the exact prepared return parent frame source and candidate edge remain bound; and no child records successful return"))
+   (edge (from parent-commit-observed) (to frame-returned)
+    (emit frame-returned)
+    (rosetta (intent "close the child-local frame") (values exact-closure)
+     (outcomes "the local return is terminal") (who "child frame owner")
+     (what "local closure edge") (when "parent commit is confirmed")
+     (where "child cycle record") (why "local and root completion differ")
+     (how "append exact return lineage") (extent "one child frame")
+     (examples "child closed"))
+    (precondition
+     "parent-commit-observed's outcomes hold and the child cycle durably records its typed return exact confirmed parent commit and absence of any remaining local effect"))
+   (edge (from frame-pending) (to frame-admitted) (emit frame-rebound)
+    (rosetta
+     (intent "rebind a pending recursive frame without duplicating children")
+     (values resumability) (outcomes "the frame may be re-evaluated")
+     (who "frame owner and resolution authorities")
+     (what "frame rebound edge") (when "fresh evidence exists")
+     (where "new frame cycle") (why "resumption needs current truth")
+     (how "reconcile exact instances then rebind") (extent "re-entry only")
+     (examples "pending child settles"))
+    (precondition
+     "every retained child instance and operation is reconciled to a current state or remains a blocking unknown; duplicate instances for the same obligation remain ineligible; the same or superseding governing intent dispositions affected obligations; and a fresh frame cycle rebinds all still-open evidence gates nonclaims and rank"))
+   (signal leaf-qualified
+    (rosetta (intent "announce qualified base case") (values traceability)
+     (outcomes "leaf evidence is observable") (who "authorized reviewers")
+     (what "leaf signal") (when "qualification commits")
+     (where "frame evidence") (why "base cases need lineage")
+     (how "emit frame and evidence identities")
+     (extent "no parent authority") (examples "leaf qualified")))
+   (signal refinement-bound
+    (rosetta (intent "announce strict-rank refinement") (values traceability)
+     (outcomes "child membership is observable") (who "authorized reviewers")
+     (what "refinement signal") (when "refinement commits")
+     (where "frame evidence") (why "recursion shape must be inspectable")
+     (how "emit parent child and rank identities")
+     (extent "no child success") (examples "refinement bound")))
+   (signal children-collected
+    (rosetta (intent "announce complete child membership")
+     (values orientation) (outcomes "composition readiness is observable")
+     (who "parent evaluator") (what "collection signal")
+     (when "all returns are current") (where "frame evidence")
+     (why "partial and complete differ")
+     (how "emit exact membership lineage") (extent "no parent commit")
+     (examples "children collected")))
+   (signal return-prepared
+    (rosetta (intent "announce prepared typed return")
+     (values parent-ownership) (outcomes "return readiness is observable")
+     (who "parent evaluator") (what "return signal")
+     (when "return is prepared") (where "return boundary")
+     (why "preparation differs from commit") (how "emit type and lineage")
+     (extent "no parent mutation") (examples "return prepared")))
+   (signal parent-commit-observed
+    (rosetta (intent "announce confirmed parent commit") (values owner-truth)
+     (outcomes "commit identity is observable") (who "parent and child")
+     (what "commit signal") (when "commit is re-observed")
+     (where "transition journal") (why "parent authority must be explicit")
+     (how "emit exact parent edge identity") (extent "one edge")
+     (examples "parent commit observed")))
+   (signal frame-returned
+    (rosetta (intent "announce terminal local return") (values closure)
+     (outcomes "child closure is observable") (who "parent evaluator")
+     (what "return completion signal") (when "child record closes")
+     (where "frame evidence") (why "local completion needs provenance")
+     (how "emit child and parent commit identities")
+     (extent "local frame only") (examples "frame returned")))
+   (signal frame-held
+    (rosetta (intent "announce nonterminal recursive hold")
+     (values uncertainty) (outcomes "blocker is observable")
+     (who "resolution owners") (what "hold signal") (when "hold commits")
+     (where "operator evidence") (why "pending must orient")
+     (how "emit exact child or parent blocker") (extent "no advancement")
+     (examples "frame held")))
+   (signal frame-rebound
+    (rosetta (intent "announce fresh recursive re-entry") (values freshness)
+     (outcomes "new cycle is observable") (who "frame owner")
+     (what "rebound signal") (when "rebind commits") (where "frame record")
+     (why "resumption must be explicit")
+     (how "emit prior and new cycle identities")
+     (extent "no automatic advancement") (examples "frame rebound")))
+   (epistemic-tier maybe)))
+ (rungs (rung frame-admitted choose) (rung leaf-qualified compelled)
+  (rung children-bound choose) (rung child-results-collected choose)
+  (rung return-prepared choose) (rung parent-commit-observed compelled)
+  (rung frame-pending compelled))
+ (postconditions
+  (postcondition (state frame-admitted)
+   ("the governing intent parent frame obligation return condition inherited gates nonclaims and well-founded rank are exact"))
+  (postcondition (state leaf-qualified)
+   ("the base-case predicate holds at rank zero no unresolved child obligation exists and exact owner-qualified evidence satisfies or refuses the bound return condition"))
+  (postcondition (state children-bound)
+   ("a finite nonempty required child set is exact and every child has smaller rank preserves inherited gates and names its composition membership"))
+  (postcondition (state child-results-collected)
+   ("every required child identity cycle state and prepared typed satisfied or refused return is current and no required child remains pending unknown duplicate stale or unreturnable"))
+  (postcondition (state return-prepared)
+   ("exact leaf evidence or one admissible composition yields satisfied with evidence or refused with evidence under the bound return condition"))
+  (postcondition (state parent-commit-observed)
+   ("the parent commit binds the evaluated parent frame source edge and exact prepared return and is owner-natively re-observed"))
+  (postcondition (state frame-returned)
+   ("the child cycle records its typed return and confirmed parent commit with no remaining local effect"))
+  (postcondition (state frame-pending)
+   ("the exact frame required child identities states cycles pending reasons and owner-linked resolutions remain bound and duplicate child creation is ineligible")))
+ (transitions
+  (transition (from frame-admitted) (to leaf-qualified) (on leaf-qualified)
+   (precondition
+    "the exact admitted base-case predicate holds; well-founded rank is zero; no unresolved child obligation exists; the sovereign-effect law settles every owner action; and the bound return condition is exactly satisfied or refused by current owner-qualified evidence"))
+  (transition (from frame-admitted) (to children-bound) (on refinement-bound)
+   (precondition
+    "the base-case predicate does not hold; one finite nonempty child set exactly covers the parent obligation; every child binds the same governing intent law gates and nonclaims; every child rank is strictly smaller than the parent rank; and the composition and return conditions are admitted before child execution"))
+  (transition (from leaf-qualified) (to return-prepared) (on return-prepared)
+   (precondition
+    "leaf-qualified's outcomes hold and exactly one typed satisfied or refused return binds the leaf evidence frame identity parent obligation return condition gates and nonclaims"))
+  (transition (from children-bound) (to child-results-collected)
+   (on children-collected)
+   (precondition
+    "every required child instance has one current prepared typed satisfied or refused return and has not yet claimed terminal local closure; membership lineage cycle identities ranks gates and nonclaims match the admitted refinement; and no child is pending unknown duplicate stale or unreturnable"))
+  (transition (from children-bound) (to frame-pending) (on frame-held)
+   (precondition
+    "one or more required child instances is pending unknown stale or otherwise unable to prepare a typed return; an exact prepared refused return remains eligible for collection as parent evidence rather than entering this hold; exact child identities states cycles evidence and resolution authorities are retained; and duplicate child creation is prohibited"))
+  (transition (from child-results-collected) (to return-prepared)
+   (on return-prepared)
+   (precondition
+    "one and only one admissible dependency-ordered composition of the complete child set satisfies the bound return condition as satisfied or refused; missing conflicting broader ambiguous or non-idempotently replayed evidence refuses and enters frame-pending rather than being invented"))
+  (transition (from child-results-collected) (to frame-pending)
+   (on frame-held)
+   (precondition
+    "the complete collected child set has no single admissible dependency-ordered composition under the bound return condition because evidence is missing conflicting broader ambiguous or non-idempotently replayed; the exact set failed clause and resolution authority are retained; and no typed return or parent commit is claimed"))
+  (transition (from return-prepared) (to parent-commit-observed)
+   (on parent-commit-observed)
+   (precondition
+    "the parent evaluator alone re-evaluates its current frame checkpoint source state and selected edge against the exact prepared return; commits at most one independently enabled parent edge; and the child owner-natively re-observes that exact durable commit before recording success"))
+  (transition (from return-prepared) (to frame-pending) (on frame-held)
+   (precondition
+    "the parent commit is unknown stale competing disputed or no longer enabled; the exact prepared return parent frame source and candidate edge remain bound; and no child records successful return"))
+  (transition (from parent-commit-observed) (to frame-returned)
+   (on frame-returned)
+   (precondition
+    "parent-commit-observed's outcomes hold and the child cycle durably records its typed return exact confirmed parent commit and absence of any remaining local effect"))
+  (transition (from frame-pending) (to frame-admitted) (on frame-rebound)
+   (precondition
+    "every retained child instance and operation is reconciled to a current state or remains a blocking unknown; duplicate instances for the same obligation remain ineligible; the same or superseding governing intent dispositions affected obligations; and a fresh frame cycle rebinds all still-open evidence gates nonclaims and rank"))))

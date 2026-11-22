@@ -1,0 +1,801 @@
+(machine pantheon-stage-zero-sovereign-host-qualification
+  (rosetta
+    (intent "qualify the thin Stage 0 sovereign host supervisor only after its canonical law owner standings primitive durability contracts concrete component profile crash-cut behavior and diagnostic observations are independently proved")
+    (values owner-standing semantic-preservation independently-checkable-evidence fail-closed uncertainty-honesty)
+    (outcomes "the exact host contract Rune typed IR and intended projection lineage are bound" "the accountable operation-registry transition-journal authority evidence action signal durability verification human-advocate and sponsor standings are explicitly admitted with dissent retained" "the supervisor is proved to compose rather than duplicate the canonical candidate evaluator sovereign-effect settlement and recursive-frame laws" "one concrete operation-registry and transition-journal implementation proves atomic admit-or-return-prior compare-and-commit lookup fencing and recovery under owner-native types" "one concrete component profile proves its position evidence authority action transition signal and continuation contracts" "adversarial crash cuts lost replies identity collisions stale authority split-brain boundaries replay and resource limits are proved" "RED USE golden-signal and protocol observations are content-minimal diagnostic-only and cannot alter verdicts" "missing ambiguous unavailable or inconclusive qualification truth remains pending while definitive incompatibility produces a local refused return" "qualification prepares evidence for the governing parent but grants no adoption human acceptance go-no-go or rollout authority")
+    (who "the host semantic owner primitive owners concrete component owners Aegis Keystone Hermes Oculus distributed-systems owner independent IV and V human advocate and accountable sponsor")
+    (what "the canonical qualification law for the Stage 0 sovereign host")
+    (when "after supervisor design and before any implementation is called an authoritative host")
+    (where "a bounded qualification environment with owner-controlled fault injection and no production authority")
+    (why "a legal supervisor graph cannot establish durability authority or recovery guarantees that belong to concrete owners")
+    (how "bind exact lineage; admit standing; prove composition and primitives; prove one owner profile; exercise adverse paths and observations; then prepare a bounded child return")
+    (extent "qualification evidence only; no production action task completion acceptance adoption or rollout")
+    (examples "an unfilled transition-journal owner keeps qualification pending" "a mismatched replay payload produces refusal rather than a second commit"))
+  (ref depends-on rune:pantheon-stage-zero-sovereign-host)
+  (ref depends-on rune:pantheon-sovereign-effect-settlement)
+  (ref depends-on rune:pantheon-recursive-frame-settlement)
+  (ref depends-on rune:aegis-current-principal-observation)
+  (initial suite-received)
+
+  (state suite-received
+    (rosetta
+      (intent "retain one bounded raw qualification request before lineage admission")
+      (values input-boundedness provenance)
+      (outcomes "one finite qualification envelope is retained without claiming that any contract source IR toolchain projection owner standing or proof identity is current")
+      (who "the qualification caller and suite admission boundary")
+      (what "one raw qualification envelope")
+      (when "before exact suite binding")
+      (where "the qualification ingress boundary")
+      (why "lineage failure must branch before exact lineage is claimed")
+      (how "retain bounded identities for owner verification")
+      (extent "raw input only; no standing or technical proof")
+      (examples "a proposed projection digest is received but not yet verified")))
+
+  (state suite-bound
+    (rosetta
+      (intent "bind qualification to the exact contract supervisor Rune typed IR toolchain and candidate projection")
+      (values provenance)
+      (outcomes "every artifact identity digest version and nonclaim is exact and current")
+      (who "Rune Scry Smith host owner and independent verifier")
+      (what "one qualification suite admission")
+      (when "before owner standing or behavior proof")
+      (where "the qualification evidence boundary")
+      (why "stale evidence cannot qualify a different host")
+      (how "compare canonical bytes and signed lineage")
+      (extent "identity only")
+      (examples "the contract and machine digests match")))
+
+  (state ensemble-standing-observed
+    (rosetta
+      (intent "establish that every authority-bearing claim has an accountable owner and independent challenge")
+      (values equity accountable-standing dissent)
+      (outcomes "the operation registry transition journal Aegis evidence action Keystone Hermes Oculus distributed systems IV and V human advocate sponsor concrete business or domain decision owner and affected operator roles are filled with scope conflicts and dissent explicit")
+      (who "the complete qualification ensemble")
+      (what "one standing map")
+      (when "after exact suite binding")
+      (where "the retained review record")
+      (why "reviewers cannot invent owner truth")
+      (how "ask whether the right ensemble is present then bind each disposition")
+      (extent "standing only; no technical claim")
+      (examples "the journal owner accepts or rejects the proposed atomicity contract")))
+
+  (state law-composition-proven
+    (rosetta
+      (intent "prove the host is a thin supervisor over existing canonical laws")
+      (values DRY owner-preservation semantic-preservation)
+      (outcomes "candidate evaluation sovereign settlement recursive return current-principal and human-gate responsibilities remain with their admitted owners and no duplicate effect saga exists")
+      (who "semantic law owners and independent verifier")
+      (what "one composition proof")
+      (when "after standing is complete")
+      (where "the Rune and typed-IR graph")
+      (why "duplicated settlement law invites semantic drift")
+      (how "trace every host edge to one owned child law or pure supervisor obligation")
+      (extent "design composition only")
+      (examples "settlement-bound delegates to pantheon-sovereign-effect-settlement")))
+
+  (state primitive-contracts-proven
+    (rosetta
+      (intent "qualify the well-founded durable primitives beneath the host")
+      (values atomicity idempotency fencing recovery)
+      (outcomes "one concrete operation registry and transition journal prove canonical-byte admission prior-equivalent return collision refusal owner-native compare-and-commit observation restart fencing and bounded recovery")
+      (who "the accountable primitive and Keystone recovery owners plus independent verifier")
+      (what "one primitive qualification package")
+      (when "after composition proof")
+      (where "the durable store and fault-injection boundary")
+      (why "the host cannot recursively provide its own durability")
+      (how "prove atomic owner operations and every crash cut directly")
+      (extent "base primitives only; no generic distributed-safety claim")
+      (examples "the same identity and bytes return prior truth while different bytes refuse")))
+
+  (state owner-profile-proven
+    (rosetta
+      (intent "qualify one real component profile end to end without genericizing its native contracts")
+      (values concrete-truth least-authority)
+      (outcomes "one component's position evidence authority action transition signal and continuation ports are closed versioned bounded owner-native and dispositioned")
+      (who "the selected component owners Aegis and independent verifier")
+      (what "one concrete host profile")
+      (when "after primitive contracts qualify")
+      (where "the component's admitted owner boundaries")
+      (why "an abstract interface cannot prove a concrete owner's semantics")
+      (how "bind and test exact owner ports types capabilities and human gates")
+      (extent "one component profile only")
+      (examples "a Chronos transition uses its native status and revision contract")))
+
+  (state adverse-recovery-proven
+    (rosetta
+      (intent "prove refusal pending reconciliation and replay behavior across the hostile matrix")
+      (values falsifiability no-blind-retry replay-stability)
+      (outcomes "every enumerated crash cut lost reply stale authority identity collision source conflict abnormal effect replay restart and admitted split-brain boundary yields the exact safe state")
+      (who "security operations distributed-systems and independent verification owners")
+      (what "one adversarial evidence package")
+      (when "after one concrete profile qualifies")
+      (where "the bounded fault-injection harness")
+      (why "happy-path evidence cannot establish effect safety")
+      (how "inject each failure before and after every owner boundary and reconcile by exact identity")
+      (extent "admitted local and owner topology only")
+      (examples "a lost action reply permits lookup but not another action")))
+
+  (state observation-contract-proven
+    (rosetta
+      (intent "prove diagnostic coverage without control-flow authority or sensitive content")
+      (values observability-without-authority data-minimization)
+      (outcomes "RED USE golden signals and protocol counters cover each phase under closed labels while observer loss duplication delay and corruption cannot change a host verdict")
+      (who "Oculus SRE security privacy and independent verification owners")
+      (what "one observation qualification package")
+      (when "after adverse recovery proof")
+      (where "the diagnostic export boundary")
+      (why "instrumentation must explain behavior without deciding it")
+      (how "compare host outcomes with observers healthy failed delayed duplicated and absent")
+      (extent "content-minimal diagnostics only")
+      (examples "signal delivery is never counted as advancement")))
+
+  (state qualification-return-prepared
+    (rosetta
+      (intent "prepare the exact bounded qualification result for parent evaluation")
+      (values parent-ownership honest-nonclaims)
+      (outcomes "one satisfied child return binds exact lineage owner dispositions proof identities limits residual risks and nonclaims")
+      (who "the qualification frame and governing parent")
+      (what "one prepared satisfied return")
+      (when "all qualification proof states hold")
+      (where "the child return boundary")
+      (why "qualification is evidence rather than adoption")
+      (how "project one canonical return without mutating the parent")
+      (extent "no acceptance go-no-go or rollout")
+      (examples "the parent may consider implementation admission")))
+
+  (state qualification-pending
+    (rosetta
+      (intent "retain unresolved qualification truth and its resolution owner")
+      (values uncertainty-honesty)
+      (outcomes "the exact source stage missing fact possible claims resolution owner and safe next observation are retained and no success return is eligible")
+      (who "the unresolved owner and qualification frame")
+      (what "one nonterminal qualification hold")
+      (when "required truth is unavailable ambiguous disputed or inconclusive")
+      (where "the retained qualification record")
+      (why "unknown standing or behavior cannot become success")
+      (how "hold exact evidence and prohibit speculative advancement")
+      (extent "nonterminal; no implementation authority")
+      (examples "the operation-registry owner has not dispositioned atomicity")))
+
+  (state qualification-refused
+    (rosetta
+      (intent "retain a definitive local qualification failure")
+      (values fail-closed typed-refusal)
+      (outcomes "the incompatible obligation owner evidence and lineage are exact and no success return or production authority is claimed")
+      (who "the refusing owner qualification frame and governing parent")
+      (what "one prepared refused result")
+      (when "a required qualification claim is definitively false or incompatible")
+      (where "the child return boundary")
+      (why "a failed design must remain evidence rather than be weakened")
+      (how "return the exact failed obligation and remediation owner")
+      (extent "local qualification only; no parent disposition")
+      (examples "the journal cannot provide atomic compare-and-commit")))
+
+  (edge
+    (from suite-received)
+    (to suite-bound)
+    (emit suite-bound)
+
+    (rosetta
+      (intent "admit the exact qualification lineage")
+      (values provenance)
+      (outcomes "one current suite is bound")
+      (who "Rune Scry Smith host owner and independent verifier")
+      (what "suite admission edge")
+      (when "raw qualification input is present")
+      (where "qualification boundary")
+      (why "proofs must target exact artifacts")
+      (how "verify canonical bytes versions digests and nonclaims")
+      (extent "lineage only")
+      (examples "host contract and Rune digests match"))
+    (precondition "suite-received's outcomes hold; every required contract supervisor Rune typed IR toolchain projection digest version and nonclaim is exact current owner-observed and within its admitted bound; and no owner standing or behavior proof is inferred"))
+
+  (edge
+    (from suite-received)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold incomplete qualification lineage")
+      (values uncertainty-honesty provenance)
+      (outcomes "unavailable lineage cannot become an admitted suite")
+      (who "lineage resolution owner")
+      (what "lineage hold edge")
+      (when "required artifact truth is unavailable")
+      (where "qualification record")
+      (why "unknown lineage is unsafe")
+      (how "retain exact artifact and safe owner observation")
+      (extent "no standing or technical proof")
+      (examples "projection digest owner is unavailable"))
+    (precondition "suite-received's outcomes hold; a required contract source IR toolchain projection digest version or nonclaim is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the pending phase is lineage-unavailable with its resolution owner and safe observation; and no suite is admitted"))
+
+  (edge
+    (from qualification-pending)
+    (to suite-received)
+    (emit qualification-rebound)
+
+    (rosetta
+      (intent "re-present the suite after fresh lineage evidence")
+      (values resumability provenance)
+      (outcomes "the raw qualification envelope can undergo full admission again")
+      (who "lineage resolution owner")
+      (what "lineage rebound edge")
+      (when "artifact truth becomes available")
+      (where "qualification ingress boundary")
+      (why "pending lineage must not jump to exact suite")
+      (how "retain the raw envelope and rerun admission")
+      (extent "no standing or technical proof")
+      (examples "the projection digest is now owner-observed"))
+    (precondition "qualification-pending's outcomes hold; the pending phase is lineage-unavailable; the named owner supplies fresh exact evidence for every retained artifact fact; the prior pending identity is retained; and the raw suite is re-presented for full admission"))
+
+  (edge
+    (from suite-bound)
+    (to ensemble-standing-observed)
+    (emit ensemble-standing-observed)
+
+    (rosetta
+      (intent "record complete accountable standing")
+      (values equity)
+      (outcomes "every required owner may disposition")
+      (who "qualification ensemble")
+      (what "standing edge")
+      (when "lineage is exact")
+      (where "review record")
+      (why "owner truth needs owners")
+      (how "bind roles scope dissent and conflicts")
+      (extent "no technical claim")
+      (examples "journal owner present"))
+    (precondition "suite-bound's outcomes hold; every required accountable owner independent challenger human advocate and sponsor identity scope conflict and dissent is explicit; no reviewer substitutes for a missing owner; and each member can independently disposition the exact contract"))
+
+  (edge
+    (from ensemble-standing-observed)
+    (to law-composition-proven)
+    (emit law-composition-proven)
+
+    (rosetta
+      (intent "record thin-supervisor composition")
+      (values semantic-preservation)
+      (outcomes "no duplicate effect law exists")
+      (who "semantic owners")
+      (what "composition edge")
+      (when "standing is complete")
+      (where "Rune graph")
+      (why "one law avoids drift")
+      (how "trace responsibilities")
+      (extent "design only")
+      (examples "settlement child retained"))
+    (precondition "ensemble-standing-observed's outcomes hold; every host transition is traced to pure supervision or one exact admitted child law; the exact dependency versions and child-qualification evidence are current; the sovereign-effect owner has strengthened and independently qualified explicit authority-pending resume under the same operation and unknown-signal delivery as a stable nonblocking recovery obligation; candidate is distinct from commit; owner result is distinct from advancement; signal is diagnostic or post-commit; receipt grants no authority; and no child saga is flattened or duplicated"))
+
+  (edge
+    (from law-composition-proven)
+    (to primitive-contracts-proven)
+    (emit primitive-contracts-proven)
+
+    (rosetta
+      (intent "record qualified Bool primitives")
+      (values well-foundedness)
+      (outcomes "host durability has a nonrecursive base")
+      (who "primitive owners")
+      (what "primitive proof edge")
+      (when "composition is exact")
+      (where "durable store")
+      (why "recursion needs a base")
+      (how "prove atomic contracts")
+      (extent "base primitives")
+      (examples "admit or return prior"))
+    (precondition "law-composition-proven's outcomes hold; the accountable operation-registry transition-journal and Keystone owners admit exact native contracts; canonical byte collision atomic admission prior-equivalent return compare-and-commit observation crash recovery and incarnation fencing proofs all pass; resource bounds derive from codec and capacity evidence; and no generic distributed claim exceeds the tested topology"))
+
+  (edge
+    (from primitive-contracts-proven)
+    (to owner-profile-proven)
+    (emit owner-profile-proven)
+
+    (rosetta
+      (intent "record one concrete component profile")
+      (values concrete-truth)
+      (outcomes "one owner binding is executable")
+      (who "component owners")
+      (what "profile edge")
+      (when "primitives qualify")
+      (where "component boundaries")
+      (why "generic contracts need a real instance")
+      (how "bind and test native ports")
+      (extent "one profile")
+      (examples "Chronos profile"))
+    (precondition "primitive-contracts-proven's outcomes hold; one named component's position evidence fence authority action transition signal continuation and operator-orientation owners admit their exact types versions capabilities observations recovery and applicable Aegis human gates; every blocked projection is read-only and names what is blocked consequence action prohibition resolution owner safe next action escalation route and linked Chronos resolution item while refusing an incomplete resolution link; unsupported obligations refuse; unavailable observations pend; and no caller assertion or operator projection becomes owner truth"))
+
+  (edge
+    (from owner-profile-proven)
+    (to adverse-recovery-proven)
+    (emit adverse-recovery-proven)
+
+    (rosetta
+      (intent "record hostile-path evidence")
+      (values no-blind-retry)
+      (outcomes "every adverse path is safe")
+      (who "security operations and IV and V")
+      (what "adverse proof edge")
+      (when "profile is concrete")
+      (where "fault harness")
+      (why "uncertainty is the hard case")
+      (how "inject and reconcile")
+      (extent "admitted topology")
+      (examples "lost reply lookup only"))
+    (precondition "owner-profile-proven's outcomes hold; crash cuts before and after every owner boundary lost and duplicated replies identity reuse with changed bytes stale and revoked authority stale pre-restart incarnation source-frontier change action-known-commit-absent recovery abnormal effect replay restart concurrent successor advancement under the selected lease or descendant-proof model Hermes ReplayHistoryLost and every admitted split-brain or ownership-transfer case produce the exact refused pending reconciled committed or outstanding-signal-obligation state; ReplayHistoryLost never proves nondelivery or repeats action or commit; no possible effect permits blind retry; and continuation replay bytes are identical"))
+
+  (edge
+    (from adverse-recovery-proven)
+    (to observation-contract-proven)
+    (emit observation-contract-proven)
+
+    (rosetta
+      (intent "record safe diagnostic evidence")
+      (values observability-without-authority)
+      (outcomes "coverage cannot influence truth")
+      (who "Oculus SRE and verifier")
+      (what "observation edge")
+      (when "behavior is proven")
+      (where "diagnostic boundary")
+      (why "operators need orientation")
+      (how "fault observers independently")
+      (extent "diagnostic only")
+      (examples "observer failure preserves verdict"))
+    (precondition "adverse-recovery-proven's outcomes hold; RED USE golden signals and unique-operation unique-commit replay refusal pending dwell lost-reply collision stale-frontier owner-unknown and signal-backlog observations cover every phase under finite labels; no sensitive content is emitted; retries are not commits; signals are not advancement; and observer absence delay duplication or failure leaves every verdict unchanged"))
+
+  (edge
+    (from observation-contract-proven)
+    (to qualification-return-prepared)
+    (emit qualification-return-prepared)
+
+    (rosetta
+      (intent "prepare satisfied qualification evidence")
+      (values parent-ownership)
+      (outcomes "the parent receives one exact child result")
+      (who "qualification frame")
+      (what "return edge")
+      (when "all proofs hold")
+      (where "return boundary")
+      (why "parent owns adoption")
+      (how "project canonical evidence")
+      (extent "no adoption authority")
+      (examples "qualified return prepared"))
+    (precondition "observation-contract-proven's outcomes hold; all prior proof identities dispositions limits residual risks and nonclaims match the exact suite lineage; independent IV and V reports no unresolved qualifying defect; the human advocate's dissent is retained; and one canonical satisfied child return is prepared without parent mutation acceptance go-no-go or rollout"))
+
+  (edge
+    (from suite-bound)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold incomplete accountable ensemble standing")
+      (values uncertainty-honesty)
+      (outcomes "missing standing cannot become technical proof")
+      (who "missing standing owner")
+      (what "standing hold edge")
+      (when "required owner disposition is unavailable")
+      (where "qualification record")
+      (why "reviewers cannot invent owner authority")
+      (how "retain exact missing role and resolution route")
+      (extent "no proofs")
+      (examples "journal owner standing unfilled"))
+    (precondition "suite-bound's outcomes hold; a required accountable owner independent challenger human advocate concrete business or domain decision owner affected operator or sponsor standing disposition is unavailable ambiguous conflicted disputed or inconclusive; its exact role scope resolution owner and safe observation are retained; no reviewer substitutes for missing standing; and no later qualification state is eligible"))
+
+  (edge
+    (from qualification-pending)
+    (to suite-bound)
+    (emit qualification-rebound)
+
+    (rosetta
+      (intent "rebind after fresh owner evidence")
+      (values resumability)
+      (outcomes "qualification restarts from exact lineage")
+      (who "resolution owner")
+      (what "qualification rebound")
+      (when "missing truth becomes available")
+      (where "qualification boundary")
+      (why "fresh evidence must be globally rechecked")
+      (how "retain prior hold and bind new cycle")
+      (extent "no success claim")
+      (examples "owner disposition arrives"))
+    (precondition "qualification-pending's outcomes hold; the pending phase is standing-unavailable or a later proof-stage hold rather than lineage-unavailable; the named resolution owner supplies fresh owner-native evidence for every retained missing ambiguous disputed or inconclusive fact; all prior candidate tests and possible effects are settled; the new cycle retains the prior pending identity; and the still-exact suite lineage is rebound before reevaluation"))
+
+  (edge
+    (from suite-received)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse definitive suite mismatch")
+      (values fail-closed)
+      (outcomes "wrong lineage cannot qualify")
+      (who "lineage verifier")
+      (what "suite refusal edge")
+      (when "identity is incompatible")
+      (where "return boundary")
+      (why "stale proof is false proof")
+      (how "return exact mismatch")
+      (extent "local refusal")
+      (examples "source digest differs"))
+    (precondition "suite-received's outcomes hold; a required contract source IR toolchain projection digest version or nonclaim definitively conflicts with owner truth or exceeds a closed bound; no unresolved fact could change that local conclusion; and no suite or success return is admitted"))
+
+  (edge
+    (from ensemble-standing-observed)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse semantic duplication or weakening")
+      (values semantic-preservation)
+      (outcomes "weaker host cannot qualify")
+      (who "semantic owners")
+      (what "composition refusal")
+      (when "law is violated")
+      (where "return boundary")
+      (why "convenience cannot weaken invariants")
+      (how "return exact leak")
+      (extent "local refusal")
+      (examples "host retries unknown action"))
+    (precondition "the host or an exact required child dependency definitively duplicates or weakens a child law lacks a semantically compatible authority-pending same-operation resume or stable unknown-signal recovery obligation treats candidate owner result signal telemetry or receipt as advancement accepts caller authority rebases automatically retries unknown action or commit or otherwise violates an invariant; the defect is definitive; and no later proof may compensate for it"))
+
+  (edge
+    (from law-composition-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse inadequate primitive guarantees")
+      (values well-foundedness)
+      (outcomes "untrustworthy durability cannot qualify")
+      (who "primitive owners")
+      (what "primitive refusal")
+      (when "atomicity or recovery fails")
+      (where "return boundary")
+      (why "host truth rests on primitives")
+      (how "return failed proof")
+      (extent "local refusal")
+      (examples "changed bytes overwrite prior operation"))
+    (precondition "a primitive definitively fails atomic admission prior-equivalent replay collision refusal compare-and-commit observation fencing recovery or an admitted resource bound; the exact counterexample and remediation owner are retained; and no generic wrapper may paper over the failure"))
+
+  (edge
+    (from owner-profile-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse unsafe hostile-path behavior")
+      (values falsifiability)
+      (outcomes "counterexample blocks qualification")
+      (who "independent verifier")
+      (what "adverse refusal")
+      (when "a hostile case violates law")
+      (where "return boundary")
+      (why "one duplicate effect is disqualifying")
+      (how "retain reproducible counterexample")
+      (extent "local refusal")
+      (examples "lost reply causes second action"))
+    (precondition "any required hostile case definitively permits duplicate action commit false advancement stale authority noncanonical replay sensitive telemetry control-flow influence or unbounded resource use; the reproducible counterexample and accountable remediation owner are exact; and no success return is eligible"))
+
+  (edge
+    (from ensemble-standing-observed)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold unresolved law-composition evidence")
+      (values uncertainty-honesty semantic-preservation)
+      (outcomes "uncertain composition cannot become proof")
+      (who "semantic resolution owner")
+      (what "composition hold edge")
+      (when "a mapping fact is incomplete")
+      (where "qualification record")
+      (why "absence of duplication must be proved")
+      (how "retain exact responsibility and safe review")
+      (extent "no primitive qualification")
+      (examples "a child-law responsibility is ambiguous"))
+    (precondition "ensemble-standing-observed's outcomes hold; a required candidate settlement recursive-return current-principal human-gate supervisor-responsibility dependency-version child-qualification authority-pending same-operation resume or unknown-signal recovery-obligation fact is unavailable ambiguous disputed or inconclusive rather than definitively weakened; the exact fact resolution owner and safe review are retained; and primitive qualification is ineligible"))
+
+  (edge
+    (from law-composition-proven)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold unresolved primitive qualification")
+      (values uncertainty-honesty well-foundedness)
+      (outcomes "primitive uncertainty cannot become durability")
+      (who "primitive resolution owner")
+      (what "primitive hold edge")
+      (when "a required base proof is incomplete")
+      (where "qualification record")
+      (why "atomicity cannot be inferred")
+      (how "retain exact proof and owner-native next test")
+      (extent "no owner-profile qualification")
+      (examples "crash-cut evidence is inconclusive"))
+    (precondition "law-composition-proven's outcomes hold; a required operation-registry transition-journal Keystone atomicity fencing recovery capacity bound or topology fact is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the exact fact resolution owner and safe test are retained; and owner-profile qualification is ineligible"))
+
+  (edge
+    (from primitive-contracts-proven)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold unresolved concrete owner profile")
+      (values owner-preservation)
+      (outcomes "generic proof cannot substitute for owner truth")
+      (who "component resolution owner")
+      (what "profile hold edge")
+      (when "a required native contract is incomplete")
+      (where "qualification record")
+      (why "concrete semantics need accountable disposition")
+      (how "retain exact port and owner")
+      (extent "no adverse qualification")
+      (examples "action-time revocation semantics are unresolved"))
+    (precondition "primitive-contracts-proven's outcomes hold; a required concrete position evidence fence authority action transition signal continuation concurrency or human-gate contract fact is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the exact native fact resolution owner and safe observation are retained; and adverse qualification is ineligible"))
+
+  (edge
+    (from owner-profile-proven)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold inconclusive hostile-path evidence")
+      (values falsifiability)
+      (outcomes "untested uncertainty cannot become safety")
+      (who "fault-harness resolution owner")
+      (what "adverse hold edge")
+      (when "a required hostile result is incomplete")
+      (where "qualification record")
+      (why "absence of counterexample is not proof")
+      (how "retain exact case and bounded rerun")
+      (extent "no observation qualification")
+      (examples "restart-fence result unavailable"))
+    (precondition "owner-profile-proven's outcomes hold; a required crash-cut lost-reply replay authority collision frontier fence restart concurrency ReplayHistoryLost split-brain transfer or resource case is unavailable ambiguous disputed or inconclusive rather than definitively unsafe; the exact case resolution owner and bounded rerun are retained; and observation qualification is ineligible"))
+
+  (edge
+    (from adverse-recovery-proven)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold incomplete observation qualification")
+      (values observability-without-authority)
+      (outcomes "diagnostic uncertainty cannot become safe coverage")
+      (who "Oculus resolution owner")
+      (what "observation hold edge")
+      (when "coverage or isolation is incomplete")
+      (where "qualification record")
+      (why "telemetry can leak or influence behavior")
+      (how "retain schema test and owner")
+      (extent "no satisfied return")
+      (examples "observer-failure neutrality is inconclusive"))
+    (precondition "adverse-recovery-proven's outcomes hold; a required RED USE golden-signal protocol-counter data-minimization finite-label backpressure or observer-failure-neutrality fact is unavailable ambiguous disputed or inconclusive rather than definitively incompatible; the exact fact resolution owner and safe test are retained; and no satisfied return is eligible"))
+
+  (edge
+    (from observation-contract-proven)
+    (to qualification-pending)
+    (emit qualification-held)
+
+    (rosetta
+      (intent "hold incomplete independent return evidence")
+      (values parent-ownership)
+      (outcomes "unresolved IV and V or dissent cannot become satisfied return")
+      (who "independent verifier human advocate or sponsor resolution owner")
+      (what "return hold edge")
+      (when "final evidence is incomplete")
+      (where "qualification record")
+      (why "proof collection is not parent acceptance")
+      (how "retain exact missing disposition")
+      (extent "no satisfied return")
+      (examples "independent review is inconclusive"))
+    (precondition "observation-contract-proven's outcomes hold; an independent IV and V disposition human-advocate dissent residual-risk identity or exact return projection fact is unavailable ambiguous disputed or inconclusive; the exact fact resolution owner and safe observation are retained; and no satisfied return is eligible"))
+
+  (edge
+    (from primitive-contracts-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse incompatible concrete owner profile")
+      (values owner-preservation)
+      (outcomes "an invented or unsafe binding cannot qualify")
+      (who "component owners")
+      (what "profile refusal edge")
+      (when "a required native contract definitively fails")
+      (where "return boundary")
+      (why "generic interfaces cannot erase owner semantics")
+      (how "return exact incompatible contract")
+      (extent "local refusal")
+      (examples "action owner cannot observe by operation identity"))
+    (precondition "a selected component owner definitively rejects or fails a required position evidence fence authority action transition signal continuation concurrency recovery or human-gate contract; an adapter would require invented revision identity authority or effect semantics; the exact incompatibility and remediation owner are retained; and no adverse qualification begins"))
+
+  (edge
+    (from adverse-recovery-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse unsafe diagnostic contract")
+      (values diagnostic-only data-minimization)
+      (outcomes "telemetry cannot qualify when it leaks or controls")
+      (who "Oculus security privacy and verifier")
+      (what "observation refusal edge")
+      (when "a diagnostic obligation definitively fails")
+      (where "return boundary")
+      (why "observability must not become authority")
+      (how "return exact schema or behavior defect")
+      (extent "local refusal")
+      (examples "observer loss changes host verdict"))
+    (precondition "a required observation definitively contains sensitive content uses unbounded labels counts retry as commit treats signal as advancement changes a verdict when observer state changes or fails required RED USE golden-signal protocol or backpressure coverage; the exact counterexample and remediation owner are retained; and no satisfied return is eligible"))
+
+  (edge
+    (from observation-contract-proven)
+    (to qualification-refused)
+    (emit qualification-refused)
+
+    (rosetta
+      (intent "refuse incompatible final qualification evidence")
+      (values independently-checkable-evidence)
+      (outcomes "a definitive IV and V defect blocks return")
+      (who "independent verifier or human advocate")
+      (what "final evidence refusal edge")
+      (when "a qualifying defect is definitive")
+      (where "return boundary")
+      (why "final review cannot be ceremonial")
+      (how "retain counterexample dissent and remediation owner")
+      (extent "local refusal")
+      (examples "exact return lineage is inconsistent"))
+    (precondition "independent IV and V proves a definitive unresolved qualifying defect; or the human advocate proves a definitive in-scope required operational usability orientation accessibility or agency defect; or the exact return projection conflicts with retained proof identities limits risks or nonclaims; the counterexample dissent and remediation owner are retained; and no satisfied return is eligible"))
+
+  (signal suite-bound
+    (rosetta
+      (intent "announce exact qualification lineage admission")
+      (values provenance)
+      (outcomes "the contract source IR toolchain and projection identities are observable")
+      (who "qualification observers")
+      (what "suite admission signal")
+      (when "lineage admission succeeds")
+      (where "qualification evidence boundary")
+      (why "raw and admitted suites must remain distinct")
+      (how "emit content-minimal identities and digests")
+      (extent "no owner standing or behavior authority")
+      (examples "the exact host machine digest is bound")))
+
+  (signal ensemble-standing-observed
+    (rosetta
+      (intent "announce complete owner standing")
+      (values equity)
+      (outcomes "membership scope and dissent are observable")
+      (who "review observers")
+      (what "standing signal")
+      (when "ensemble is complete")
+      (where "evidence boundary")
+      (why "standing shapes claims")
+      (how "emit identities and dispositions")
+      (extent "no technical authority")
+      (examples "owners admitted")))
+
+  (signal law-composition-proven
+    (rosetta
+      (intent "announce thin-supervisor proof")
+      (values DRY)
+      (outcomes "law mapping is observable")
+      (who "semantic observers")
+      (what "composition signal")
+      (when "mapping passes")
+      (where "evidence boundary")
+      (why "reuse needs proof")
+      (how "emit proof digest")
+      (extent "no runtime authority")
+      (examples "composition proven")))
+
+  (signal primitive-contracts-proven
+    (rosetta
+      (intent "announce qualified base primitives")
+      (values well-foundedness)
+      (outcomes "primitive proof identities are observable")
+      (who "host implementers")
+      (what "primitive signal")
+      (when "proofs pass")
+      (where "evidence boundary")
+      (why "implementation needs a base")
+      (how "emit contract and proof digests")
+      (extent "admitted topology only")
+      (examples "registry qualified")))
+
+  (signal owner-profile-proven
+    (rosetta
+      (intent "announce one concrete profile")
+      (values owner-preservation)
+      (outcomes "profile identity is observable")
+      (who "component observers")
+      (what "profile signal")
+      (when "profile passes")
+      (where "evidence boundary")
+      (why "scope must be exact")
+      (how "emit owner contract digests")
+      (extent "one profile")
+      (examples "Chronos profile qualified")))
+
+  (signal adverse-recovery-proven
+    (rosetta
+      (intent "announce hostile-path proof")
+      (values falsifiability)
+      (outcomes "matrix and result digests are observable")
+      (who "security and operations observers")
+      (what "adverse signal")
+      (when "all cases pass")
+      (where "evidence boundary")
+      (why "safety needs counterexample search")
+      (how "emit bounded coverage")
+      (extent "no production claim")
+      (examples "crash cuts pass")))
+
+  (signal observation-contract-proven
+    (rosetta
+      (intent "announce safe observability proof")
+      (values diagnostic-only)
+      (outcomes "coverage and minimization are observable")
+      (who "Oculus observers")
+      (what "observation signal")
+      (when "observer faults pass")
+      (where "evidence boundary")
+      (why "operators need safe signals")
+      (how "emit metric schema digest")
+      (extent "no verdict authority")
+      (examples "observer loss neutral")))
+
+  (signal qualification-return-prepared
+    (rosetta
+      (intent "announce prepared satisfied child evidence")
+      (values parent-ownership)
+      (outcomes "parent may evaluate")
+      (who "governing parent")
+      (what "satisfied return signal")
+      (when "all proofs pass")
+      (where "return boundary")
+      (why "qualification is not adoption")
+      (how "emit return digest")
+      (extent "no acceptance or rollout")
+      (examples "qualification prepared")))
+
+  (signal qualification-held
+    (rosetta
+      (intent "announce unresolved qualification truth")
+      (values uncertainty-honesty)
+      (outcomes "stage fact and resolution owner are observable")
+      (who "resolution observers")
+      (what "pending signal")
+      (when "truth is incomplete")
+      (where "evidence boundary")
+      (why "unknown must not disappear")
+      (how "emit content-minimal identities")
+      (extent "no advancement")
+      (examples "owner missing")))
+
+  (signal qualification-rebound
+    (rosetta
+      (intent "announce fresh qualification cycle")
+      (values resumability)
+      (outcomes "prior and current cycle identities are linked")
+      (who "qualification observers")
+      (what "rebound signal")
+      (when "fresh evidence arrives")
+      (where "evidence boundary")
+      (why "resumption needs provenance")
+      (how "emit cycle identities")
+      (extent "no success claim")
+      (examples "standing rechecked")))
+
+  (signal qualification-refused
+    (rosetta
+      (intent "announce definitive local qualification failure")
+      (values typed-refusal)
+      (outcomes "failed obligation and remediation owner are observable")
+      (who "governing parent")
+      (what "refused return signal")
+      (when "failure is definitive")
+      (where "return boundary")
+      (why "defects must not be weakened")
+      (how "emit exact counterexample identity")
+      (extent "no parent disposition")
+      (examples "atomicity failed"))))

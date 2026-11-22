@@ -1,0 +1,315 @@
+(machine pantheon-claimed-task-composition-root-tests
+  (rosetta
+    (intent "qualify the claimed-task composition-root target mapping without generating production code by proving pre-start worker custody, private composer ownership, child compatibility refusal, exact parent-result absorption, and clean drain against independent host and owner fixtures")
+    (values independent-oracle authority-nondisclosure target-fit refusal-testing lifecycle-proof)
+    (outcomes "repository inventory proves the existing generic host retains a worker but cannot drive the parent" "bootstrap mutants cannot attach export or duplicate worker authority" "the minimal composer owns typed clients and parent lineage without exposing semantics or credentials" "current Aegis V1 and Daimon refusal mappings produce runtime-ineligible with zero effects" "future compatible child results preserve Succeeded Refused Unknown and Andon" "clean drain proves worker disposal and endpoint retirement while uncertain drain blocks replacement")
+    (who "independent host verifier component owners and human sponsor")
+    (what "one design-only target-mapping qualification")
+    (when "after the target mapping is Scry-valid and before any Smith compile or runtime implementation")
+    (where "static repository evidence deterministic fixtures and future proportional owner tests")
+    (why "a structurally valid parent Rune does not prove the current host can own or execute it")
+    (how "bind exact source inventory, exercise ownership and lifecycle mutants, prove current refusal, and define future real-process acceptance without hand-authored Rust")
+    (extent "design qualification only; no implementation provider call task mutation production acceptance or rollout")
+    (examples "current topology refuses activation before claim" "lost owner stop reply blocks clean replacement"))
+  (ref depends-on rune:pantheon-claimed-task-composition-root)
+  (ref depends-on rune:pantheon-claimed-task-local-agent-settlement-tests)
+  (ref depends-on rune:aegis-v2-owner-mapping-tests)
+  (ref depends-on rune:daimon-authority-refusal-fidelity-v2-target-tests)
+  (initial inventory-bound)
+
+  (state inventory-bound
+    (rosetta
+      (intent "bind exact existing NativeHost and owner surfaces")
+      (values reality-contact)
+      (outcomes "the current host worker field startup route status projection and tests are exact" "missing composer action methods parent controller typed client bundle and compatibility gate are recorded")
+      (who "independent verifier")
+      (what "one source inventory")
+      (when "before target assertions")
+      (where "current repository")
+      (why "the target mapping must start from actual capability")
+      (how "inspect exact source identities and public methods")
+      (extent read-only)
+      (examples "managed worker exposes status only")))
+
+  (state bootstrap-qualified
+    (rosetta
+      (intent "prove pre-start worker custody and no export")
+      (values authority-custody)
+      (outcomes "one clean-start owner retains one worker before loop" "late attach duplicate route serialization status leakage prompt leakage and socket exposure mutants refuse")
+      (who "host verifier")
+      (what "bootstrap test family")
+      (when "after inventory")
+      (where "NativeHost fixture")
+      (why "root authority must remain private")
+      (how "inspect construction and projected values")
+      (extent "no claim")
+      (examples "status contains idle but no handle")))
+
+  (state composer-qualified
+    (rosetta
+      (intent "prove the smallest private composer dependency bundle")
+      (values typed-composition)
+      (outcomes "worker parent lineage registry and typed owner clients are private and exact" "presentation cannot reach authority-bearing fields" "no component semantics are copied into the root")
+      (who "host verifier")
+      (what "composer test family")
+      (when "after bootstrap")
+      (where "composition fixture")
+      (why "hosting alone is not workflow ownership")
+      (how "exercise construction access and substitution mutants")
+      (extent "no parent activation")
+      (examples "wrong parent hash refuses")))
+
+  (state compatibility-qualified
+    (rosetta
+      (intent "prove exact child compatibility gates before activation")
+      (values fail-closed)
+      (outcomes "current Aegis V1 lease-law without exact qualified V2 owner-mapping lineage and Daimon without exact qualified refusal-fidelity V2 target lineage enter runtime-ineligible" "missing stale substituted mismatched-lineage or overridden child receipts cannot activate a parent" "zero claim decision provider publication and settlement effects occur")
+      (who "Aegis Daimon and host verifier")
+      (what "compatibility test family")
+      (when "composer is retained")
+      (where "pre-activation gate")
+      (why "host wiring cannot supply owner semantics")
+      (how "compare exact qualified child identities and effect counters")
+      (extent "current-runtime refusal")
+      (examples "current repo blocks safely")))
+
+  (state parent-binding-qualified
+    (rosetta
+      (intent "prove future parent invocation and result absorption without semantic collapse")
+      (values child-semantics no-redispatch)
+      (outcomes "one compatible descriptor activates one parent" "Succeeded Refused Unknown and Andon remain distinct" "Unknown never activates a second parent and no result implies human acceptance")
+      (who "composition-root verifier")
+      (what "parent binding test family")
+      (when "synthetic future child contracts qualify")
+      (where "generated child settlement boundary")
+      (why "dispatch and emitted signals are not settlement")
+      (how "use independent result fixtures and effect counts")
+      (extent "future contract fixture only")
+      (examples "Unknown fences one activation")))
+
+  (state drain-qualified
+    (rosetta
+      (intent "prove ordered drain authority disposal and replacement safety")
+      (values lifecycle-symmetry)
+      (outcomes "clean owner receipts retire endpoints and dispose the worker from runtime-ineligible idle eligible post-settlement and post-retention startup-refusal paths" "uncertain post-retention startup and refused unknown contradictory or missing stop evidence cannot report stopped or start replacement" "a definitive prior parent result may rearm only after durable handoff and any Andon requires an accountable release receipt")
+      (who "host and owner verifier")
+      (what "drain test family")
+      (when "parent is inactive or definitively settled")
+      (where "topology lifecycle")
+      (why "process exit is not disposal proof")
+      (how "inject stop failures and inspect endpoint identities")
+      (extent "shutdown only")
+      (examples "unknown Agora stop blocks replacement")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "bind the target-mapping verdict to exact design and inventory identities")
+      (values honest-completion)
+      (outcomes "all target obligations and mutants are accounted for" "current runtime remains ineligible and production projection remains withheld" "future implementation must be Smith-projected from the admitted mapping and requalified with real processes")
+      (who "independent verifier and sponsor")
+      (what "one design qualification result")
+      (when "all families are conclusive")
+      (where "retained evidence")
+      (why "target design is not runtime proof")
+      (how "bind source IR compatibility inventory and result hashes")
+      (extent "review-ready design only")
+      (examples "directors may plan a future projection tranche")))
+
+  (edge
+    (from inventory-bound)
+    (to bootstrap-qualified)
+    (emit bootstrap-qualified)
+    (precondition "exact repository evidence proves start_managed_chronos_worker retains one worker in NativeHost before the loop and managed_chronos_worker_status exposes only workstream and idle active or fenced; no existing public method drives claim bind settle parent invocation owner client composition or compatibility; every no-late-attach and no-export mutant is independently specified")
+
+    (rosetta
+      (intent "qualify actual bootstrap surface")
+      (values reality-contact)
+      (outcomes "bootstrap constraints are exact")
+      (who "independent verifier")
+      (what "inventory gate")
+      (when "source is bound")
+      (where "repository evidence")
+      (why "design must match code")
+      (how "compare methods and tests")
+      (extent "no mutation")
+      (examples "status-only projection")))
+
+  (edge
+    (from bootstrap-qualified)
+    (to composer-qualified)
+    (emit composer-qualified)
+    (precondition "the proposed root bundle retains worker parent lineage namespace registry and typed owner clients privately; public projections contain no handle lease credential grant prompt or mutation authority; duplicate substituted and missing dependency fixtures refuse before seal")
+
+    (rosetta
+      (intent "qualify private composer custody")
+      (values least-authority)
+      (outcomes "composer boundary is exact")
+      (who "independent verifier")
+      (what "composer gate")
+      (when "bootstrap passes")
+      (where "target fixture")
+      (why "the root must not become a service locator")
+      (how "exercise access mutants")
+      (extent "no activation")
+      (examples "credential projection refuses")))
+
+  (edge
+    (from composer-qualified)
+    (to compatibility-qualified)
+    (emit compatibility-qualified)
+    (precondition "exact current Aegis V1 old lease-law without qualified V2 owner-mapping source IR profile and result lineage and Daimon without qualified refusal-fidelity V2 target source IR profile and result lineage produce runtime-ineligible and all effect counters remain zero; only future independently qualified exact child receipts could pass; missing stale conflicting mismatched-lineage or operator-overridden compatibility never activates the parent")
+
+    (rosetta
+      (intent "qualify child gates")
+      (values refusal-honesty)
+      (outcomes "current runtime blocks safely")
+      (who "independent verifier")
+      (what "compatibility gate")
+      (when "composer passes")
+      (where pre-activation)
+      (why "missing law is not a host concern")
+      (how "compare identities and counters")
+      (extent "no fallback")
+      (examples "zero provider calls")))
+
+  (edge
+    (from compatibility-qualified)
+    (to parent-binding-qualified)
+    (emit parent-binding-qualified)
+    (precondition "synthetic future qualified child receipts allow exactly one parent descriptor; Succeeded Refused Unknown and Andon fixtures retain their exact generated dispositions; dispatch signal and partial progress fixtures cannot settle; Unknown produces zero redispatch and every result keeps acceptance and Done false")
+
+    (rosetta
+      (intent "qualify child invocation semantics")
+      (values refusal-absorption)
+      (outcomes "parent binding is exact")
+      (who "independent verifier")
+      (what "child gate")
+      (when "compatibility tests pass")
+      (where "settlement adapter")
+      (why "the root must not rewrite the parent")
+      (how "apply independent result fixtures")
+      (extent "synthetic future only")
+      (examples "Andon remains held")))
+
+  (edge
+    (from parent-binding-qualified)
+    (to drain-qualified)
+    (emit drain-qualified)
+    (precondition "ordered drain from runtime-ineligible idle eligible parent-settled and definite post-retention startup-refusal fixtures stops activation, settles or fences every active owner operation, disposes the worker only through Chronos, validates every exact stop receipt and endpoint retirement, and refuses clean-stop or replacement for every refused unknown invalid contradictory or missing receipt mutant; uncertain composer construction fences without blind rollback; a settled Succeeded or definitive Refused parent may rearm the same private composer only after durable result handoff and zero unresolved effects; an Andon result cannot rearm without an exact accountable release receipt; rearm never redispatches the prior operation")
+
+    (rosetta
+      (intent "qualify lifecycle symmetry")
+      (values disposal-proof)
+      (outcomes "clean and unclean drains differ")
+      (who "independent verifier")
+      (what "drain gate")
+      (when "child binding passes")
+      (where "host lifecycle")
+      (why "restart can duplicate authority")
+      (how "inject owner stop failures")
+      (extent "shutdown family")
+      (examples "unknown stop blocks")))
+
+  (edge
+    (from drain-qualified)
+    (to qualification-complete)
+    (emit qualification-complete)
+    (precondition "the exact code and test Runes Scry IR Smith compatibility inventory source identities fixture results and nonclaims are bound; no Rust was generated or materialized; current Aegis and Daimon blockers remain explicit; future real-process and rollout work is not claimed")
+
+    (rosetta
+      (intent "complete bounded target qualification")
+      (values provenance)
+      (outcomes "one design verdict is available")
+      (who "independent verifier")
+      (what "completion gate")
+      (when "all families pass")
+      (where "evidence record")
+      (why "scope must remain honest")
+      (how "bind exact hashes")
+      (extent "no implementation")
+      (examples "mapping ready for review")))
+
+  (signal bootstrap-qualified
+    (rosetta
+      (intent "announce bootstrap tests")
+      (values observability)
+      (outcomes "custody family is attributable")
+      (who "test observers")
+      (what "test signal")
+      (when "bootstrap passes")
+      (where "test evidence")
+      (why "root authority is load-bearing")
+      (how "emit lineage")
+      (extent "no authority")
+      (examples "bootstrap qualified")))
+
+  (signal composer-qualified
+    (rosetta
+      (intent "announce composer tests")
+      (values observability)
+      (outcomes "bundle family is attributable")
+      (who "test observers")
+      (what "test signal")
+      (when "composer passes")
+      (where "test evidence")
+      (why "composition is distinct")
+      (how "emit lineage")
+      (extent "no credentials")
+      (examples "composer qualified")))
+
+  (signal compatibility-qualified
+    (rosetta
+      (intent "announce compatibility tests")
+      (values observability)
+      (outcomes "current refusal is attributable")
+      (who "test observers")
+      (what "test signal")
+      (when "compatibility passes")
+      (where "test evidence")
+      (why "maturity must be visible")
+      (how "emit blocker classes")
+      (extent "no override")
+      (examples "compatibility qualified")))
+
+  (signal parent-binding-qualified
+    (rosetta
+      (intent "announce child-binding tests")
+      (values observability)
+      (outcomes "settlement family is attributable")
+      (who "test observers")
+      (what "test signal")
+      (when "binding passes")
+      (where "test evidence")
+      (why "child results must stay distinct")
+      (how "emit lineage")
+      (extent "no acceptance")
+      (examples "binding qualified")))
+
+  (signal drain-qualified
+    (rosetta
+      (intent "announce drain tests")
+      (values lifecycle-observation)
+      (outcomes "disposal family is attributable")
+      (who "test observers")
+      (what "test signal")
+      (when "drain passes")
+      (where "test evidence")
+      (why "shutdown is part of correctness")
+      (how "emit receipt digest")
+      (extent "no restart authority")
+      (examples "drain qualified")))
+
+  (signal qualification-complete
+    (rosetta
+      (intent "announce bounded target qualification")
+      (values honest-completion)
+      (outcomes "review may begin")
+      (who "directors and sponsor")
+      (what "terminal test signal")
+      (when "all families pass")
+      (where "test evidence")
+      (why "design is not runtime")
+      (how "emit exact hashes")
+      (extent "no production projection")
+      (examples "qualification complete")))
+  (epistemic-tier bool))

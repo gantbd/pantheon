@@ -1,0 +1,358 @@
+(machine pantheon-verification-result-settlement-qualification
+  (rosetta
+    (intent "qualify the generated verification-result-settlement controller through a closed sequence of deterministic path, refusal, recovery, and observation proofs before its projection can be treated as implementation evidence")
+    (values test-as-law semantic-preservation fail-closed exact-lineage independently-checkable-evidence)
+    (outcomes "every required structural behavior is proved against the exact generated production lineage" "a missing, reordered, or failed proof cannot reach qualification-complete" "test success grants no Moira publication, owner integration, task settlement, human acceptance, or rollout authority")
+    (who "the independent qualification harness, Rune, Scry, Smith, and the accountable reviewer")
+    (what "the canonical test FSM for pantheon-verification-result-settlement")
+    (when "after Scry admission and Smith projection and before live owner adapter work")
+    (where "a bounded local qualification process with no network or owner mutation")
+    (why "handwritten examples alone are weaker than an executable, lineage-bound test law")
+    (how "bind the exact generated lineage; prove definitive, incomplete, execution-unknown, publication-unknown, refusal, and content-free observation behavior in order; advance only after each assertion set succeeds")
+    (extent "structural controller qualification only; no claim about live Vellum, Daimon, Aegis, Moira, Chronos, Hermes, or Oculus integration")
+    (examples "a lost publication reply must prove both exact-presence recovery and exact-absence return before the suite advances" "an invalid candidate must end in refusal and emit no effect"))
+  (initial suite-bound)
+
+  (state suite-bound
+    (rosetta
+      (intent "bind the qualification run to the exact production source, typed IR, generated Rust, and test-machine lineage")
+      (values provenance)
+      (outcomes "the production and qualification artifacts are current and exact")
+      (who "Rune, Scry, Smith, and the qualification harness")
+      (what "qualification admission")
+      (when "before any behavior proof")
+      (where "the local proof boundary")
+      (why "stale tests must not qualify another projection")
+      (how "compare exact retained lineage constants and source-derived projections")
+      (extent "identity binding only")
+      (examples "the included production controller carries the expected actor lineage")))
+
+  (state definitive-transition-proven
+    (rosetta
+      (intent "prove the only definitive publication path reaches result-recorded without task settlement")
+      (values definitive-evidence owner-boundary)
+      (outcomes "candidate-bound advances through prepared and observed facts to recorded and the terminal state cannot advance again")
+      (who "the qualification harness")
+      (what "definitive path proof")
+      (when "after suite admission")
+      (where "the generated controller")
+      (why "publication success must remain narrower than parent completion")
+      (how "evaluate only the exact required signal at each state")
+      (extent "one structural success path")
+      (examples "result-recorded returns no eligible transition")))
+
+  (state incompletion-proven
+    (rosetta
+      (intent "prove cancellation or timeout cannot masquerade as verification and requires an explicit fresh effect")
+      (values honest-incompletion explicit-retry)
+      (outcomes "owner observation is denied from execution-incomplete and only retry-prepared returns to effect-prepared")
+      (who "the qualification harness")
+      (what "incompletion proof")
+      (when "after the definitive path proof")
+      (where "the generated controller")
+      (why "bounded stopping is not a result")
+      (how "exercise the incomplete transition, invalid shortcut, and admitted retry")
+      (extent "one incomplete path")
+      (examples "verification-owners-observed is refused from execution-incomplete")))
+
+  (state execution-uncertainty-proven
+    (rosetta
+      (intent "prove uncertain execution permits exact reconciliation but no blind retry")
+      (values no-blind-retry recovery)
+      (outcomes "retry-prepared is denied and exact-execution-reconciled returns the existing execution to owner-facts-observed")
+      (who "the qualification harness")
+      (what "execution uncertainty proof")
+      (when "after incompletion proof")
+      (where "the generated controller")
+      (why "unknown effects must not be duplicated")
+      (how "exercise the forbidden retry and exact lookup recovery")
+      (extent "one uncertain execution")
+      (examples "the existing failed execution is recovered rather than rerun")))
+
+  (state publication-uncertainty-proven
+    (rosetta
+      (intent "prove a lost publication reply has distinct exact-presence and exact-absence recovery")
+      (values owner-reconciliation idempotency)
+      (outcomes "presence reaches result-recorded while proven absence returns to owner-facts-observed")
+      (who "the qualification harness")
+      (what "publication uncertainty proof")
+      (when "after execution uncertainty proof")
+      (where "the generated controller")
+      (why "transport loss cannot determine commit state")
+      (how "exercise both exact owner lookup outcomes")
+      (extent "one possibly committed result")
+      (examples "operation presence reuses the original receipt")))
+
+  (state refusal-proven
+    (rosetta
+      (intent "prove invalid admission reaches an absorbing refusal without preparing an effect")
+      (values fail-closed)
+      (outcomes "refused has no eligible verification-effect-prepared transition")
+      (who "the qualification harness")
+      (what "invalid candidate proof")
+      (when "after uncertainty proofs")
+      (where "the generated controller")
+      (why "progress must not weaken stale or conflicting identity")
+      (how "emit request-refused and attempt the forbidden effect")
+      (extent "one invalid request")
+      (examples "a stale candidate remains refused")))
+
+  (state observation-proven
+    (rosetta
+      (intent "prove generated observations are bounded, content-free, and tied to the production lineage")
+      (values safe-observability provenance)
+      (outcomes "one observation reports exact lineage, obligation and eligibility counts, and no false resource or saturation claim")
+      (who "the qualification harness and Oculus consumer")
+      (what "observation contract proof")
+      (when "after refusal proof")
+      (where "the generated observer boundary")
+      (why "instrumentation must not leak content or invent owner telemetry")
+      (how "capture and inspect one successful transition observation")
+      (extent "content-free local observation only")
+      (examples "the observation carries counts and lineage but no command or output")))
+
+  (state qualification-complete
+    (rosetta
+      (intent "retain the bounded conclusion that the generated structural controller satisfies the canonical test FSM")
+      (values independently-checkable-evidence honest-nonclaims)
+      (outcomes "all six required proof classes completed in order against exact lineage; live owner integration remains unqualified")
+      (who "the qualification harness and accountable reviewer")
+      (what "terminal structural qualification")
+      (when "after the observation proof")
+      (where "the local evidence boundary")
+      (why "the next owner-kernel slice needs a trustworthy controller without overstating runtime maturity")
+      (how "advance only through every compelled proof edge")
+      (extent "structural qualification only")
+      (examples "the next tranche may begin Moira record/apply/lookup work but may not claim it already exists")))
+
+  (edge
+    (from suite-bound)
+    (to definitive-transition-proven)
+    (emit definitive-transition-proof-recorded)
+
+    (rosetta
+      (intent "record the definitive path proof")
+      (values exact-path)
+      (outcomes "the first proof stage is complete")
+      (who "the qualification harness")
+      (what "definitive proof settlement")
+      (when "lineage is exact")
+      (where "the test FSM")
+      (why "success is the first required behavior")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "recorded is terminal"))
+    (precondition "suite-bound's outcomes hold and the definitive transition assertions succeeded against the exact production lineage"))
+
+  (edge
+    (from definitive-transition-proven)
+    (to incompletion-proven)
+    (emit incompletion-proof-recorded)
+
+    (rosetta
+      (intent "record the incomplete execution proof")
+      (values honest-incompletion)
+      (outcomes "the second proof stage is complete")
+      (who "the qualification harness")
+      (what "incompletion proof settlement")
+      (when "definitive behavior is proven")
+      (where "the test FSM")
+      (why "timeout must remain distinct")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "explicit retry only"))
+    (precondition "definitive-transition-proven's outcomes hold and the incomplete execution assertions succeeded"))
+
+  (edge
+    (from incompletion-proven)
+    (to execution-uncertainty-proven)
+    (emit execution-uncertainty-proof-recorded)
+
+    (rosetta
+      (intent "record the execution uncertainty proof")
+      (values no-blind-retry)
+      (outcomes "the third proof stage is complete")
+      (who "the qualification harness")
+      (what "execution uncertainty proof settlement")
+      (when "incompletion is proven")
+      (where "the test FSM")
+      (why "uncertainty cannot become retry")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "exact lookup only"))
+    (precondition "incompletion-proven's outcomes hold and the execution uncertainty assertions succeeded"))
+
+  (edge
+    (from execution-uncertainty-proven)
+    (to publication-uncertainty-proven)
+    (emit publication-uncertainty-proof-recorded)
+
+    (rosetta
+      (intent "record the publication uncertainty proof")
+      (values owner-reconciliation)
+      (outcomes "the fourth proof stage is complete")
+      (who "the qualification harness")
+      (what "publication uncertainty proof settlement")
+      (when "execution recovery is proven")
+      (where "the test FSM")
+      (why "execution and publication uncertainty have different owners")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "presence and absence both proven"))
+    (precondition "execution-uncertainty-proven's outcomes hold and both publication lookup outcome assertions succeeded"))
+
+  (edge
+    (from publication-uncertainty-proven)
+    (to refusal-proven)
+    (emit refusal-proof-recorded)
+
+    (rosetta
+      (intent "record the absorbing refusal proof")
+      (values fail-closed)
+      (outcomes "the fifth proof stage is complete")
+      (who "the qualification harness")
+      (what "refusal proof settlement")
+      (when "uncertainty behavior is proven")
+      (where "the test FSM")
+      (why "invalid work must not emit effects")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "refusal is absorbing"))
+    (precondition "publication-uncertainty-proven's outcomes hold and the invalid-candidate refusal assertions succeeded"))
+
+  (edge
+    (from refusal-proven)
+    (to observation-proven)
+    (emit observation-proof-recorded)
+
+    (rosetta
+      (intent "record the safe observation proof")
+      (values safe-observability)
+      (outcomes "the sixth proof stage is complete")
+      (who "the qualification harness")
+      (what "observation proof settlement")
+      (when "refusal is proven")
+      (where "the test FSM")
+      (why "proof evidence must be safe to observe")
+      (how "settle assertions before advancing")
+      (extent "one proof stage")
+      (examples "content-free counts retained"))
+    (precondition "refusal-proven's outcomes hold and the content-free observation assertions succeeded"))
+
+  (edge
+    (from observation-proven)
+    (to qualification-complete)
+    (emit qualification-completed)
+
+    (rosetta
+      (intent "close structural qualification without broadening its claim")
+      (values honest-evidence)
+      (outcomes "the canonical proof sequence is complete")
+      (who "the qualification harness and accountable reviewer")
+      (what "qualification completion")
+      (when "all six proof stages are recorded")
+      (where "the test FSM")
+      (why "the next slice needs bounded evidence")
+      (how "advance through the final compelled edge")
+      (extent "structural controller only")
+      (examples "live Moira publication remains ahead"))
+    (precondition "observation-proven's outcomes hold and every prior proof stage is bound to the exact source, IR, generated projection, and test-machine lineage"))
+
+  (signal definitive-transition-proof-recorded
+    (rosetta
+      (intent "announce successful definitive-path qualification")
+      (values exact-path)
+      (outcomes "the suite may evaluate incompletion behavior")
+      (who "the qualification harness")
+      (what "definitive proof signal")
+      (when "all definitive path assertions succeed")
+      (where "the local proof boundary")
+      (why "proof stages require explicit causality")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "terminal result-recorded proved")))
+
+  (signal incompletion-proof-recorded
+    (rosetta
+      (intent "announce successful incomplete-path qualification")
+      (values honest-incompletion)
+      (outcomes "the suite may evaluate execution uncertainty")
+      (who "the qualification harness")
+      (what "incompletion proof signal")
+      (when "all incomplete path assertions succeed")
+      (where "the local proof boundary")
+      (why "incompletion needs a distinct proof")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "explicit retry proved")))
+
+  (signal execution-uncertainty-proof-recorded
+    (rosetta
+      (intent "announce successful execution-uncertainty qualification")
+      (values no-blind-retry)
+      (outcomes "the suite may evaluate publication uncertainty")
+      (who "the qualification harness")
+      (what "execution uncertainty proof signal")
+      (when "lookup-only recovery assertions succeed")
+      (where "the local proof boundary")
+      (why "unknown execution is not incompletion")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "blind retry denied")))
+
+  (signal publication-uncertainty-proof-recorded
+    (rosetta
+      (intent "announce successful publication-uncertainty qualification")
+      (values owner-reconciliation)
+      (outcomes "the suite may evaluate refusal")
+      (who "the qualification harness")
+      (what "publication uncertainty proof signal")
+      (when "presence and absence assertions succeed")
+      (where "the local proof boundary")
+      (why "lost publication replies need owner lookup")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "both lookup outcomes proved")))
+
+  (signal refusal-proof-recorded
+    (rosetta
+      (intent "announce successful refusal qualification")
+      (values fail-closed)
+      (outcomes "the suite may evaluate observations")
+      (who "the qualification harness")
+      (what "refusal proof signal")
+      (when "absorbing refusal assertions succeed")
+      (where "the local proof boundary")
+      (why "invalid work must not progress")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "effect preparation denied")))
+
+  (signal observation-proof-recorded
+    (rosetta
+      (intent "announce successful observation-contract qualification")
+      (values safe-observability)
+      (outcomes "the suite may close qualification")
+      (who "the qualification harness")
+      (what "observation proof signal")
+      (when "content-free observation assertions succeed")
+      (where "the local proof boundary")
+      (why "instrumentation needs independent proof")
+      (how "emit without production content")
+      (extent "one proof signal")
+      (examples "lineage and bounded counts proved")))
+
+  (signal qualification-completed
+    (rosetta
+      (intent "announce bounded structural qualification completion")
+      (values honest-evidence)
+      (outcomes "the generated controller is structurally qualified and live owner integration remains ahead")
+      (who "the qualification harness and accountable reviewer")
+      (what "qualification completion signal")
+      (when "every compelled proof stage succeeded")
+      (where "the local proof boundary")
+      (why "downstream work needs an exact bounded conclusion")
+      (how "emit the qualification-machine lineage")
+      (extent "structural qualification only")
+      (examples "Moira publication is still not claimed")))
+  (epistemic-tier bool))

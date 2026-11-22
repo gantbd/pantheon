@@ -1,0 +1,815 @@
+{
+  "version": 1,
+  "dialect": {
+    "kind": "machine",
+    "version": 1
+  },
+  "review": {
+    "human": "Brian, declared human sponsor, authorized the FSM-first design tranche; this is design and private projection authority only, not production acceptance or rollout",
+    "ensemble_fit": "yes",
+    "evidence": [
+      "sha256:55dd2001596fdab4d0dfd2ccea35446642c1ba39d2a35622887034ff25ae5a1e"
+    ],
+    "dissent": [
+      "The current rune-author request dialect cannot encode epistemic-tier or ref dependencies; its private candidate is a representable-subset cross-check only. The canonical source remains stronger and must not be replaced.",
+      "The first adversarial review held for bootstrap, lease, refusal-fidelity, heartbeat, Andon child-saga, identity, Agora visibility, and agenda corrections. Those are now encoded and independent re-review admitted design progression only, not runtime or projection acceptance.",
+      "Dendrite/Tellus SME planning returned typed invalid_reply for the exact request; no SME verdict or stakeholder approval is inferred.",
+      "Current Aegis V1 and current Daimon refusal mappings are runtime-ineligible. No production Rust projection, owner execution, human acceptance, Done, go-no-go, or rollout is authorized."
+    ]
+  },
+  "holes": [],
+  "projection": "rust",
+  "machine": {
+    "name": "pantheon-claimed-task-local-agent-settlement-tests",
+    "rosetta": {
+      "intent": "qualify the claimed-task local-agent settlement machine with independent owner fixtures and mutants proving exact identity, least authority, single dispatch, visible result binding, honest uncertainty, Andon reachability, telemetry noninterference, and separation of ReadyForReview from human acceptance",
+      "values": [
+        "independent-oracle",
+        "mutation-testing",
+        "no-duplicate-effect",
+        "owner-truth",
+        "privacy",
+        "proportionality"
+      ],
+      "outcomes": [
+        "bootstrap proves sole retained in-process trusted-worker authority and rejects every late-attach export and reconstruction mutant",
+        "the happy path reaches ReadyForReview through exact receipts from every owner only after qualified Aegis lease and Daimon refusal-fidelity child evidence",
+        "current Aegis V1 and current collapsed Daimon refusal mappings are explicitly proven ineligible",
+        "each stale substituted widened duplicated missing or conflicting fact is caught at its owning stage",
+        "OutcomeUnknown at every mutation produces zero redispatches",
+        "lease heartbeat preserves only the exact running attempt and never implies downstream progress",
+        "Andon from every active pre-effect stage opens an independent child saga prevents the next effect and retains prior truth",
+        "RED USE golden cost and recovery observations remain bounded content-free and unable to change semantic verdicts",
+        "no test may pass by using the implementation controller or emitted telemetry as its oracle"
+      ],
+      "who": "independent verification, Chronos, Aegis, Daimon, Agora, Moira, Hermes, Oculus, component directors, and the human sponsor observing but not pre-accepting",
+      "what": "one finite qualification controller for the production-composition design",
+      "when": "after the canonical code machine is Scry-valid and before Smith projection is admitted for implementation",
+      "where": "deterministic owner fixtures plus proportional real-process boundaries",
+      "why": "a long happy-path test can conceal boundary leaks, retries, false completion, and telemetry-coupled behavior",
+      "how": "derive independent fixtures, drive red mutants, exercise every transition family, compare owner state and effect counters directly, then bind the result to exact source and tool identities",
+      "extent": "design qualification only; no production availability performance acceptance go-no-go or rollout claim",
+      "examples": [
+        "a lost Prompt reply produces one provider call and reconciliation-required",
+        "a matching result posted by the wrong Agora actor refuses evidence composition"
+      ]
+    },
+    "initial": "fixture-bound",
+    "states": [
+      {
+        "name": "fixture-bound",
+        "rosetta": {
+          "intent": "bind independent owner fixtures and exact candidate lineage",
+          "values": [
+            "deterministic-fixture",
+            "independence"
+          ],
+          "outcomes": [
+            "one task claim authority decision model operation result publication and settlement fixture set is immutable",
+            "the oracle derives from owner contracts rather than generated transition tables"
+          ],
+          "who": "independent verifier",
+          "what": "one bounded qualification fixture",
+          "when": "before any transition assertion",
+          "where": "isolated owner stores and sockets",
+          "why": "shared implementation logic can make the test agree with the same bug",
+          "how": "seed owner-native facts and direct effect counters under exact source IR Smith and binary identities",
+          "extent": "fixture only",
+          "examples": [
+            "task T incarnation two has one linked room R"
+          ]
+        }
+      },
+      {
+        "name": "bootstrap-qualified",
+        "rosetta": {
+          "intent": "prove the trusted-worker route exists only as one pre-start in-process capability",
+          "values": [
+            "bootstrap-integrity",
+            "nonexportability"
+          ],
+          "outcomes": [
+            "ready writable atomic owner-locked startup retains exactly one worker handle before the loop",
+            "already-running owner late attachment reconstruction serialization socket log event prompt and agent exposure mutants all refuse",
+            "the prevalidated one-to-one Chronos-to-Daimon namespace registry digest is bound before claim"
+          ],
+          "who": "independent Chronos and host verifier",
+          "what": "bootstrap test family",
+          "when": "after fixture binding and before task observation",
+          "where": "sovereign host boundary",
+          "why": "every later effect depends on legitimate worker custody",
+          "how": "exercise clean startup and each export or attach-later mutant while inspecting process-local custody",
+          "extent": "bootstrap only",
+          "examples": [
+            "a running owner without retained worker capability is ineligible"
+          ]
+        }
+      },
+      {
+        "name": "claim-qualified",
+        "rosetta": {
+          "intent": "prove exact Chronos task eligibility claim ownership and status truth",
+          "values": [
+            "status-honesty",
+            "exclusive-claim"
+          ],
+          "outcomes": [
+            "only Open dependency-ready linked work yields one durable retained-worker attempt",
+            "Backlog Blocked InProgress ReadyForReview Done stale revision wrong worker and lost claim reply are distinguished"
+          ],
+          "who": "Chronos verifier",
+          "what": "claim test family",
+          "when": "after fixture binding",
+          "where": "Chronos owner boundary",
+          "why": "a false claim corrupts every later receipt",
+          "how": "exercise valid and mutant snapshots and inspect owner state directly",
+          "extent": "claim effects only",
+          "examples": [
+            "Blocked stays Blocked and claim count is zero"
+          ]
+        }
+      },
+      {
+        "name": "authority-qualified",
+        "rosetta": {
+          "intent": "prove Aegis command admission is fresh exact attenuated and nontransferable",
+          "values": [
+            "least-authority",
+            "freshness"
+          ],
+          "outcomes": [
+            "only the qualified child contract with contract digest authority incarnation authenticated session principal epoch idle deadline request budget remaining budget session-owned grant resource-bound decision exact Daimon and Agora resources and actions no-widening scope expiry close and grant-destruction evidence admits",
+            "current Aegis V1 numeric-handle contract is ineligible",
+            "scope widening stale epoch wrong principal reusable grant socket-health lease and uncertain admission mutants cannot reach Daimon"
+          ],
+          "who": "Aegis verifier",
+          "what": "authority test family",
+          "when": "after claim qualification",
+          "where": "Aegis owner boundary",
+          "why": "claim possession must not become ambient authority",
+          "how": "mutate one authority dimension at a time and inspect admission and provider counters",
+          "extent": "one command admission",
+          "examples": [
+            "adding shell refuses before provider call"
+          ]
+        }
+      },
+      {
+        "name": "execution-qualified",
+        "rosetta": {
+          "intent": "prove one qualified local model attempt is retained and dispatched at most once",
+          "values": [
+            "model-fit",
+            "bounded-cost",
+            "single-dispatch"
+          ],
+          "outcomes": [
+            "qualified Daimon refusal fidelity preserves every safe class before execution and the current collapsed taxonomy is ineligible",
+            "exact model context tools token time output and cost bounds reach one Prompt operation only after definitive prepared-state durability",
+            "frontier fallback model mismatch context overflow duplicate idempotency indeterminate prepare and predispatch refusal mutants yield no extra provider call",
+            "exact heartbeat maintains only the running lease and stops on every uncertainty without claiming provider progress"
+          ],
+          "who": "Daimon verifier",
+          "what": "execution test family",
+          "when": "after authority qualification",
+          "where": "Daimon owner boundary",
+          "why": "cheap mechanical work must not silently expand into unbounded inference",
+          "how": "inspect retained operation and provider-call ledger independently",
+          "extent": "one local-model attempt",
+          "examples": [
+            "an OutcomeUnknown Prompt has provider_call at most one after repeated observation"
+          ]
+        }
+      },
+      {
+        "name": "result-publication-qualified",
+        "rosetta": {
+          "intent": "prove exact result binding and attributable Agora visibility",
+          "values": [
+            "exact-correlation",
+            "attribution",
+            "privacy"
+          ],
+          "outcomes": [
+            "one definitive Completed EndTurn result binds the claimed attempt and one actor-bound Agora message binds the exact output",
+            "the room-visible goal actors activation progress dissent Andon and review link are present as independently owned facts",
+            "owner-selected publication identity expected revision logical time addressed set actor session and subject provenance cannot be model-selected",
+            "only Committed PreviouslyCommitted or exact matching observation qualifies; wrong turn task incarnation attempt actor room body digest duplicate message retention gap disclosure failure and publication uncertainty all refuse or reconcile"
+          ],
+          "who": "Daimon Agora Moira and independent verifier",
+          "what": "result and publication test family",
+          "when": "after execution qualification",
+          "where": "owner read and publication boundaries",
+          "why": "visible similar prose is not the executed result",
+          "how": "compare owner receipts and message bytes independently under bounded pages",
+          "extent": "one result and one message",
+          "examples": [
+            "same bytes by another actor do not qualify"
+          ]
+        }
+      },
+      {
+        "name": "composition-qualified",
+        "rosetta": {
+          "intent": "prove the strict cross-owner evidence join cannot substitute display strings or stale facts",
+          "values": [
+            "no-substitution",
+            "current-truth"
+          ],
+          "outcomes": [
+            "claim admission execution result participation and message produce one unique receipt only when every typed identity and revision matches",
+            "missing stale evicted ambiguous duplicate and conflict mutants name the smallest failed edge"
+          ],
+          "who": "independent evidence verifier",
+          "what": "composition test family",
+          "when": "after result publication qualification",
+          "where": "read-only composer",
+          "why": "hash and label coincidence cannot prove provenance",
+          "how": "join complete owner fixtures and flip one field per mutant",
+          "extent": "no owner mutation",
+          "examples": [
+            "a stale Chronos attempt refuses otherwise matching evidence"
+          ]
+        }
+      },
+      {
+        "name": "uncertainty-andon-qualified",
+        "rosetta": {
+          "intent": "prove uncertainty and Andon stop new effects without inventing rollback or retry",
+          "values": [
+            "maybe-preservation",
+            "universal-access"
+          ],
+          "outcomes": [
+            "claim admission Prompt publication and settlement OutcomeUnknown each enter reconciliation with the original operation and no redispatch",
+            "Andon at each active pre-effect state prevents exactly the next effect while retaining prior owner facts in an independent room-visible child saga",
+            "the child saga is all-level accessible requires attributed disposition and never auto-resumes the parent",
+            "postdispatch Andon never claims that an already-started provider effect was canceled"
+          ],
+          "who": "all-level Andon actors and independent verifier",
+          "what": "safety-control test family",
+          "when": "after normal composition qualifies",
+          "where": "composition supervisor and owner ledgers",
+          "why": "control paths fail when tested only on the happy path",
+          "how": "inject reply loss and attributed holds at each boundary then compare effect ledgers",
+          "extent": "bounded fault injection only",
+          "examples": [
+            "publication uncertainty leaves one append and zero repeats"
+          ]
+        }
+      },
+      {
+        "name": "settlement-qualified",
+        "rosetta": {
+          "intent": "prove exact technical settlement stops at ReadyForReview",
+          "values": [
+            "human-agency",
+            "exact-settlement"
+          ],
+          "outcomes": [
+            "one current matching attempt original retained worker original lease durable Agora evidence and exact evidence receipt yields one ReadyForReview receipt",
+            "stale lease wrong task substituted evidence lost reply worker assertion repeated settlement and unqualified ResolveUncertain cannot produce an inferred success",
+            "a human approval-agenda claim exists only with an exact Moira owner receipt; otherwise typed presentation debt remains",
+            "Done acceptance go-no-go and rollout remain absent until a separate human disposition"
+          ],
+          "who": "Chronos verifier and named human acceptance owner",
+          "what": "settlement test family",
+          "when": "after uncertainty and Andon controls qualify",
+          "where": "Chronos owner boundary",
+          "why": "automation cannot accept its own work",
+          "how": "exercise valid stale conflicting and unknown settlement cases and inspect the task record",
+          "extent": "ReadyForReview only",
+          "examples": [
+            "a technical success appears on the human approval agenda"
+          ]
+        }
+      },
+      {
+        "name": "instrumentation-qualified",
+        "rosetta": {
+          "intent": "prove operational observations are useful bounded private and non-controlling",
+          "values": [
+            "observability",
+            "privacy",
+            "noninterference"
+          ],
+          "outcomes": [
+            "RED USE golden cost model-fit publication-debt review-age recovery and Andon facts use closed low-cardinality schemas",
+            "prompt result message scope credential bearer path and raw task content never appear",
+            "dropping duplicating delaying or forging Hermes or Oculus observations cannot change owner state semantic verdict or effect count"
+          ],
+          "who": "Hermes Oculus and independent verifier",
+          "what": "instrumentation test family",
+          "when": "after semantic settlement qualifies",
+          "where": "owner outboxes event delivery and observation query",
+          "why": "telemetry must diagnose the machine without becoming it",
+          "how": "validate allow-lists cardinality causality gaps and noninterference against direct owner facts",
+          "extent": "content-free observations only; Oculus absence remains an explicit nonclaim when runtime is unavailable",
+          "examples": [
+            "lost metric does not change ReadyForReview"
+          ]
+        }
+      },
+      {
+        "name": "qualification-complete",
+        "rosetta": {
+          "intent": "bind conclusive design qualification to exact code and test machine lineage",
+          "values": [
+            "provenance",
+            "honest-completion"
+          ],
+          "outcomes": [
+            "every required happy refusal unknown Andon privacy and noninterference family passed against exact identities",
+            "unexecuted real-process checks and unavailable sovereign runtimes remain explicit",
+            "the result authorizes review of a projection plan but not implementation acceptance or rollout"
+          ],
+          "who": "independent verifier component directors and human sponsor",
+          "what": "one design qualification result",
+          "when": "all prior families are conclusive",
+          "where": "retained verification evidence",
+          "why": "green subsets cannot be called production-ready",
+          "how": "bind exact hashes tool identities results dissent and nonclaims",
+          "extent": "review-ready design only",
+          "examples": [
+            "Smith compatibility may proceed while live production remains unclaimed"
+          ]
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "fixture-bound",
+        "to": "bootstrap-qualified",
+        "signal": "bootstrap-qualified",
+        "rosetta": {
+          "intent": "qualify trusted-worker bootstrap custody",
+          "values": [
+            "nonexportability"
+          ],
+          "outcomes": [
+            "bootstrap and no-late-attach law pass"
+          ],
+          "who": "independent verifier",
+          "what": "bootstrap gate",
+          "when": "fixtures are ready",
+          "where": "host boundary",
+          "why": "worker custody is the root authority",
+          "how": "inspect direct process startup and exposure ledgers",
+          "extent": "bootstrap family",
+          "examples": [
+            "late attachment refuses"
+          ]
+        },
+        "precondition": "the exact clean-start fixture retains one native trusted-worker handle only while Chronos is ready writable atomic owner-locked and not yet running; the namespace registry digest is exact; every already-running attach reconstruct serialize transfer socket log event prompt agent and lease-disclosure mutant refuses with zero task claims"
+      },
+      {
+        "from": "bootstrap-qualified",
+        "to": "claim-qualified",
+        "signal": "claim-qualified",
+        "rosetta": {
+          "intent": "qualify claim law",
+          "values": [
+            "status-honesty"
+          ],
+          "outcomes": [
+            "claim boundary passes all mutants"
+          ],
+          "who": "independent verifier",
+          "what": "claim gate",
+          "when": "fixtures are ready",
+          "where": "Chronos",
+          "why": "the chain begins at owner truth",
+          "how": "compare direct task state",
+          "extent": "claim family",
+          "examples": [
+            "Blocked refuses"
+          ]
+        },
+        "precondition": "the independent fixture binds exact candidate and oracle identities; a valid Open task yields exactly one retained trusted-worker claim; Backlog Blocked InProgress ReadyForReview Done stale unlinked dependency-waiting wrong-scope and claim-OutcomeUnknown cases produce their specified status refusal or reconciliation disposition with no invented attempt"
+      },
+      {
+        "from": "claim-qualified",
+        "to": "authority-qualified",
+        "signal": "authority-qualified",
+        "rosetta": {
+          "intent": "qualify authority law",
+          "values": [
+            "least-authority"
+          ],
+          "outcomes": [
+            "authority boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "authority gate",
+          "when": "claim passes",
+          "where": "Aegis",
+          "why": "task lease is not authority",
+          "how": "mutate each dimension",
+          "extent": "authority family",
+          "examples": [
+            "shell widening refuses"
+          ]
+        },
+        "precondition": "valid exact command admission succeeds once only with the qualified Aegis child receipt binding contract digest incarnation authenticated session principal epoch idle deadline request budget session-owned grant resource-bound decisions exact resources and actions no-widening scope expiry close and grant destruction; current Aegis V1 and socket-health lease mutants refuse; each changed or uncertain field preserves its exact class; authority never widens beyond the Pantheon component subset; no refused or uncertain authority case reaches a provider call"
+      },
+      {
+        "from": "authority-qualified",
+        "to": "execution-qualified",
+        "signal": "execution-qualified",
+        "rosetta": {
+          "intent": "qualify execution law",
+          "values": [
+            "single-dispatch"
+          ],
+          "outcomes": [
+            "model boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "execution gate",
+          "when": "authority passes",
+          "where": "Daimon",
+          "why": "retries and fallback alter semantics and cost",
+          "how": "inspect direct provider ledger",
+          "extent": "execution family",
+          "examples": [
+            "one unknown call is never repeated"
+          ]
+        },
+        "precondition": "qualified Daimon refusal fidelity preserves every safe class end to end and current collapsed mappings refuse runtime admission; one exact qualified local-model Prompt is definitively prepared durably retained and dispatched once; indeterminate prepare model fit context tool token time output cost duplicate idempotency frontier fallback and predispatch refusal mutants preserve the specified effect count; Prompt OutcomeUnknown never redispatches and provider_call remains at most one; lease heartbeat succeeds only for the exact current attempt before deadline and stops on any owner authority effect or outcome uncertainty without claiming progress"
+      },
+      {
+        "from": "execution-qualified",
+        "to": "result-publication-qualified",
+        "signal": "result-publication-qualified",
+        "rosetta": {
+          "intent": "qualify visible exact result",
+          "values": [
+            "attribution"
+          ],
+          "outcomes": [
+            "result publication boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "publication gate",
+          "when": "execution passes",
+          "where": "Daimon Agora Moira",
+          "why": "the reviewed message must be the work",
+          "how": "compare owner facts and bytes",
+          "extent": "result-publication family",
+          "examples": [
+            "wrong actor refuses"
+          ]
+        },
+        "precondition": "the exact Completed EndTurn result and actor-authored Agora message qualify; shared goal expected actors activation progress dissent Andon and review-link facts are visible; the owner rather than the model selects publication identity room expected revision logical time addressed set actor session and subject provenance; only Committed PreviouslyCommitted or exact matching observation qualifies; wrong operation turn task incarnation attempt terminal actor room sequence revision content digest duplicate retention disclosure refusal conflict invalid reply unavailable and publication-OutcomeUnknown mutants are detected without result substitution or republish"
+      },
+      {
+        "from": "result-publication-qualified",
+        "to": "composition-qualified",
+        "signal": "composition-qualified",
+        "rosetta": {
+          "intent": "qualify evidence composition",
+          "values": [
+            "no-substitution"
+          ],
+          "outcomes": [
+            "composition boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "composition gate",
+          "when": "publication passes",
+          "where": "read-only composer",
+          "why": "cross-owner truth must be exact",
+          "how": "flip one field at a time",
+          "extent": "composition family",
+          "examples": [
+            "stale attempt refuses"
+          ]
+        },
+        "precondition": "the all-owner happy join issues one unique bounded receipt; every missing stale evicted ambiguous duplicate substituted and conflicting typed field mutant refuses with the responsible owner edge; no display name caller alias or telemetry field supplies identity"
+      },
+      {
+        "from": "composition-qualified",
+        "to": "uncertainty-andon-qualified",
+        "signal": "uncertainty-andon-qualified",
+        "rosetta": {
+          "intent": "qualify uncertainty and Andon",
+          "values": [
+            "safety"
+          ],
+          "outcomes": [
+            "control paths pass"
+          ],
+          "who": "independent verifier",
+          "what": "control gate",
+          "when": "composition passes",
+          "where": "supervisor and owner ledgers",
+          "why": "Maybe and human voice must be executable",
+          "how": "inject bounded failures and holds",
+          "extent": "control family",
+          "examples": [
+            "unknown publication is not repeated"
+          ]
+        },
+        "precondition": "OutcomeUnknown at claim admission Prompt publication and settlement retains the original operation and yields zero redispatches; Andon before authority Prompt publication and settlement prevents the next effect and retains prior truth in an independently identified room-visible child saga; every level can raise and observe it, attributed disposition is required, the parent never auto-resumes, and postdispatch holds make no false cancellation or rollback claim"
+      },
+      {
+        "from": "uncertainty-andon-qualified",
+        "to": "settlement-qualified",
+        "signal": "settlement-qualified",
+        "rosetta": {
+          "intent": "qualify review settlement",
+          "values": [
+            "human-separation"
+          ],
+          "outcomes": [
+            "settlement boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "settlement gate",
+          "when": "controls pass",
+          "where": "Chronos",
+          "why": "technical completion is not acceptance",
+          "how": "inspect owner task record",
+          "extent": "ReadyForReview only",
+          "examples": [
+            "Done remains absent"
+          ]
+        },
+        "precondition": "only a current exact InProgress attempt under the original retained worker and original lease with durable Agora evidence and exact composed receipt settles once to ReadyForReview; stale lease wrong task wrong worker substituted evidence conflict worker assertion unqualified ResolveUncertain refusal and OutcomeUnknown mutants do not infer success; a human agenda projection is asserted only when an exact Moira owner receipt exists and otherwise remains typed debt; no transition or field reports Done acceptance go-no-go or rollout"
+      },
+      {
+        "from": "settlement-qualified",
+        "to": "instrumentation-qualified",
+        "signal": "instrumentation-qualified",
+        "rosetta": {
+          "intent": "qualify observability law",
+          "values": [
+            "noninterference",
+            "privacy"
+          ],
+          "outcomes": [
+            "instrumentation boundary passes"
+          ],
+          "who": "independent verifier",
+          "what": "instrumentation gate",
+          "when": "settlement passes",
+          "where": "Hermes and Oculus",
+          "why": "observations cannot become control",
+          "how": "compare against owner state",
+          "extent": "instrumentation family",
+          "examples": [
+            "dropped event leaves task unchanged"
+          ]
+        },
+        "precondition": "all emitted schemas satisfy strict allow-lists and bounded cardinality for RED USE golden cost recovery publication debt review age and Andon; protected content is absent; dropped duplicated delayed reordered or forged Hermes and Oculus evidence does not change any direct owner state verdict transition or effect count; unavailable Oculus remains explicitly not published"
+      },
+      {
+        "from": "instrumentation-qualified",
+        "to": "qualification-complete",
+        "signal": "qualification-complete",
+        "rosetta": {
+          "intent": "complete exact design qualification",
+          "values": [
+            "provenance"
+          ],
+          "outcomes": [
+            "one review packet is complete"
+          ],
+          "who": "independent verifier",
+          "what": "qualification terminal",
+          "when": "all obligations pass",
+          "where": "evidence record",
+          "why": "completion must be scoped",
+          "how": "bind hashes results and nonclaims",
+          "extent": "no production claim",
+          "examples": [
+            "design ready for director review"
+          ]
+        },
+        "precondition": "all prior test families are conclusive and bind the exact code machine test machine Scry IR Smith compatibility tool identities fixture identities and retained results; no unresolved mutant is omitted; every unavailable real-process owner or sovereign Oculus check remains an explicit nonclaim"
+      }
+    ],
+    "signals": [
+      {
+        "name": "bootstrap-qualified",
+        "rosetta": {
+          "intent": "announce bootstrap-test completion",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "retained-worker and no-late-attach family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "bootstrap tests pass",
+          "where": "test evidence",
+          "why": "root authority needs its own gate",
+          "how": "emit exact candidate correlation",
+          "extent": "no worker authority",
+          "examples": [
+            "bootstrap qualified"
+          ]
+        }
+      },
+      {
+        "name": "claim-qualified",
+        "rosetta": {
+          "intent": "announce claim-test completion",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "claim family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "claim tests pass",
+          "where": "test evidence",
+          "why": "families must remain distinct",
+          "how": "emit exact candidate correlation",
+          "extent": "no task effect",
+          "examples": [
+            "claim qualified"
+          ]
+        }
+      },
+      {
+        "name": "authority-qualified",
+        "rosetta": {
+          "intent": "announce authority-test completion",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "authority family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "authority tests pass",
+          "where": "test evidence",
+          "why": "least authority is load-bearing",
+          "how": "emit exact candidate correlation",
+          "extent": "no grant",
+          "examples": [
+            "authority qualified"
+          ]
+        }
+      },
+      {
+        "name": "execution-qualified",
+        "rosetta": {
+          "intent": "announce execution-test completion",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "single-dispatch family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "execution tests pass",
+          "where": "test evidence",
+          "why": "effect counters matter",
+          "how": "emit exact candidate correlation",
+          "extent": "no provider authority",
+          "examples": [
+            "execution qualified"
+          ]
+        }
+      },
+      {
+        "name": "result-publication-qualified",
+        "rosetta": {
+          "intent": "announce publication-test completion",
+          "values": [
+            "observability"
+          ],
+          "outcomes": [
+            "attribution family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "publication tests pass",
+          "where": "test evidence",
+          "why": "visibility is a gate",
+          "how": "emit exact candidate correlation",
+          "extent": "no message content",
+          "examples": [
+            "publication qualified"
+          ]
+        }
+      },
+      {
+        "name": "composition-qualified",
+        "rosetta": {
+          "intent": "announce composition-test completion",
+          "values": [
+            "provenance"
+          ],
+          "outcomes": [
+            "join family is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "composition tests pass",
+          "where": "test evidence",
+          "why": "owner joins need proof",
+          "how": "emit exact candidate correlation",
+          "extent": "no settlement",
+          "examples": [
+            "composition qualified"
+          ]
+        }
+      },
+      {
+        "name": "uncertainty-andon-qualified",
+        "rosetta": {
+          "intent": "announce control-test completion",
+          "values": [
+            "safety"
+          ],
+          "outcomes": [
+            "uncertainty and Andon families are attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "control tests pass",
+          "where": "test evidence",
+          "why": "failure paths are first-class",
+          "how": "emit exact candidate correlation",
+          "extent": "no retry",
+          "examples": [
+            "controls qualified"
+          ]
+        }
+      },
+      {
+        "name": "settlement-qualified",
+        "rosetta": {
+          "intent": "announce settlement-test completion",
+          "values": [
+            "human-agency"
+          ],
+          "outcomes": [
+            "ReadyForReview separation is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "settlement tests pass",
+          "where": "test evidence",
+          "why": "acceptance is separate",
+          "how": "emit exact candidate correlation",
+          "extent": "no acceptance",
+          "examples": [
+            "settlement qualified"
+          ]
+        }
+      },
+      {
+        "name": "instrumentation-qualified",
+        "rosetta": {
+          "intent": "announce instrumentation-test completion",
+          "values": [
+            "privacy"
+          ],
+          "outcomes": [
+            "noninterference is attributable"
+          ],
+          "who": "test observers",
+          "what": "test signal",
+          "when": "instrumentation tests pass",
+          "where": "test evidence",
+          "why": "telemetry must not control",
+          "how": "emit exact candidate correlation",
+          "extent": "no telemetry content",
+          "examples": [
+            "instrumentation qualified"
+          ]
+        }
+      },
+      {
+        "name": "qualification-complete",
+        "rosetta": {
+          "intent": "announce bounded qualification completion",
+          "values": [
+            "honest-completion"
+          ],
+          "outcomes": [
+            "review may begin with explicit nonclaims"
+          ],
+          "who": "directors and sponsor",
+          "what": "terminal test signal",
+          "when": "all families pass",
+          "where": "qualification record",
+          "why": "scope must remain visible",
+          "how": "emit exact lineage",
+          "extent": "no production acceptance",
+          "examples": [
+            "qualification complete"
+          ]
+        }
+      }
+    ]
+  }
+}
