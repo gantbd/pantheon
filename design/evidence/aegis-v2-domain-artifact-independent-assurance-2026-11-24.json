@@ -1,0 +1,131 @@
+{
+  "schema": "pantheon.aegis-v2-domain-artifact-independent-assurance.v1",
+  "recorded_on": "2026-11-24",
+  "disposition": "hold_actual_semantic_gap",
+  "rune_commit": "2c8d649ede86be4fbe7a9e231120505b2af2e973",
+  "summary": "the generic Rune domain-artifact rail is independently qualified for its documented bounded algebra, but the existing Pantheon Aegis V2 CODE and TEST intent cannot be projected losslessly through that algebra; exact 34-name fixture shape is not exact Aegis semantics",
+  "generic_rail_assurance": {
+    "artifact_kind_separation": "pass",
+    "closed_non_turing_no_inference": "pass",
+    "template_or_host_escape_refusal": "pass",
+    "canonical_codec_fixture_and_roundtrip": "pass",
+    "typed_effect_ports_without_implementation": "pass",
+    "deterministic_multifile_atomic_build": "pass",
+    "cross_kind_build_refusal": "pass",
+    "compatibility_disclosure": "complete for the bounded domain-rust-v1 algebra",
+    "red_use_golden_observation": "pass",
+    "stride_and_rune_owned_linddun_contract": "pass",
+    "rune_worktree_clean": true,
+    "commands": [
+      {
+        "command": "make test-domain-artifact",
+        "result": "pass",
+        "elapsed_seconds": 2.38,
+        "evidence": "closed generic artifact, exact 34-name Aegis-shaped fixture, canonical codec checks, duplicate/template/unknown-type/cross-kind mutants, multifile build, and RED/USE/golden checks passed"
+      },
+      {
+        "command": "env CARGO_TARGET_DIR=/private/tmp/rune-domain-assurance-target cargo test --locked --manifest-path src/rust/smith/Cargo.toml -- --nocapture",
+        "result": "pass",
+        "passed": 34,
+        "failed": 0,
+        "elapsed_seconds": 7.57
+      },
+      {
+        "command": "make self-assess",
+        "result": "not_run_due_workspace_sandbox",
+        "evidence": "the build prerequisite attempted Rune's repository-local Cargo target and was refused before compilation; focused domain and full Smith tests were rerun with a private target instead"
+      }
+    ],
+    "exact_shape_check": {
+      "fixture": "../rune/src/rust/smith/test/fixtures/domain/aegis-v2-acceptance.domain.rune",
+      "fixture_source_sha256": "d39e54701cb1c4d2cca72fef9d5d1ee3b66b06b534200117a2426b15ecaaf921",
+      "typed_ir_sha256": "4de787d84c3ed0775ecdb9e02c8eb855e003b4c60b55b5f8b889fe2aab38a947",
+      "generated_rust_sha256": "89aa7049f142545782b2ad6e60aa2a8a581f4c56996382ec9f14f14e3723665c",
+      "required_exact_kind_count": 34,
+      "exact_kind_count": 34,
+      "wrong_kind_occurrences": 0,
+      "groups": {"protocol": 10, "wire": 8, "owner_service": 9, "client_transport": 7},
+      "strictness": "each required symbol occurred exactly once with its required Rust declaration, constant, function, associated-function, or trait syntax; seven representative wrong-kind substitutions occurred zero times",
+      "scope": "generic acceptance shape only"
+    },
+    "instrumentation_observation": {
+      "sha256": "2d57bf9fbc336d582ef4fe54576d9bc05ba86d8f71454cf3527a3ad4ae8d29d2",
+      "outcome": "success",
+      "red": {"requests": 1, "errors": 0, "duration_micros": 824800},
+      "use": {"candidate_buffer_bytes": 16616, "candidate_count": 1, "output_count": 1, "resource_errors": 0, "saturation_events": 0},
+      "golden": {"traffic": 1, "errors": 0, "latency_micros": 824800, "saturation_events": 0},
+      "authoritative": false
+    },
+    "threat_mutants": {
+      "duplicate_domain_field": "killed",
+      "template_or_host_escape": "killed",
+      "unknown_type": "killed",
+      "cross_kind_material": "killed_without_outputs",
+      "codec_truncation": "killed",
+      "codec_trailing_bytes": "killed",
+      "codec_invalid_tag": "killed",
+      "unsafe_inside_generated_module": "forbidden",
+      "ambient_filesystem_process_clock_random_network_credential_authority": "not present in the accepted algebra"
+    }
+  },
+  "exact_tool_and_source_hashes": {
+    "rune_domain_contract_sha256": "14c8f2fb8d07af8d1969fa4680df41b679336a76ff698e3a59178d9dd42617c7",
+    "rune_domain_test_fsm_sha256": "ddb31459a919ba457cd332563937edd5bfb936044a3067b074fe36fcf0a58a7f",
+    "rune_domain_code_fsm_sha256": "d4756ae8d06361dfe167a1c93789eb755ee2821a0227a6e13f2720f2cf877181",
+    "rune_domain_lowerer_sha256": "62decdc15cc127a1bd9c342b75277102ba2887954e81969b90e57c8b8b4492f3",
+    "rune_domain_test_driver_sha256": "00539afd79ff4d0c4f55b7d4e7baa96b99a7d5c311d28aea9f3312a0416ac99f",
+    "scry_sha256": "5368b1fb92be0967e79bf8da7af4e9a271a2299a1879dd0daa13fde33bcf0b06",
+    "smith_sha256": "9748585dabc0f5cda5d670b897b1101ca68c1fffb988bae543db111106c0a249",
+    "pantheon_domain_test_intent_sha256": "3e3bb17de98979b5ed07935b1efed73237cf74795c589fbbb134e5a3cf6a1934",
+    "pantheon_domain_code_intent_sha256": "95714be059aedf979c4eeef4143c9527769f526596b9c518eacfee48d160c3ee",
+    "aegis_projection_manifest_sha256": "f97a34749a5edd7808b164484c1ce78ee3ecac1503f7808aa1225d8ddbff31ab"
+  },
+  "component_projection_assessment": {
+    "attempted_additive_migration": false,
+    "reason_for_stopping": "the first exact semantic comparison proves the current algebra cannot express the admitted atomic owner fold and executable TEST intent without weakening them",
+    "required_component_result": "18 protocol and wire, 9 owner and service, and 7 client and transport items with byte, codec, and threat mutants; exact total 34",
+    "shape_available": true,
+    "semantic_projection_available": false,
+    "actual_gaps": [
+      "the expression algebra has no conditional or exhaustive pattern match, so it cannot select exact accepted, refused, fenced, replay, close, and outcome-unknown transitions",
+      "domain functions cannot call typed ports, so they cannot describe compare-and-swap owner settlement while retaining the effect boundary",
+      "there is checked addition but no checked decrement or ordering, so exact request-budget charge, deadline, revision, and exhaustion laws cannot be expressed",
+      "there is no bounded map, set, or sequence domain type for sessions, grants, decisions, replay records, close dispositions, and source-outbox obligations in one atomic OwnerRecordV2",
+      "methods are generated as associated pure functions without self or host settlement; the generic fixture's open_session, execute, close_session, and observe_close methods merely return their Boolean argument",
+      "the rail has no executable TEST artifact kind; the generic codec harness is external handwritten test code and cannot project the existing Pantheon TEST Rune's fixture and mutant intent",
+      "the generic fixture's OwnerRecordV2 contains only generation and revision, which contradicts the existing domain intent requiring checkpoint, incarnation, sessions, grants, decisions, replay, close, and outbox truth under one revision"
+    ],
+    "forbidden_false_pass": "copying the generic Aegis-shaped fixture into Pantheon would yield 34 names while discarding the governing business law; this is shape substitution, not semantic preservation",
+    "classification": "inconclusive for component implementation because required semantics are unrepresentable, not unsafe runtime behavior"
+  },
+  "smallest_next_gate": {
+    "owner": "Rune language and Aegis semantic owners with independent TEST assurance",
+    "decision": "whether to add a closed total decision/fold algebra, bounded owner collections, exact budget/time operations, and a distinct executable domain-test artifact while preserving the no-inference and non-Turing boundary",
+    "then": "author the Pantheon Aegis domain TEST artifact before CODE, project privately, require exact semantic 18+9+7 and all byte codec uncertainty atomicity threat privacy instrumentation mutants, and only then consider Aegis target materialization",
+    "toolchain_extension_in_this_tranche": false
+  },
+  "preservation": {
+    "pantheon_commit_before": "f3361db8293ca4052de0fe475d799246a6fd90c7",
+    "pantheon_status_sha256_before": "ad198bcb366bb61edfa6083c6558644ffe112c219cbd180a874e9c7bf02115c9",
+    "pantheon_diff_sha256_before": "9d47a693857c8f37bce3bc553c7d47221efe50a7eaca0df2fd3333a04f97b932",
+    "preexisting_dirty_path_count": 247,
+    "unrelated_dirty_work_modified": false
+  },
+  "effects": {
+    "rune_scry_smith_writes": 0,
+    "aegis_runtime_writes": 0,
+    "provider_calls": 0,
+    "model_calls": 0,
+    "network_calls": 0,
+    "authority_calls": 0,
+    "task_mutations": 0,
+    "publication_effects": 0,
+    "pushes": 0
+  },
+  "nonclaims": [
+    "the generic rail qualification does not qualify Aegis business semantics",
+    "34 exact declaration names do not prove the required atomic owner law",
+    "no Pantheon Aegis domain artifact was authored because doing so with the current algebra would weaken admitted semantics",
+    "no Aegis runtime implementation, integration, acceptance, rollout, or production readiness follows"
+  ]
+}
