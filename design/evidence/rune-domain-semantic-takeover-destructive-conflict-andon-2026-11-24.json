@@ -1,0 +1,120 @@
+{
+  "schema": "pantheon.rune-domain-semantic-takeover-destructive-conflict-andon.v1",
+  "recorded_on": "2026-11-24",
+  "disposition": "andon_stop_interrupted_work_not_boolean_valid",
+  "scope": "read-only custody takeover and private build/test assurance of interrupted Rune domain-semantic work",
+  "checkpoint": {
+    "rune_head": "2c8d649ede86be4fbe7a9e231120505b2af2e973",
+    "changed_path_count": 20,
+    "tracked_modified": 8,
+    "untracked": 12,
+    "status_sha256": "9d4e3cea69238ecec309367e352a788f56ec64786b0995173b6690d844d0f524",
+    "binary_diff_sha256": "6b3f746c8df115db8cdf7548096419b71d1f8f171dc7a0bf254ca3e7181bf83c",
+    "diff_check": "pass",
+    "attribution": "all changed paths are topically attributable to the interrupted domain-semantic correction; no unrelated path was found",
+    "preservation": "no Rune path was edited, reset, stashed, deleted, committed, or overwritten during takeover"
+  },
+  "interrupted_artifact_hashes": {
+    "README.md": "071b3e990a05c4955d5191319a4e6cab727be89cadc4dfdc788e26e2167eddcd",
+    "req/domain-artifacts.md": "d7fcc68ff9cd29791871fcb8906713c03e109586525b3b0fa8435d0b86df12ab",
+    "req/language-surface.md": "cdd096ba9b64e500dbd3ecd6a24d91c93e552bbc5ce7273ba1e7c3d66de28635",
+    "src/ocaml/scry.ml": "60d10524284a69816f1c0a4cf750cb2854f44275db26cea60f8ada44523c5f90",
+    "src/rust/smith/src/domain.rs": "1e839c10ed6bd9e031eebf5f557c3555a7230c7707b7963a5046aa04881e08da",
+    "src/rust/smith/src/main.rs": "9dba3cc773867bebd4c0e6d229be7433fd1b8298e9d6393d5616a8eb51c42cfc",
+    "src/rust/smith/test/fixtures/domain/aegis-v2-acceptance.domain.rune": "262aab69a669c9eab0895711315e56db0480d534ef2bf6b2351eadd970914af3",
+    "src/rust/smith/test/fixtures/domain/aegis-v2-request-semantics.domain-test.rune": "2e4e3b4424a775392b4ff3148f67d48ab036d4b6cd12d53bfe524a2c75a21738",
+    "src/rust/smith/test/run_domain_artifact.sh": "d2bc68d102fdb4563b3e5f53cad016db57b10b538ef0ca39b083b4e388ae589a",
+    "fsm/domain-semantic-artifact.machine.rune": "ebdbb3c90527d133790dca9fde529dd4d9d9c6ab68bd730d5acf5ce37b0f04a6",
+    "fsm/domain-semantic-artifact-tests.machine.rune": "cbd7b4d8268abc5fa6d8174c452fa1aeb49e5b38bf1b028162fad473808db025",
+    "req/domain-semantic-artifact-qualification-2026-11-24.json": "8f26e26bf97e6236f2f125d584e6a6b7200f5d47e9bcefc112521364247edce7"
+  },
+  "private_verification": {
+    "smith_command": "env CARGO_TARGET_DIR=/private/tmp/rune-domain-takeover-target cargo test --locked --manifest-path src/rust/smith/Cargo.toml -- --nocapture",
+    "smith_tests_passed": 34,
+    "smith_tests_failed": 0,
+    "smith_elapsed_seconds": 7.64,
+    "dirty_scry_build": "pass in /private/tmp/rune-domain-takeover-dune",
+    "focused_command": "env SMITH=/private/tmp/rune-domain-takeover-target/debug/smith SCRY=/private/tmp/rune-domain-takeover-dune/default/scry.exe bash src/rust/smith/test/run_domain_artifact.sh",
+    "focused_result": "script_passed_with_8_generated_domain_tests",
+    "focused_elapsed_seconds": 5.89,
+    "generated_ir_sha256": "ddcb597f8c3c811e35111b58900b976b8689eab82ca81e0bb9f1391a04c17b22",
+    "generated_rust_sha256": "e92108256c5df6b62f8110a7b1066fb0f7748444ce8a6b0f74a085256d1b67f3",
+    "interpretation": "mechanical green tests do not admit changed semantics or a substituted acceptance contract"
+  },
+  "destructive_conflicts": [
+    {
+      "id": "exact-34-contract-substitution",
+      "existing_contract": "the prior-authored Pantheon Aegis TEST Rune requires exact OwnerStoreV2, OwnerClockV2, ServiceV2::open_session, ServicePortV2, and UnixPortV2 items among the 18+9+7 set",
+      "interrupted_change": "the driver removed those five requirements and substituted OwnerStoreV2Request, OwnerAuditV2Request, OwnerStoreResultV2, resume_start, and ServicePortV2Request while preserving only the numeric total 34",
+      "strict_generated_evidence": {
+        "OwnerStoreV2_exact_item_count": 0,
+        "OwnerClockV2_exact_item_count": 0,
+        "ServiceV2_open_session_count": 0,
+        "ServicePortV2_exact_item_count": 0,
+        "UnixPortV2_exact_item_count": 0,
+        "OwnerStoreV2Request_substitute_count": 1,
+        "ServicePortV2Request_substitute_count": 1
+      },
+      "classification": "semantic weakening by acceptance-target substitution"
+    },
+    {
+      "id": "ast-oracle-substitution",
+      "existing_contract": "a pinned Rust AST parser must find exactly one required item of each exact kind, signature, visibility, and module; comments, strings, aliases, and nearest names do not count",
+      "interrupted_change": "the driver uses grep -q over symbol substrings",
+      "classification": "oracle is too weak and accepted suffixed nearest names"
+    },
+    {
+      "id": "resumption-law-not-generic",
+      "claimed_contract": "every typed effect request is followed by an explicit operation-correlated result or OutcomeUnknown resumption",
+      "actual_compiler_boundary": "effect requests lower to data, but the generic validator has no closed request-to-result-to-resumption declaration or bijection; the Aegis fixture authors one resume_start convention that is not enforced for other requests or artifacts",
+      "classification": "example behavior is overclaimed as a generic formal guarantee"
+    },
+    {
+      "id": "aegis-owner-law-incomplete",
+      "examples": [
+        "start requests persistence of the unchanged owner record rather than allocating and committing a fresh incarnation/revision before serving",
+        "execute and close_session return mutated in-memory state without an explicit persistence request and correlated resumption before reply",
+        "open_session and its authenticated bounded-session law are absent",
+        "close_session clears all grants and decisions rather than only authority owned by the closing session",
+        "the decision record is u64-to-bool and cannot bind the required resource action scope principal epoch session grant expiry incarnation and owner revision"
+      ],
+      "classification": "the eight executable cases prove a useful slice but not the admitted Aegis semantic contract"
+    }
+  ],
+  "retained_boolean_valid_direction": [
+    "closed effect-request data instead of generated effect-executing traits",
+    "explicit operation identity and OutcomeUnknown in the Aegis example",
+    "bounded collections, finite folds, exhaustive Option/Result match, checked arithmetic, and recursion rejection",
+    "domain-test artifact with exact subject digest and generated executable tests",
+    "canonical codec and stale-subject, hidden-I/O, ambient-time, retry, recursion, unbounded, template, cross-kind, and unknown-type rejection mutants"
+  ],
+  "required_owner_recovery": {
+    "action": "the Rune owner must reconcile the interrupted additive machinery against the unchanged prior Aegis 34-item and semantic contract; do not change the acceptance target to fit the implementation",
+    "minimum": [
+      "restore exact item identities or obtain an explicit versioned successor contract without weakening semantic coverage",
+      "replace substring grep with an independently pinned exact Rust AST oracle",
+      "make request/result/OutcomeUnknown resumption a declared and validated generic bijection rather than a naming convention",
+      "author TEST-first executable cases and mutants for startup incarnation, open/authentication, persistence-before-reply, resource binding, per-session close destruction, uncertainty, and all prior threat obligations",
+      "rerun full Rune self-assessment and component qualification before any commit"
+    ],
+    "safe_recovery_material": "the exact dirty checkpoint hashes above; recovery must preserve or explicitly supersede each byte without reset, stash, or silent overwrite"
+  },
+  "effects": {
+    "rune_writes_by_takeover": 0,
+    "rune_resets": 0,
+    "rune_stashes": 0,
+    "rune_commits": 0,
+    "aegis_runtime_writes": 0,
+    "provider_calls": 0,
+    "model_calls": 0,
+    "network_calls": 0,
+    "live_owner_effects": 0,
+    "pushes": 0
+  },
+  "nonclaims": [
+    "the interrupted work is not rejected wholesale; several additive mechanisms are directionally correct",
+    "passing compiler and focused tests do not cure the acceptance-contract substitution",
+    "no destructive cleanup or speculative repair is authorized by this receipt",
+    "no Aegis implementation or runtime admission follows"
+  ]
+}
