@@ -7,6 +7,34 @@ does not appoint an owner, decide seed membership, assign a seed ID, bind a
 Q1-Q6 target, select a structural offset, choose coordinate arithmetic,
 materialize a seed or coordinate manifest, or state a denominator.
 
+## External composition-evidence boundary
+
+This Pantheon document is **external composition evidence only**. Pantheon does
+not own Rune's D2 policy, sponsor admission, TEST concurrence, adversarial
+concurrence, reseal, or qualification verdict. No wording in this document can
+appoint a Rune owner or admit a Rune artifact. Only an attributable Rune-side
+receipt can adopt the routing and identities proposed here.
+
+Any authoritative Rune admission using this work MUST bind the complete source
+receipt below, not a short hash, branch name, copied table, or unbound path:
+
+| Receipt field | Exact value |
+|---|---|
+| Repository | `https://github.com/gantbd/pantheon.git` |
+| Pantheon commit | `3b1605adc198dbba6671826994659cc813222b13` |
+| Path | `design/evidence/d2-authority-ensemble-resolution-2026-11-26.md` |
+| File SHA-256 at that commit | `89f4a14097cbcc36e1220c188f25da350b4b5370cab9bd3a27525bb94df97a42` |
+| Attributable author | `Brian G. <gantbd@users.noreply.github.com>` |
+| Authoring receipt identity | `pantheon-d2-authority-ensemble-director-2026-11-26-v1` |
+
+Commit `3b1605a` is an artifact-only child of **local Pantheon `main`** at
+`74069da48473d5703a917ab89021729cb32149e3`. It is not based on the stale
+`origin/main` value `88c6d6faace65260777550e015fe1b2cd96a888a`, and no ancestry or freshness
+claim is made about that remote-tracking ref. This corrective amendment remains
+artifact-only relative to the same local-main base. The Rune rereview must bind
+the correction as part of its disposition while retaining the exact source
+receipt above.
+
 ## Do we have the right ensemble?
 
 **No, not in the current D2 materialization record.** Rune commit
@@ -98,7 +126,7 @@ experts may then author receipts inside the already approved direction.
 
 | Seat | Accountable identity now | Exact deliverable | Decision class | Independence constraint |
 |---|---|---|---|---|
-| E0 D2 authority-ensemble director | This artifact's authoring role | Maintain this matrix, collect receipts, preserve dissent and HOLD | Mechanical coordination | No substantive authority and no vote |
+| E0 D2 authority-ensemble director | `Brian G. <gantbd@users.noreply.github.com>` under receipt `pantheon-d2-authority-ensemble-director-2026-11-26-v1`, bound to the exact Pantheon source receipt above | Maintain this matrix, collect receipts, preserve dissent and HOLD | Mechanical coordination | No substantive authority and no vote; Rune must explicitly adopt the external receipt |
 | E1 D2 qualification-scope owner | `UNASSIGNED` | One 163-row membership proposal: literal `ADMITTED` or `EXCLUDED` with reason; stable ID for each admitted row | Policy proposal requiring Mu freeze | Not materializer, compiler, candidate, or parser |
 | E2 Q1 target owner | `UNASSIGNED` | Literal Q1 applicability concurrence for every admitted seed | Target-domain policy requiring Mu freeze | Independent of E1; no inference from file shape or tool output |
 | E3 Q2 target owner | `UNASSIGNED` | Literal Q2 applicability concurrence for every admitted seed | Target-domain policy requiring Mu freeze | Same |
@@ -225,10 +253,17 @@ be an attributable, digest-bound receipt; `approve direction` is insufficient.
    and require per-path decision references with literal offsets or explicit
    `[]`. This freeze appoints authority; it does not allow a compiler,
    candidate, parser, or materializer to become that authority.
-3. **MU-D2-03 — exact coordinate-law packet.** Freeze the complete E16-E19
-   packet, including the explicit no-op disposition, after independent TEST
-   and adversarial review. The receipt binds the exact law bytes and digest;
-   it does not admit future coordinate rows or state their count.
+3. **MU-D2-03 — exact coordinate-law and review-authority packet.** Appoint
+   attributable identities for **E16, E17, E18, E19, E20, and E21**; freeze the
+   complete E16-E18 law packet, including the explicit no-op disposition; bind
+   E19's exact proof certificate or smallest addressable counterexample; and
+   bind separate E20 TEST and E21 adversarial receipts. Each review receipt
+   must identify the reviewed law bytes/digest, reviewer identity, scope,
+   result, limitations, and durable dissent. Any dissent or inconclusive result
+   remains bound and keeps D2 HOLD unless resolved by a new attributable review;
+   Mu cannot erase or reinterpret it as concurrence. This one packet is still
+   MU-D2-03, not a fourth Mu freeze. It does not admit future coordinate rows or
+   state their count.
 
 Everything else is delegated Boolean authoring, reconciliation, or review
 inside these freezes. If Mu changes any approved direction from receipt
@@ -249,6 +284,11 @@ sponsor receipt.
 | Denominator | Not claimed |
 | Qualification credit | Zero |
 | D2 | **HOLD** |
+
+Disposition: **RETURN FOR INDEPENDENT REREVIEW.** Rereview must check the E0
+source receipt, the local-main base statement, all E16-E21 appointments, the
+E19 proof/counterexample binding, and the separate E20/E21 receipts and dissent
+rules before recommending any Rune-side adoption.
 
 No compiler change, parser change, candidate execution, seed/coordinate
 manifest, or denominator claim is authorized by this artifact.
