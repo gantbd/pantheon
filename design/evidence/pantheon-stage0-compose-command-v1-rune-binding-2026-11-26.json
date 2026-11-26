@@ -1,0 +1,56 @@
+{
+  "schema": "pantheon.stage0-compose-command-v1-rune-binding.v1",
+  "recorded_at": "2026-11-26",
+  "disposition": "bound",
+  "scope": "pure Stage0 compose FSM source, Scry IR, and Smith Rust projection only; no Hermes connector or live owner effect",
+  "rune_core": {
+    "commit": "f54eb371545da508d0b14b736181f958f8307738",
+    "scry_sha256": "f79a51848b46299e2f668cfdc21e66c0cc3d6bca45c805c14f8461605d07be6e",
+    "smith_sha256": "d53482176da54570ab1bc4915283832b2a58b96dad5057de9380a04f2f04f1aa"
+  },
+  "artifacts": {
+    "source": {
+      "path": "design/runes/pantheon-stage0-compose-command-v1.machine.rune",
+      "sha256": "43462664cb68c9548b1b662d18b1613e3d8976f47835f22bef03160819480125"
+    },
+    "typed_ir": {
+      "sha256": "bf28242c43003218478e18befadc5605f7cbe2efb38580a52e4aa63ce52bfe39"
+    },
+    "rust_projection": {
+      "path": "cli/src/stage0_compose_machine.rs",
+      "sha256": "c68c05569d6ea1b17bedfdf2114e143b68456beeb125f817491e7ad7460ab424"
+    }
+  },
+  "projection_drift": {
+    "prior_projection_sha256": "d1be93561413900868ac774236adfca20fc014fce3e7fce09879b9ab9863f15d",
+    "current_projection_sha256": "c68c05569d6ea1b17bedfdf2114e143b68456beeb125f817491e7ad7460ab424",
+    "source_identity_changed": false,
+    "typed_ir_identity_changed": false,
+    "obligation_identity_changed": false,
+    "generated_behavior_changed": false,
+    "cause": "landed Smith binary provenance identity and deterministic generated layout",
+    "whitespace_and_smith_identity_normalized_sha256": "74696971a2064d758634fdb64b0aabb69b31da82daed6c13727764e760417e7b"
+  },
+  "validation": {
+    "smith_fmt_check": "pass",
+    "scry": "pass",
+    "smith_rust_compatibility": {
+      "status": "complete",
+      "unsupported": []
+    },
+    "fresh_projection_count": 2,
+    "fresh_projection_byte_identity": true,
+    "checked_in_projection_byte_identity": true,
+    "standalone_rust_compile": "pass",
+    "focused_fsm_tests": {
+      "passed": 3,
+      "failed": 0,
+      "coverage": [
+        "exact source, typed-IR, and Smith lineage",
+        "admitted command advances to execution-settled",
+        "denied execution follows the fenced edge"
+      ]
+    },
+    "git_diff_check": "pass"
+  }
+}

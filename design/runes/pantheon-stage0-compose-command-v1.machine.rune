@@ -1,0 +1,254 @@
+(machine pantheon-stage0-compose-command-v1
+  (rosetta
+    (intent "execute one exact profile-bound Stage0 composition through existing qualified owner ports without serializing authority or retrying any possibly consumed effect")
+    (values owner-sovereignty fsm-first exactly-once least-authority epistemic-honesty observability)
+    (outcomes "the management command admits only stage0-compose plus one bounded operation identity" "one exact Open ready no-attempt task is claimed once by the retained TrustedWorkerV2" "one zero-tool Prompt-scoped Aegis Allow admits one qualified Daimon Hestia Qwen completion with fixed 512/512 budgets" "a definitive owner-proved pre-provider refusal is bound and failed once so Chronos lawfully returns the attempt to retryable Open without redispatch" "each bounded Agora room or actor-publication operation obtains one fresh command-scoped Aegis session issues one exact capability authorizes exactly once retains only non-bearer decision attribution and closes the session before the Agora effect" "no Agora grant session handle or client port survives a command and Aegis disconnect revocation remains intact" "one definitive result is settled once by Moira and published once through bounded Agora" "Oculus durably ingests and queries the exact correlation and returns one authenticated receipt" "TrustedWorkerV2 Complete proposes ReadyForReview only after every prior owner receipt is exact" "unknown or mismatched effects fence and stop with no retry fallback redispatch or completion")
+    (who "Pantheon management owner and the qualified Chronos Aegis Daimon Hestia Moira Agora and Oculus owners")
+    (what "one closed Stage0 composition command")
+    (when "after exact offline qualification and a separate sponsor gate for one live traversal")
+    (where "one owning Pantheon process with nonserializable retained capabilities")
+    (why "the walking skeleton needs one truthful end-to-end path rather than disconnected component demonstrations")
+    (how "preflight exact profile and owner facts then advance through owner-issued receipts in a fixed order")
+    (extent "incarnation 37 only; no generic claim command no tools no retry no Done deploy rollout or production claim")
+    (examples "stage0-compose 00112233445566778899aabbccddeeff advances once" "a replayed operation or stale revision refuses before claim"))
+  (initial command-bound)
+
+  (state command-bound
+    (rosetta
+      (intent "bind exact immutable input")
+      (values no-substitution)
+      (outcomes "profile task revision provider and operation agree")
+      (who "Pantheon owner")
+      (what preflight)
+      (when "before effects")
+      (where "management process")
+      (why "prevent confused deputy behavior")
+      (how "validate exact constants and current owner observations")
+      (extent read-only)
+      (examples "inc37 Open rev13")))
+
+  (state execution-settled
+    (rosetta
+      (intent "obtain one definitive governed local-model result")
+      (values bounded-execution)
+      (outcomes "claim Aegis and provider receipts are exact")
+      (who "Chronos Aegis Daimon Hestia and Moira")
+      (what "one no-tool completion")
+      (when "preflight exact")
+      (where "qualified owner ports")
+      (why "perform the mechanical task cheaply")
+      (how "claim authorize dispatch observe and settle once")
+      (extent "one provider completion")
+      (examples "Qwen fixture reconciliation")))
+
+  (state evidence-published
+    (rosetta
+      (intent "publish and observe bounded completion evidence")
+      (values privacy durable-evidence)
+      (outcomes "Agora and Oculus receipts share exact correlation")
+      (who "Agora and Oculus")
+      (what "content-free publication and observation")
+      (when "result definitive")
+      (where "owner journals")
+      (why "make the traversal independently observable")
+      (how "append once ingest query and verify")
+      (extent "bounded non-sensitive scalars")
+      (examples "one authenticated Oculus receipt")))
+
+  (state review-proposed
+    (rosetta
+      (intent "propose human review")
+      (values human-sovereignty)
+      (outcomes "Chronos owner truth is ReadyForReview")
+      (who "Moira Chronos and verifier")
+      (what "one completion settlement")
+      (when "all receipts exact")
+      (where "authoritative board")
+      (why "technical completion needs human review")
+      (how "TrustedWorkerV2 Complete once then independent readback")
+      (extent "never Done")
+      (examples "inc37 ReadyForReview")))
+
+  (state fenced
+    (rosetta
+      (intent "contain uncertainty")
+      (values no-invention)
+      (outcomes "no later success-path effect occurs; a definitive not-sent refusal may be bound and failed exactly once")
+      (who "Pantheon owner")
+      (what "terminal fence")
+      (when "any effect is unknown or correlation differs")
+      (where "owning process")
+      (why "possible consumption forbids retry")
+      (how "retain uncertainty and stop, or settle only owner-proved not-sent failure through TrustedWorkerV2")
+      (extent "no retry fallback or redispatch")
+      (examples "provider transport unknown")))
+
+  (edge
+    (from command-bound)
+    (to execution-settled)
+    (emit execution-settled)
+
+    (rosetta
+      (intent "advance one exact governed execution")
+      (values exactly-once)
+      (outcomes "one definitive settled result exists")
+      (who "qualified component owners")
+      (what "execution transition")
+      (when "preflight passes")
+      (where "owner ports")
+      (why "obtain bounded mechanical work")
+      (how "claim authorize dispatch and settle once")
+      (extent "one completion")
+      (examples "Qwen returns one validated result"))
+    (precondition "the command is exactly stage0-compose OPERATION_ID; the operation is fixed-width nonzero and fresh; every transition effect retry mutation publication and tool boundary is a deterministic Bool decision executed only by compiled FSM and owner adapters; Qwen has zero authority and supplies only one bounded no-tool Maybe candidate that is accepted wholesale after exact deterministic validation or discarded wholesale; the immutable profile independently binds the exact full Daimon owner-document digest only to the enclosing catalogue document and the narrower provider-qualification scope digest only to the selected qualification; generic catalogue validation preserves those distinct digest domains and never requires them to be equal; the profile selects the exact workstream task incarnation 37 revision 13 external key qualified Qwen2.5-Coder-1.5B owner binding Hestia runtime zero tools 512 input 512 output Aegis Prompt action retained Moira TrustedWorkerV2 route Agora participant and Oculus source; current Chronos owner observation is Open ready no-attempt; the retained TrustedWorkerV2 is idle and claims once; one command-scoped Aegis decision is Allow for the exact zero-tool Prompt resource bound to task incarnation attempt provider profile and runtime; Daimon durably records pretransport evidence before exactly one provider completion; the definitive result correlation effect tokens latency resource and execution facts are exact; Moira settles that result exactly once; and no effect is unknown mismatched replayed or substituted"))
+
+  (edge
+    (from execution-settled)
+    (to evidence-published)
+    (emit evidence-published)
+
+    (rosetta
+      (intent "publish and observe exact evidence")
+      (values durable-evidence)
+      (outcomes "Agora and Oculus receipts are exact")
+      (who "Agora and Oculus owners")
+      (what "publication transition")
+      (when "result is definitive")
+      (where "owner journals")
+      (why "make the path observable")
+      (how "publish ingest query and verify once")
+      (extent "bounded content-free evidence")
+      (examples "authenticated observation receipt"))
+    (precondition "execution-settled's outcomes hold; each exact bounded Agora room observation publication or publication observation opens one fresh Aegis connection under the fixed principal and current epoch issues one capability whose resource is the deterministic binding of exact room actor expected revision operation correlation and evidence digest authorizes the exact Submit action exactly once retains only the non-bearer decision handle epoch expiry engine action subject and resource attribution needed for independent validation then closes and proves the session and grant are unusable before offering the Agora command; no session grant port credential bearer or retry authority crosses the boundary; idle disconnect stale epoch wrong principal action room correlation evidence replay concurrent observation and the Aegis thirty-two-request connection bound all refuse without substituting a capability; one separate fresh publication-scoped Aegis decision is Allow and grants no Prompt model or tool authority; Prompt authority is not reused widened combined or replayed; one fixed content-free Agora publication is accepted or previously accepted for the exact operation with no retry; the qualified Oculus owner opens its fixed private root and catalogue; its capability authorizes only catalogue ingest and query for the exact workspace execution runtime and source; the capability-filtered catalogue is read before ingest and exactly matches the fixed source descriptor; one bounded RED USE and golden-signal observation is durably ingested; the bounded snapshot query uses the configured execution as run correlation and the fresh command operation as query identity; it returns one complete record whose operation source revision sequence and digest exactly join the authenticated receipt; receipt verification succeeds; one content-free evidence value retains only those join fields one receipt digest and the owner instrumentation snapshot while every unsupported instrumentation field is explicitly unavailable; definite authentication authorization validation correlation revision source replay capacity catalogue and receipt mismatches refuse or mismatch without being relabelled outcome-unknown while storage synchronization held or ambiguous-custody truth fences as unknown; and no prompt response credential bearer path private task content or owner authority crosses either publication"))
+
+  (edge
+    (from evidence-published)
+    (to review-proposed)
+    (emit review-proposed)
+
+    (rosetta
+      (intent "propose human review from complete evidence")
+      (values human-sovereignty)
+      (outcomes "owner truth is ReadyForReview")
+      (who "Chronos owner and verifier")
+      (what "completion transition")
+      (when "all receipts agree")
+      (where "authoritative board")
+      (why "hand technical completion to a human")
+      (how "Complete once and read back")
+      (extent "never Done")
+      (examples "inc37 awaits review"))
+    (precondition "evidence-published's outcomes hold; every owner receipt shares the exact task incarnation attempt execution effect and operation correlation; TrustedWorkerV2 binds the definitive Completed result and sends Complete once; independent Chronos observation proves ReadyForReview for the same attempt; persisted receipts and nonsensitive hashes read back exactly; and no component claims Done acceptance release deploy rollout production fitness or human Go"))
+
+  (edge
+    (from command-bound)
+    (to fenced)
+    (emit fenced)
+
+    (rosetta
+      (intent "contain pre-execution uncertainty")
+      (values fail-closed)
+      (outcomes "no effect is retried or invented")
+      (who "Pantheon owner")
+      (what "pre-execution fence")
+      (when "preflight or first effect differs")
+      (where "owning process")
+      (why "uncertainty forbids progress")
+      (how "retain evidence and stop")
+      (extent "zero later effects")
+      (examples "stale revision"))
+    (precondition "preflight claim Aegis dispatch provider settlement publication Oculus observation completion or readback is absent stale mismatched refused unavailable ambiguous replayed possibly consumed or outcome-unknown; when and only when the Daimon owner receipt proves effect certainty not-sent provider-call ordinal zero and an Aegis denied expired or unavailable-before-send disposition with no decision handle, bind the exact Failed result once, invoke TrustedWorkerV2 Fail once, and independently read back retryable Open with no active attempt; otherwise retain the exact last-known stage and evidence; perform no retry fallback redispatch caller substitution or later-stage success effect"))
+
+  (edge
+    (from execution-settled)
+    (to fenced)
+    (emit fenced)
+
+    (rosetta
+      (intent "contain post-execution uncertainty")
+      (values no-retry)
+      (outcomes "the provider is never called again")
+      (who "Pantheon owner")
+      (what "post-execution fence")
+      (when "settlement or publication differs")
+      (where "owning process")
+      (why "the effect may be consumed")
+      (how "retain exact attempt evidence and stop")
+      (extent "zero redispatch")
+      (examples "publication outcome unknown"))
+    (precondition "any post-claim result settlement publication or observation fact is absent mismatched replayed unavailable or outcome-unknown; retain the exact attempt and effect evidence and stop without another provider call publication completion or status invention"))
+
+  (edge
+    (from evidence-published)
+    (to fenced)
+    (emit fenced)
+
+    (rosetta
+      (intent "contain observation or completion uncertainty")
+      (values epistemic-honesty)
+      (outcomes "review status is not invented")
+      (who "Pantheon owner")
+      (what "late fence")
+      (when "receipt or readback differs")
+      (where "owning process")
+      (why "evidence must remain exact")
+      (how "retain all prior receipts and stop")
+      (extent "zero repeated owner effects")
+      (examples "receipt verification fails"))
+    (precondition "Oculus receipt query completion or Chronos completion/readback is absent mismatched replayed unavailable or outcome-unknown; retain every prior receipt and stop without repeating any owner effect"))
+
+  (signal execution-settled
+    (rosetta
+      (intent "observe definitive execution settlement")
+      (values RED)
+      (outcomes "bounded stage outcome and duration are visible")
+      (who "Stage0 observers")
+      (what "execution signal")
+      (when "execution settles")
+      (where "closed instrumentation")
+      (why "orient operators")
+      (how "fixed counters only")
+      (extent nonauthoritative)
+      (examples "one provider completion")))
+
+  (signal evidence-published
+    (rosetta
+      (intent "observe durable evidence publication")
+      (values golden-signals)
+      (outcomes "bounded publication and observation counters are visible")
+      (who "Stage0 observers")
+      (what "evidence signal")
+      (when "Agora and Oculus settle")
+      (where "closed instrumentation")
+      (why "orient operators")
+      (how "fixed counters only")
+      (extent nonauthoritative)
+      (examples "one verified receipt")))
+
+  (signal review-proposed
+    (rosetta
+      (intent "observe technical review proposal")
+      (values human-sovereignty)
+      (outcomes "ReadyForReview is visible without implying acceptance")
+      (who "Stage0 observers")
+      (what "review signal")
+      (when "Chronos readback agrees")
+      (where "closed instrumentation")
+      (why "orient the sponsor")
+      (how "fixed status projection")
+      (extent "not Done or Go")
+      (examples "review awaits human")))
+
+  (signal fenced
+    (rosetta
+      (intent "observe contained uncertainty")
+      (values actionable-failure)
+      (outcomes "last exact stage closed reason and whether a definitive failure was owner-settled are visible")
+      (who "Stage0 operator")
+      (what "fence signal")
+      (when "an invariant fails")
+      (where "closed instrumentation")
+      (why "support resolution without retry")
+      (how "closed reason plus failure-bind fail and readback counters")
+      (extent "no recovery authority")
+      (examples "effect outcome unknown"))))
