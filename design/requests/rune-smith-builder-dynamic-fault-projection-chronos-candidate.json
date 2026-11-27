@@ -1,0 +1,59 @@
+{
+  "schema": "pantheon.rune-smith-builder-dynamic-fault-projection.chronos-candidate.v1",
+  "status": "offline_non_authorizing_admission_candidate",
+  "deduplication": {
+    "searched": ["design/requests", "design/evidence", "docs"],
+    "result": "no exact item found for deferred dynamic-resource and protected tag-7 Rust projection; the production builder qualification and general Smith projection items are related but not substitutes; live-board deduplication remains required"
+  },
+  "request": {
+    "version": 1,
+    "workstream": "Chronos",
+    "tasks": [
+      {
+        "id": "rune-smith-builder-dynamic-fault-projection",
+        "title": "Qualify dynamic resources and protected faults in the Smith Rust builder projection",
+        "description": "After the static core Smith Rust affine byte-builder projection settles, design and independently qualify dynamic append/resource behavior and the complete protected tag-7 quarantine path. Bind enforceable persistent custody beyond Rust borrow drop, exact dynamic resource refusals, full builder law, and candidate-blind restoration. Do not handwrite Rust, weaken Rune/Scry/Smith, or treat the core projection as full BuilderDevSmoke completion.",
+        "priority": 6,
+        "dependencies": [
+          "rune-smith-builder-static-core-projection-settled",
+          "rune-affine-byte-builder-production-qualification"
+        ],
+        "required_capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      }
+    ]
+  },
+  "task_context": {
+    "status": "backlog_non_critical_path",
+    "critical_path": false,
+    "evidence": [
+      "Projection design d2bba1f0cfb882d054890312abd058df5fc64c89 was held by oracle 56adafd1bf6fd90b0011d4bd0a218dc209dcb259 and formal/security 9b8b0d347aac5fc26b73e0820f249a404a3a9e37.",
+      "The MD DEV scope decision admits only a statically proven core and requires dynamic-resource and tag-7 forms to hard-refuse with zero target bytes.",
+      "Builder design 59db276b649d3b4ad797f8b85f6558c92952a599 remains unchanged; deferral is a projection limitation, not semantic narrowing."
+    ],
+    "acceptance": [
+      "dynamic input and resource bounds have total source-to-target refusal and counter equations",
+      "tag-7 ownership invalidation and quarantine remain enforceable after public outcome drop and cannot return backing capacity",
+      "no runtime ResourceBoundExceeded is invented outside the upstream public refusal law",
+      "all protected faults and cleanup dispositions are independently modeled and executed",
+      "all existing Smith projections and the static core projection restore byte-identically"
+    ],
+    "exclusions": [
+      "handwritten Rust or target templates",
+      "changes or weakening to Rune, Scry, Smith, builder design, or Rust target design",
+      "claiming the static core projection completes tag-7 or dynamic-resource coverage",
+      "production admission, release, CompilerRune, C0, BSM2, backend, or DDC work"
+    ]
+  },
+  "admission_requirements": [
+    "deduplicate against authoritative Chronos state",
+    "replace logical dependency IDs with admitted task identities",
+    "bind the final static-core projection and production qualification authorities",
+    "submit through the Chronos owner and read back the admitted task"
+  ],
+  "nonclaims": [
+    "This file is not a Chronos mutation, admission receipt, design authority, TEST GO, implementation authorization, or production decision.",
+    "No deferred feature is implemented or pursued by this capture."
+  ]
+}
