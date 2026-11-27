@@ -1,0 +1,130 @@
+{
+  "schema": "pantheon.restoration-acquisition-containment.chronos-candidate.v1",
+  "status": "offline_non_authorizing_candidate",
+  "deduplication": {
+    "searched": [
+      "canonical Pantheon headless Chronos observation",
+      "design/requests",
+      ".dev"
+    ],
+    "result": "no textual duplicate found; canonical live-board deduplication is blocked before observation",
+    "observed_live_state": "canonical hosted Chronos startup refused because service envelopes exist without the required profile marker; operator recovery is required"
+  },
+  "last_known_expected_revision": 34,
+  "request": {
+    "version": 1,
+    "profile_sha256": "f1c31337c73d52880c2384303c191da65a8e0b9a3e33e67e56d8dc69dd77e342",
+    "workstream": "Chronos",
+    "expected_revision": "34",
+    "tasks": [
+      {
+        "id": "restoration-acquisition-containment-parent",
+        "priority": 3,
+        "dependencies": [
+          "restoration-archive-tag37-kind1-contradiction-8fae-79de328",
+          "restoration-production-isolated-perturbation-campaign"
+        ],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-kqueue-recursive-custody-unsupported-992dd3c-5d0f5fd",
+        "priority": 2,
+        "dependencies": [],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-launchd-public-api-insufficient-e1e51f5-f1f606d",
+        "priority": 2,
+        "dependencies": [],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-local-vz-controller-loss-no-go-dcf54b9",
+        "priority": 2,
+        "dependencies": [],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-archive-tag37-kind1-contradiction-8fae-79de328",
+        "priority": 2,
+        "dependencies": [],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-external-hypervisor-second-owner-stop-wait-empty",
+        "priority": 3,
+        "dependencies": [
+          "restoration-kqueue-recursive-custody-unsupported-992dd3c-5d0f5fd",
+          "restoration-launchd-public-api-insufficient-e1e51f5-f1f606d",
+          "restoration-local-vz-controller-loss-no-go-dcf54b9"
+        ],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      },
+      {
+        "id": "restoration-production-isolated-perturbation-campaign",
+        "priority": 2,
+        "dependencies": [
+          "restoration-external-hypervisor-second-owner-stop-wait-empty"
+        ],
+        "capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      }
+    ]
+  },
+  "task_context": {
+    "status": "backlog",
+    "critical_path": false,
+    "intent": "Preserve the qualified restoration-acquisition containment findings and the resolution chain without continuing the stopped branch or blocking the self-hosting steel thread.",
+    "evidence": {
+      "kqueue": [
+        "992dd3c192c1b3f003b065bbcee6fe0804d3102e",
+        "5d0f5fddd1cecd4dbfa2a529dd44441258db0845"
+      ],
+      "launchd": [
+        "e1e51f55ebc71a211cec5cf6f54cf911a6d6a81d",
+        "f1f606d"
+      ],
+      "local_vz_no_go": [
+        "dcf54b9",
+        "2b567e70b23f3ac15ed15ed8ba69fc3cfc10fbd6"
+      ],
+      "archival_codec_hold": [
+        "521e2e72134ddb7f6ed1a09b2288f9209796abd3",
+        "sha256:4149c4c126e55c3dd9b6e1ac685acad20063a5aa5ef039e75fbe8aca3ed23318",
+        "79de32800923b4aee84eb5e20bd9b0fb93cfcc22",
+        "sha256:3f5e692d44708d4b4ee817e9c40a9514bb77a7b74910b1dfd9ff6ddc2f45990d"
+      ]
+    },
+    "blocked_resolution_link": "restoration-production-isolated-perturbation-campaign depends on restoration-external-hypervisor-second-owner-stop-wait-empty; the parent remains blocked until both the archival contradiction and production campaign settle",
+    "temporary_graph_proof": {
+      "graph_sha256": "bbf8b35119882181a0f939e6ee03ee6859367b321d96997895d398b4fe05bbbf",
+      "request_sha256": "a6aaaf11f7a4659ce41bcd0e897f33e7eaab278a3871919d2b5f7c84155d965d",
+      "mapping": "the seven candidate task IDs and dependency edges are byte-for-byte the IDs and topology read back from the isolated proof board; that board is noncanonical and confers no admission"
+    }
+  },
+  "admission_requirements": [
+    "recover the canonical Chronos owner profile marker through the qualified owner path without resetting retained state",
+    "re-observe the authoritative board and revision",
+    "deduplicate every task by identifier, evidence, and intent",
+    "submit any missing exact graph once through Pantheon headless and read back the canonical revision and rows"
+  ],
+  "nonclaims": [
+    "This repository artifact is not a Chronos mutation, admission receipt, current revision assertion, completion, deployment, release, production-fitness, or human-Go claim.",
+    "The isolated proof board is not canonical and must not be used as roadmap authority.",
+    "This capture does not authorize further containment design, archival codec repair, hypervisor selection, provisioning, or execution.",
+    "Rune, Scry, and Smith are unchanged and remain outside this capture."
+  ]
+}
