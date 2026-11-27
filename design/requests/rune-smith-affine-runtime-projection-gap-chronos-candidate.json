@@ -1,0 +1,76 @@
+{
+  "schema": "pantheon.rune-smith-affine-runtime-projection-gap.chronos-candidate.v1",
+  "status": "offline_non_authorizing_candidate",
+  "deduplication": {
+    "searched": [
+      "design/requests",
+      "design/evidence",
+      ".dev",
+      "docs"
+    ],
+    "result": "no direct candidate found for the seven exact Smith projections required by the static affine transducer runtime and custody law; authoritative live-board deduplication remains required"
+  },
+  "request": {
+    "version": 1,
+    "workstream": "Chronos",
+    "tasks": [
+      {
+        "id": "rune-smith-static-affine-runtime-projection-qualification",
+        "title": "Qualify Smith projections for the affine runtime and custody law",
+        "description": "Extend and independently qualify only the exact Smith projection capabilities required to engrave the frozen static acyclic affine transducer runtime, custody product, and independent TEST corpus. Smith must continue to hard-refuse unsupported semantics with zero target bytes. Handwritten runtime, adapter, test-runner, custody, or instrumentation code is not an acceptable substitute.",
+        "priority": 10,
+        "dependencies": [
+          "rune-static-affine-transducer-runtime-custody-contract-frozen",
+          "rune-static-affine-transducer-independent-test-frozen"
+        ],
+        "required_capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      }
+    ]
+  },
+  "task_context": {
+    "status": "blocked",
+    "critical_path": true,
+    "blocker_resolution": "Freeze and independently approve the exact runtime/custody contracts, product FSM, and TEST oracle; then obtain a separate human gate before any Smith implementation or extension begins.",
+    "evidence": [
+      "Current Rune README states that invoke supports only the qualified finite-input-v1 slice and that domain artifacts route through unchanged Smith.",
+      "Current Smith domain-rust-v1 qualification explicitly claims records, enums, bounded collections/folds, pure functions, codecs, and typed effect-request data, while disclaiming effect implementation synthesis, native AOT, and complete component runtime semantics.",
+      "Current generated bounded collections use Vec-backed storage and do not establish the frozen one-pool affine lifetime, generation, no-escape, or write-once scatter laws.",
+      "Runtime successor lineage currently includes 397f27bce37e5663a60f074a156545f6add97bec and later C5-C10 lifecycle refinement in progress; custody successor 476c2f7a475399e190ab6c060a6140e9047ceb14 is counterevidence pending that refinement.",
+      "The Runtime/Memory-Lifetime Realizability Director independently assessed the complete runtime as not fully engravable by current Smith and identified seven exact projection gaps."
+    ],
+    "dependency_rationale": "Projection semantics must bind the final content-addressed runtime/custody and independent TEST identities. Implementing against moving contracts would create candidate-coupled behavior and invalidate oracle independence.",
+    "acceptance": [
+      "Smith admits exact SHA-256 Frame operations and the required canonical big-endian u8/u16/u32/u64, i64, Digest32, Bytes, List, and Option codecs with complete-input refusal and no host-width leakage",
+      "Smith projects and qualifies the one-pool affine region model: current/next simultaneous peak, unique ownership, generations, commit/release/no-escape, terminal zero, and the narrow graph-private write-once scatter without Vec-backed or hidden allocation weakening",
+      "Smith projects the all-or-zero O5 check-and-reserve transaction, one terminal-region write/seal, atomic ownership-transfer publication, and no-copy/no-second-buffer law through closed typed effect interfaces whose implementations are independently qualified",
+      "Smith projects fail-closed published and abort quarantine, release/discard, single receipt attempt, POE-only evidence andon, and no-reuse/no-false-terminal-zero behavior",
+      "Smith projects the canonical formula DAG, closed resource-root algebra, exact checked arithmetic, work/capacity/refusal ordering, and profile-invariant semantic versus profile-bound provenance projections",
+      "Smith projects SAL1 and Observation instrumentation, RED/USE/golden-signal evidence, and observer noninterference without making telemetry compilation or runtime control flow",
+      "Smith projects executable independent TEST material for exact codecs, product-state exploration, zero/max/one-over boundaries, ordered fault injection, mutation, restoration, and semantic/provenance metamorphic comparison",
+      "unsupported or partially supported source refuses before rendering and emits zero target bytes with a named compatibility gap",
+      "the exact source, typed IR, Smith build, target, independent oracle, candidate, and qualification identities form one immutable lineage",
+      "no CompilerRune, backend, VM, DDC, Fabric admission, release, production, or push claim is inferred from projection qualification"
+    ],
+    "exclusions": [
+      "handwritten Rust, Go, native, adapter, runner, test, custody, lifetime, or instrumentation code used to bypass a missing Smith projection",
+      "weakening Rune, Scry, Smith, the frozen runtime/custody law, affine ownership, resource bounds, refusal order, instrumentation, or independent TEST",
+      "adding general mutation, ambient allocation, callbacks, templates, raw target text, host-language escape, dynamic topology, GC, retry, or repair",
+      "starting Smith implementation or extension before a later explicit human gate"
+    ]
+  },
+  "admission_requirements": [
+    "observe and deduplicate against authoritative Chronos state",
+    "replace proposed dependency IDs with exact admitted Chronos task identities",
+    "bind the final runtime, custody, product-FSM, independent TEST, and current Smith qualification identities",
+    "submit through the Chronos owner and read back the admitted task",
+    "retain a separate human go/no-go before any Rune, Scry, or Smith change"
+  ],
+  "nonclaims": [
+    "This file is not a Chronos mutation, admission receipt, priority decision, implementation authorization, Smith change, or release decision.",
+    "The proposed dependency IDs are logical gates and must resolve to admitted Chronos tasks before submission.",
+    "Current Smith can project useful data and pure-validation slices, but cannot honestly engrave the full qualified runtime/custody product today.",
+    "Handwritten adapters or direct target-language implementation are explicitly unacceptable as a workaround for missing Smith projections."
+  ]
+}
