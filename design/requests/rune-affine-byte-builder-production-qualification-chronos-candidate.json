@@ -1,0 +1,70 @@
+{
+  "schema": "pantheon.rune-affine-byte-builder-production-qualification.chronos-candidate.v1",
+  "status": "offline_non_authorizing_admission_candidate",
+  "deduplication": {
+    "searched": [
+      "design/requests",
+      "design/evidence",
+      ".dev",
+      "docs"
+    ],
+    "result": "no existing item found for the deferred production-grade Compiler Profile v3 affine byte-builder corpus; the broader Smith affine-runtime projection candidate is related but not a substitute; authoritative live-board deduplication remains required"
+  },
+  "request": {
+    "version": 1,
+    "workstream": "Chronos",
+    "tasks": [
+      {
+        "id": "rune-affine-byte-builder-production-qualification",
+        "title": "Complete production qualification for the affine byte builder",
+        "description": "After the DEV walking skeleton, independently complete the production-grade candidate-blind corpus, executable dual models, mutant campaign, metamorphic/noninterference matrix, ordered fault and observer-failure campaign, complete builder-bearing fabrics, codec/source/resource/halting boundaries, restoration, threat review, and admission evidence for Compiler Profile v3. Do not derive expectations from the candidate or weaken Rune, Scry, Smith, the sixteen-tag builder law, or refusal/resource ordering.",
+        "priority": 6,
+        "dependencies": [
+          "rune-affine-byte-builder-dev-walking-skeleton-settled",
+          "rune-smith-static-affine-runtime-projection-qualification"
+        ],
+        "required_capabilities": [],
+        "max_attempts": 1,
+        "retry_safety": "fence_unknown"
+      }
+    ]
+  },
+  "task_context": {
+    "status": "backlog_non_critical_path",
+    "critical_path": false,
+    "evidence": [
+      "Builder design authority 59db276b649d3b4ad797f8b85f6558c92952a599 has dual DESIGN GO.",
+      "BuilderDevSmokeV1 4c32397d1e4a37b3e6aab1a23192f04f13495943 intentionally covers only nine DEV smoke cases.",
+      "Production corpus review 9f5385a73015af2ef1c18b8830616760b65d46a1 identifies missing executable mutants, metamorphs, fault collisions, complete fabrics, and codec/resource/halting matrices.",
+      "Successor review bde5ff8a063b08a94c1c6dd876030ced6bcd94aa confirms declarative labels are not executable candidate-blind model evidence."
+    ],
+    "acceptance": [
+      "two independently authored executable models derive every expected result and refusal without candidate bytes",
+      "mutants are instantiated and killed rather than represented by changed expected labels",
+      "metamorphic and observer-noninterference transformations execute with exact comparison projections",
+      "material fault pairs, collision order, result-capture failure, observer failure, quarantine, and cleanup are executed under the sixteen-tag law",
+      "complete canonical builder-bearing fabrics and hostile variants are independently parsed, checked, evaluated, and content-addressed",
+      "zero, one, maximum, and maximum-plus-one codec, source, affine, resource, work, depth, halting, output, and restoration matrices are sealed",
+      "no production TEST GO, implementation admission, release, or promotion is inferred until independent IV&V and the human gate complete"
+    ],
+    "exclusions": [
+      "using the DEV smoke as production qualification",
+      "copying candidate outputs into goldens",
+      "handwritten target adapters or semantic shortcuts around missing Smith projections",
+      "weakening affine ownership, bounds, refusal precedence, protected fault custody, instrumentation noninterference, or restoration",
+      "CompilerRune, C0, BSM2, backend, DDC, release, push, or production work not required by this qualification item"
+    ]
+  },
+  "admission_requirements": [
+    "observe and deduplicate against authoritative Chronos state",
+    "replace logical dependency IDs with exact admitted Chronos task identities",
+    "bind the final DEV candidate settlement and exact current Rune, Scry, Smith, design, charter, and TEST authorities",
+    "submit through the Chronos owner and read back the admitted task",
+    "retain independent TEST ownership and a separate human production-admission gate"
+  ],
+  "nonclaims": [
+    "This file is not a Chronos mutation, admission receipt, priority decision, TEST GO, implementation authorization, release, or production decision.",
+    "It captures deferred breadth and depth outside the current DEV walking-skeleton critical path.",
+    "The production corpus remains HOLD until this candidate is deduplicated, admitted, executed, and independently reviewed."
+  ]
+}
