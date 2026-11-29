@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "status": "pending_guarded_chronos_admission",
+  "owner": "tpm",
+  "instruction": "admit once through the canonical SubmitGraph-v2 renderer, then sift, deduplicate, prioritize, and attach dependencies; this artifact is capture, not design",
+  "items": [
+    {
+      "id": "submitgraph-v2-owner-renderer",
+      "summary": "Land and operate the owner-bound SubmitGraph-v2 renderer and immutable operation-ID path",
+      "evidence": ["cli/src/headless_chronos_submit_graph_v2.rs"]
+    },
+    {
+      "id": "rune-scry-private-evidence-refusal",
+      "summary": "Reconcile tool-wide Rune Scry invalid-private-scry-evidence without weakening Scry",
+      "evidence": ["design/evidence/pantheon-stage0-capability-successor-live-qualification-2026-11-28.json"]
+    },
+    {
+      "id": "vellum-ide-capacity-proposal",
+      "summary": "Provide IDE-grade Vellum document capacity plus an owner-bound proposal/write path without treating 64 KiB as canonical",
+      "evidence": ["design/evidence/pantheon-stage0-capability-successor-live-qualification-2026-11-28.json"]
+    },
+    {
+      "id": "dendrite-lattice-and-perspective-routing",
+      "summary": "Address the unsupported SME concern pair and missing fold routes for existing foresight/trend perspectives",
+      "evidence": ["design/evidence/dendrite-perspective-capability-audit-2026-11-28.md"]
+    },
+    {
+      "id": "chronos-owner-lifecycle-handoff",
+      "summary": "Expose authoritative Chronos owner lifecycle, writer ownership, and handoff introspection",
+      "evidence": ["design/evidence/pantheon-stage0-capability-successor-live-qualification-2026-11-28.json"]
+    },
+    {
+      "id": "sandbox-host-socket-plane",
+      "summary": "Make sandbox-versus-host socket-plane availability explicit in capability discovery and runtime evidence",
+      "evidence": ["config/capability-discovery-stage0-successor.dev.json"]
+    },
+    {
+      "id": "mandatory-melt-oculus-envelope",
+      "summary": "Require a reusable MELT/Oculus evidence envelope for harness and owner operations",
+      "evidence": ["design/runes/pantheon-stage0-capability-successor-v1.machine.rune"]
+    },
+    {
+      "id": "capability-facade-mcp-adapter",
+      "summary": "Expose the Pantheon capability facade through a thin external MCP adapter without creating a second semantic source",
+      "deduplicates": "design/requests/pantheon-capability-discovery-mcp-adapter-chronos-candidate.json"
+    },
+    {
+      "id": "rune-oracle-stale-capability-prose",
+      "summary": "Reconcile Rune Oracle capability prose with the current executable phase behavior and evidence requirements",
+      "evidence": ["design/evidence/pantheon-stage0-capability-successor-live-qualification-2026-11-28.json"]
+    },
+    {
+      "id": "rust-bootstrap-replacement-debt",
+      "summary": "Track replacement of Rust bootstrap projections after native Rune capability is proven",
+      "evidence": ["design/evidence/pantheon-native-rune-pilot-candidate-assessment-2026-11-23.md"]
+    }
+  ],
+  "mutation": "none"
+}

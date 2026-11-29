@@ -20,6 +20,7 @@ use crate::{
 };
 
 const MAX_MANIFEST_BYTES: u64 = 16 * 1024;
+const VELLUM_HOST_MAX_DOCUMENT_BYTES: u64 = 65_536;
 
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -30,6 +31,12 @@ struct DiscoveryManifest {
     rune_oracle_protocol_version: u8,
     #[serde(default)]
     chronos_guarded_intake: bool,
+    #[serde(default)]
+    vellum_edit: bool,
+    #[serde(default)]
+    vellum_save: bool,
+    #[serde(default)]
+    required_vellum_documents: Vec<PathBuf>,
 }
 
 pub fn run(
@@ -71,6 +78,9 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
     let manifest_sha256 = hex_digest(&bytes);
     let pantheon = std::env::current_exe()?;
     let mut andons = Vec::new();
+    if manifest.required_vellum_documents.len() > 16 {
+        return Err("required Vellum document count exceeds 16".into());
+    }
 
     let rune_present = is_file(&rune);
     if !rune_present {
@@ -114,6 +124,8 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "read": {"capability": "workspace.snapshot.v1", "command": "vellum-document-read"},
             "write": {
                 "add_file": vellum.allow_add_file,
+                "edit": manifest.vellum_edit,
+                "save": manifest.vellum_save,
                 "changeset_proposal": "surface_not_admissible",
                 "reason": "workspace.changeset.propose.v1 is an existing explicit catalogue gap"
             }
@@ -122,6 +134,34 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
         andons.push(andon("vellum_coordinate_unavailable", "vellum", "add one exact Vellum deployment socket credential policy and admitted roots to the workspace profile"));
         unavailable("vellum_owner")
     };
+
+    let required_vellum_documents = manifest.required_vellum_documents.iter().map(|document| {
+        let document = resolve(base, document);
+        match fs::metadata(&document) {
+            Ok(metadata) if metadata.is_file() && metadata.len() <= VELLUM_HOST_MAX_DOCUMENT_BYTES => json!({
+                "path": document.display().to_string(),
+                "status": "within_current_host_capacity",
+                "bytes": metadata.len()
+            }),
+            Ok(metadata) if metadata.is_file() => {
+                andons.push(json!({
+                    "code": "vellum_required_document_capacity_exceeded",
+                    "component": "vellum",
+                    "status": "held",
+                    "path": document.display().to_string(),
+                    "bytes": metadata.len(),
+                    "current_host_limit_bytes": VELLUM_HOST_MAX_DOCUMENT_BYTES,
+                    "resolution": "qualify a larger Vellum owner capacity for the exact canonical document; never truncate, split, or bypass the owner",
+                    "fallback": false
+                }));
+                json!({"path": document.display().to_string(), "status": "capacity_exceeded", "bytes": metadata.len()})
+            }
+            _ => {
+                andons.push(andon("vellum_required_document_unavailable", "vellum", "restore the exact required document or update the owner-selected manifest; do not substitute another locator"));
+                json!({"path": document.display().to_string(), "status": "unavailable"})
+            }
+        }
+    }).collect::<Vec<_>>();
 
     let chronos = if let Some(chronos) = &profile.chronos {
         let workstreams = chronos.workstreams.iter().map(|stream| {
@@ -184,10 +224,28 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             } else {
                 ("unmapped", false, "unavailable")
             };
-            let coordinate = component_status.get(component).copied().unwrap_or("unavailable");
+            let coordinate = capability_coordinate_status(
+                &profile,
+                rune_present,
+                component,
+                required,
+                component_status.get(component).copied(),
+            );
             json!({"semantic_capability": required, "component": component, "catalogued": catalogued, "route_kind": route_kind, "coordinate_status": coordinate})
         }).collect::<Vec<_>>();
-        let admissible = tools.iter().all(|tool| tool["catalogued"] == true && tool["coordinate_status"] != "unavailable");
+        let missing = tools.iter().filter(|tool| tool["catalogued"] != true || tool["coordinate_status"] == "unavailable").map(|tool| tool["semantic_capability"].clone()).collect::<Vec<_>>();
+        let admissible = missing.is_empty();
+        if !admissible {
+            andons.push(json!({
+                "code": "agent_role_not_admissible",
+                "component": "agent-role",
+                "role": role.role,
+                "status": "held",
+                "missing_semantic_capabilities": missing,
+                "resolution": "provision each exact owner surface through the workspace profile and closed tool catalogue; do not grant an aggregate fallback",
+                "fallback": false
+            }));
+        }
         json!({
             "role": role.role,
             "admissible": admissible,
@@ -227,6 +285,7 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
         },
         "dendrite": dendrite,
         "vellum": vellum,
+        "required_vellum_documents": required_vellum_documents,
         "chronos": chronos,
         "roles": roles,
         "andons": andons,
@@ -331,6 +390,50 @@ fn component_status(
     );
     status.insert("verification", "configured");
     status
+}
+
+fn capability_coordinate_status(
+    profile: &WorkspaceProfile,
+    _rune_present: bool,
+    component: &str,
+    capability: &str,
+    component_default: Option<&'static str>,
+) -> &'static str {
+    match (component, capability) {
+        ("chronos", "product-alignment.observe.v1") => profile
+            .chronos
+            .as_ref()
+            .is_some_and(|chronos| {
+                chronos.product_alignment.is_some() || !chronos.alignment.is_empty()
+            })
+            .then_some("configured")
+            .unwrap_or("unavailable"),
+        ("daimon", "agents.session.inspect.v1") => profile
+            .daimon
+            .as_ref()
+            .is_some_and(|daimon| {
+                daimon.agent_socket.is_some()
+                    && (daimon.agent_session.is_some() || !daimon.agent_sessions.is_empty())
+            })
+            .then_some("configured")
+            .unwrap_or("unavailable"),
+        ("hestia", "artifacts.observe.v1" | "artifacts.catalog.v1") => profile
+            .hestia
+            .as_ref()
+            .is_some_and(|hestia| hestia.artifact_catalog)
+            .then_some("configured")
+            .unwrap_or("unavailable"),
+        ("rune", "rune.machine-path.validate.v1") => "unavailable",
+        ("smith", _) => "unavailable",
+        ("daimon", "verification.test.run.v1") => profile
+            .daimon
+            .as_ref()
+            .and_then(|daimon| daimon.execution.as_ref())
+            .is_some_and(|execution| !execution.tools.is_empty())
+            .then_some("configured")
+            .unwrap_or("unavailable"),
+        _ => component_default.unwrap_or("unavailable"),
+    }
 }
 
 fn resolve(base: &Path, path: &Path) -> PathBuf {
@@ -446,6 +549,60 @@ mod tests {
             .unwrap_err()
             .to_string();
         assert!(error.contains("unknown field"));
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn successor_reports_vellum_capacity_and_role_holds_without_reading_credentials() {
+        let root = std::env::temp_dir().join(format!(
+            "pantheon-capability-successor-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        let rune = root.join("rune");
+        let credential = root.join("vellum.credential");
+        let socket = root.join("vellum.sock");
+        let document = root.join("oversized.md");
+        fs::write(&rune, b"fixture").unwrap();
+        fs::write(&credential, b"secret-must-not-appear").unwrap();
+        fs::write(&socket, b"metadata-only fixture").unwrap();
+        let oversized = fs::File::create(&document).unwrap();
+        oversized
+            .set_len(VELLUM_HOST_MAX_DOCUMENT_BYTES + 1)
+            .unwrap();
+        fs::write(
+            root.join("profile.json"),
+            format!(
+                r#"{{"version":1,"name":"test","surfaces":["overview","vellum"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":{{"deployment":"hosted","socket":"{}","credential":"{}","roots":["{}"],"allow_add_file":true,"requires":["workspace.snapshot.v1"]}},"stage0_composer":null}}"#,
+                socket.display(),
+                credential.display(),
+                document.display()
+            ),
+        )
+        .unwrap();
+        fs::write(
+            root.join("manifest.json"),
+            format!(
+                r#"{{"version":1,"workspace_profile":"profile.json","rune_oracle_launcher":"{}","rune_oracle_protocol_version":6,"vellum_edit":true,"vellum_save":true,"required_vellum_documents":["{}"]}}"#,
+                rune.display(),
+                document.display()
+            ),
+        )
+        .unwrap();
+
+        let result = discover(&root.join("manifest.json")).unwrap();
+        let encoded = serde_json::to_string(&result).unwrap();
+        assert!(!encoded.contains("secret-must-not-appear"));
+        assert_eq!(result["vellum"]["write"]["edit"], true);
+        assert_eq!(result["vellum"]["write"]["save"], true);
+        assert!(result["andons"].as_array().unwrap().iter().any(|entry| {
+            entry["code"] == "vellum_required_document_capacity_exceeded"
+                && entry["fallback"] == false
+        }));
+        assert!(result["andons"].as_array().unwrap().iter().any(|entry| {
+            entry["code"] == "agent_role_not_admissible" && entry["fallback"] == false
+        }));
         fs::remove_dir_all(root).unwrap();
     }
 }

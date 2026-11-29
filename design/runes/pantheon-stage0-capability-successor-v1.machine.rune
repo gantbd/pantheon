@@ -1,0 +1,25 @@
+(machine pantheon-stage0-capability-successor-v1
+  (rosetta
+    (intent "derive one non-secret Stage0 harness profile successor that attaches existing owner surfaces and hosts one bounded authenticated Vellum workspace without competing for Chronos ownership")
+    (values exact-profile least-authority owner-sovereignty no-fallback typed-andon)
+    (outcomes "Dendrite Tellus and Vellum coordinates are explicit" "credential values remain private" "Chronos remains attached while stale writer ownership is unresolved" "role gaps and Vellum capacity remain typed rather than inferred")
+    (who "Pantheon harness owner Dendrite Vellum Chronos and requesting roles")
+    (what "one development-only capability successor profile")
+    (when "after capability discovery and before requester invocation")
+    (where "Pantheon workspace-profile configuration")
+    (why "the walking skeleton needs owner-selected grounding and workspace coordinates without mutating the active Stage0 profile")
+    (how "copy only required attach coordinates select isolated Dendrite and Vellum endpoints reference private credentials and admit one bounded Vellum root")
+    (extent "DEV harness only; no credential value MCP adapter new registry Chronos ownership recovery role activation or canonical-FSM truncation")
+    (examples "Dendrite uses isolated port 4501" "Vellum admits README while the oversized canonical operating FSM emits a capacity andon"))
+  (epistemic-tier bool)
+  (initial base-bound)
+  (state base-bound
+    (rosetta (intent "bind the exact predecessor and runtime facts") (values provenance) (outcomes "base profile endpoints and private credential coordinates are exact") (who "Harness owner") (what "successor inputs") (when "before profile construction") (where "private configuration boundary") (why "successors may not discover or replace owners") (how "retain exact paths digests and deployment modes") (extent read-only) (examples "Chronos attach directory")))
+  (state successor-ready
+    (rosetta (intent "retain one parse-valid successor") (values bounded-change) (outcomes "Tellus and Vellum are configured and remaining gaps are explicit") (who Pantheon) (what "successor profile") (when "all closed fields validate") (where "versioned profile file") (why "requesters need one durable coordinate set") (how "apply the finite profile delta") (extent "configuration only") (examples "hosted Vellum with private credential reference")))
+  (edge
+    (from base-bound) (to successor-ready) (emit successor-ready)
+    (rosetta (intent "admit the bounded successor") (values fail-closed) (outcomes "discovery may evaluate the profile") (who "Pantheon harness owner") (what "profile transition") (when "all coordinates and private references exist") (where "profile boundary") (why "partial topology must not masquerade as role readiness") (how "validate the closed workspace profile and retain typed remaining andons") (extent "zero owner mutation") (examples "stale Chronos writer remains held"))
+    (precondition "the successor is version one and deny-unknown-fields clean; Chronos is attach-only at the exact existing directory; Dendrite endpoint and token reference are exact and token bytes are never emitted; Vellum is hosted at one isolated socket with one private credential reference one bounded root add-file authority plus launcher-attested edit and save; the canonical operating FSM is never truncated and its current capacity mismatch remains a typed andon; and no requester gains shell PATH fallback aggregate MCP or implicit authority"))
+  (signal successor-ready
+    (rosetta (intent "announce successor availability") (values orientation) (outcomes "discovery may run") (who "requesting teams") (what "profile-ready signal") (when "validation succeeds") (where "harness boundary") (why "readiness must be explicit") (how "emit content-minimal status") (extent "no authority grant") (examples "successor ready"))))
