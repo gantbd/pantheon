@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "action": "pantheon-headless-chronos-submit-graph-v2",
+  "red": {
+    "observation": ["preflight.requests", "preflight.duration_ms", "refusal_class"],
+    "mutation": ["mutation_dispatches", "mutation_retries", "status"]
+  },
+  "use": {
+    "observation": ["preflight.pages", "preflight.rows", "preflight.estimated_bytes", "readback.pages", "readback.rows", "readback.estimated_bytes"],
+    "owner": ["owner_requests", "owner_refusals", "owner_errors", "owner_saturated"]
+  },
+  "golden_signals": {
+    "latency": ["preflight.duration_ms", "readback.duration_ms"],
+    "traffic": ["preflight.requests", "readback.requests", "mutation_dispatches"],
+    "errors": ["refusal_class", "owner_refusals", "owner_errors"],
+    "saturation": ["owner_saturated"]
+  },
+  "content_policy": "counts, durations, typed dispositions, and digests only; no task content"
+}

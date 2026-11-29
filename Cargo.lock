@@ -1305,6 +1305,7 @@ dependencies = [
  "chronos-engine",
  "chronos-host",
  "chronos-local",
+ "chronos-model",
  "chronos-protocol",
  "chronos-standalone",
  "chronos-tui",

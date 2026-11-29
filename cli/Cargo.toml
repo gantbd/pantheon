@@ -31,6 +31,7 @@ chronos-tui = { version = "=0.1.0", path = "../../chronos-tui" }
 chronos-client = { version = "=0.1.0", path = "../../chronos/client/chronos-client" }
 chronos-protocol = { version = "=0.1.0", path = "../../chronos/protocol/chronos-protocol" }
 chronos-local = { version = "=0.1.0", path = "../../chronos/transport/chronos-local" }
+chronos-model = { version = "=0.1.0", path = "../../chronos/host/chronos-model" }
 chronos-standalone = { version = "=0.1.0", path = "../../chronos/applications/chronos-daemon", optional = true }
 agora-tui = { version = "=0.1.0", path = "../../agora-tui" }
 agora-local-client = { version = "=0.1.0", path = "../../agora/client/agora-local-client" }

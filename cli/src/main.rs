@@ -60,6 +60,7 @@ impl FrameExchange for VellumConnector {
 struct Options {
     operation_id: Option<String>,
     workspace_profile: Option<WorkspaceProfile>,
+    workspace_profile_sha256: Option<String>,
     workspace_name: String,
     shell: Shell,
     agora: Option<AgoraProfile>,
@@ -130,6 +131,14 @@ fn valid_operation_id(value: &str) -> bool {
             .all(|byte| byte.is_ascii_alphanumeric() || matches!(byte, b'.' | b'_' | b':' | b'-'))
 }
 
+fn valid_chronos_submit_graph_v2_operation_id(value: &str) -> bool {
+    value.len() == 32
+        && value
+            .bytes()
+            .all(|byte| byte.is_ascii_digit() || matches!(byte, b'a'..=b'f'))
+        && value.bytes().any(|byte| byte != b'0')
+}
+
 fn generated_operation_id() -> String {
     let elapsed = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
@@ -177,6 +186,7 @@ fn options() -> Result<Options, Box<dyn std::error::Error>> {
     let mut shell = Shell::workbench();
     let mut workspace_name = "Pantheon".to_owned();
     let mut loaded_workspace_profile = None;
+    let mut workspace_profile_sha256 = None;
     let mut agora = None;
     let mut agora_host = None;
     let mut moira_socket = None;
@@ -240,6 +250,7 @@ fn options() -> Result<Options, Box<dyn std::error::Error>> {
             }
         }
         loaded_workspace_profile = Some(profile.clone());
+        workspace_profile_sha256 = Some(profile_digest);
         workspace_name = profile.name.clone();
         shell = profile.shell()?;
         agora = profile.agora.inspect(|configured| {
@@ -765,6 +776,7 @@ fn options() -> Result<Options, Box<dyn std::error::Error>> {
     Ok(Options {
         operation_id,
         workspace_profile: loaded_workspace_profile,
+        workspace_profile_sha256,
         workspace_name,
         shell,
         agora,
@@ -4342,6 +4354,7 @@ fn management_session(
     let stdout = std::io::stdout();
     let mut input = stdin.lock();
     let mut output = stdout.lock();
+    let mut chronos_submit_operations = std::collections::BTreeSet::new();
     write_json_line(
         &mut output,
         &serde_json::json!({
@@ -4354,6 +4367,7 @@ fn management_session(
             "commands": [
                 "status",
                 "observe [OPERATION_ID]",
+                "chronos-submit-graph-v2 OPERATION_ID REQUEST_JSON",
                 "reconfigure OPERATION_ID NEXT_PROFILE",
                 "drain"
             ],
@@ -4417,6 +4431,76 @@ fn management_session(
                         "complete": false,
                         "status": "refused",
                         "detail": error,
+                    }),
+                )?,
+            }
+        } else if line == "chronos-submit-graph-v2" || line.starts_with("chronos-submit-graph-v2 ")
+        {
+            let arguments = line
+                .strip_prefix("chronos-submit-graph-v2 ")
+                .map(|value| value.split_ascii_whitespace().collect::<Vec<_>>());
+            let Some(arguments) = arguments.filter(|values| values.len() == 2) else {
+                write_management_refusal(
+                    &mut output,
+                    &session_id,
+                    "chronos_submit_graph_v2_syntax_refused",
+                )?;
+                continue;
+            };
+            let operation = arguments[0];
+            if !valid_chronos_submit_graph_v2_operation_id(operation) {
+                write_management_refusal(
+                    &mut output,
+                    &session_id,
+                    "chronos_submit_graph_v2_operation_refused",
+                )?;
+                continue;
+            }
+            let result = (|| -> Result<_, String> {
+                if !options.chronos_writes {
+                    return Err("chronos_submit_graph_v2_writes_refused".into());
+                }
+                let [workstream] = options.chronos_streams.as_slice() else {
+                    return Err("chronos_submit_graph_v2_workstream_refused".into());
+                };
+                let profile_sha256 = options
+                    .workspace_profile_sha256
+                    .as_deref()
+                    .ok_or_else(|| "chronos_submit_graph_v2_profile_refused".to_owned())?;
+                let (request, derived_operation, request_sha256, graph_sha256) =
+                    pantheon_cli::headless_chronos_submit_graph_v2::load(std::path::Path::new(
+                        arguments[1],
+                    ))?;
+                if operation != derived_operation {
+                    return Err("chronos_submit_graph_v2_operation_binding_refused".into());
+                }
+                if !chronos_submit_operations.insert(operation.to_owned()) {
+                    return Err("chronos_submit_graph_replay_refused".into());
+                }
+                Ok(pantheon_cli::headless_chronos_submit_graph_v2::execute(
+                    operation,
+                    profile_sha256,
+                    &workstream.name,
+                    chronos_local::LocalClient::new(workstream.directory.clone()),
+                    request,
+                    request_sha256,
+                    graph_sha256,
+                ))
+            })();
+            match result {
+                Ok(receipt) => write_json_line(&mut output, &serde_json::to_value(receipt)?)?,
+                Err(detail) => write_json_line(
+                    &mut output,
+                    &serde_json::json!({
+                        "version": 2,
+                        "mode": "management",
+                        "event": "chronos-submit-graph-v2",
+                        "session_id": session_id,
+                        "operation_id": operation,
+                        "status": "refused",
+                        "detail": detail,
+                        "mutation_dispatches": 0,
+                        "mutation_retries": 0,
                     }),
                 )?,
             }

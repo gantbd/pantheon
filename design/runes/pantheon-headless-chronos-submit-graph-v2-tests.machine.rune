@@ -1,0 +1,188 @@
+(machine pantheon-headless-chronos-submit-graph-v2-tests
+  (rosetta
+    (intent "independently qualify bounded pagination-aware Chronos SubmitGraph admission without weakening v1 or replaying mutation")
+    (values test-first owner-sovereignty exactly-once fail-closed observability)
+    (outcomes "complete revision-stable multi-page preflight precedes exactly one mutation" "complete multi-page post-apply readback proves the submitted graph" "partial stale looping duplicate substituted or over-bound observation refuses or holds without replay" "every named control fault has an executable rejecting assertion")
+    (who "independent TEST owner Chronos owner security operations and human-governance reviewers")
+    (what "one closed offline fixture and control-fault corpus for version-two headless graph admission")
+    (when "before executable admission or any live Chronos effect")
+    (where "isolated scripted canonical Worker and Model fixtures")
+    (why "a presentation page limit must not become a mutation-admission ceiling")
+    (how "exercise existing NextPage and SubmitGraph actions with fixed owner replies and independent expected dispositions")
+    (extent "offline only; v1 unchanged; no live task model provider room or rollout effect")
+    (examples "seventy-one rows over two pages admits once" "page-two revision drift refuses before mutation"))
+  (initial corpus-bound)
+
+  (state corpus-bound
+    (rosetta
+      (intent "bind exact TEST CODE threat instrumentation fixture and tool identities")
+      (values provenance)
+      (outcomes "the oracle and mandatory case denominator are immutable")
+      (who "independent TEST owner")
+      (what "corpus admission")
+      (when "before execution")
+      (where "isolated fixture root")
+      (why "prevent implementation-derived truth")
+      (how "bind hashes limits cases and control faults")
+      (extent read-only)
+      (examples "all expected cases are named")))
+
+  (state corpus-executed
+    (rosetta
+      (intent "execute every success refusal uncertainty resource and control-fault row")
+      (values adversarial-testing)
+      (outcomes "each row has exact page observation mutation dispatch readback and retry counts")
+      (who "TEST harness")
+      (what "bounded corpus execution")
+      (when "the corpus is exact")
+      (where "scripted canonical Worker and Model")
+      (why "prove pagination controls are load-bearing")
+      (how "advance one owner page at a time then dispatch at most once")
+      (extent "zero live effects")
+      (examples "sixty-five rows require two pages before dispatch")))
+
+  (state qualified
+    (rosetta
+      (intent "retain complete offline qualification evidence")
+      (values honest-evidence)
+      (outcomes "all fixtures and control-fault assertions pass")
+      (who "independent verifier")
+      (what "technical qualification")
+      (when "the denominator is complete")
+      (where "evidence packet")
+      (why "support a later human live gate")
+      (how "compare exact identities counters dispositions and hashes")
+      (extent "not live admission ReadyForReview Done or rollout")
+      (examples "pagination-aware route qualified")))
+
+  (state held
+    (rosetta
+      (intent "hold incomplete contradictory or surviving proof")
+      (values epistemic-honesty)
+      (outcomes "the exact gap remains attributable and no readiness is claimed")
+      (who "independent verifier")
+      (what "qualification hold")
+      (when "any fixture counter control-fault assertion or projection differs")
+      (where "evidence packet")
+      (why "missing proof is not success")
+      (how "retain failure with zero repair authority")
+      (extent "zero live effects")
+      (examples "early dispatch control assertion fails")))
+
+  (edge
+    (from corpus-bound)
+    (to corpus-executed)
+    (emit corpus-executed)
+
+    (rosetta
+      (intent "run the fixed pagination corpus")
+      (values test-first)
+      (outcomes "normal refusal uncertainty bound and mutation rows settle exactly")
+      (who "TEST harness")
+      (what "fixture transition")
+      (when "all sources and fixtures are exact")
+      (where "isolated canonical Worker and Model")
+      (why "prove the route before live admission")
+      (how "drive initial view NextPage SubmitGraph and post-apply NextPage actions")
+      (extent "no live effects")
+      (examples "sixty-four sixty-five seventy-one and bound-plus-one rows"))
+    (precondition "the fixed corpus covers canonical TaskSpec shape graph and board-context refusal before mutation; sixty-four rows with no cursor; sixty-five and seventy-one rows over two pages; the exact admitted page row byte and duration bounds plus bound-plus-one; page-two stale cursor revision drift repeated cursor-equivalent page duplicate identity skipped or out-of-order identity empty page with next and substituted page; page-two timeout refusal error and unavailable reply with zero mutation; complete preflight followed by exactly one SubmitGraph dispatch; definitive mutation refusal and OutcomeUnknown; Applied followed by complete multi-page exact readback; individual Applied readback cases for partial stale refused unavailable looping duplicate missing and field mismatch reaching applied-readback-held with no replay; every observation request mutation dispatch retry page row byte duration saturation and unavailable-versus-zero counter is exact; executable control-fault assertions reject first-page-only acceptance omitted later-page revision equality omitted duplicate monotonicity or loop detection absent page row byte or duration bounds dispatch before final preflight partial post-readback completion mutation replay after post-readback failure and conflated observation versus mutation counters"))
+
+  (edge
+    (from corpus-executed)
+    (to qualified)
+    (emit qualified)
+
+    (rosetta
+      (intent "admit only complete pagination proof")
+      (values evidence)
+      (outcomes "every row counter identity and control-fault result is exact")
+      (who "independent verifier")
+      (what "qualification transition")
+      (when "all cases settle")
+      (where "evidence packet")
+      (why "prevent weaker executable projection")
+      (how "verify source IR projection fixture and restoration identities")
+      (extent "not live authority")
+      (examples "all cases and control faults close"))
+    (precondition "every valid row uses the existing Chronos Worker Model NextPage and SubmitGraph actions unchanged; canonical protocol Model and Engine task and graph constraints are checked before dispatch; all preflight pages share one exact expected revision and unique strictly increasing task identities; no mutation dispatch occurs until the final complete page; exactly one mutation dispatch occurs after complete preflight; post-apply pages share one exact newer revision and prove every submitted task field; observation requests are counted separately from mutation dispatch and retry; initial and failed page waits are included in duration metrics; partial post-apply evidence reaches applied-readback-held and never repeats mutation; every named control fault has an executable rejecting assertion; TEST and CODE identities are exact; Scry preserves the machine and Smith reports truthful target compatibility"))
+
+  (edge
+    (from corpus-bound)
+    (to held)
+    (emit held)
+
+    (rosetta
+      (intent "hold missing corpus inputs")
+      (values no-invention)
+      (outcomes "qualification does not begin")
+      (who "TEST owner")
+      (what "pre-execution hold")
+      (when "an input is absent ambiguous or mutable")
+      (where "test boundary")
+      (why "independent proof requires fixed inputs")
+      (how "name the exact gap")
+      (extent "zero effects")
+      (examples "page fixture missing"))
+    (precondition "any required source fixture expected disposition counter limit identity or isolated-root proof is absent ambiguous mutable or implementation-derived"))
+
+  (edge
+    (from corpus-executed)
+    (to held)
+    (emit held)
+
+    (rosetta
+      (intent "hold failed pagination proof")
+      (values fail-closed)
+      (outcomes "no live readiness is inferred")
+      (who "independent verifier")
+      (what "post-execution hold")
+      (when "a row or control-fault assertion differs")
+      (where "evidence packet")
+      (why "surviving gaps block admission")
+      (how "retain failure and restored sources")
+      (extent "no repair authority")
+      (examples "partial readback was called complete"))
+    (precondition "any fixture has a wrong disposition page count row count byte count duration class observation request mutation dispatch retry revision task identity readback completeness or unavailable classification; any control-fault assertion fails; or content beyond bounded identities counts and digests leaks"))
+
+  (signal corpus-executed
+    (rosetta
+      (intent "observe bounded corpus execution")
+      (values RED USE)
+      (outcomes "case request error duration saturation page row and byte counters are visible")
+      (who "TEST observers")
+      (what "execution signal")
+      (when "cases settle")
+      (where "isolated harness")
+      (why "orient qualification")
+      (how "content-minimal counters")
+      (extent nonauthoritative)
+      (examples "all fixtures executed")))
+
+  (signal qualified
+    (rosetta
+      (intent "observe complete offline proof")
+      (values golden-signals)
+      (outcomes "coverage mutation score provenance and availability are visible")
+      (who "independent verifier")
+      (what "qualification signal")
+      (when "proof closes")
+      (where "evidence packet")
+      (why "support a human live gate")
+      (how "fixed hashes counts and nonclaims")
+      (extent "not rollout")
+      (examples "v2 offline qualified")))
+
+  (signal held
+    (rosetta
+      (intent "observe the exact hold")
+      (values actionable-failure)
+      (outcomes "the failed boundary and safe next action are visible")
+      (who "independent verifier")
+      (what "hold signal")
+      (when "proof differs")
+      (where "evidence packet")
+      (why "orient correction without bypass")
+      (how "typed reason and zero-effect counters")
+      (extent "no recovery authority")
+      (examples "revision drift control assertion failed"))))

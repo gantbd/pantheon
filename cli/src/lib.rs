@@ -10,6 +10,12 @@ pub mod chronos_alignment;
 pub mod chronos_task;
 pub mod daimon_observe;
 pub mod headless;
+pub mod headless_chronos_submit_graph;
+pub mod headless_chronos_submit_graph_v2;
+pub mod headless_chronos_submit_graph_v2_machine;
+#[cfg(test)]
+#[allow(dead_code)]
+mod headless_chronos_submit_graph_v2_machine_tests;
 pub mod hestia;
 pub mod hestia_observe;
 mod hosted;

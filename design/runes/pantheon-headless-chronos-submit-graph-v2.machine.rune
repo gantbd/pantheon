@@ -1,0 +1,329 @@
+(machine pantheon-headless-chronos-submit-graph-v2
+  (rosetta
+    (intent "admit one exact Chronos task graph after bounded complete revision-stable pagination without inheriting the presentation page ceiling")
+    (values owner-sovereignty exactly-once no-retry fail-closed observability)
+    (outcomes "all preflight pages are complete unique ordered and revision-bound before mutation" "exactly one canonical SubmitGraph dispatch settles Applied Refused or OutcomeUnknown" "all post-apply pages prove the graph or reach applied-readback-held without replay" "v1 remains unchanged")
+    (who "Pantheon management owner existing Chronos Worker Model and owner")
+    (what "version-two pagination-aware headless SubmitGraph action")
+    (when "after TEST qualification explicit write-enabled profile admission and a fresh human live gate")
+    (where "one local management session and one selected hosted Chronos workstream")
+    (why "board size beyond one presentation page must not block lawful task admission")
+    (how "drive existing NextPage until bounded completion then dispatch existing SubmitGraph once and paginate readback")
+    (extent "one graph up to the existing canonical batch limit; bounded observation pages only; no retry claim completion Done or rollout")
+    (examples "a seventy-one-task board admits one new graph" "post-apply page-two failure holds without replay"))
+  (initial request-bound)
+
+  (state request-bound
+    (rosetta
+      (intent "bind exact immutable command inputs and bounds")
+      (values no-substitution)
+      (outcomes "operation profile workstream graph expected revision limits and digests are exact")
+      (who "Pantheon management owner")
+      (what "request preflight")
+      (when "before owner observation")
+      (where "management session")
+      (why "prevent confused-deputy mutation")
+      (how "validate closed syntax profile authority graph and fixed resource limits")
+      (extent read-only)
+      (examples "one fresh operation and request")))
+
+  (state owner-observed
+    (rosetta
+      (intent "bind a complete bounded current board across every owner page")
+      (values freshness completeness)
+      (outcomes "all pages share the expected revision and contain unique strictly ordered task identities")
+      (who "existing Chronos Worker Model and owner")
+      (what "multi-page preflight observation")
+      (when "request preflight is exact")
+      (where "selected workstream")
+      (why "mutation requires complete owner truth rather than one presentation page")
+      (how "consume initial projection then dispatch existing NextPage until no cursor remains")
+      (extent "read-only bounded pages rows bytes and duration")
+      (examples "sixty-four plus seven rows")))
+
+  (state mutation-applied
+    (rosetta
+      (intent "retain one definitive Applied mutation")
+      (values exactly-once)
+      (outcomes "one canonical SubmitGraph dispatch applied")
+      (who "existing Chronos Worker Model and owner")
+      (what "mutation settlement")
+      (when "complete preflight remains exact")
+      (where "owner protocol")
+      (why "admit the exact graph once")
+      (how "dispatch existing SubmitGraph once")
+      (extent "one mutation request zero retry")
+      (examples "fresh graph admitted")))
+
+  (state completed
+    (rosetta
+      (intent "prove the applied graph across complete authoritative readback pages")
+      (values durable-evidence)
+      (outcomes "one newer revision contains every exact submitted task field")
+      (who "Pantheon management owner and Chronos owner")
+      (what "successful receipt")
+      (when "Applied is definitive")
+      (where "management receipt")
+      (why "success requires complete owner truth")
+      (how "paginate the canonical post-success projection without repeating mutation")
+      (extent "technical capture only; not claim ReadyForReview Done or human Go")
+      (examples "fresh task read back on page two")))
+
+  (state refused
+    (rosetta
+      (intent "retain definitive preflight or mutation refusal")
+      (values fail-closed)
+      (outcomes "typed reason and zero retry are exact")
+      (who "Pantheon Worker Model or Chronos owner")
+      (what "terminal refusal")
+      (when "an exact predicate fails definitively")
+      (where "management receipt")
+      (why "invalid stale incomplete or over-bound intent grants no mutation authority")
+      (how "emit typed refusal without correction")
+      (extent "zero automatic retry fallback or substitution")
+      (examples "page-two revision drift")))
+
+  (state fenced
+    (rosetta
+      (intent "contain possible mutation consumption")
+      (values epistemic-honesty)
+      (outcomes "OutcomeUnknown remains explicit and no replay occurs")
+      (who "Pantheon management owner")
+      (what "uncertainty fence")
+      (when "the one mutation dispatch lacks definitive settlement")
+      (where "management receipt")
+      (why "possible consumption forbids retry")
+      (how "retain exact last stage and operation")
+      (extent "zero retry fallback or success invention")
+      (examples "reply lost after send")))
+
+  (state applied-readback-held
+    (rosetta
+      (intent "preserve known Applied while complete readback remains unavailable")
+      (values evidence-honesty)
+      (outcomes "Applied is retained with an exact readback hold reason")
+      (who "Pantheon management owner")
+      (what "post-apply hold")
+      (when "any readback page is partial stale refused unavailable looping duplicated substituted over-bound or mismatched")
+      (where "management receipt")
+      (why "readback failure neither erases nor upgrades mutation truth")
+      (how "stop observation and never repeat SubmitGraph")
+      (extent "manual reconciliation only")
+      (examples "Applied then page-two timeout")))
+
+  (edge
+    (from request-bound)
+    (to owner-observed)
+    (emit owner-observed)
+
+    (rosetta
+      (intent "admit complete bounded owner context")
+      (values least-authority)
+      (outcomes "all current pages and request revision agree")
+      (who "Pantheon management owner")
+      (what "pagination preflight")
+      (when "request inputs are complete")
+      (where "selected workstream")
+      (why "bind mutation to complete current owner truth")
+      (how "use existing initial view and NextPage only")
+      (extent "zero mutation effects")
+      (examples "two pages at revision thirty"))
+    (precondition "the command is exactly the version-two bounded Chronos SubmitGraph management action with one fresh fixed operation and immutable request artifact; profile request graph workstream expected revision and configured page row byte duration limits are exact; writes are explicitly enabled for exactly one workstream; the graph contains one through the existing MAX_SUBMIT_BATCH TaskSpecs satisfying canonical protocol Model and Engine shape uniqueness dependency capability attempt cycle capacity and board-context constraints; the existing Worker is constructed with the existing owner client; initial and every subsequent page is definitive nonexhausted nonempty except an empty terminal page each carries the same exact caller-expected finite revision and at most sixty-four rows; NextPage is dispatched only while the prior page reports a next cursor; task identity pairs are globally unique and strictly increasing across page boundaries; page row estimated-byte and elapsed bounds including initial and failed page waits remain within their admitted maxima; pagination ends with no next cursor; observation requests are distinct from mutation dispatch and retry counters; no TUI generic executor model agent direct protocol adapter invented cursor retry or alternate task semantics participates"))
+
+  (edge
+    (from request-bound)
+    (to refused)
+    (emit refused)
+
+    (rosetta
+      (intent "refuse incomplete stale looping substituted or over-bound owner observation")
+      (values no-invention)
+      (outcomes "one typed preflight reason and zero mutation dispatch")
+      (who "Pantheon management owner")
+      (what "preflight refusal")
+      (when "any input or page predicate fails")
+      (where "management receipt")
+      (why "partial observation cannot authorize mutation")
+      (how "classify request syntax stale revision page refusal page error duplicate order loop page bound row bound byte bound or duration bound")
+      (extent "zero SubmitGraph dispatches")
+      (examples owner-observation-revision-drift))
+    (precondition "request syntax operation freshness profile authority workstream request or graph digest TaskSpec validation expected revision initial page or any later page is absent malformed ambiguous stale exhausted refused unavailable substituted mismatched repeated duplicated out of order empty while next remains or exceeds the page row estimated-byte or elapsed bound; emit one typed refusal class with content-minimal observation counters and perform no SubmitGraph dispatch retry fallback direct request or caller correction"))
+
+  (edge
+    (from owner-observed)
+    (to mutation-applied)
+    (emit mutation-applied)
+
+    (rosetta
+      (intent "dispatch one canonical task graph mutation")
+      (values exactly-once)
+      (outcomes "the owner returns Applied once")
+      (who "existing Worker Model and Chronos owner")
+      (what "mutation transition")
+      (when "complete preflight is exact")
+      (where "existing owner protocol")
+      (why "perform the admitted task capture")
+      (how "dispatch existing SubmitGraph exactly once")
+      (extent "one mutation dispatch zero retry")
+      (examples Applied))
+    (precondition "owner-observed's outcomes hold; the immutable graph remains byte-for-byte exact; Worker accepts exactly one SubmitGraph action; Model sends exactly one owner mutation using its bound revision; owner returns Applied; mutation dispatch count equals one retry fallback redispatch alternate client and direct owner request equal zero"))
+
+  (edge
+    (from owner-observed)
+    (to refused)
+    (emit refused)
+
+    (rosetta
+      (intent "retain definitive mutation refusal")
+      (values fail-closed)
+      (outcomes "no optimistic success or retry is recorded")
+      (who "Worker Model or Chronos owner")
+      (what "mutation refusal")
+      (when "dispatch is not sent or owner refuses")
+      (where "management receipt")
+      (why "definitive refusal terminates the command")
+      (how "map Busy Closed or owner Refused exactly")
+      (extent "at most one owner mutation request")
+      (examples "unknown dependency"))
+    (precondition "the existing Worker refuses as Busy or Closed before send or the existing Model receives definitive owner Refused; retain the exact refusal class counters and complete preflight metrics; perform no retry fallback alternate client or later mutation"))
+
+  (edge
+    (from owner-observed)
+    (to fenced)
+    (emit fenced)
+
+    (rosetta
+      (intent "fence possible mutation consumption")
+      (values no-retry)
+      (outcomes "OutcomeUnknown remains explicit")
+      (who "Pantheon management owner")
+      (what "uncertain settlement")
+      (when "the one dispatch may have reached the owner")
+      (where "management receipt")
+      (why "possible consumption forbids replay")
+      (how "stop with exact operation and counters")
+      (extent "zero retry and zero readback success claim")
+      (examples "receive timeout"))
+    (precondition "Worker accepted the one mutation dispatch and owner settlement is OutcomeUnknown or unavailable after possible send; retain operation request graph expected revision complete preflight metrics and timing; perform no retry fallback redispatch readback-based success or status invention"))
+
+  (edge
+    (from mutation-applied)
+    (to completed)
+    (emit completed)
+
+    (rosetta
+      (intent "prove Applied through complete multi-page readback")
+      (values durable-evidence)
+      (outcomes "every submitted task appears once with exact fields at one newer revision")
+      (who "Pantheon management owner")
+      (what "readback transition")
+      (when "Applied is definitive")
+      (where "management receipt")
+      (why "technical success requires complete owner proof")
+      (how "consume the automatic first page then NextPage to bounded completion")
+      (extent "read-only after one known mutation")
+      (examples "task appears on later page"))
+    (precondition "mutation-applied's outcomes hold; the automatic post-success first page and every NextPage result are definitive nonexhausted share one exact finite revision strictly newer than preflight contain globally unique strictly increasing task identities and remain within page row estimated-byte and elapsed bounds; pagination ends with no next cursor; each submitted task appears exactly once with exact priority dependency count required-capability count and no attempt; readback observation requests are counted separately; mutation dispatch remains one and retry fallback redispatch equal zero"))
+
+  (edge
+    (from mutation-applied)
+    (to applied-readback-held)
+    (emit applied-readback-held)
+
+    (rosetta
+      (intent "hold incomplete or mismatched post-apply proof")
+      (values no-replay)
+      (outcomes "Applied remains known and readback failure is typed")
+      (who "Pantheon management owner")
+      (what "readback hold transition")
+      (when "any post-apply page or graph predicate fails")
+      (where "management receipt")
+      (why "observation failure cannot repeat mutation")
+      (how "classify partial stale refusal error duplicate order loop bound or task mismatch")
+      (extent "zero additional mutation dispatches")
+      (examples "Applied then page-two unavailable"))
+    (precondition "Applied is definitive but the initial or any subsequent readback page is absent refused unavailable stale exhausted substituted repeated duplicated out of order empty while next remains revision-mismatched not newer over-bound or ends without exactly one matching row for every submitted task; retain Applied and the typed hold reason with mutation dispatch one retry zero and perform no SubmitGraph replay fallback direct request or success invention"))
+
+  (signal owner-observed
+    (rosetta
+      (intent "observe complete bounded preflight")
+      (values RED USE)
+      (outcomes "page row estimated-byte duration refusal saturation and availability facts are visible")
+      (who "operators and SRE")
+      (what "preflight signal")
+      (when "pagination settles")
+      (where "content-minimal management receipt")
+      (why "orient admission without authorizing it")
+      (how "fixed counters reason enums and digests")
+      (extent nonauthoritative)
+      (examples "two pages seventy-one rows")))
+
+  (signal mutation-applied
+    (rosetta
+      (intent "observe one definitive mutation")
+      (values golden-signals)
+      (outcomes "mutation dispatch one retry zero and owner disposition are visible")
+      (who "operators and SRE")
+      (what "settlement signal")
+      (when "Applied settles")
+      (where "management receipt")
+      (why "separate effect from observation traffic")
+      (how "bounded counters and operation identity")
+      (extent "not acceptance")
+      (examples "one dispatch")))
+
+  (signal completed
+    (rosetta
+      (intent "observe complete authoritative readback")
+      (values golden-signals)
+      (outcomes "post-readback page row byte duration completeness and revision are visible")
+      (who "operators TPM and SRE")
+      (what "completion signal")
+      (when "technical capture is proved")
+      (where "management receipt")
+      (why "orient later workflow")
+      (how "content-minimal counters and digests")
+      (extent "not Done human Go or rollout")
+      (examples "graph captured")))
+
+  (signal refused
+    (rosetta
+      (intent "observe exact refusal")
+      (values actionable-failure)
+      (outcomes "typed stage and safe next owner are visible")
+      (who operators)
+      (what "refusal signal")
+      (when "a predicate fails definitively")
+      (where "management receipt")
+      (why "avoid collapsed owner-observation diagnosis")
+      (how "closed reason enum and counters")
+      (extent "no correction authority")
+      (examples preflight-revision-drift)))
+
+  (signal fenced
+    (rosetta
+      (intent "observe possible consumption")
+      (values epistemic-honesty)
+      (outcomes "uncertainty and no-retry obligation are explicit")
+      (who operators)
+      (what "fence signal")
+      (when "settlement is unknown")
+      (where "management receipt")
+      (why "prevent replay")
+      (how "operation identity and zero retry")
+      (extent "no recovery authority")
+      (examples "outcome unknown")))
+
+  (signal applied-readback-held
+    (rosetta
+      (intent "observe known Applied with incomplete readback")
+      (values evidence-honesty)
+      (outcomes "Applied and exact readback hold coexist without replay")
+      (who "operators TPM and SRE")
+      (what "readback hold signal")
+      (when "post-apply proof fails")
+      (where "management receipt")
+      (why "orient manual reconciliation")
+      (how "typed hold reason page counters mutation one retry zero")
+      (extent "not failure rollback or success")
+      (examples "Applied then cursor loop"))))
