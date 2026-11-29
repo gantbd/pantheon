@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "workspace_id": "37103710371037103710371037103710",
+  "name": "Pantheon Stage0 capability successor",
+  "surfaces": ["overview", "chronos", "vellum", "agora", "daimon", "hestia", "tellus", "configuration"],
+  "agora": {
+    "deployment": "attach",
+    "transport": "composition",
+    "socket": "/Users/brian/Workspace/github.com/gantbd/pantheon/.dev/stage0-traversal/agora.sock",
+    "participant": "stage0-composer",
+    "host": null,
+    "requires": ["rooms.read.v2"]
+  },
+  "task_conversation": null,
+  "moira": null,
+  "daimon": {
+    "deployment": "attach",
+    "socket": null,
+    "model_socket": "/Users/brian/Workspace/github.com/gantbd/pantheon/.dev/stage0-traversal/daimon.sock",
+    "agent_socket": null,
+    "agent_session": null,
+    "agent_sessions": [],
+    "agent_open": null,
+    "execution": null,
+    "host": null,
+    "requires": ["models.endpoint.attach.v1"]
+  },
+  "hestia": {
+    "socket": "/private/tmp/s0ws-q/h.sock",
+    "runtime_bindings": [{
+      "provider_id": "14141414141414141414141414141414",
+      "runtime_id": "0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e"
+    }],
+    "artifact_catalog": false
+  },
+  "hermes": null,
+  "aegis": null,
+  "tellus": {
+    "endpoint": "127.0.0.1:4501",
+    "token": "/private/tmp/pantheon-run/dendrite.token",
+    "requires": ["tellus.observe.v1", "tellus.sme-plan.v1"]
+  },
+  "chronos": {
+    "deployment": "attach",
+    "workstreams": [{
+      "name": "Chronos",
+      "directory": "/private/tmp/pantheon-run/chronos"
+    }],
+    "requires": ["tasks.workflow.observe.v9"],
+    "moira": [],
+    "daimon": [],
+    "alignment": [],
+    "trusted_worker": null,
+    "product_alignment": null,
+    "planning": null
+  },
+  "vellum": {
+    "deployment": "hosted",
+    "socket": "/private/tmp/pantheon-run/vellum-successor.sock",
+    "credential": "/private/tmp/pantheon-run/vellum.credential",
+    "roots": ["/Users/brian/Workspace/github.com/gantbd/pantheon/README.md"],
+    "allow_add_file": true,
+    "requires": ["workspace.inventory.v1", "workspace.snapshot.v1"]
+  },
+  "stage0_composer": null
+}

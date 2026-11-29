@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "status": "qualified_with_typed_holds",
+  "scope": "development capability-coordinate successor only",
+  "rune": {
+    "oracle_protocol_version": 6,
+    "oracle_receipt_sha256": "c66f1b69282b0676b6d34d7fee9dcfc7c0c1d6f81acde2b9f3c76882de4f72a8",
+    "source_and_prior_ir_present": true,
+    "current_scry_revalidation": "held",
+    "refusal": "PhaseRefused: invalid-private-scry-evidence",
+    "scope_of_refusal": "the selected launcher also refuses the previously qualified capability-discovery FSM, so this is not isolated to the successor source",
+    "fallback": false
+  },
+  "dendrite": {
+    "endpoint": "http://127.0.0.1:4501/tellus/v1/sme-plan",
+    "request": "design/requests/capability-successor-grounding.sme-plan.json",
+    "status": "current",
+    "complete": true,
+    "fold_load_id": "rune/sme/triggers",
+    "fold_sha256": "88e4aa16f24cc451010c2c1b8a99383bc19e3ff4f155e2a482a72871c5a239fb",
+    "lattice_load_id": "axon/sme/axon-concerns",
+    "lattice_sha256": "c18cc9c013dc0981f42d1f40b56d78ec0a47b25d680e77463fd09dd75d76c49c",
+    "tags": ["access-control-decision"],
+    "roles": ["identity", "security"],
+    "all_orthogonal": true,
+    "sufficient_roles": true,
+    "authority": "advisory grounding only; no approval or mutation authority"
+  },
+  "vellum": {
+    "status": "held",
+    "code": "vellum_required_document_capacity_exceeded",
+    "canonical_document": "design/runes/pantheon-managing-director-operating-model.machine.rune",
+    "document_bytes": 232105,
+    "current_owner_limit_bytes": 65536,
+    "fallback": false,
+    "resolution_owner": "vellum-capacity-director",
+    "nonclaims": ["chunking-is-canonical", "truncation", "direct-filesystem-fallback"]
+  },
+  "boundary": "no credential values, owner mutation, PATH lookup, shell fallback, or capability grant"
+}

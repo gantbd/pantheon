@@ -1,0 +1,25 @@
+(machine pantheon-stage0-capability-successor-v1-tests
+  (rosetta
+    (intent "qualify the Stage0 capability successor without reading credentials or invoking owners")
+    (values test-first no-secret zero-mutation fail-closed)
+    (outcomes "the profile parses exactly" "missing credentials endpoints roots and write policy remain typed" "attached Chronos never acquires writer ownership" "oversized required Vellum content remains held")
+    (who "independent TEST owner")
+    (what "offline successor profile corpus")
+    (when "before live harness launch")
+    (where "profile and capability-discovery boundaries")
+    (why "configuration convenience must not weaken owner truth")
+    (how "validate exact fields metadata presence and discovery dispositions")
+    (extent "offline except metadata checks; no credential read network probe owner call or mutation")
+    (examples "missing token file emits Dendrite andon" "232 KiB operating FSM emits Vellum capacity andon"))
+  (epistemic-tier bool)
+  (initial fixtures-bound)
+  (state fixtures-bound
+    (rosetta (intent "bind exact fixture identities") (values repeatability) (outcomes "expected dispositions are closed") (who "TEST owner") (what "test inputs") (when "before evaluation") (where "offline harness") (why "live ambiguity must not alter results") (how "retain exact profile and manifest") (extent read-only) (examples "private path presence only")))
+  (state passed
+    (rosetta (intent "retain qualification success") (values evidence) (outcomes "successor behavior matches the FSM") (who "TEST owner") (what "test result") (when "all assertions pass") (where "test boundary") (why "admission requires evidence") (how "compare typed output") (extent "no owner effect") (examples "role andons exact")))
+  (edge
+    (from fixtures-bound) (to passed) (emit corpus-passed)
+    (rosetta (intent "prove bounded successor behavior") (values no-fallback) (outcomes "all negative and positive rows settle") (who "TEST owner") (what "qualification transition") (when "the corpus completes") (where "offline test process") (why "secrets and ownership must remain outside discovery") (how "assert profile parsing coordinate output and typed andons") (extent "zero mutation") (examples "credential values absent"))
+    (precondition "the exact successor parses; output contains no credential bytes; Dendrite Vellum and Chronos coordinates match the manifest; required document capacity and every non-admissible role produce typed andons; unknown fields missing paths PATH lookup and implicit writes refuse; and owner requests mutations retries and fallbacks are zero"))
+  (signal corpus-passed
+    (rosetta (intent "announce qualification success") (values evidence) (outcomes "live DEV launch may be attempted") (who "Harness owner") (what "qualification signal") (when "all rows pass") (where "test boundary") (why "completion must be attributable") (how "emit content-minimal status") (extent "no launch authority") (examples "corpus passed"))))

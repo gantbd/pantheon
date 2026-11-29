@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "workspace_profile": "stage0-capability-successor.dev.json",
+  "rune_oracle_launcher": "/private/tmp/rune-operational-authority-join/bin/rune",
+  "rune_oracle_protocol_version": 6,
+  "chronos_guarded_intake": true,
+  "vellum_edit": true,
+  "vellum_save": true,
+  "required_vellum_documents": [
+    "/Users/brian/Workspace/github.com/gantbd/pantheon/design/runes/pantheon-managing-director-operating-model.machine.rune"
+  ]
+}
