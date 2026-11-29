@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "status": "candidate_evidence_manifest",
+  "question": "Given one immutable manifest, identify the first failed obligation in this ordered lattice: (A) canonical authority identities agree; (B) constructor-emitted bytes equal the canonical FSM/encoder projection; (C) the public classifier admits exactly the canonical RUNETX family/member; (D) the canonical FSM contains the claimed transition. Return exactly one verdict: AUTHORITY_JOIN_MISMATCH | CONSTRUCTOR_PROJECTION_MISMATCH | FAMILY_ADMISSION_PROJECTION_GAP | CANONICAL_FSM_UNDERSPECIFIED | INSUFFICIENT_EVIDENCE. Explain only evidence-to-verdict mapping; do not propose a fix.",
+  "ordered_lattice": [
+    "canonical authority identities agree",
+    "constructor-emitted bytes equal the canonical FSM/encoder projection",
+    "the public classifier admits exactly the canonical RUNETX family/member",
+    "the canonical FSM contains the claimed transition"
+  ],
+  "allowed_verdicts": [
+    "AUTHORITY_JOIN_MISMATCH",
+    "CONSTRUCTOR_PROJECTION_MISMATCH",
+    "FAMILY_ADMISSION_PROJECTION_GAP",
+    "CANONICAL_FSM_UNDERSPECIFIED",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "perspectives": [
+    "formal methods: FSM totality and refinement",
+    "compiler encoder-decoder round-trip",
+    "bounded binary/protocol format and versioning",
+    "artifact provenance and authority joins",
+    "adversarial independent verification",
+    "historian/archaeology only for provenance lineage",
+    "researcher only for directly relevant precedent"
+  ],
+  "desired_artifact": "content-minimal grounding plan and obligation matrix; each obligation has exact evidence identity, predicate, pass/fail/unknown, citation/digest, confidence; preserve disagreements; return one finite verdict, missing-evidence list, and nonclaims",
+  "excluded_perspectives": [
+    "creativity",
+    "vision",
+    "trend analysis",
+    "product strategy"
+  ],
+  "nonclaims": [
+    "no repair",
+    "no code or FSM edit",
+    "no family widening",
+    "no normalization",
+    "no fallback",
+    "no inferred profile or version",
+    "no semantic completion",
+    "no acceptance, release, or self-hosting claim",
+    "no authority grant",
+    "Dendrite recommends expertise and evidence only and does not choose Boolean bytes or mutate"
+  ],
+  "known_identities": {
+    "candidate_commit": "3e414fa01d68094ab13a7f406f90bcbb628dedc1",
+    "rune_oracle_v6_receipt_sha256": "c66f1b69282b0676b6d34d7fee9dcfc7c0c1d6f81acde2b9f3c76882de4f72a8",
+    "rune_oracle_reported_owner_identity": "b3a6d5b63a762f545a5b70731b14f26b0b8df7ec",
+    "rune_oracle_reported_content_identity": "cb4b508bc474fa28f508b0682723fee62be28a0e1a1a14a643515d0408dede19",
+    "sealed_rune_launcher_sha256": "52a8b760968f956cab9c19ea2ba0576a02b33fc1db47ca9550dcb7b4942cd687",
+    "sealed_scry_sha256": "9b032503c30a789c494c00366da4ef8caf4c87468b85f6f13dfe4e1921c0c01a",
+    "observed_runexe_tuple": "result1 ordinal5 detail5",
+    "observed_runenx_child_tuple": "result2 ordinal5 detail5 phase6"
+  },
+  "required_unknown_identities": [
+    "clean tree identity for candidate commit",
+    "canonical H4 FSM source digest",
+    "canonical H4 FSM typed IR digest",
+    "constructor source digest",
+    "constructor projection artifact digest",
+    "public classifier source digest",
+    "public classifier projection artifact digest",
+    "installed evaluator binary digest",
+    "exact launcher, argv, profile, and entry identities",
+    "input source, typed IR, and object digests",
+    "exact RUNEXE emitted-byte digest and length",
+    "exact RUNENX emitted-byte digest and length",
+    "public receipt digests",
+    "Scry and Weave receipt and artifact digests"
+  ],
+  "boundary": "unknown identities remain REQUIRED/UNKNOWN and are never guessed; paths are custody coordinates, not semantic identities; this manifest grants no execution or mutation authority"
+}

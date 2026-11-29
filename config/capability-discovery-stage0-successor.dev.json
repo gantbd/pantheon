@@ -9,6 +9,14 @@
   "chronos_guarded_intake": true,
   "vellum_edit": true,
   "vellum_save": true,
+  "dendrite_request": {
+    "path": "../design/requests/runetx-reconciliation-grounding.sme-plan.json",
+    "sha256": "72a26591c2e52bdc0ad11bd74dbfa5626c8a1f9c6e2da2c9ab333a00b84d0a55"
+  },
+  "candidate_evidence": {
+    "path": "../design/evidence/runetx-reconciliation-candidate-evidence.json",
+    "sha256": "960493341c4321203709ed37810f828a785e7ed4305a74079c1d321c50df471e"
+  },
   "required_vellum_documents": [
     "/Users/brian/Workspace/github.com/gantbd/pantheon/design/runes/pantheon-managing-director-operating-model.machine.rune"
   ]

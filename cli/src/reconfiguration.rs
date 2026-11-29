@@ -110,6 +110,7 @@ mod tests {
     fn profile(name: &str) -> WorkspaceProfile {
         WorkspaceProfile {
             version: 1,
+            workspace_id: None,
             name: name.into(),
             surfaces: vec![pantheon::Surface::Overview],
             keybindings: crate::profile::KeybindingProfile::Pantheon,

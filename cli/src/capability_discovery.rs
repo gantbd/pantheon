@@ -21,6 +21,14 @@ use crate::{
 
 const MAX_MANIFEST_BYTES: u64 = 16 * 1024;
 const VELLUM_HOST_MAX_DOCUMENT_BYTES: u64 = 65_536;
+const MAX_BOUND_EVIDENCE_BYTES: u64 = 1024 * 1024;
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+struct BoundCoordinate {
+    path: PathBuf,
+    sha256: String,
+}
 
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -43,6 +51,10 @@ struct DiscoveryManifest {
     vellum_save: bool,
     #[serde(default)]
     required_vellum_documents: Vec<PathBuf>,
+    #[serde(default)]
+    dendrite_request: Option<BoundCoordinate>,
+    #[serde(default)]
+    candidate_evidence: Option<BoundCoordinate>,
 }
 
 pub fn run(
@@ -73,6 +85,13 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
         return Err("Rune Oracle protocol version must be nonzero".into());
     }
     let base = path.parent().unwrap_or_else(|| Path::new("."));
+    let dendrite_request =
+        verify_bound_coordinate("Dendrite request", base, manifest.dendrite_request.as_ref())?;
+    let candidate_evidence = verify_bound_coordinate(
+        "candidate evidence",
+        base,
+        manifest.candidate_evidence.as_ref(),
+    )?;
     let profile_path = resolve(base, &manifest.workspace_profile);
     let rune = resolve(base, &manifest.rune_oracle_launcher);
     if !rune.is_absolute() || manifest.rune_oracle_launcher.components().count() == 1 {
@@ -121,6 +140,7 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "token_coordinate": tellus.token.as_ref().map(|p| p.display().to_string()),
             "token_present": tellus.token.as_ref().is_some_and(|p| is_file(p)),
             "capabilities": tellus.requires,
+            "request_coordinate": dendrite_request,
             "mutation_authority": false
         })
     } else {
@@ -308,6 +328,7 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "path_lookup": false
         },
         "dendrite": dendrite,
+        "candidate_evidence": candidate_evidence,
         "vellum": vellum,
         "required_vellum_documents": required_vellum_documents,
         "chronos": chronos,
@@ -506,6 +527,48 @@ fn verify_sealed_rune_launcher(
     }
     Ok(actual)
 }
+fn verify_bound_coordinate(
+    label: &str,
+    base: &Path,
+    coordinate: Option<&BoundCoordinate>,
+) -> Result<Value, Box<dyn std::error::Error>> {
+    let Some(coordinate) = coordinate else {
+        return Ok(json!({
+            "status": "unavailable",
+            "reason": format!("{label} coordinate is not bound by the discovery manifest"),
+            "mutation_authority": false
+        }));
+    };
+    if coordinate.sha256.len() != 64
+        || !coordinate
+            .sha256
+            .bytes()
+            .all(|byte| byte.is_ascii_hexdigit() && !byte.is_ascii_uppercase())
+    {
+        return Err(format!("{label} SHA-256 must be 64 lowercase hexadecimal digits").into());
+    }
+    let path = fs::canonicalize(resolve(base, &coordinate.path))?;
+    let metadata = fs::metadata(&path)?;
+    if !metadata.is_file() {
+        return Err(format!("{label} coordinate must select one regular file").into());
+    }
+    if metadata.len() > MAX_BOUND_EVIDENCE_BYTES {
+        return Err(format!("{label} exceeds the 1 MiB discovery evidence bound").into());
+    }
+    let bytes = fs::read(&path)?;
+    let actual = hex_digest(&bytes);
+    if actual != coordinate.sha256 {
+        return Err(format!("{label} SHA-256 mismatch").into());
+    }
+    Ok(json!({
+        "status": "current",
+        "path": path.display().to_string(),
+        "sha256": format!("sha256:{actual}"),
+        "bytes": bytes.len(),
+        "content_disclosed": false,
+        "mutation_authority": false
+    }))
+}
 fn unavailable(authority: &str) -> Value {
     json!({"status": "unavailable", "authority": authority, "version": null, "health": "unavailable"})
 }
@@ -646,6 +709,48 @@ mod tests {
         assert!(result["andons"].as_array().unwrap().iter().any(|entry| {
             entry["code"] == "agent_role_not_admissible" && entry["fallback"] == false
         }));
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn bound_dendrite_request_and_candidate_evidence_are_digest_checked_without_disclosure() {
+        let root = std::env::temp_dir().join(format!(
+            "pantheon-capability-bound-evidence-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        let rune = root.join("rune");
+        let request = root.join("request.json");
+        let evidence = root.join("evidence.json");
+        fs::write(&rune, b"fixture").unwrap();
+        fs::write(&request, br#"{"tags":["formal-methods"]}"#).unwrap();
+        fs::write(&evidence, br#"{"secret":"not-disclosed"}"#).unwrap();
+        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview","tellus"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":{"endpoint":"127.0.0.1:4501","token":null,"requires":["tellus.sme-plan.v1"]},"chronos":null,"vellum":null}"#).unwrap();
+        let request_sha = hex_digest(&fs::read(&request).unwrap());
+        let evidence_sha = hex_digest(&fs::read(&evidence).unwrap());
+        fs::write(
+            root.join("manifest.json"),
+            format!(
+                r#"{{"version":1,"workspace_profile":"profile.json","rune_oracle_launcher":"{}","rune_oracle_protocol_version":6,"dendrite_request":{{"path":"request.json","sha256":"{}"}},"candidate_evidence":{{"path":"evidence.json","sha256":"{}"}}}}"#,
+                rune.display(), request_sha, evidence_sha
+            ),
+        )
+        .unwrap();
+        let result = discover(&root.join("manifest.json")).unwrap();
+        assert_eq!(
+            result["dendrite"]["request_coordinate"]["status"],
+            "current"
+        );
+        assert_eq!(result["candidate_evidence"]["status"], "current");
+        let encoded = serde_json::to_string(&result).unwrap();
+        assert!(!encoded.contains("not-disclosed"));
+
+        fs::write(&request, b"changed").unwrap();
+        let error = discover(&root.join("manifest.json"))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("Dendrite request SHA-256 mismatch"));
         fs::remove_dir_all(root).unwrap();
     }
 

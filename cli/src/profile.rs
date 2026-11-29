@@ -19,6 +19,8 @@ const MAX_CAPABILITY_BYTES: usize = 64;
 #[serde(deny_unknown_fields)]
 pub struct WorkspaceProfile {
     pub version: u8,
+    #[serde(default)]
+    pub workspace_id: Option<String>,
     pub name: String,
     pub surfaces: Vec<Surface>,
     #[serde(default)]

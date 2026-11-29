@@ -14921,6 +14921,7 @@ mod tests {
     fn local_profile(name: &str, surfaces: Vec<Surface>) -> WorkspaceProfile {
         WorkspaceProfile {
             version: 1,
+            workspace_id: None,
             name: name.into(),
             surfaces,
             keybindings: crate::profile::KeybindingProfile::Pantheon,

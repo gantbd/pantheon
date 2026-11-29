@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fold_load_id": "rune/sme/triggers",
+  "lattice_load_id": "axon/sme/axon-concerns",
+  "tags": [
+    "formal-methods",
+    "external-calls",
+    "access-control-decision",
+    "test-oracle-design",
+    "evaluating-prior-art"
+  ],
+  "depth": "activated",
+  "max_roles": 8,
+  "max_surface_bytes": 131072
+}
