@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "id": "pantheon-ignition-rune-rust-h4-go-3e414fa-literal-only",
+      "priority": 9,
+      "dependencies": [],
+      "capabilities": [],
+      "max_attempts": 1,
+      "retry_safety": "fence_unknown"
+    }
+  ]
+}

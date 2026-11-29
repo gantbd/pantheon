@@ -50,6 +50,11 @@
       "evidence": ["design/evidence/pantheon-stage0-capability-successor-live-qualification-2026-11-28.json"]
     },
     {
+      "id": "rune-sealed-bundle-packaging",
+      "summary": "Package and publish the qualified Rune front door and exact sibling Scry as one durable immutable bundle",
+      "evidence": ["config/capability-discovery-stage0-successor.dev.json"]
+    },
+    {
       "id": "rust-bootstrap-replacement-debt",
       "summary": "Track replacement of Rust bootstrap projections after native Rune capability is proven",
       "evidence": ["design/evidence/pantheon-native-rune-pilot-candidate-assessment-2026-11-23.md"]

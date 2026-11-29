@@ -7,6 +7,7 @@ pub mod agora_publish;
 pub mod capabilities;
 pub mod capability_discovery;
 pub mod chronos_alignment;
+pub mod chronos_submit_graph_v2_renderer;
 pub mod chronos_task;
 pub mod daimon_observe;
 pub mod headless;

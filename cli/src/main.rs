@@ -1385,6 +1385,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     }
     if std::env::args_os()
         .nth(1)
+        .is_some_and(|arg| arg == "chronos-submit-graph-v2-render")
+    {
+        return pantheon_cli::chronos_submit_graph_v2_renderer::run(std::env::args_os().skip(2));
+    }
+    if std::env::args_os()
+        .nth(1)
         .is_some_and(|arg| arg == "agent-role-plan")
     {
         return agent_role_plan(std::env::args_os().skip(2));

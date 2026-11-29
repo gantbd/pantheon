@@ -6,9 +6,11 @@
     "oracle_protocol_version": 6,
     "oracle_receipt_sha256": "c66f1b69282b0676b6d34d7fee9dcfc7c0c1d6f81acde2b9f3c76882de4f72a8",
     "source_and_prior_ir_present": true,
-    "current_scry_revalidation": "held",
-    "refusal": "PhaseRefused: invalid-private-scry-evidence",
-    "scope_of_refusal": "the selected launcher also refuses the previously qualified capability-discovery FSM, so this is not isolated to the successor source",
+    "sibling_scry_revalidation": "exact",
+    "sibling_scry_sha256": "9b032503c30a789c494c00366da4ef8caf4c87468b85f6f13dfe4e1921c0c01a",
+    "front_door_scry": "held",
+    "front_door_refusal": "PhaseRefused: invalid-private-scry-evidence",
+    "scope_of_refusal": "the sealed sibling Scry reproduces both committed IR files byte-exact; only the front-door private-evidence join remains held",
     "fallback": false
   },
   "dendrite": {

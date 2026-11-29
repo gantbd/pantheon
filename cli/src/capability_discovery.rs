@@ -28,6 +28,12 @@ struct DiscoveryManifest {
     version: u8,
     workspace_profile: PathBuf,
     rune_oracle_launcher: PathBuf,
+    #[serde(default)]
+    rune_oracle_launcher_sha256: Option<String>,
+    #[serde(default)]
+    rune_scry_launcher: Option<PathBuf>,
+    #[serde(default)]
+    rune_scry_launcher_sha256: Option<String>,
     rune_oracle_protocol_version: u8,
     #[serde(default)]
     chronos_guarded_intake: bool,
@@ -74,6 +80,22 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "Rune Oracle launcher must be an explicit path; PATH lookup is forbidden".into(),
         );
     }
+    let scry = manifest
+        .rune_scry_launcher
+        .as_ref()
+        .map(|launcher| resolve(base, launcher));
+    let oracle_sha256 = verify_sealed_rune_launcher(
+        "Rune Oracle",
+        &rune,
+        manifest.rune_oracle_launcher_sha256.as_deref(),
+    )?;
+    let scry_sha256 = match (&scry, manifest.rune_scry_launcher_sha256.as_deref()) {
+        (Some(launcher), expected) => {
+            Some(verify_sealed_rune_launcher("Scry", launcher, expected)?)
+        }
+        (None, None) => None,
+        _ => return Err("Scry launcher and SHA-256 must be supplied together".into()),
+    };
     let (profile, profile_sha256) = WorkspaceProfile::load_with_digest(&profile_path)?;
     let manifest_sha256 = hex_digest(&bytes);
     let pantheon = std::env::current_exe()?;
@@ -265,7 +287,6 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "workspace_profile": profile_path.display().to_string(),
             "workspace_profile_sha256": profile_sha256,
             "workspace_profile_version": profile.version,
-            "workspace_id": profile.workspace_id,
             "grants_capability": false
         },
         "pantheon": {
@@ -280,6 +301,9 @@ pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
             "oracle_protocol_version": manifest.rune_oracle_protocol_version,
             "health": if rune_present { "launcher_present_unverified" } else { "launcher_absent" },
             "launcher": rune.display().to_string(),
+            "launcher_sha256": oracle_sha256,
+            "scry_launcher": scry.as_ref().map(|path| path.display().to_string()),
+            "scry_launcher_sha256": scry_sha256,
             "arguments": ["oracle", "--format", "rune"],
             "path_lookup": false
         },
@@ -463,6 +487,25 @@ fn hex_digest(bytes: &[u8]) -> String {
         .map(|b| format!("{b:02x}"))
         .collect()
 }
+fn verify_sealed_rune_launcher(
+    label: &str,
+    launcher: &Path,
+    expected_sha256: Option<&str>,
+) -> Result<String, Box<dyn std::error::Error>> {
+    let canonical = fs::canonicalize(launcher)?;
+    if canonical
+        .components()
+        .any(|component| component.as_os_str() == "_build")
+    {
+        return Err(format!("{label} launcher resolves through mutable _build output").into());
+    }
+    let bytes = fs::read(&canonical)?;
+    let actual = hex_digest(&bytes);
+    if expected_sha256.is_some_and(|expected| expected != actual) {
+        return Err(format!("{label} launcher SHA-256 mismatch").into());
+    }
+    Ok(actual)
+}
 fn unavailable(authority: &str) -> Value {
     json!({"status": "unavailable", "authority": authority, "version": null, "health": "unavailable"})
 }
@@ -482,7 +525,7 @@ mod tests {
         ));
         let _ = fs::remove_dir_all(&root);
         fs::create_dir_all(&root).unwrap();
-        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null,"stage0_composer":null}"#).unwrap();
+        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null}"#).unwrap();
         fs::write(
             root.join("manifest.json"),
             br#"{"version":1,"workspace_profile":"profile.json","rune_oracle_launcher":"rune","rune_oracle_protocol_version":6}"#,
@@ -503,7 +546,7 @@ mod tests {
         fs::create_dir_all(&root).unwrap();
         let rune = root.join("rune");
         fs::write(&rune, b"fixture").unwrap();
-        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null,"stage0_composer":null}"#).unwrap();
+        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null}"#).unwrap();
         fs::write(
             root.join("manifest.json"),
             format!(
@@ -574,7 +617,7 @@ mod tests {
         fs::write(
             root.join("profile.json"),
             format!(
-                r#"{{"version":1,"name":"test","surfaces":["overview","vellum"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":{{"deployment":"hosted","socket":"{}","credential":"{}","roots":["{}"],"allow_add_file":true,"requires":["workspace.snapshot.v1"]}},"stage0_composer":null}}"#,
+                r#"{{"version":1,"name":"test","surfaces":["overview","vellum"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":{{"deployment":"hosted","socket":"{}","credential":"{}","roots":["{}"],"allow_add_file":true,"requires":["workspace.snapshot.v1"]}}}}"#,
                 socket.display(),
                 credential.display(),
                 document.display()
@@ -603,6 +646,36 @@ mod tests {
         assert!(result["andons"].as_array().unwrap().iter().any(|entry| {
             entry["code"] == "agent_role_not_admissible" && entry["fallback"] == false
         }));
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn rune_launcher_identity_refuses_mismatch_and_mutable_build_output() {
+        let root = std::env::temp_dir().join(format!(
+            "pantheon-capability-rune-seal-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        let mutable = root.join("_build/default");
+        fs::create_dir_all(&mutable).unwrap();
+        let launcher = mutable.join("rune");
+        fs::write(&launcher, b"qualified fixture").unwrap();
+        let digest = hex_digest(b"qualified fixture");
+        let error = verify_sealed_rune_launcher("Rune", &launcher, Some(&digest))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("mutable _build"));
+
+        let sealed = root.join("sealed-rune");
+        fs::write(&sealed, b"qualified fixture").unwrap();
+        let error = verify_sealed_rune_launcher("Rune", &sealed, Some(&"0".repeat(64)))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("SHA-256 mismatch"));
+        assert_eq!(
+            verify_sealed_rune_launcher("Rune", &sealed, Some(&digest)).unwrap(),
+            digest
+        );
         fs::remove_dir_all(root).unwrap();
     }
 }

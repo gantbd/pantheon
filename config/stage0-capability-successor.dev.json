@@ -1,6 +1,5 @@
 {
   "version": 1,
-  "workspace_id": "37103710371037103710371037103710",
   "name": "Pantheon Stage0 capability successor",
   "surfaces": ["overview", "chronos", "vellum", "agora", "daimon", "hestia", "tellus", "configuration"],
   "agora": {
@@ -61,6 +60,5 @@
     "roots": ["/Users/brian/Workspace/github.com/gantbd/pantheon/README.md"],
     "allow_add_file": true,
     "requires": ["workspace.inventory.v1", "workspace.snapshot.v1"]
-  },
-  "stage0_composer": null
+  }
 }

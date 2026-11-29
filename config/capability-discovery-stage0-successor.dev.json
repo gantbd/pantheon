@@ -1,7 +1,10 @@
 {
   "version": 1,
   "workspace_profile": "stage0-capability-successor.dev.json",
-  "rune_oracle_launcher": "/private/tmp/rune-operational-authority-join/bin/rune",
+  "rune_oracle_launcher": "/private/tmp/rune-scry-qualified-3e414fa0/bin/rune",
+  "rune_oracle_launcher_sha256": "52a8b760968f956cab9c19ea2ba0576a02b33fc1db47ca9550dcb7b4942cd687",
+  "rune_scry_launcher": "/private/tmp/rune-scry-qualified-3e414fa0/scry.exe",
+  "rune_scry_launcher_sha256": "9b032503c30a789c494c00366da4ef8caf4c87468b85f6f13dfe4e1921c0c01a",
   "rune_oracle_protocol_version": 6,
   "chronos_guarded_intake": true,
   "vellum_edit": true,
