@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "title": "Expose Pantheon capability discovery through a provider-neutral MCP adapter",
+  "intent": "Let external agent harnesses consume the same Pantheon-owned capability discovery facade without creating a second registry or granting aggregate authority.",
+  "critical_path": false,
+  "status": "backlog_candidate",
+  "constraints": [
+    "Pantheon capability discovery remains the sole semantic source",
+    "the adapter is read-only and credential-free",
+    "per-tool Daimon and Aegis admission remains required",
+    "missing coordinates remain typed andons with no PATH or shell fallback"
+  ]
+}

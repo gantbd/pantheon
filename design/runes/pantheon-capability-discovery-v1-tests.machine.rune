@@ -1,0 +1,25 @@
+(machine pantheon-capability-discovery-v1-tests
+  (rosetta
+    (intent "qualify deterministic capability discovery and prove absence never degrades into host guessing")
+    (values test-first fail-closed zero-mutation stable-ordering)
+    (outcomes "complete fixtures produce exact coordinates" "missing coordinates produce typed andons" "unknown fields and implicit PATH launchers refuse" "discovery performs no owner mutation")
+    (who "independent TEST owner")
+    (what "the closed fixture corpus for Pantheon capability discovery")
+    (when "before the discovery facade is admitted")
+    (where "isolated temporary profiles and manifests")
+    (why "a discovery convenience must not become ambient authority or fallback")
+    (how "exercise exact present absent malformed and unknown-field fixtures")
+    (extent "offline metadata-only tests with no live component provider network or workspace mutation")
+    (examples "Rune launcher must be an explicit path" "absent Vellum emits vellum_coordinate_unavailable"))
+  (epistemic-tier bool)
+  (initial corpus)
+  (state corpus
+    (rosetta (intent "bind isolated exact fixtures") (values repeatability) (outcomes "expected results are explicit") (who "TEST owner") (what "fixture state") (when "before qualification") (where "temporary directory") (why "live services must not affect results") (how "create bounded local documents") (extent offline) (examples "missing Vellum profile")))
+  (state passed
+    (rosetta (intent "retain qualification success") (values evidence) (outcomes "all exact assertions pass") (who "TEST owner") (what "qualification result") (when "the corpus completes") (where "test process") (why "admission needs executable evidence") (how "compare structured results") (extent "zero owner effects") (examples "typed andon exact")))
+  (edge
+    (from corpus) (to passed) (emit corpus-passed)
+    (rosetta (intent "prove no fallback") (values fail-closed) (outcomes "discovery is exact and non-mutating") (who "TEST owner") (what "qualification transition") (when "all fixtures settle") (where "offline test harness") (why "prevent ambient authority") (how "assert exact success and refusal rows") (extent offline) (examples "unknown field rejected"))
+    (precondition "every fixture has one exact expected document or refusal; explicit present absent malformed unknown-field and non-path Rune launcher rows settle deterministically; no network owner request credential read PATH search shell fallback or mutation occurs"))
+  (signal corpus-passed
+    (rosetta (intent "announce qualification success") (values evidence) (outcomes "the facade may be reviewed for admission") (who "TEST owner") (what "test signal") (when "all fixtures pass") (where "test boundary") (why "results must be attributable") (how "emit content-minimal status") (extent "no runtime authority") (examples "corpus passed"))))

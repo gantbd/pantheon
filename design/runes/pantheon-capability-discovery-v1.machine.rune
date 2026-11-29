@@ -1,0 +1,33 @@
+(machine pantheon-capability-discovery-v1
+  (rosetta
+    (intent "join one explicit Pantheon tooling manifest with one exact workspace profile and closed agent-tool catalogue without ambient discovery")
+    (values determinism least-authority fail-closed owner-sovereignty no-fallback)
+    (outcomes "one credential-free discovery document reports exact configured coordinates" "missing coordinates emit typed andons" "no PATH lookup shell fallback mutation credential read or owner effect occurs")
+    (who "Pantheon harness owner requesting teams and independent verifier")
+    (what "the deterministic Pantheon-owned capability discovery facade")
+    (when "before a requesting team invokes Rune Dendrite Vellum Chronos or Pantheon agent tools")
+    (where "the Pantheon CLI configuration boundary")
+    (why "requesting teams must consume owner-selected coordinates rather than inspect the host")
+    (how "validate one closed manifest load one exact workspace profile and join component coordinates with role admissibility from Pantheon's existing catalogue")
+    (extent "DEV discovery and typed andon only; no service start health transaction token issuance credential disclosure mutation MCP adapter or authority grant")
+    (examples "a missing Tellus profile emits dendrite_endpoint_unavailable" "hosted Chronos reports its guarded management intake coordinate"))
+  (epistemic-tier bool)
+  (initial configured)
+  (state configured
+    (rosetta (intent "bind closed explicit inputs") (values exact-input) (outcomes "manifest and profile identities are exact") (who "Pantheon harness owner") (what "configured discovery request") (when "before metadata inspection") (where "local configuration boundary") (why "ambient discovery is forbidden") (how "parse bounded deny-unknown-fields documents") (extent read-only) (examples "explicit Rune launcher path")))
+  (state discovered
+    (rosetta (intent "derive coordinate dispositions") (values stable-ordering) (outcomes "every component is configured or typed unavailable") (who "Pantheon discovery facade") (what "coordinate join") (when "inputs are exact") (where "in-process catalogue join") (why "requesters need one authoritative view") (how "join profile fields and catalogue entries") (extent "metadata checks only") (examples "socket_present or socket_absent")))
+  (state complete
+    (rosetta (intent "emit one credential-free document") (values no-authority-grant) (outcomes "coordinates health authority role admissibility and andons are explicit") (who "requesting team") (what "versioned discovery result") (when "the join is complete") (where stdout) (why "teams must not inspect the host") (how "serialize stable structured data") (extent "no invocation or mutation") (examples "status unavailable with resolution")))
+  (edge
+    (from configured) (to discovered) (emit coordinates-derived)
+    (rosetta (intent "derive without fallback") (values fail-closed) (outcomes "exact dispositions are retained") (who Pantheon) (what "discovery transition") (when "manifest and profile parse") (where "configuration boundary") (why "avoid host inference") (how "use only explicit fields and catalogue constants") (extent read-only) (examples "missing Dendrite becomes andon"))
+    (precondition "the manifest is version one closed bounded and names one explicit workspace profile and Rune launcher; the workspace profile parses under its owner rules; no PATH search content sniffing credential read or service call occurs"))
+  (edge
+    (from discovered) (to complete) (emit discovery-ready)
+    (rosetta (intent "publish bounded truth") (values epistemic-honesty) (outcomes "one stable document is available") (who Pantheon) (what "report transition") (when "all dispositions are classified") (where stdout) (why "requesters need exact coordinates") (how "emit versioned JSON") (extent "credential-free and non-authorizing") (examples "typed unavailable"))
+    (precondition "every configured surface has exact coordinates authority and metadata-only health classification and every missing required coordinate has one typed andon; stable role admissibility derives only from the closed catalogue"))
+  (signal coordinates-derived
+    (rosetta (intent "announce coordinate classification") (values traceability) (outcomes "reporting may proceed") (who Pantheon) (what "classification signal") (when "the join settles") (where "discovery boundary") (why "state motion is observable") (how "emit content-minimal state") (extent "no authority") (examples "coordinates derived")))
+  (signal discovery-ready
+    (rosetta (intent "announce discovery completion") (values orientation) (outcomes "requesters may consume the document") (who "requesting team") (what "completion signal") (when "serialization is ready") (where "discovery boundary") (why "completion is explicit") (how "emit content-minimal state") (extent "no authority") (examples "discovery ready"))))

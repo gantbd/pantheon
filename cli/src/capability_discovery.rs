@@ -1,0 +1,451 @@
+//! Deterministic, read-only capability coordinate discovery.
+//!
+//! This joins one explicit bootstrap manifest to the existing workspace
+//! profile and closed agent-tool catalogue. It never searches `PATH`, reads a
+//! credential, opens a component connection, or mutates an owner.
+
+use std::{
+    collections::BTreeMap,
+    fs,
+    path::{Path, PathBuf},
+};
+
+use serde::Deserialize;
+use serde_json::{Value, json};
+use sha2::{Digest, Sha256};
+
+use crate::{
+    capabilities,
+    profile::{DeploymentMode, WorkspaceProfile},
+};
+
+const MAX_MANIFEST_BYTES: u64 = 16 * 1024;
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+struct DiscoveryManifest {
+    version: u8,
+    workspace_profile: PathBuf,
+    rune_oracle_launcher: PathBuf,
+    rune_oracle_protocol_version: u8,
+    #[serde(default)]
+    chronos_guarded_intake: bool,
+}
+
+pub fn run(
+    mut args: impl Iterator<Item = std::ffi::OsString>,
+) -> Result<(), Box<dyn std::error::Error>> {
+    let manifest = args
+        .next()
+        .ok_or("usage: pantheon capability-discovery MANIFEST")?;
+    if args.next().is_some() {
+        return Err("usage: pantheon capability-discovery MANIFEST".into());
+    }
+    let manifest = PathBuf::from(manifest);
+    println!("{}", serde_json::to_string_pretty(&discover(&manifest)?)?);
+    Ok(())
+}
+
+pub fn discover(path: &Path) -> Result<Value, Box<dyn std::error::Error>> {
+    let metadata = fs::metadata(path)?;
+    if metadata.len() > MAX_MANIFEST_BYTES {
+        return Err("capability discovery manifest exceeds 16 KiB".into());
+    }
+    let bytes = fs::read(path)?;
+    let manifest: DiscoveryManifest = serde_json::from_slice(&bytes)?;
+    if manifest.version != 1 {
+        return Err("unsupported capability discovery manifest version".into());
+    }
+    if manifest.rune_oracle_protocol_version == 0 {
+        return Err("Rune Oracle protocol version must be nonzero".into());
+    }
+    let base = path.parent().unwrap_or_else(|| Path::new("."));
+    let profile_path = resolve(base, &manifest.workspace_profile);
+    let rune = resolve(base, &manifest.rune_oracle_launcher);
+    if !rune.is_absolute() || manifest.rune_oracle_launcher.components().count() == 1 {
+        return Err(
+            "Rune Oracle launcher must be an explicit path; PATH lookup is forbidden".into(),
+        );
+    }
+    let (profile, profile_sha256) = WorkspaceProfile::load_with_digest(&profile_path)?;
+    let manifest_sha256 = hex_digest(&bytes);
+    let pantheon = std::env::current_exe()?;
+    let mut andons = Vec::new();
+
+    let rune_present = is_file(&rune);
+    if !rune_present {
+        andons.push(andon("rune_launcher_unavailable", "rune", "restore the owner-selected Rune launcher and update this manifest only after its identity is qualified"));
+    }
+
+    let dendrite = if let Some(tellus) = &profile.tellus {
+        json!({
+            "status": "configured_unverified",
+            "authority": "dendrite_owner_via_tellus",
+            "version": null,
+            "protocols": ["mcp_streamable_http", "tellus_http_v1"],
+            "health": "not_probed",
+            "tellus_endpoint": tellus.endpoint.to_string(),
+            "mcp_endpoint": format!("http://{}/mcp", tellus.endpoint),
+            "token_coordinate": tellus.token.as_ref().map(|p| p.display().to_string()),
+            "token_present": tellus.token.as_ref().is_some_and(|p| is_file(p)),
+            "capabilities": tellus.requires,
+            "mutation_authority": false
+        })
+    } else {
+        andons.push(andon("dendrite_endpoint_unavailable", "dendrite", "add one owner-selected Tellus endpoint and token coordinate to the workspace profile, start Dendrite separately, then re-run discovery"));
+        unavailable("dendrite_owner_via_tellus")
+    };
+
+    let vellum = if let Some(vellum) = &profile.vellum {
+        let socket_present = path_present(&vellum.socket);
+        if !socket_present {
+            andons.push(andon("vellum_socket_unavailable", "vellum", "start or attach the profile-selected Vellum owner at the exact socket; do not substitute another workspace"));
+        }
+        json!({
+            "status": if socket_present { "configured" } else { "configured_unavailable" },
+            "authority": "vellum_owner",
+            "protocol_version": 1,
+            "health": if socket_present { "socket_present_unverified" } else { "socket_absent" },
+            "deployment": deployment(vellum.deployment),
+            "socket": vellum.socket.display().to_string(),
+            "credential_coordinate": vellum.credential.as_ref().map(|p| p.display().to_string()),
+            "credential_present": vellum.credential.as_ref().is_none_or(|p| is_file(p)),
+            "locators": vellum.roots.iter().map(|p| p.display().to_string()).collect::<Vec<_>>(),
+            "read": {"capability": "workspace.snapshot.v1", "command": "vellum-document-read"},
+            "write": {
+                "add_file": vellum.allow_add_file,
+                "changeset_proposal": "surface_not_admissible",
+                "reason": "workspace.changeset.propose.v1 is an existing explicit catalogue gap"
+            }
+        })
+    } else {
+        andons.push(andon("vellum_coordinate_unavailable", "vellum", "add one exact Vellum deployment socket credential policy and admitted roots to the workspace profile"));
+        unavailable("vellum_owner")
+    };
+
+    let chronos = if let Some(chronos) = &profile.chronos {
+        let workstreams = chronos.workstreams.iter().map(|stream| {
+            json!({
+                "name": stream.name,
+                "directory": stream.directory.display().to_string(),
+                "health": if path_present(&stream.directory) { "directory_present_unverified" } else { "directory_absent" }
+            })
+        }).collect::<Vec<_>>();
+        if chronos
+            .workstreams
+            .iter()
+            .any(|stream| !path_present(&stream.directory))
+        {
+            andons.push(andon(
+                "chronos_service_unavailable",
+                "chronos",
+                "restore the exact profile-selected Chronos workstream directory before admission",
+            ));
+        }
+        json!({
+            "status": "configured",
+            "authority": "chronos_owner",
+            "observation_protocol_version": 9,
+            "guarded_intake_version": 2,
+            "health": "workstream_metadata_only",
+            "deployment": deployment(chronos.deployment),
+            "workstreams": workstreams,
+            "observation": {"capability": "tasks.workflow.observe.v9", "command": "chronos-task-observe"},
+            "guarded_intake": if manifest.chronos_guarded_intake {
+                json!({
+                    "status": "admitted_by_launcher_policy",
+                    "transport": "pantheon_management_stdin_v1",
+                    "command": "chronos-submit-graph-v2 OPERATION_ID REQUEST_JSON",
+                    "retries": 0,
+                    "authority": "profile_digest_and_explicit_chronos_allow_writes"
+                })
+            } else {
+                json!({"status": "not_admitted", "reason": "manifest launcher policy does not attest chronos writes"})
+            }
+        })
+    } else {
+        andons.push(andon(
+            "chronos_coordinate_unavailable",
+            "chronos",
+            "add one exact Chronos deployment and workstream directory to the workspace profile",
+        ));
+        unavailable("chronos_owner")
+    };
+
+    let component_status = component_status(&profile, rune_present);
+    let roles = capabilities::AGENT_ROLE_PROFILES.iter().map(|role| {
+        let tools = role.required_tools.iter().map(|required| {
+            let gateway = capabilities::AGENT_TOOL_ROUTES.iter().find(|route| route.capability == *required);
+            let owner = capabilities::AGENT_OWNER_TOOL_ROUTES.iter().find(|route| route.capability == *required);
+            let (component, catalogued, route_kind) = if let Some(route) = gateway {
+                (route.component, true, "pantheon_gateway")
+            } else if let Some(route) = owner {
+                (route.component, true, "component_owner_surface")
+            } else {
+                ("unmapped", false, "unavailable")
+            };
+            let coordinate = component_status.get(component).copied().unwrap_or("unavailable");
+            json!({"semantic_capability": required, "component": component, "catalogued": catalogued, "route_kind": route_kind, "coordinate_status": coordinate})
+        }).collect::<Vec<_>>();
+        let admissible = tools.iter().all(|tool| tool["catalogued"] == true && tool["coordinate_status"] != "unavailable");
+        json!({
+            "role": role.role,
+            "admissible": admissible,
+            "required_tools": tools,
+            "human_gates": role.human_gates,
+            "forbidden_authorities": role.forbidden_authorities
+        })
+    }).collect::<Vec<_>>();
+
+    Ok(json!({
+        "version": 1,
+        "mode": "pantheon_capability_discovery",
+        "complete": true,
+        "authority": {
+            "manifest": path.display().to_string(),
+            "manifest_sha256": manifest_sha256,
+            "workspace_profile": profile_path.display().to_string(),
+            "workspace_profile_sha256": profile_sha256,
+            "workspace_profile_version": profile.version,
+            "workspace_id": profile.workspace_id,
+            "grants_capability": false
+        },
+        "pantheon": {
+            "version": env!("CARGO_PKG_VERSION"),
+            "launcher": pantheon.display().to_string(),
+            "agent_tools": {"arguments": ["agent-tools"], "authority": "closed_pantheon_catalogue", "health": "same_process"}
+        },
+        "rune": {
+            "status": if rune_present { "configured" } else { "configured_unavailable" },
+            "authority": "rune_owner_selected_manifest_coordinate",
+            "version": null,
+            "oracle_protocol_version": manifest.rune_oracle_protocol_version,
+            "health": if rune_present { "launcher_present_unverified" } else { "launcher_absent" },
+            "launcher": rune.display().to_string(),
+            "arguments": ["oracle", "--format", "rune"],
+            "path_lookup": false
+        },
+        "dendrite": dendrite,
+        "vellum": vellum,
+        "chronos": chronos,
+        "roles": roles,
+        "andons": andons,
+        "boundary": "read-only metadata discovery; no PATH search, shell fallback, credential read, network probe, owner invocation, mutation, or authority grant"
+    }))
+}
+
+fn component_status(
+    profile: &WorkspaceProfile,
+    rune_present: bool,
+) -> BTreeMap<&'static str, &'static str> {
+    let mut status = BTreeMap::new();
+    status.insert(
+        "agora",
+        if profile.agora.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "chronos",
+        if profile.chronos.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "daimon",
+        if profile.daimon.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "dendrite",
+        if profile.tellus.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert("external-web", "configured");
+    status.insert(
+        "hermes",
+        if profile.hermes.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "hestia",
+        if profile.hestia.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "moira",
+        if profile.moira.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "rune",
+        if rune_present {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert("smith", "unavailable");
+    status.insert(
+        "task-conversation",
+        if profile.task_conversation.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "tellus",
+        if profile.tellus.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert(
+        "vellum",
+        if profile.vellum.is_some() {
+            "configured"
+        } else {
+            "unavailable"
+        },
+    );
+    status.insert("verification", "configured");
+    status
+}
+
+fn resolve(base: &Path, path: &Path) -> PathBuf {
+    if path.is_absolute() {
+        path.to_owned()
+    } else {
+        base.join(path)
+    }
+}
+
+fn deployment(mode: DeploymentMode) -> &'static str {
+    match mode {
+        DeploymentMode::Attach => "attach",
+        DeploymentMode::Hosted => "hosted",
+    }
+}
+
+fn is_file(path: &Path) -> bool {
+    fs::metadata(path).is_ok_and(|m| m.is_file())
+}
+fn path_present(path: &Path) -> bool {
+    fs::metadata(path).is_ok()
+}
+fn hex_digest(bytes: &[u8]) -> String {
+    Sha256::digest(bytes)
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect()
+}
+fn unavailable(authority: &str) -> Value {
+    json!({"status": "unavailable", "authority": authority, "version": null, "health": "unavailable"})
+}
+fn andon(code: &str, component: &str, resolution: &str) -> Value {
+    json!({"code": code, "component": component, "status": "held", "resolution": resolution, "fallback": false})
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn refuses_path_lookup_for_rune() {
+        let root = std::env::temp_dir().join(format!(
+            "pantheon-capability-discovery-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null,"stage0_composer":null}"#).unwrap();
+        fs::write(
+            root.join("manifest.json"),
+            br#"{"version":1,"workspace_profile":"profile.json","rune_oracle_launcher":"rune","rune_oracle_protocol_version":6}"#,
+        )
+        .unwrap();
+        let error = discover(&root.join("manifest.json"))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("PATH lookup is forbidden"));
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn missing_components_are_typed_andons_without_fallback() {
+        let root =
+            std::env::temp_dir().join(format!("pantheon-capability-andons-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        let rune = root.join("rune");
+        fs::write(&rune, b"fixture").unwrap();
+        fs::write(root.join("profile.json"), br#"{"version":1,"name":"test","surfaces":["overview"],"agora":null,"task_conversation":null,"moira":null,"daimon":null,"hestia":null,"hermes":null,"aegis":null,"tellus":null,"chronos":null,"vellum":null,"stage0_composer":null}"#).unwrap();
+        fs::write(
+            root.join("manifest.json"),
+            format!(
+                r#"{{"version":1,"workspace_profile":"profile.json","rune_oracle_launcher":"{}","rune_oracle_protocol_version":6}}"#,
+                rune.display()
+            ),
+        )
+        .unwrap();
+        let result = discover(&root.join("manifest.json")).unwrap();
+        let codes = result["andons"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|entry| entry["code"].as_str().unwrap())
+            .collect::<Vec<_>>();
+        assert!(codes.contains(&"dendrite_endpoint_unavailable"));
+        assert!(codes.contains(&"vellum_coordinate_unavailable"));
+        assert!(codes.contains(&"chronos_coordinate_unavailable"));
+        assert_eq!(
+            result["boundary"]
+                .as_str()
+                .unwrap()
+                .contains("no PATH search"),
+            true
+        );
+        fs::remove_dir_all(root).unwrap();
+    }
+
+    #[test]
+    fn unknown_manifest_fields_refuse_before_profile_or_owner_access() {
+        let root = std::env::temp_dir().join(format!(
+            "pantheon-capability-unknown-field-{}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        fs::write(
+            root.join("manifest.json"),
+            br#"{"version":1,"workspace_profile":"missing.json","rune_oracle_launcher":"/missing/rune","fallback":"PATH"}"#,
+        )
+        .unwrap();
+        let error = discover(&root.join("manifest.json"))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("unknown field"));
+        fs::remove_dir_all(root).unwrap();
+    }
+}

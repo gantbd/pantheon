@@ -141,7 +141,7 @@ fn options() -> Result<Options, Box<dyn std::error::Error>> {
     let mut args = std::env::args_os().skip(1);
     let Some(mut first) = args.next() else {
         return Err(format!(
-            "pantheon controls\npantheon reconfigure-plan CURRENT_PROFILE NEXT_PROFILE [--operation-id ID]\npantheon manage --workspace-profile PATH [--operation-id ID]\n{}",
+            "pantheon controls\npantheon capability-discovery MANIFEST\npantheon reconfigure-plan CURRENT_PROFILE NEXT_PROFILE [--operation-id ID]\npantheon manage --workspace-profile PATH [--operation-id ID]\n{}",
             usage()
         )
         .into());
@@ -164,7 +164,7 @@ fn options() -> Result<Options, Box<dyn std::error::Error>> {
     };
     if first == "--help" {
         println!(
-            "pantheon controls\npantheon agent-tools\npantheon agent-role-plan <product-manager|sre|frontier-collaborator|verification-worker> [SEMANTIC_CAPABILITY ...]\npantheon verification-result-validate PRIVATE_REQUEST_JSON\npantheon reconfigure-plan CURRENT_PROFILE NEXT_PROFILE [--operation-id ID]\npantheon manage --workspace-profile PATH [--operation-id ID]\n{}\nhosted Vellum runtime admission: --vellum-allow-add-file",
+            "pantheon controls\npantheon capability-discovery MANIFEST\npantheon agent-tools\npantheon agent-role-plan <product-manager|sre|frontier-collaborator|verification-worker> [SEMANTIC_CAPABILITY ...]\npantheon verification-result-validate PRIVATE_REQUEST_JSON\npantheon reconfigure-plan CURRENT_PROFILE NEXT_PROFILE [--operation-id ID]\npantheon manage --workspace-profile PATH [--operation-id ID]\n{}\nhosted Vellum runtime admission: --vellum-allow-add-file",
             usage()
         );
         std::process::exit(0);
@@ -1364,6 +1364,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         .is_some_and(|arg| arg == "agent-tools")
     {
         return agent_tool_catalog(std::env::args_os().skip(2));
+    }
+    if std::env::args_os()
+        .nth(1)
+        .is_some_and(|arg| arg == "capability-discovery")
+    {
+        return pantheon_cli::capability_discovery::run(std::env::args_os().skip(2));
     }
     if std::env::args_os()
         .nth(1)

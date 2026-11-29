@@ -5,6 +5,7 @@ pub mod agent_web;
 pub mod agora_observe;
 pub mod agora_publish;
 pub mod capabilities;
+pub mod capability_discovery;
 pub mod chronos_alignment;
 pub mod chronos_task;
 pub mod daimon_observe;

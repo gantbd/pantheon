@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "workspace_profile": "../.dev/stage0-traversal/profile.json",
+  "rune_oracle_launcher": "/private/tmp/rune-operational-authority-join/bin/rune",
+  "rune_oracle_protocol_version": 6,
+  "chronos_guarded_intake": true
+}
